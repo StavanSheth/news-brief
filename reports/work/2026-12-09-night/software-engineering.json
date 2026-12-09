@@ -1,0 +1,319 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Singapore CSA warns of active exploitation of critical Azure API Management and Exchange flaws",
+     "summary": "CSA advisory covers exploited Azure API Management flaw; BleepingComputer says it is CVE-2026-139934 in Classic tiers, added to CISA KEV on 4 Dec and fixed by Microsoft on 19 Nov, with stolen credentials needing rotation.",
+     "what": "CSA issues advisory.",
+     "why": "Attackers stole API secrets.",
+     "next": "Further exploitation; rotate secrets.",
+     "importance": 4,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "Microsoft",
+      "Azure API Management",
+      "CISA",
+      "CSA"
+     ],
+     "evidence": [
+      {
+       "item_id": "eb00df6e7f4e49fb",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVdWJoVEY2QlVpQng4bC05c3lIVEFEa18xWndsTW9VcU9Wd0VZNV9LVGNzWmVPNDlKMHpsT0c0TEQzSmNqUXlJcDh3R29QV3lMdTVZYm1KM3BxR0JWX0pMYUZCVGhiSEc0ZjdyR2ZmVXZWZw?oc=5",
+       "source": "Cyber Security Agency of Singapore"
+      },
+      {
+       "item_id": "web-e592444dffee",
+       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/amp/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "azure-apim-exploitation",
+      "title": "Azure APIM exploitation",
+      "before": "07 Dec: CISA added exploited Azure API Management flaw to KEV",
+      "today": "09 Dec: Singapore CSA warns of active exploitation",
+      "next": "Credential rotation"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.frameworks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Laravel for Rust enters public beta with async runtime and compile-time safety",
+     "summary": "InfoQ says the framework by Taylor Otwell ships DX improvements and performance claims. Single source.",
+     "what": "Public beta.",
+     "why": "Brings Laravel to Rust.",
+     "next": "Benchmarks.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Laravel",
+      "Taylor Otwell"
+     ],
+     "evidence": [
+      {
+       "item_id": "da594ebd3f175884",
+       "url": "https://www.infoq.com/news/2026/12/laravel-rust-beta/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft renews call for US cloud providers to vet AI customers and flag misuse",
+     "summary": "Brad Smith urges mandatory vetting and frontier AI testing; Euronews pairs it with EU cloud-rule tightening.",
+     "what": "Microsoft policy push.",
+     "why": "Would impose obligations on cloud providers.",
+     "next": "Government response.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Microsoft",
+      "Brad Smith"
+     ],
+     "evidence": [
+      {
+       "item_id": "9815355e669e76f7",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse/articleshow/136578338.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "2c68bc453c39a423",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1NfZHpYMkQ1cHY2dlpWUDI2X2dfS1RBVm9BV0dvWGJUaXNzMmlQdG51TGdxelI4cTJmQWhvWkdicmpQV2lmejJKRTQ3WGdSR3N2UkpzZ3ZyYXhwc3dIUTB5eGlZSXYtQnlrQ1VUalMwX2EyRGtWZTFnUVRELTRISkRIT3pLdWxnY0pGaGltSG9Za19TQVAwdjNZMEVodEZ0Q3ZHYkFBN3ZhSEdi?oc=5",
+       "source": "CXO Digitalpulse"
+      },
+      {
+       "item_id": "62963e05a9d9f490",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NFdDEtbUM2SlhYeHZaN0dhZE5Pb29oTXF3cFAtNU1nRWFBT2VCeEJkNGhZVDJxRWQ4cV9pZ2ZtMG13bjFmVHk5bEI1WTIzLWJGUEx0UEVxbEVYeWpOSV95dEdpZ3hVN19lblByak5rVGlXOHYyay01OEczdFZDdU9vNW5mdzZ6aGV1Vlo5T2VSZF9zU3pEUVRKT0hmUHpOZ2pZRg?oc=5",
+       "source": "Euronews.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google commits $1bn to Thailand data center and cloud infrastructure",
+     "summary": "Telecom Review Asia.",
+     "what": "Investment.",
+     "why": "Regional capacity.",
+     "next": "Timeline.",
+     "importance": 3,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "242537ef92003f6a",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOFpPVW1FSFhsOGota1Q4ZlIyV0xyRjFYRURPajRzdktZc2NKNUtUczlsUVlTSXJBUXBHOWktTjNBWDMwZUM4NDBMLW9Lc0Fwd0tGTVQtNHBhYTdUWWVuQVNiRVJtS25zNE5LS3NWbjhJZDNDTm1qWm51QnFyNzRHcXR1U3ZPUHhFdU54ZmY2a2lfdjU1Z1BnOU13SURIdGZ2QWJSR1ZJVGV4bzBxN1VZMnlYTzZ6YVdRWEYtSkNHUEN0T0RRd3RiSEVR?oc=5",
+       "source": "Telecom Review Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gorilla Technology seeks $1.7bn loan for Nvidia AI infrastructure in India",
+     "summary": "MarketScreener.",
+     "what": "Loan sought.",
+     "why": "AI buildout financing.",
+     "next": "Lenders.",
+     "importance": 2,
+     "event_type": "FINANCING",
+     "entities": [
+      "Gorilla Technology",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "617f088e90ec7de3",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdTJYd1N5ME5HUlZuRlpDV1U1SnktbTBlQVZBZkx4T0FsVUY1cVNLX0NqZ1lqa2lnd1EyRnFlQjBmdm9FZldwRGo2aF94UW5ULUFJSHROM3pPS3RZcFpkZGxXU1liU0hoOElpdE1FS3JCdVgxUTJMV1RDOXh1YjBGOTJQbHFxMDkyYXNRcHloa2ZUSGVsVGdHdE9KUzBTdmZob2M4NE1veXNFa3lEZnNQYkpMMU94YTl2cy1fTU9GZUp0eVRnUFlOT2NUWEJFTGhfTWhpdDFB?oc=5",
+       "source": "marketscreener.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+     "summary": "ipinfo report, 84 HN points.",
+     "what": "Report.",
+     "why": "Cloud footprint.",
+     "next": "Data.",
+     "importance": 2,
+     "event_type": "REPORT",
+     "entities": [
+      "Amazon",
+      "Microsoft",
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "30e1bb0eda30686c",
+       "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+       "source": "Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.architecture",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "InfoQ talk: how Wise evolved its architecture for global accounts",
+     "summary": "Transcript of Wise staff engineer talk on modularity.",
+     "what": "Talk.",
+     "why": "Practical case study.",
+     "next": "Follow-ups.",
+     "importance": 2,
+     "event_type": "CONFERENCE_TALK",
+     "entities": [
+      "Wise"
+     ],
+     "evidence": [
+      {
+       "item_id": "0b0a3e9636183fcc",
+       "url": "https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.testing",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google releases Anneal, formal verification for Rust in Lean 4",
+     "summary": "Verifies unsafe Rust and properties beyond memory safety.",
+     "what": "Open-source release.",
+     "why": "Stronger Rust guarantees.",
+     "next": "Adoption.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Google",
+      "Rust",
+      "Lean 4"
+     ],
+     "evidence": [
+      {
+       "item_id": "b8c78fa40310b20a",
+       "url": "https://github.com/google/anneal",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "InfoQ: testing Android AppFunctions as an agent interface",
+     "summary": "Key lesson is defining reliable contracts and testing agent behaviour.",
+     "what": "Article.",
+     "why": "Agent tooling.",
+     "next": "Practice.",
+     "importance": 2,
+     "event_type": "ARTICLE",
+     "entities": [
+      "Android"
+     ],
+     "evidence": [
+      {
+       "item_id": "7789c9fb7cb28af4",
+       "url": "https://www.infoq.com/articles/android-appfunctions-agent-interface/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Daemonless offers 165+ native FreeBSD OCI container images",
+     "summary": "HN front page project.",
+     "what": "Container fleet.",
+     "why": "FreeBSD containers.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_PROJECT",
+     "entities": [
+      "FreeBSD"
+     ],
+     "evidence": [
+      {
+       "item_id": "e6a936e0a1088186",
+       "url": "https://daemonless.io/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "BMW, Mercedes-Benz and VW open-source automotive platform S-CORE 1.0 due 15 Dec",
+     "summary": "Single Chinese-language source.",
+     "what": "Release scheduled.",
+     "why": "Industry software.",
+     "next": "Release on 15 Dec.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "BMW",
+      "Mercedes-Benz",
+      "Volkswagen",
+      "S-CORE"
+     ],
+     "evidence": [
+      {
+       "item_id": "63364c56a62ae499",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qS01ObXRnR2hzTFVSTjFDLS1mTk1oZUNfWEVZd0YyYVFlR1RrSXFWbFpSQ3hRdWxma2RpQmxvTzB5c3FZQVZfdTJVdzZfd1gzeEhwSHRIdlEtUUNTb1BKRUpn?oc=5",
+       "source": "网通社"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "S-CORE 1.0 release on 15 Dec",
+  "HashiCorp Terraform/Vault release resumption",
+  "Azure APIM credential rotation fallout"
+ ]
+}

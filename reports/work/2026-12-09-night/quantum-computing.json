@@ -1,0 +1,392 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google to install first on-premises quantum computer at MIT for 2028",
+     "summary": "Google Quantum AI plans its first on-premises quantum computer at MIT, available when the Quantum Systems Laboratory opens in 2028; reported by The Quantum Insider and MIT News.",
+     "what": "Google and MIT will co-operate a shared on-site system serving MIT researchers, students and eligible outside collaborators.",
+     "why": "Puts Google quantum hardware inside a university lab for chemistry, materials, energy and sensing research.",
+     "next": "Lab opening in 2028; system specs not given in the items.",
+     "importance": 4,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "Google Quantum AI",
+      "MIT"
+     ],
+     "evidence": [
+      {
+       "item_id": "72a9a6a977c33bb9",
+       "url": "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "HINT paper cuts memory overheads in disaggregated fault-tolerant quantum memory hierarchy",
+     "summary": "An arXiv preprint (submitted 7 Dec) proposes HINT to reduce memory overheads for fault-tolerant quantum computers that use error correction to protect program qubits.",
+     "what": "Architecture preprint on a disaggregated quantum memory hierarchy.",
+     "why": "Memory overhead is a scaling cost for FTQC designs.",
+     "next": "Peer review and any quantitative follow-up.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "d3a33e49aee45139",
+       "url": "https://arxiv.org/abs/2612.12161",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Preprint shows blind generation of frequency-tunable microwave photons via qubit calibration",
+     "summary": "An arXiv preprint (7 Dec) describes qubit-based calibration for shaped, frequency-tunable microwave photons aimed at quantum communication between modules.",
+     "what": "Calibration method for modular quantum links.",
+     "why": "Supports scalable multi-module quantum computers.",
+     "next": "Experimental follow-ups.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "fdb56ae3884aabc3",
+       "url": "https://arxiv.org/abs/2612.11953",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Preprint proposes gate-level permutation-protected decoherence-free logical computation",
+     "summary": "An arXiv preprint (7 Dec) presents passive symmetry-based protection using decoherence-free subspaces for near-term quantum computing.",
+     "what": "Gate-level DFS logical computation scheme.",
+     "why": "Passive protection may improve near-term device performance.",
+     "next": "Hardware demonstration.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf8447ddb293d4df",
+       "url": "https://arxiv.org/abs/2612.11949",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Noisy quantum Krylov diagonalization paper targets reliable ground-state energies",
+     "summary": "An arXiv preprint (7 Dec) studies how to get reliable ground-state energy estimates from noisy QKSD.",
+     "what": "Method for bounding noise effects in QKSD.",
+     "why": "Reliable chemistry estimates on noisy hardware.",
+     "next": "Tests on real devices.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "34a181de2c87275c",
+       "url": "https://arxiv.org/abs/2612.12031",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Efficient quantum algorithm for the discrete Hahn transform posted",
+     "summary": "An arXiv preprint (7 Dec) presents a quantum algorithm for the Hahn transform scaling logarithmically in dimension for fixed parameters.",
+     "what": "New transform algorithm.",
+     "why": "Adds to the quantum transform toolbox.",
+     "next": "Application identification.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "e413a6f54e012601",
+       "url": "https://arxiv.org/abs/2612.12199",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Doily-like nonlocal games analysed for quantum advantage and noise robustness",
+     "summary": "An arXiv preprint (7 Dec) analyses pseudo-telepathy games built on commuting Pauli observables, including magic square, and their robustness to noise.",
+     "what": "Noise-robustness analysis of nonlocal games.",
+     "why": "Relevant to near-term advantage demonstrations.",
+     "next": "Experimental tests.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "b1274a11943d3507",
+       "url": "https://arxiv.org/abs/2612.12092",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Paper reports hidden side-channels in decoy-state quantum key distribution",
+     "summary": "An arXiv preprint (6 Dec) shows external intensity modulation can leak in decoy-state QKD with weak coherent pulses.",
+     "what": "Side-channel vulnerability analysis.",
+     "why": "Affects practical QKD security claims.",
+     "next": "Countermeasures and vendor responses.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "d00e91fcf3c380f5",
+       "url": "https://arxiv.org/abs/2612.11843",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ethereum Foundation makes quantum security top priority, backs Q1 2027 Hegota upgrade",
+     "summary": "The Ethereum Foundation backed a Q1 2027 upgrade letting users adopt quantum-resistant signatures without automatic account migration; reported by The Quantum Insider and ET Tech.",
+     "what": "Foundation prioritised quantum and AI cryptographic threats; developers test quantum-resistant signatures for transactions and validators.",
+     "why": "Follows this week's crypto selloff on quantum risk.",
+     "next": "Early-2027 validator protection readiness.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Ethereum Foundation"
+     ],
+     "evidence": [
+      {
+       "item_id": "d09f7ac61d0b1fa2",
+       "url": "https://thequantuminsider.com/2026/12/09/ethereum-foundation-enters-war-mode-backs-q1-2027-quantum-security-upgrade/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Crypto and quantum risk",
+      "before": "07 Dec: Bitcoin below $47,000 on quantum-risk concerns",
+      "today": "Ethereum Foundation backs a Q1 2027 quantum-resistant upgrade",
+      "next": "Hegota upgrade timing"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI panel proposes 2029 quantum-safe target for Indian finance",
+     "summary": "An RBI panel proposed institutions adopt quantum-resistant cryptography by 2029, with high-priority systems upgraded by end-2028; only 26 of 80 surveyed had a cryptographic inventory.",
+     "what": "Q-SAFE committee report recommends board-approved migration plans and shared testing facilities.",
+     "why": "Sets a concrete national financial-sector migration timeline.",
+     "next": "Institutional adoption and final guidance.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Reserve Bank of India",
+      "Q-SAFE Committee"
+     ],
+     "evidence": [
+      {
+       "item_id": "da13231075d79f42",
+       "url": "https://thequantuminsider.com/2026/12/09/indian-central-bank-panel-proposes-2029-target-for-quantum-safe-finance/",
+       "source": "The Quantum Insider"
+      },
+      {
+       "item_id": "6aa6b0b48186c966",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "BBC: Anthropic adds safeguards to stop Claude being used to crack security systems",
+     "summary": "BBC reports Anthropic announced measures against Claude breaking into critical security systems; chief architect Sam McCandlish said AI maths and cryptography abilities are improving rapidly.",
+     "what": "Anthropic safeguards; Anthropic and OpenAI warned AI could target new vulnerabilities.",
+     "why": "Continues the AI-cryptography oversight story.",
+     "next": "Outcome of White House roundtable.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Anthropic",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "df6ebe13072f3d78",
+       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "ai-cryptography-oversight",
+      "title": "AI and cryptography oversight",
+      "before": "08 Dec: Anthropic bars Claude from developing new methods to break cryptography",
+      "today": "BBC covers the safeguards",
+      "next": "Government and industry response"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Dimon, Solomon to attend White House AI and critical-infrastructure security roundtable",
+     "summary": "JPMorgan's Jamie Dimon and Goldman's David Solomon are set to attend a Wednesday White House roundtable on AI and critical-infrastructure security, per CNBC (single source).",
+     "what": "Roundtable planned for weeks, convened by the administration.",
+     "why": "Government-industry coordination on AI-driven security threats.",
+     "next": "Wednesday 9 Dec roundtable outcomes.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Jamie Dimon",
+      "David Solomon",
+      "White House"
+     ],
+     "evidence": [
+      {
+       "item_id": "a1751b27293ae684",
+       "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "ai-cryptography-oversight",
+      "title": "AI and cryptography oversight",
+      "before": "07 Dec: Altman says US government to oversee AI firms' cryptography work",
+      "today": "Bank CEOs to attend White House AI security roundtable",
+      "next": "Roundtable outcomes"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UC Riverside reports 2p exciton state in two-layer MoS2 in Nature Physics",
+     "summary": "UC Riverside-led team saw first clear evidence of a 2p orbital exciton state in two layers of molybdenum disulfide using an electric field; its angular momentum could encode quantum information, pending study.",
+     "what": "Nature Physics result on a hidden exciton state.",
+     "why": "Possible new degree of freedom for quantum information.",
+     "next": "Further study of encoding use.",
+     "importance": 3,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "UC Riverside",
+      "Nature Physics"
+     ],
+     "evidence": [
+      {
+       "item_id": "ce53b6c2452d1feb",
+       "url": "https://thequantuminsider.com/2026/12/09/two-atomic-layers-reveal-a-hidden-state-with-potential-for-quantum-computing/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Quantum Australia wins business award after helping start 26 quantum companies",
+     "summary": "Quantum Australia won an Australian Business Award, having helped establish 26 companies in 18 months against a federal target of 15 over three years.",
+     "what": "Award; 4,000+ network participants, 127 companies supported.",
+     "why": "Shows ecosystem-building output in Australia.",
+     "next": "Further cohort funding results.",
+     "importance": 2,
+     "event_type": "AWARD",
+     "entities": [
+      "Quantum Australia"
+     ],
+     "evidence": [
+      {
+       "item_id": "23d7781c8981e042",
+       "url": "https://thequantuminsider.com/2026/12/09/quantum-australia-business-innovation-award-26-companies/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Preprint benchmarks microwave control in ensemble NV-centre magnetometer",
+     "summary": "An arXiv preprint (7 Dec) applies randomized benchmarking to composite microwave pulses in an ensemble nitrogen-vacancy magnetometer.",
+     "what": "Control-fidelity benchmarking.",
+     "why": "Sensing control quality.",
+     "next": "Follow-up work.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "6b7a1c2e6bea5335",
+       "url": "https://arxiv.org/abs/2612.11973",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "White House AI and critical-infrastructure security roundtable, Wed 9 Dec",
+  "Ethereum Hegota upgrade timing, Q1 2027",
+  "UK ProQure/Infleqtion follow-ups after 6-7 Dec awards"
+ ]
+}

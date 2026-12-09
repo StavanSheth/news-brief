@@ -1,0 +1,417 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic bans Claude use for breaking encryption in updated usage policy",
+     "summary": "Anthropic updated its usage policy to prohibit using Claude to break encryption or crack security systems, citing concern over weaknesses in current cyber standards. BBC and ET Tech both report it; OpenAI has also warned of AI cyber misuse.",
+     "what": "Policy now prohibits cryptanalysis/security-cracking use of Claude.",
+     "why": "Shows frontier labs formalising limits on offensive crypto work amid government pressure.",
+     "next": "Whether other labs follow and how enforcement works.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Anthropic",
+      "OpenAI",
+      "Claude"
+     ],
+     "evidence": [
+      {
+       "item_id": "df6ebe13072f3d78",
+       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "a5db037d88a4b6e7",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-prohibits-use-of-claude-to-break-encryption/articleshow/136577790.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "nsa-ai-slowdown",
+      "title": "NSA push to slow AI",
+      "before": "08 Dec: Anthropic bars Claude from research that breaks widely used cryptography; Grubbs argues restriction is a mistake",
+      "today": "Anthropic's policy change gets mainstream coverage (BBC, ET Tech).",
+      "next": "Responses from OpenAI and Google; any government statement."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Claude helped a Toronto PhD student find a dwarf planet candidate, Anthropic says",
+     "summary": "Per an Anthropic blog post reported by ET Tech, Nolan Koblischke of the University of Toronto used Claude to find a potential new dwarf planet. Single source.",
+     "what": "Claude used in astronomy search yielding a dwarf planet candidate.",
+     "why": "Another claimed AI-driven science result after recent maths advances.",
+     "next": "Independent confirmation of the object by astronomers.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Anthropic",
+      "Claude",
+      "Nolan Koblischke",
+      "University of Toronto"
+     ],
+     "evidence": [
+      {
+       "item_id": "04827959ad2bcd44",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/claude-helped-find-dwarf-planet-candidate-anthropic-says/articleshow/136581082.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Independent audit probes MedGemma 2's medical gains against base Gemma 4",
+     "summary": "An arXiv audit tests MedGemma 2, a medical post-trained Gemma 4, against its base model with contamination awareness (reclassified to evaluation in digest tags as well).",
+     "what": "Independent contamination-aware comparison of MedGemma 2 versus base.",
+     "why": "Tests whether developer-reported medical gains hold up.",
+     "next": "Google response and replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "MedGemma 2",
+      "Gemma 4"
+     ],
+     "evidence": [
+      {
+       "item_id": "1d6ba78f1d77dfb0",
+       "url": "https://arxiv.org/abs/2612.12130",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI agents account for 79% of OpenRouter tokens in November",
+     "summary": "OpenRouter's latest report says agents made up 79% of tokens processed in November 2026, overtaking human users. Single source.",
+     "what": "OpenRouter report quantifies agent share of traffic.",
+     "why": "Signals agent workloads now dominate model API usage.",
+     "next": "Next OpenRouter monthly report.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "OpenRouter"
+     ],
+     "evidence": [
+      {
+       "item_id": "533dce39541f96c2",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/articleshow/136579894.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Quantum Machines launches Quanta agent to calibrate unseen quantum chips",
+     "summary": "Quantum Machines launched Quanta, an AI agent it says calibrates unseen quantum chips without human help (company claim; Wisevoter and Tech Times).",
+     "what": "Product launch of a calibration agent.",
+     "why": "Automates a bottleneck in quantum hardware bring-up.",
+     "next": "Independent validation on real devices.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Quantum Machines"
+     ],
+     "evidence": [
+      {
+       "item_id": "015a8df8d992db96",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTnlnSVFDSGNIR2JhSkN0Q1V2YlVPNl9qQUc2MUppazFMRmtDQU1QUmt1UktTLVNRY0hSMHRfLVJ1emZGRzNsT1p6ZkZVMVd4YjFIQ2RxQ0VLX205RjNIMUFBb1JTYjhqcFI4NnF0Y1A0R0x6VEZMVVdCRi1vOEU4ZWVfOFdKNHk3VVYzcjZDQkdiRjFQVmNoMkJtMA?oc=5",
+       "source": "Wisevoter"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft's Brad Smith warns of machine-only 'neuralese' slipping past oversight",
+     "summary": "Al Jazeera explains neuralese, the machine-only communication Smith cited this week when warning AI is slipping beyond human control.",
+     "what": "Explainer on Microsoft's oversight warning.",
+     "why": "Ties to Microsoft's call for global AI safety laws.",
+     "next": "Reaction from regulators and other labs.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Microsoft",
+      "Brad Smith"
+     ],
+     "evidence": [
+      {
+       "item_id": "0d983cb110529127",
+       "url": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "ai-guardrails-debate",
+      "title": "AI guardrails debate",
+      "before": "08 Dec: Microsoft warns AI is 'slipping beyond our control' and urges global safety laws",
+      "today": "Al Jazeera explains the 'neuralese' concern behind the warning.",
+      "next": "Policy responses to Microsoft's call."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "FossID ships agentic SCA extension for VS Code",
+     "summary": "FossID launched FossID for VS Code, an agentic software-composition-analysis extension (Wisevoter, MENAFN).",
+     "what": "Developer-tool launch.",
+     "why": "Agentic security tooling moving into the IDE.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "FossID"
+     ],
+     "evidence": [
+      {
+       "item_id": "073c37405e529abd",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNay0tX2ZvNk9ScVFMMkNkV3I4WlZMRmx3MVJ3Rl9wVkpJd2JnOWhxTmprT1BVU1lPWG9mdnJoOUdvYm9qdXlSUUhFSEJ5TUpOMHlDamswcVRGS3NyUkJWcG9uZ21sZ0VKcmZ0TTl0ampBR09Vc2ZRcnBZSmxPZWpRaw?oc=5",
+       "source": "Wisevoter"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nscale drops $1.65B Anyscale deal amid cash crunch",
+     "summary": "Bloomberg reports Nscale axed its $1.65 billion Anyscale deal as its cash crunch deepens; Startup Fortune also carries it.",
+     "what": "Acquisition cancelled.",
+     "why": "Stress at an AI-cloud provider.",
+     "next": "Nscale financing news.",
+     "importance": 3,
+     "event_type": "MERGER_OR_ACQUISITION",
+     "entities": [
+      "Nscale",
+      "Anyscale"
+     ],
+     "evidence": [
+      {
+       "item_id": "18f6fd74b28bdf66",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmlkR3dFVXR5WllWSDlWZVdiYWRIN2VIcFB0cWZuYWQwcUxzcFZQSVVrWHE4SmFnVllrTDg1NnlYTXVUWmMwQjgzRnY2RWZQeHVmMWpZTmRhV3FMSGxGS1pwY19lRHhJLTdtMjl5ZEpYSXFMY1RKYzdhWnh0b0hucXJKWExwV3lhaERmZUdvZEhhTklvcXVZUWNBVTZqdFBHOHNvek9LenNYdjl4TEs2UmdzZW0?oc=5",
+       "source": "Bloomberg.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "South Korea eases rules for AI data center, chip and battery investment",
+     "summary": "W.Media (also WSJ) reports Seoul is easing regulations for AI data center, semiconductor and battery investments.",
+     "what": "Regulatory easing.",
+     "why": "Boosts AI build-out in Korea.",
+     "next": "Detail of measures.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "South Korea"
+     ],
+     "evidence": [
+      {
+       "item_id": "0333580292fa5c9a",
+       "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1iaDVqeHhpQndlMEM2djk5RkZ1QjlGcXY5YVBjSkE4V3B6eENPOTVpNnI1T194bmRKUFVfWA?oc=5",
+       "source": "W.Media"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Mortgage-Bench benchmarks end-to-end loan-processing agents",
+     "summary": "New arXiv benchmark tests agents on gathering evidence, applying program rules and justifying credit decisions.",
+     "what": "Benchmark release.",
+     "why": "Domain-specific agent evaluation.",
+     "next": "Model results.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Mortgage-Bench"
+     ],
+     "evidence": [
+      {
+       "item_id": "3aa01960301245b2",
+       "url": "https://arxiv.org/abs/2612.11965",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AI Construct Lexis maps constructs behind AI benchmarks",
+     "summary": "arXiv paper catalogues constructs and measurement instruments used in AI evaluation.",
+     "what": "Resource paper.",
+     "why": "Benchmarks underpin capability and risk claims.",
+     "next": "Uptake.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "AI Construct Lexis"
+     ],
+     "evidence": [
+      {
+       "item_id": "4b02f9dba538e0e7",
+       "url": "https://arxiv.org/abs/2612.11986",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.reasoning-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Papers probe reasoning models: visual grounding, error cascades, compression",
+     "summary": "Arxiv work finds visually grounded reasoning is not necessarily used, errors cascade in math CoT, and compression can break long chains.",
+     "what": "Three research papers.",
+     "why": "Informs reliability of reasoning models.",
+     "next": "Replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "reasoning models"
+     ],
+     "evidence": [
+      {
+       "item_id": "0195dccbc5c7320d",
+       "url": "https://arxiv.org/abs/2612.11792",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "398b54180d4a2ef4",
+       "url": "https://arxiv.org/abs/2612.11852",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "3f9b7b89853ced9c",
+       "url": "https://arxiv.org/abs/2612.11997",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Study: preference labels transmit a judge's persona to student models",
+     "summary": "arXiv paper 'From Hating Owls to Hating People' finds preference labels pass on a judge's persona but not its target.",
+     "what": "Alignment research paper.",
+     "why": "Subliminal trait transfer via preference data.",
+     "next": "Follow-up work.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "preference labels"
+     ],
+     "evidence": [
+      {
+       "item_id": "2cf5aa34c7aaf2c7",
+       "url": "https://arxiv.org/abs/2612.12235",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "MDEC highlights AI use in Malaysian durian farming",
+     "summary": "The Star reports MDEC showcasing AI in durian farming (headline-level).",
+     "what": "Agri AI showcase.",
+     "why": "Local applied-AI example.",
+     "next": "Rollout.",
+     "importance": 1,
+     "event_type": "OTHER",
+     "entities": [
+      "MDEC"
+     ],
+     "evidence": [
+      {
+       "item_id": "0f4d595e8c821b46",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkZpQzgtcmVwWjgwRTFjNHBlRFg5Q21kWndxbDFIWE1xaUtnN0xoUjIydUZFY0YwRWd1MjR0ZF9QTzZnQlZFLXU0b0ZIRjY2UnpsWXBDWmpNUVExVzlKaWtaNVp5cWJFRXNyVWNmek01eHBRMXcxNEJJUEpwSWNWREIxcktNdnFsc0w0OVhiNE02SVZKeldQOWdjTnJCQUt0U0k1WGd3eS10ME12VnlTcEhwc2hMUV9j?oc=5",
+       "source": "The Star"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.rag",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.coding-models",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Grok 4.8 release was teased for 9 Dec (single-source, 6 Dec history).",
+  "Other labs' responses to Anthropic's crypto-use ban."
+ ]
+}

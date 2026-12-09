@@ -84,6 +84,13 @@ def main() -> None:
                 stories = [{k: m[k] for k in STORY_KEYS if k in m}] if (m.get("headline") or m.get("evidence")) else []
             kept = []
             for s in stories:
+                # Shape guard: a malformed agent story is dropped, never allowed to crash the build.
+                imp = s.get("importance")
+                if isinstance(imp, str) and imp.isdigit():
+                    s["importance"] = imp = int(imp)
+                if (imp is not None and not isinstance(imp, int)) or not isinstance(s.get("evidence", []), list)                         or not isinstance(s.get("thread") or {}, dict) or not isinstance(s.get("entities") or [], list):
+                    problems.append(f"{mid}: malformed story dropped: {str(s.get('headline', ''))[:60]}")
+                    continue
                 ev = [e for e in s.get("evidence", []) if e.get("item_id") in urls or str(e.get("url", "")).startswith("http")]
                 for e in ev:
                     e["url"] = e.get("url") or urls.get(e["item_id"])

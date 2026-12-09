@@ -1,0 +1,546 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Fed poised to hike on Wednesday; markets fix on updated projections",
+     "summary": "Several outlets say the Fed's last 2026 decision is due Wednesday with a 25bp hike all but priced in, per CME FedWatch, and a small chance of 50bp. The new dot plot is seen as the main swing factor for currencies and gold.",
+     "what": "Fed's two-day December meeting concludes Wednesday 9 Dec under Kevin Warsh with a quarter-point hike widely expected.",
+     "why": "Updated policymaker projections for 2027 will set rate expectations for the dollar, gold and EM currencies.",
+     "next": "Decision, dot plot and Warsh press conference later on 9 Dec.",
+     "importance": 4,
+     "event_type": "CENTRAL_BANK_POLICY",
+     "entities": [
+      "Federal Reserve",
+      "Kevin Warsh",
+      "CME FedWatch"
+     ],
+     "evidence": [
+      {
+       "item_id": "3ef3af0c755dc1c4",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXRvTTNJd0ZzeUpiVWt3V0J1VFlleW5FUTJfSVNhSWtBekFOamxfQi1xSFhWVG5hY1J1eFNoeDhwMk1FWXRWWVVtbzl4VEtKNDYzUTdKcEx5V3k4MENHLVBsLTRTNnNHcDFWNVNPMGJ2WFp5aVFjam54S3k2UnVMU3RSaEN6VzFMZnFOaFBhMlBCR1QtdjVv?oc=5",
+       "source": "Yahoo Finance"
+      },
+      {
+       "item_id": "75c88e021f63a657",
+       "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-december-2026-heres-date-time-expectations-where-to-watch-upcoming-kevin-warshs-policy-announcement-11796741960475.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "77e3ae58fa3abe88",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "6fa0d19c58de3be0",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-dec-2026-hike",
+      "title": "Fed December hike",
+      "before": "08 Dec: Bloomberg/CBS/Reuters said another hike was expected at the final 2026 meeting",
+      "today": "09 Dec: meeting reaches decision day; hike priced in, dots are the focus",
+      "next": "Decision outcome and 2027 dot plot"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
+     "summary": "Reuters headline (via Yahoo) cites a former central bank executive expecting the BOJ to reach 2% by September; headline only, no body text.",
+     "what": "Ex-BOJ executive projects a path to a 2% policy rate by September.",
+     "why": "Adds to the global tightening picture alongside Fed, ECB and BoC.",
+     "next": "Next BOJ meeting and any move beyond 1.5%.",
+     "importance": 2,
+     "event_type": "CENTRAL_BANK_POLICY",
+     "entities": [
+      "Bank of Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "7c8fdf76fc4b2351",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmdHVmk5Ukk1RGo5NFM2RlQ1Sml4V1hnUzVUam84SnJfcXdqSXplcDdRYVV0VmF1TkdUTWVpTnRFZ3BuNFdFSXc2eEMtWmlDVUJOMG45ZXRUMmV6VGw2cDByLW9DcDBPZHZrLW5xXzNobklIdlFqdGQ5cl9La2FISkg2Z1Fxa1RaY0czM3NaWDFTcVNxbFBYd1BzYUNkUXJfQ0NxZXduX2FCbUtGV2JtdEh6Z0Vkem9WTU5WLXpn?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "thread": {
+      "id": "boj-hike-path",
+      "title": "BOJ hiking path",
+      "before": "06 Dec: BOJ told government it plans to raise to 1.5% next week",
+      "today": "09 Dec: ex-executive sees 2% by September",
+      "next": "BOJ decision and guidance"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US mortgage demand stalls ahead of Fed decision as rates rise again",
+     "summary": "MBA index fell 0.8% on the week as mortgage rates moved higher again.",
+     "what": "MBA weekly application volume down 0.8%.",
+     "why": "Shows higher rates already biting housing ahead of the Fed.",
+     "next": "Further mortgage-rate moves after the Fed.",
+     "importance": 2,
+     "event_type": "ECONOMIC_DATA_RELEASE",
+     "entities": [
+      "Mortgage Bankers Association"
+     ],
+     "evidence": [
+      {
+       "item_id": "60cf2b9c784c1e95",
+       "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "fed-dec-2026-hike",
+      "title": "Fed December hike",
+      "before": "08 Dec: Fed expected to hike at final 2026 meeting",
+      "today": "09 Dec: mortgage demand flat as rates climb into the decision",
+      "next": "Post-decision mortgage rates"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.inflation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "China's November inflation cools; economists warn of renewed producer deflation in 2027",
+     "summary": "CPI slowed to 0.6% (in line) from 0.7%, core held at 0.8%, and PPI rose 5.3% y/y, slightly above forecasts but slower than before.",
+     "what": "Energy-driven price boost that ended record factory-gate deflation appears to be fading.",
+     "why": "Suggests China's reflation is oil-driven and may reverse.",
+     "next": "December data and oil price path.",
+     "importance": 3,
+     "event_type": "ECONOMIC_DATA_RELEASE",
+     "entities": [
+      "China National Bureau of Statistics"
+     ],
+     "evidence": [
+      {
+       "item_id": "5b9b22e95689c255",
+       "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.gdp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "French finance minister lowers growth forecast, complicating deficit target",
+     "summary": "Headline-only Yahoo Finance item; single source with no detail.",
+     "what": "France cuts its growth forecast.",
+     "why": "Weaker growth makes the deficit target harder.",
+     "next": "Parliament budget showdown.",
+     "importance": 2,
+     "event_type": "ECONOMIC_DATA_RELEASE",
+     "entities": [
+      "France"
+     ],
+     "evidence": [
+      {
+       "item_id": "7d09ac3f3681c5df",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLVVHXzdPNkZMS3JSanZJdDVHNkhhMGl5WEhWTU81em9JVEpiR2FNV2tiZjhlRWlIN08zVE9NUUsyRkdDWHNVcWxKbnNOMUcwdTA2MjBMdFc1WW9GS0VuSjZqYnFWVzdvcHByamdUYy1fMUtna0VwX1BkYmhkdjl1SjV1ODJCbXE1SzMxNFdn?oc=5",
+       "source": "Yahoo Finance"
+      }
+     ],
+     "thread": {
+      "id": "france-budget-dec-2026",
+      "title": "France budget and bonds",
+      "before": "",
+      "today": "09 Dec: growth forecast cut",
+      "next": "Budget vote"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "World Bank forecasts Vietnam growth of 9.2% but warns of capital pressure",
+     "summary": "Headline-only item from Vietnam.vn, also carried by one other outlet.",
+     "what": "World Bank projects 9.2% growth for Vietnam with capital-pressure warning.",
+     "why": "Very high growth forecast.",
+     "next": "Full World Bank report.",
+     "importance": 2,
+     "event_type": "ECONOMIC_DATA_RELEASE",
+     "entities": [
+      "World Bank",
+      "Vietnam"
+     ],
+     "evidence": [
+      {
+       "item_id": "47ddf576f3d4f211",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGNDNWJTWWl4TVIzYVUtUGFUODMyYU9ubV8za0NyZUtCa1I1Wk5UQV9xbm1GNmlweXdnTmhuSDlmMlZNbnZFWV9RS3ZhUllfQ3N1cXQ5RDJjRFpLSkJHMmhxZ3NaRTFNbmsxQTNIUGRad09yaG01cGtJbzJHZlQzMFpSQQ?oc=5",
+       "source": "Vietnam.vn"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft rallies nearly 4% to $476.88 as tech shares rebound",
+     "summary": "Microsoft closed at $476.88 on 8 Dec leading a software rebound; Nasdaq rose 0.84% and S&P 500 0.48%.",
+     "what": "Software and tech stocks recovered on Tuesday.",
+     "why": "Continues the tech-led rebound seen the previous night.",
+     "next": "Reaction to the Fed decision.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Microsoft",
+      "Nasdaq"
+     ],
+     "evidence": [
+      {
+       "item_id": "3a85377291613414",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/whats-driving-microsofts-latest-stock-market-rally/slideshow/136583951.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "tech-rebound-dec-2026",
+      "title": "Tech-led Wall Street rebound",
+      "before": "08 Dec: Wall Street rebounds as tech and cybersecurity lead; Dow up 313 points",
+      "today": "09 Dec: Microsoft +4% leads software recovery",
+      "next": "Fed decision reaction"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Asian stocks fall before Fed as Nvidia's delayed filing keeps AI worries alive",
+     "summary": "MSCI Asia Pacific fell 0.7% with Japan and Korea lower; Nasdaq 100 futures slipped 0.5%.",
+     "what": "Caution ahead of the Fed plus Nvidia's delayed quarterly filing.",
+     "why": "AI trade remains sensitive to the Nvidia governance issue.",
+     "next": "Nvidia filing and Fed outcome.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "MSCI"
+     ],
+     "evidence": [
+      {
+       "item_id": "8e0f5eb27a01df21",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-scandal",
+      "title": "Nvidia Huang scandal",
+      "before": "07 Dec: Nvidia fell again as the Huang scandal delayed its quarterly filing",
+      "today": "09 Dec: delay still weighing on Asian sentiment",
+      "next": "Filing date"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Stellantis shares hit lowest since 2021 merger as doubts grow over 60bn euro plan",
+     "summary": "Shares closed 5.6% lower the previous session and are down nearly 70% in 2026 as analysts question the turnaround.",
+     "what": "Record lows after analyst scepticism.",
+     "why": "Shows investor distrust of the turnaround plan.",
+     "next": "Updates to the plan.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Stellantis"
+     ],
+     "evidence": [
+      {
+       "item_id": "5a2aa71556fe98c5",
+       "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Marvell CEO defends Lumentum deal despite stock sell-off",
+     "summary": "Matt Murphy told CNBC the acquisition would lift long-term earnings even as the standalone business struggles.",
+     "what": "CEO defence of planned Lumentum acquisition.",
+     "why": "Investor pushback on the deal.",
+     "next": "Deal terms and shareholder reaction.",
+     "importance": 2,
+     "event_type": "MERGER_OR_ACQUISITION",
+     "entities": [
+      "Marvell",
+      "Lumentum"
+     ],
+     "evidence": [
+      {
+       "item_id": "9a9746761e6dc111",
+       "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "French bond market turbulence returns on election shake-up and budget showdown",
+     "summary": "10-year OAT yields eased about 7bp this week as Lisnard challenged Le Pen in 2027 polls but rose again Wednesday on the spending fight.",
+     "what": "Political and fiscal uncertainty are moving OAT yields.",
+     "why": "Fiscal discipline concerns keep French spreads sensitive.",
+     "next": "Parliamentary budget vote.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "France",
+      "David Lisnard",
+      "Marine Le Pen"
+     ],
+     "evidence": [
+      {
+       "item_id": "6a2a255a3aad2ec7",
+       "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "france-budget-dec-2026",
+      "title": "France budget and bonds",
+      "before": "",
+      "today": "09 Dec: OAT yields rise on budget showdown",
+      "next": "Budget vote"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Adani Enterprises retail bond oversubscribed on first day",
+     "summary": "Bloomberg-sourced ET piece: the retail debt issue was oversubscribed on day one.",
+     "what": "Strong retail demand.",
+     "why": "Boost to India's corporate debt market.",
+     "next": "Final subscription and listing.",
+     "importance": 2,
+     "event_type": "DEBT_ISSUANCE",
+     "entities": [
+      "Adani Enterprises"
+     ],
+     "evidence": [
+      {
+       "item_id": "9ab37789095670ac",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dollar near 21-month high before Fed; kiwi jumps after RBNZ hike",
+     "summary": "Dollar held near a 21-month high with a hike priced in; New Zealand dollar rose after an RBNZ rate hike.",
+     "what": "USD strength and RBNZ tightening.",
+     "why": "Dot plot is the swing factor.",
+     "next": "Fed decision.",
+     "importance": 3,
+     "event_type": "CURRENCY_MOVE",
+     "entities": [
+      "US dollar",
+      "RBNZ"
+     ],
+     "evidence": [
+      {
+       "item_id": "6fa0d19c58de3be0",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-dec-2026-hike",
+      "title": "Fed December hike",
+      "before": "08 Dec: hike expected",
+      "today": "09 Dec: dollar near 21-month high ahead of decision",
+      "next": "Dot plot reaction"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rupee closes flat at 92.53 per dollar as focus turns to Fed",
+     "summary": "Rupee rose 3 paise early on softer crude and lower Treasury yields, then closed nearly flat at 92.53 between two-sided FPI flows.",
+     "what": "Rupee stable.",
+     "why": "Rate-hike risk keeps FPI flows two-sided.",
+     "next": "Fed outcome.",
+     "importance": 2,
+     "event_type": "CURRENCY_MOVE",
+     "entities": [
+      "Indian rupee"
+     ],
+     "evidence": [
+      {
+       "item_id": "77e3ae58fa3abe88",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "46b84271c8055561",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-3-paise-to-92-61-against-us-dollar-in-early-trade/articleshow/136580725.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gold subdued near $3,756 as Fed decision and 2027 projections loom",
+     "summary": "Spot gold was little changed at $3,755.69; Mint says the Fed's 2027 rate projections could decide bullion's next move.",
+     "what": "Gold steady before the Fed.",
+     "why": "Hawkish projections would pressure bullion.",
+     "next": "Fed dots.",
+     "importance": 2,
+     "event_type": "COMMODITY_PRICE_MOVE",
+     "entities": [
+      "Gold",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "06441c2b48ad0755",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-fed-rate-decision-looms/articleshow/136577533.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "3065ff1b2d412cd0",
+       "url": "https://www.livemint.com/market/commodities/gold-price-outlook-why-the-feds-2027-rate-projections-could-decide-bullions-next-move-11796797502174.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "gold-fed-dec-2026",
+      "title": "Gold into Fed decision",
+      "before": "08 Dec: gold slips as traders brace for Fed",
+      "today": "09 Dec: gold steady near $3,756",
+      "next": "Post-Fed move"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cyber attack behind NAB online banking outage; two other banks fend off attacks",
+     "summary": "ABC reports a DDoS attack disrupted NAB customer access Wednesday afternoon and services are being restored; two other big banks reportedly repelled similar attacks. Single source; a web search found no confirmation.",
+     "what": "DDoS attack hit NAB online banking.",
+     "why": "Coordinated attacks on Australian banks.",
+     "next": "Attribution and whether incidents are linked.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "NAB"
+     ],
+     "evidence": [
+      {
+       "item_id": "19f8ee619c408767",
+       "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI Q-SAFE committee report on quantum threats to the financial system",
+     "summary": "RBI published the Q-SAFE expert committee report, constituted 25 May 2026, on quantum technology risks and opportunities; Reuters says it proposes a framework for the sector.",
+     "what": "RBI released the report.",
+     "why": "Quantum-readiness for banks.",
+     "next": "Implementation guidance.",
+     "importance": 2,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "Reserve Bank of India"
+     ],
+     "evidence": [
+      {
+       "item_id": "6aa6b0b48186c966",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": {
+      "id": "ai-bank-defences",
+      "title": "Banks and AI/crypto threats",
+      "before": "07 Dec: Dimon said AI could force banks into a $25bn encryption rush",
+      "today": "09 Dec: RBI quantum committee report",
+      "next": "RBI follow-up"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.macroeconomics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Germany's trade deficit with China tops 100 billion euros",
+     "summary": "Headline-only item (Yahoo Finance Singapore).",
+     "what": "Germany's deficit with China exceeds 100bn euros.",
+     "why": "Trade imbalance.",
+     "next": "Official data.",
+     "importance": 2,
+     "event_type": "ECONOMIC_DATA_RELEASE",
+     "entities": [
+      "Germany",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "7f6b6d159cb9725e",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEc2ZHkyRVM5YW1zZ3lwNEV5d2xQZ0VvbkdLcjhrMXFadnQzbGFGOGNMN0pDYVNSZDhJU3VjRzRxZXRWeGptRDU4Q2hjYW5PZDVDdWU2dUd4NjlrckdfQ3p2ckxQeDAwNG9BQUZjSUNaVFVaVEZoaElLdkloOE91Wm1IUzczdGtIQUE?oc=5",
+       "source": "Yahoo Finance Singapore"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "finance.currencies"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Fed decision, dot plot and Warsh press conference, 9 Dec",
+  "NIIT Learning Systems board meets on first-ever buyback, 11 Dec",
+  "French parliament budget showdown"
+ ]
+}

@@ -13,7 +13,7 @@ for f in work.glob("*.json"):
     for e in d.get("statuses", d.get("micro_topics", [])) if isinstance(d, dict) else []:
         for s in (e.get("stories") or ([e] if e.get("headline") else [])):
             if s.get("headline") and s.get("evidence"):
-                cands.append((s.get("importance", 0), len(s["evidence"]), f.stem, s))
+                cands.append((int(s.get("importance") or 0) if str(s.get("importance") or 0).isdigit() else 0, len(s["evidence"]), f.stem, s))
 cands.sort(key=lambda x: (-x[0], -x[1]))
 seen, out = set(), []
 for imp, _, dom, s in cands:
