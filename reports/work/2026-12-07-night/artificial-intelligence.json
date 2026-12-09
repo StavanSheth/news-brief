@@ -1,0 +1,616 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Claude Sonnet 5.5 reaches Bedrock cross-Region inference in Japan",
+     "summary": "AWS says Claude Sonnet 5.5 on Amazon Bedrock is now available via cross-Region inference for Tokyo and Osaka customers.",
+     "what": "Bedrock added Japan cross-Region inference for Claude Sonnet 5.5.",
+     "why": "Extends in-region-style access for Japanese enterprise users.",
+     "next": "Further regional rollouts.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Anthropic",
+      "Amazon Bedrock"
+     ],
+     "evidence": [
+      {
+       "item_id": "ed2aa8f9a79045b7",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia, OpenAI, Microsoft form consortium for agent interoperability",
+     "summary": "Reuters reports the three will form a consortium to make AI agents interoperable; follow-up coverage (Bloomberg-sourced) says Notion is also in and the focus is data and context shared between agents, with sources differing on how formal it is.",
+     "what": "A consortium aimed at letting agents from different vendors share context, skills and data.",
+     "why": "Could set de facto standards across competing agent platforms.",
+     "next": "Whether other vendors sign the published letter and what standard emerges.",
+     "importance": 4,
+     "event_type": "PARTNERSHIP_OR_ALLIANCE",
+     "entities": [
+      "Nvidia",
+      "OpenAI",
+      "Microsoft",
+      "Notion"
+     ],
+     "evidence": [
+      {
+       "item_id": "ecd5dd2c9372b46f",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "item_id": "web-0993a6fc6cb8",
+       "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
+       "source": "The Next Web"
+      },
+      {
+       "item_id": "web-b5b619111985",
+       "url": "https://www.itnews.com.au/news/nvidia-openai-microsoft-to-make-ai-agents-interoperable-630952",
+       "source": "iTnews"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Meta launches Muse AI agent in the EU",
+     "summary": "Reuters reports Meta has launched its Muse AI agent in the EU. Headline only in the digest; single source.",
+     "what": "Meta rolled out Muse agent in EU markets.",
+     "why": "EU launch signals Meta's agent push in a regulated region.",
+     "next": "Details on features and regulatory response.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "049d094c1b3446c2",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Chainalysis buys AI agent payments startup Gen Labs for $100M",
+     "summary": "TradingView headline reports Chainalysis acquired Gen Labs, an agent-payments startup, for $100 million. Single source.",
+     "what": "Chainalysis acquisition of Gen Labs.",
+     "why": "Shows demand for payment rails for agents.",
+     "next": "Deal close and integration.",
+     "importance": 3,
+     "event_type": "ACQUISITION",
+     "entities": [
+      "Chainalysis",
+      "Gen Labs"
+     ],
+     "evidence": [
+      {
+       "item_id": "8175245557c4f40b",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd094c1o4bmNaR1lTdjhxSjM0amxZdjAzUmw4MHFsWHA0ZVp0R3FkM3Q3WVJsRW9vQTkxRXYyV243bVlyMGNSWnRncHJZOVhtajFqOGJKakM3RFAwd2xMNGIyQzlaT0tYdFVzMk1nSUd0YUtkTktTblZvUEstQmVfdGJ3azhhUlA5dTh4dS1TY2xHb1pWTy1Sc1dNN3pnSFVnVHhZS0ZQN1FtTEw5TzYtVWFMb1ljNkVVV3dseUdlMjdsbjY5QUdMcFo4MFk0a2M?oc=5",
+       "source": "TradingView"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Snowflake CEO: governance, not models, will be the AI moat",
+     "summary": "Sridhar Ramaswamy told PTI governance is the real bottleneck as agents scale, and predicted software consolidation in 2027.",
+     "what": "Snowflake CEO commentary on enterprise agent deployment.",
+     "why": "Reflects enterprise buyers' focus on controls over model access.",
+     "next": "2027 consolidation claims.",
+     "importance": 2,
+     "event_type": "EXECUTIVE_STATEMENT",
+     "entities": [
+      "Snowflake",
+      "Sridhar Ramaswamy"
+     ],
+     "evidence": [
+      {
+       "item_id": "5902d88f050144b7",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/governance-not-models-will-be-the-ai-moat-as-agents-scale-snowflake-ceo-sridhar-ramaswamy/articleshow/136513230.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Kora Security launches with $20M to run AI agents for security teams",
+     "summary": "SiliconANGLE reports Kora Security launched with $20 million to build and run AI agents for security teams.",
+     "what": "New agentic security startup funded.",
+     "why": "Adds to the AI-SOC startup field.",
+     "next": "Product availability.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "Kora Security"
+     ],
+     "evidence": [
+      {
+       "item_id": "fc5db7d8a9d8b321",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZng1eWpTbUN0dVBrLWF2MTJIdk5WM255ZDJMWlhIUnJ5RGpHaTlkckE4QmI3QkdMLXV3eFhUMmtnRHJlMUNBb2lpbld3ZEdYcFBUQmQ4N1dsTXQxaS1IMXZWTnVUVWFjcGlyQlh4QndGbmRRM1pYM0U1X1VvNnRFOTZLS0VsRjRBUm5xUC1ZVDJHUGNNRlpRQ19maVFYeFUybmZhZG91YVNOU1dXQnNQbS1sang?oc=5",
+       "source": "SiliconANGLE"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.coding-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GitHub's Copilot Fusion tops Artificial Analysis coding-agent index at a third of the cost",
+     "summary": "GitHub says Copilot Fusion, which picks models, workflow and reasoning effort per turn, ranked first on the Artificial Analysis Coding Agent Index at about one-third the cost; other outlets repeat the benchmark claim.",
+     "what": "GitHub published how Copilot Fusion routes each turn of an agentic coding task.",
+     "why": "Model routing as a cost lever for coding agents; vendor-reported ranking.",
+     "next": "Independent replication and pricing.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "GitHub",
+      "Microsoft",
+      "Artificial Analysis"
+     ],
+     "evidence": [
+      {
+       "item_id": "a0bc238f53fc8d13",
+       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+       "source": "GitHub Blog"
+      },
+      {
+       "item_id": "c2929156609433cd",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUEZnWnlCSjdFRTd6eHFnT1dLOXV5Rl9SWG9sOXc2dzRFOU1kaUhvLWdzSFROdmFyZnJlTmVZdUYya0hEaXB5eFo3UDVlVW5NZ0pJUkM2RVI1dUlkVXJXMG1jZld0aGpDQXQxSTdkVFdiQ2t6dGQtdjVZSk1wVWRqZzRnVzc5cEY1bmhnSnBB?oc=5",
+       "source": "The Defiant"
+      }
+     ],
+     "thread": {
+      "id": "copilot-fusion",
+      "title": "Copilot Fusion coding-agent claims",
+      "before": "06 Dec: Nadella says Copilot Fusion leads coding agents at up to 67% lower cost per task",
+      "today": "GitHub publishes the technical write-up and the Artificial Analysis index ranking.",
+      "next": "Independent benchmark checks."
+     },
+     "reclassified_from": "artificial-intelligence.ai-agents"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Web Search now on Bedrock runtime for OpenAI GPT models",
+     "summary": "AWS says Web Search is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock.",
+     "what": "Bedrock runtime gains built-in web search for GPT models.",
+     "why": "Simplifies grounded inference on Bedrock.",
+     "next": "Regional and model coverage.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "cc946d5da96a6baa",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Hugging Face shows harness adapters for open-weight models",
+     "summary": "Hugging Face describes training small harness adapters for Inkling 2 Mini across six harnesses and shares a recipe for other models. Also relevant to open-source AI.",
+     "what": "Community-trained adapters improve open-weight models in specific tool harnesses.",
+     "why": "Cheap way to make open models work better in popular agent tools.",
+     "next": "Adoption of the recipe.",
+     "importance": 2,
+     "event_type": "RESEARCH_RELEASE",
+     "entities": [
+      "Hugging Face",
+      "Inkling 2 Mini"
+     ],
+     "evidence": [
+      {
+       "item_id": "d46886757902f8d6",
+       "url": "https://huggingface.co/blog/harness-adapters-for-all",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.enterprise-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Amazon Connect adds real-time and multilingual conversational analytics",
+     "summary": "AWS added real-time self-service analytics including sentiment, and analytics across up to five auto-detected languages, in Amazon Connect Customer.",
+     "what": "Two Amazon Connect Customer analytics updates.",
+     "why": "Incremental contact-centre AI features.",
+     "next": "Further languages.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon Connect"
+     ],
+     "evidence": [
+      {
+       "item_id": "302b29c6534ed8d5",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "920ae7ce640110c8",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Vance urges Congress to tighten AI chip export controls",
+     "summary": "Reports say Vance backed stronger AI chip export controls and said Jensen Huang was told he is not under DOJ investigation.",
+     "what": "Vance publicly supported tighter chip export rules.",
+     "why": "Signals administration stance on chip controls and smuggling.",
+     "next": "Congressional action.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "JD Vance",
+      "Nvidia",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "122d49b1a19e9b07",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdVF1UWRqZ0d6SnBkaW1rdXJtMW9aQmRpY0phVzFfaEd6RjZoUTA5OHMzR1RsZDc1ZTJzRG5mbEtvNk9YdzlKRjgtRFBPV1liUnlyU0Y0WDByLUVfSU5hZ0NKel9ROXRobW9ZZURRSDFUcVlwNmxoam8xVElDVDdOclBzeVNTN1k?oc=5",
+       "source": "Unite.AI"
+      },
+      {
+       "item_id": "91434766691c71ac",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWEowV2JpOE13TTgwRVlSZlpGOTNrY1BtVS1ubHp2dU9mWlU1VWVsMnhkQ1ZOYUlmczBvSEk3LVd0RnNxRklpZ3E4VEp1UWFaVHJoVlNkaXhzaGY3RnpPV1ByaUtpTmE4ZmJuOVJkZl9QaTFMLUM4bFdnMjF3UDlQSEJJdmIwR0hsbFNLY25rVGlFOVFSa3NxWG1KSEllcWFpZEJJVlR0Vjh1UQ?oc=5",
+       "source": "AI Weekly"
+      },
+      {
+       "item_id": "c769f7aceedaa61e",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZDZxNU5BREFWaXp3V2Rmcm9mSi1QN3huQWtwWVRLZDlMU3M5dnVja2U4T1hERnV0TkdFTjFsT2g4cHZVZ2k0SFdYQTMtZTQ1bm10SkdxaG9aNjFrLUpXNnNXbko2WTVYdVVZZW01eGtHZXpkbWJyc3J4NDB4cW5hQk1mY0dMOWtKdHRTUA?oc=5",
+       "source": "Yahoo"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google explores data center site in Delaware County, Indiana",
+     "summary": "Ball State Daily News reports Google announced site exploration for a data center in Delaware County.",
+     "what": "Early-stage data center siting.",
+     "why": "Local AI infrastructure expansion.",
+     "next": "Permits and approvals.",
+     "importance": 2,
+     "event_type": "INFRASTRUCTURE",
+     "entities": [
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "680ee5da6690fb08",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQm1reGlWOWRWc2xlVl94REtTWGlpYUxkNUpWblJic2wyVnlTQjVURDZoVHMwaF9ZTFZoRTZFQXd5Z0c1SEFrSjFsTm1ua3FkTFYzOVdCdGFpaWN5SU1USEtUUE5uU1BRLVg0Zk9UVVlOMHVsZWxhR2I4WlpLMml0YkludzVtUktlNThSUWFlVncwQS1VWjBEQVNrX1VDc1E1blpnZ3dudmhFLUpoeVlSZ1pZVUJKSDg?oc=5",
+       "source": "Ball State Daily News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI chief scientist proposes a shared stopping point between labs",
+     "summary": "In an MIT Technology Review interview Jakub Pachocki says an arms race is his top worry and proposes rival labs agree a limit; follow-up coverage says he suggests a common yardstick and threshold, with antitrust and enforcement open questions.",
+     "what": "Pachocki outlines how to enforce an AI slowdown between competing labs.",
+     "why": "A senior lab leader argues publicly for coordinated limits.",
+     "next": "Whether rivals or regulators respond.",
+     "importance": 4,
+     "event_type": "EXECUTIVE_STATEMENT",
+     "entities": [
+      "Jakub Pachocki",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "0eef94f89e043963",
+       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+       "source": "MIT Technology Review"
+      },
+      {
+       "item_id": "web-7d9f8dfb4b9e",
+       "url": "https://thenextweb.com/news/jakub-pachocki-stopping-point-mit-technology-review",
+       "source": "The Next Web"
+      },
+      {
+       "item_id": "web-a5507884bfa3",
+       "url": "https://gizmodo.com/openais-chief-scientist-floats-an-ai-stopping-point-2000849880",
+       "source": "Gizmodo"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.ai-safety-alignment"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI Explained: NSA reportedly has labs pause sensitive cryptography research",
+     "summary": "Video covers Axios's report of an NSA effort to slow AI and Reuters reporting that Google, Anthropic and OpenAI paused sensitive cryptographic research; commentary, not new reporting.",
+     "what": "Video recaps reports of NSA-directed pauses.",
+     "why": "Links frontier AI math ability to encryption concerns.",
+     "next": "Further reporting.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "NSA",
+      "Anthropic",
+      "OpenAI",
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "yt-S402tNrNeg4",
+       "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+       "source": "AI Explained"
+      }
+     ],
+     "thread": {
+      "id": "nsa-ai-slowdown",
+      "title": "NSA push to slow AI",
+      "before": "06 Dec: Axios exclusive on NSA's secret scramble to slow down AI",
+      "today": "Video analysis repeats Reuters/Axios claims about paused cryptographic research.",
+      "next": "Official confirmation."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google and Kaggle open free 5-day AI Evaluation Intensive in January",
+     "summary": "Google says the free course runs 25-29 January 2027.",
+     "what": "Course announcement.",
+     "why": "Training on evaluation.",
+     "next": "Registration.",
+     "importance": 2,
+     "event_type": "EVENT",
+     "entities": [
+      "Google",
+      "Kaggle"
+     ],
+     "evidence": [
+      {
+       "item_id": "e247d10d144848f4",
+       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+       "source": "Google AI Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Viktor raises $100M Series B at $2B valuation",
+     "summary": "Sifted reports AI startup Viktor raised a $100M Series B at a $2 billion valuation.",
+     "what": "Large AI startup round.",
+     "why": "Continued late-stage funding.",
+     "next": "Product plans.",
+     "importance": 3,
+     "event_type": "FUNDING",
+     "entities": [
+      "Viktor"
+     ],
+     "evidence": [
+      {
+       "item_id": "4122feee79c63380",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WTW5BY0kxVTlicmlwMXExYVJPQ3hrV2ZWcGxKRWo4T21fZWppX2tUbnJJSjVXNnNxN0puNHhtZFNMMU1oUUxVVkNKcDR2OUJpblRiX3NpV2VOZ0dkQ25zM2ZRclpZbEF2Zmc?oc=5",
+       "source": "Sifted"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Datology raises $100M at $1B valuation",
+     "summary": "The Star reports AI data startup Datology raised $100M at a $1B valuation; another outlet describes ex-Meta and DeepMind researchers.",
+     "what": "Datology funding round.",
+     "why": "Data curation is attracting capital.",
+     "next": "Use of funds.",
+     "importance": 3,
+     "event_type": "FUNDING",
+     "entities": [
+      "Datology"
+     ],
+     "evidence": [
+      {
+       "item_id": "66c97c879cf8a8ac",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbFNJRTE1U0JFR0ZST3RRMk45X1N3OFFKMlpyRFJyNnpLLVhiX1RydGZJLXJENmhCNWdZTmo1a0FWYkVyMTFOUEc2NXB6NGNLUnpSY3g5X2lmOF9XVXdTYjYzd1N2QUF5eHpua21ZQkg1enByMUNDVVM3c2wzYjk1ZF9TTzdnSDZpWkFxMzIyTDRCR09wOVh1eFdaZW05a1dKc081cnpTSkhEV2pxYjFIYVlBRkg2Nkc1T3Fz?oc=5",
+       "source": "The Star"
+      },
+      {
+       "item_id": "3682a1387034d910",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFk0eWNkOC1KY1A1azZ0bG5hZ21GVUdlN0h6cld5a0daTV9VaHZxb2ZRWmxBeVBCQUh2V29ETjhURUpmS1F2c1BCVmViQXdBLWxNS0dHMWM2aHRsVUhhRGVubmFvMHpZb2lqN0pxb3JKVWs4Q0d5MG5PSE5pbzQ5LTBHOUVhUUFNS19KVnJVU0VSSFhGX3BScnFHb3Q5aTk4N09YZWZtR0xhb1ZPcGh0c05yRHE0NFhRSlE?oc=5",
+       "source": "Inshorts"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Arondite raises $30M Series A after first Sovereign AI defence contract",
+     "summary": "Dealroom reports UK's Arondite raised $30M.",
+     "what": "Series A.",
+     "why": "Defence AI funding.",
+     "next": "Contract delivery.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "Arondite"
+     ],
+     "evidence": [
+      {
+       "item_id": "60232c0c5a684048",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUndPOURfQjZNQzhhUllMTk1TWnJKcUdOakhVLWlOYmtjMGRlcGNSeWF6amVVY0VJdjR1SmxOeFA5aVBJTUhIU2U3MHNPakIzM0JuQ0ppM1VBRlpWVUdycmI2SS02bDJWU1Q2YXFJanhTZ2lTbEpBYnpSSFN1b19OLThDZjBoLWRzODhBRFhHRWJLRHR3bEc2b1ZJQm82dFdTZWhnc0tvSWphdVhJdEE?oc=5",
+       "source": "Dealroom"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Small seed rounds: Hesper AI, Tuner, QIZ",
+     "summary": "Hesper AI raised $1.5M pre-seed, Tuner $1.5M seed for voice-agent reliability, QIZ $19M Series A.",
+     "what": "Several small rounds.",
+     "why": "Early-stage activity.",
+     "next": "None.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "Hesper AI",
+      "Tuner",
+      "QIZ"
+     ],
+     "evidence": [
+      {
+       "item_id": "6656e85002d81e43",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1lweGVtZWc3R1hrX1EwaDdneHhXSk9NMU5VcWJlVVAtWFRCRUZSQy11eHhON2tlOVhWS1M5UjJnWjZHSV9LTFFQU1J4MDRrTnNDNmwxdnRkcHlGSDlqaUY1amE0Uk51VXFsc1QwQUFmeGZhUHRIZUwzY05TamVqZDk0M3RFb0JSYXRZeDQzVlNmeHJqMEJ4bzN5eXNPM2hKeEN6Q3lERUNXeTM0dHVkLU9ZNlU3SlU?oc=5",
+       "source": "Indian Startup Times"
+      },
+      {
+       "item_id": "28f9fcd512462486",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTE9iYnE3ZnhadDh4aTlGb29kSnhVMzEzT0VFQTNNU0h3cUllZ3h3YlVMT0tNejZtMlFOQ290NmY2Rnlfa2JKWGF3QXRnS1JXSG9RQlpCeUw5TWRoNjRsLXJJUGo1TnkzY2NSRHZGVUt5YVhCNTVLejZKWjl2d0R1RjRzYkYzdVFKTE5ZZ1dHdkJuX0N4X28yd0tSNlN0UGU1X01GREJ4NE4?oc=5",
+       "source": "entARABI"
+      },
+      {
+       "item_id": "75c63bd3594b2860",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYlZRVHM3RnJPSDd5azhybktvSzRRSC11RDctb09zay1MeXJENUNEa2VzdktULXVrbjNXUF9HY19FbWtwZUU0NjZ3amN3UkRPU29hQ0RzSFBXRU8zc0U1aUJqRWZSSFBGbWFXUy1DRUxMM3RBSno2c2ZncnplaDFVdy1VcXJtUWFTdVphaUVkZXRxVkpOczhGRXRTNHFwb2JDemtTWQ?oc=5",
+       "source": "UA.NEWS"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "T2 licenses PlusAI autonomous trucking technology for Japan",
+     "summary": "ACT News reports T2 licensed PlusAI technology for autonomous trucking in Japan.",
+     "what": "Licensing deal.",
+     "why": "Autonomous freight in Japan.",
+     "next": "Pilot timelines.",
+     "importance": 2,
+     "event_type": "PARTNERSHIP_OR_ALLIANCE",
+     "entities": [
+      "T2",
+      "PlusAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "18293bea13ef339d",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLThudUoyaEt4cE9NMFE3WUZXaHRpYXNnX09HR0FxWV9GdG5sZE50Skg3M2ZnTXJScWhHbndoSXRFcFFIc1VTQ2dNMjcxbGxibkZyd0hJX1IxQTA3MS1RNGtQdVl5dHQ4QmFlcjF0b3g2TE9wUzh3Q19naU9UWnl3ck13T1AyaU1lQktDd2k3WjdOUVZfZnZubQ?oc=5",
+       "source": "Advanced Clean Tech (ACT) News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-S402tNrNeg4",
+   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+   "channel": "AI Explained",
+   "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+   "transcript_state": "unavailable",
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "points": [
+    "Reports say the NSA directed Google, Anthropic and OpenAI to pause sensitive cryptographic research.",
+    "Claim is not that labs have cracked encryption.",
+    "Axios reported a secret scramble to slow down AI."
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "text": "Google x Kaggle free 5-Day AI Evaluation Intensive, 25-29 January 2027",
+   "evidence": [
+    {
+     "item_id": "e247d10d144848f4",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+     "source": "Google AI Blog"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  "Grok 4.8 release teased for 9 Dec (from 6 Dec history)",
+  "Responses to Pachocki's stopping-point proposal",
+  "Members and standard of the agent interoperability consortium"
+ ]
+}

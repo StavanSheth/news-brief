@@ -1,0 +1,527 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US Fed expected to raise rates this week as inflation stays stubborn",
+     "summary": "Multiple outlets (WKMG, U.S. News, Zacks, CoinDesk, MarketWatch) say a Fed rate hike is anticipated this week alongside US inflation data; MarketWatch notes the dollar is breaking out and one analyst says the market has already priced the move.",
+     "what": "Pre-meeting coverage points to a hike, with US CPI also due; the rand and Treasury yields were little changed awaiting the decision.",
+     "why": "A hike would extend the year-end round of tightening and move FX, yields and equities.",
+     "next": "Fed decision and US November CPI later this week.",
+     "importance": 4,
+     "event_type": "CENTRAL_BANK_POLICY",
+     "entities": [
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "c48ea0980bc9e3fc",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaklraXg4SW1LdnRuQzFJc3d1SXFfWVVuMDNXbTIwelo0TDFLaWVIU2lIRko4QjRHOFJadUd1VjRJcEJkSWQxTDdRcXdlc2VDNVN4N2llUVJQWFpQZUx6TWptZ0hMSW9pNFFVYmVqdXZIME82UVF4NnJGOVhrb3I0ZktEd24tVTZtLThGSjV2a3l0LXVWMXBtU1pWcFpIVllEN0VZMW5EbUU0WGV3TVczUnlNcWRaUzhwaUhhb2ZiX0pURFd6d3dZNTQwdW5ySTZSS0E?oc=5",
+       "source": "WKMG"
+      },
+      {
+       "item_id": "d712e31c29691637",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjhKMmlpdGRzQnJtd0tWV1FXVjRzaFBodnQtNF9VMU5pWWNKNUxacG9QVEhCN2Z0ZFlaYUNXMHpWYXFjVWVwX1FTWWYwVVJaZUtna3dQR3RjM0RZcm9NZ29CcnpZMWpTZ0JJeUZDUlRyVXo1dS1lckpXWWdURC1NQm9rN1BLZHhsRnNWRWREcEJhY2ZRQlhoRk5URVFCX3ZiX1FGT0ZCaGY0enNGYlhwcDFB?oc=5",
+       "source": "U.S. News & World Report"
+      },
+      {
+       "item_id": "0e16022399e0ebe9",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3FwdUIxZzROakIyNmg1amJsRi1iMXdFTDl0Z3VXcVFzRXczVW9jMnpibEVnUlgtZ0dsSWN6ZEdvb3lCbnpsbUw5MXlpMlRjam9ZTWhneS1ZanJEMFpKLXEtbS1GM2JrWFRseXVzS01fQ2JjTUxxSVhUVzdzbVZ2b3VxM01IOHhqMXdCdlQ1ZU42NGNwTlZUT0JFMFV3YkJ4TTVwaHc2M3RKZw?oc=5",
+       "source": "Zacks Investment Research"
+      },
+      {
+       "item_id": "3bc58f16754643a2",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUjNMSnJoZW9NOWpqNkpFSzV1RFhzRzdIbGVIMjVuVDU3THZlSDFlQUlQV0hKMkFFZTltREpudWJCOW9semlxZ1lRb1lkN0lqekFVWXJTTjUxVXo2VzJCTUI0bGtESXpxQXRvZXR5ZHI5cThGSG9ZSXotWjBONGI3VEhTSmdrUEVjaUJjVkxCZlF3VDhDUy1JY2FCQm1fUEthUGhIcnJid3pZUFNES1ZETnlzVlNLY2tnNHNLd0otYTF6NUo4UE1kWUdESWxHR1g2LWRoM2NjSFZkajQ?oc=5",
+       "source": "MarketWatch"
+      },
+      {
+       "item_id": "5b0a9395f3433783",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0llYm8zOENNLXZjV05xZG14cnlBVkJncm5PNXFWLU1XRENET214UUgtTmo2LVNfb3R1ZGRlMDdlOThldGpxbFd3ZmxTYl95STdZZzVYc21OcDZRQkl2a2VYZkZtTmRlU2huYWhCVGJpcGpOamh0cHluRk1OUHBCVzV3azdUQjZvZ2o2Rl9CekI5c2JpQ185N0hCZmZsekVqQzJzaXFKNHRUa2RUVEhhRWM5RURZeHhDQlE?oc=5",
+       "source": "CoinDesk"
+      },
+      {
+       "item_id": "8f89ec2ffcf8e935",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcWY1SDVKTm1TcXZMdXFGODhBZmhJeFp2ZE1vNXlpbUpPeUs4c2I4ZURaTE4yMDVjS1hJcTNXSllxMy0tamNzWEVOclhXWE1TeFhPS2FVYnptNXdrbWtDckFYb1lUWk1iZFlIdFNDMUo3Rl9qcndZSFZxRVJVb0JxQTloNklVUWFpdXlBcmx0NnhwSjlvcTlxVg?oc=5",
+       "source": "CNBC Africa"
+      },
+      {
+       "item_id": "a7e570e240f4be45",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXhoUzktUnlqSmFPTWlhMVY5WEdIalhUVlBMS1BrNlpETHZ3dVBsbHNYNHNYRFJiTG9xMVdqTWk0d3NBUXpEWTFQVVVpVFNrT0N2R3FOMVYyc3RIOWdNZjBINk5WZEJnYnlvb3pBQW9kSUdCMEVkUGxJOTluX1BNLU42NW1LaEhyeVhyNDlaTWlnaDM0Zlk4TEhqRUdyeGl6c1JQelBnWnFZekhXTjJZZ3IwY1RmMFBXeGw5ZXNLdUZnZw?oc=5",
+       "source": "TradingView"
+      },
+      {
+       "item_id": "1b71198ffed3046c",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5",
+       "source": "MarketWatch"
+      }
+     ],
+     "thread": {
+      "id": "fed-dec-2026-hike",
+      "title": "Fed December hike",
+      "before": "06 Dec: Fed meeting looms with rate hike expected; Trump demands 'giant' cut",
+      "today": "Coverage on 7 Dec still expects a hike, now framed around inflation data and a stronger dollar.",
+      "next": "Fed decision and CPI release"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "UBS sees Bank of England raising rates in December",
+     "summary": "Reuters reports UBS expects the Bank of England to raise rates in December as market pressure builds.",
+     "what": "Single bank forecast relayed by Reuters.",
+     "why": "Adds the BoE to the group of central banks tightening at year-end.",
+     "next": "BoE December decision.",
+     "importance": 3,
+     "event_type": "CENTRAL_BANK_POLICY",
+     "entities": [
+      "UBS",
+      "Bank of England"
+     ],
+     "evidence": [
+      {
+       "item_id": "160cb19251b4d85e",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1JjNVFJNEtkX0YyQ1l1SW1yRF9pRE50ZHF5ckVJenpzSERhemE2M080Wkhac3lpclY1aVdxVjhkaXlWWUowWDgzYVNyRlowMXUwQkkzTWhQOHVHMVBmUk9zcWlST1JpZXhtWkx2RGJ6Q2RwbXEyZUpRXzU1Y0dMZ0xEMkxna0VFdUFmbHVCWUlVSGRhaEFwSExoWjdXdXZSUExRdmI1aEI?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Chile prices rise more than forecast ahead of central bank decision",
+     "summary": "Bloomberg reports Chilean consumer prices rose more than forecast ahead of the rate decision.",
+     "what": "Headline-only report of an upside inflation surprise.",
+     "why": "Raises pressure on Chile's central bank at its coming decision.",
+     "next": "Chile rate decision.",
+     "importance": 2,
+     "event_type": "INFLATION_DATA",
+     "entities": [
+      "Chile"
+     ],
+     "evidence": [
+      {
+       "item_id": "2a91aaa6481292ca",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVnppa21FLU80NkZidXlfeWw0SE5abDdOTmJyNHdnd3FvbEZLTklfbTh2alQzMFExYTFDSDZpQlU1bjRnOV9wblpYaFU4UHhZaWRXbmFVTzhLdlNvVmExMHJtU2J4a1pkM2FSVUhBRnZzUjkyeUh3eFAwR09PaGtLR01zN2Z3eW5TMFZOWFRCT0YzY3gwTzNYUVRYYzZVQXlqUURUU21NcHJMa2l3YnlGRE1B?oc=5",
+       "source": "Bloomberg.com"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Bank of Canada hike seen as done deal this week",
+     "summary": "Morningstar, CBC and Reuters say a Bank of Canada rate increase is widely expected this week and the Canadian dollar edged lower ahead of it.",
+     "what": "Markets are positioned for a hike at the Bank of Canada meeting.",
+     "why": "Part of the synchronised year-end hiking round.",
+     "next": "Bank of Canada announcement.",
+     "importance": 3,
+     "event_type": "CENTRAL_BANK_POLICY",
+     "entities": [
+      "Bank of Canada"
+     ],
+     "evidence": [
+      {
+       "item_id": "522a93c43f633a45",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGRxSnZJTkp0S0M4RjV4N2dZSVo0N3RPTnRleDg1NkJYMHlMMXU0R0JucDVCWklfSHhhVXIyQkhwbjhJRDFQRjA5dTZnSkdGbjZJUlNUMS1PWWRoTElCS3E4TkdycDdTcG1lbmVpT3N1ZE8zYVZZTWRJREJ2SHBGT0IxY0lCaWlfM2ZZdUtaZDUxU2w1X2VIV2xGemU2ajM4Z1B3OXh3?oc=5",
+       "source": "Morningstar"
+      },
+      {
+       "item_id": "1ff635f0935ab249",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeXJCbENPRmJ5bm9TOHVmajlsV1BobVp6UkNhdE9vUXBEU1QxbG90am9Fd2hxN3dIb1dTc2g1cWtxWkxoc2dCTjRBSnMtLVYwS3JBVWthMG1XUEFlaFJnMFpqT1FRc29xU1I3WFEtUllYaHQzcDRDTHhwR2NZVk9XdVZmUFpPOEU?oc=5",
+       "source": "CBC"
+      },
+      {
+       "item_id": "25d5a478ae237645",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjBadW8weG95cWhiUU84d3FYZGlCaXhtell4TklnREpyVzZZWjNMZ2xld3NWZElUM3VISWRtQm4xbEZhd0tFQmw3RnVjV3BTSWlmd0NaMkFRSXlNRFM1Xzg4RlBVSEFfTGE4R2xDYzd5Q2RHbTdqYWNnQm5fYVdYd2xZaGFiQUo3MU8zb3NHN2tTOUQtbGVRRzhFSHRwMGNGYUpXVF8tSVZOTVdNbFprNmdqN2lNQ3czVjZ3OHlLbF8yN0U?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "thread": {
+      "id": "boc-dec-2026-hike",
+      "title": "Bank of Canada hike",
+      "before": "06 Dec: Bloomberg: Fed and Bank of Canada start year-end round of rate hikes",
+      "today": "Expectations firmed to a near-certain hike.",
+      "next": "Decision this week"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "ECB's Nagel: rate hike next week shouldn't surprise",
+     "summary": "Bloomberg reports Bundesbank's Nagel said an ECB rate hike next week should not come as a surprise.",
+     "what": "A second ECB official signals a December hike.",
+     "why": "Reinforces market pricing of an ECB increase.",
+     "next": "ECB meeting next week.",
+     "importance": 3,
+     "event_type": "CENTRAL_BANK_POLICY",
+     "entities": [
+      "ECB",
+      "Joachim Nagel"
+     ],
+     "evidence": [
+      {
+       "item_id": "1acb1a2bbe669b28",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUxfWVI0Rk91Yk05TzJjZ0xIckcydE1jNG56MUdWV3JTcEhLMEhyelVwZmdMMl90Y3I3V0JUdmwwdzJjVE9HVmc4RVFqMmtpeHFaa05oSW9uVTdySkM1MVpXZHR1bzRUcWE5Z0ZaV2V0ZWE3MV9BUE1TQzZmcmNXRWpYbElXU2Y2X1pXa2xWY014d1JjZ1I2UGRyX2lCVEF3d05OVjhYUFhTWm9hcXlqcXpCd00?oc=5",
+       "source": "Bloomberg.com"
+      }
+     ],
+     "thread": {
+      "id": "ecb-dec-2026-hike",
+      "title": "ECB December hike",
+      "before": "06 Dec: ECB's Moulin says December rate hike 'probably necessary'",
+      "today": "Nagel echoes the signal.",
+      "next": "ECB decision"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.inflation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Mexico lifts 2027 minimum wage 10.5% despite inflation worries",
+     "summary": "Mexico announced a 10.5% minimum wage rise to P10,588 a month, with concerns it could fuel inflation and weigh on jobs.",
+     "what": "Large wage increase announced Monday.",
+     "why": "Could feed services inflation in Mexico.",
+     "next": "Banxico reaction and inflation prints.",
+     "importance": 3,
+     "event_type": "INFLATION_DATA",
+     "entities": [
+      "Mexico"
+     ],
+     "evidence": [
+      {
+       "item_id": "0859e341d83f874a",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOFp0ZjJjZVM2LV80RjFQVThjUVhETGczZGRCc2Y2MUZZTklMSnZpaGtkSWhyNnJlRmlfVEFkMGJmaWtxS2VITGpNdTFRby1TZWx5V3dRdk1KRlExdzZNZHhIQVhNMzNBVVJJalBJSzIwYzBscUMtYWdVQWRfSm1YNkQ1ai03UGpUbnRrelRhTV96TmlWU0xOeWw2STZoT0pleGtTdDhBTkM4UlNLSXdRM1lzUENyLTRNdmNFbVo3X3RPTlVORG1FNzEtSHBzb1lieDNZRQ?oc=5",
+       "source": "Facebook"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Colombia November inflation released ahead of minimum wage talks",
+     "summary": "ColombiaOne reports November inflation figures, a key input to minimum wage negotiations.",
+     "what": "Monthly inflation data published.",
+     "why": "Sets the base for the wage decision.",
+     "next": "Minimum wage talks.",
+     "importance": 2,
+     "event_type": "INFLATION_DATA",
+     "entities": [
+      "Colombia"
+     ],
+     "evidence": [
+      {
+       "item_id": "2619cbb1eadcf142",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOTIyNk8yNzNIclNEejBHVTBCN2VFTTRjd2JXNFl0UnNZTzNXc3l2bUtLSUlEUHR0aFpoWU5EYTFhZVY0OFdpNHAwMFhzUWtXejIxYWxhdXNDX1NwZWNRNlVsUkdqLURPWmhWYUJTZ21MWnZxRk1UTDNVZWpkZFJXcFp5blo0VWQzM0RoV3FhcFFhRkNNdmNERDdBcENWd3BBR3RvYVJGeEFna1ZNa2FqSFRFbl9CS3JO?oc=5",
+       "source": "ColombiaOne.com"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Turkiye targets faster growth, lower inflation in 2027 budget debate",
+     "summary": "Daily Sabah, with Caspian Post, reports Turkiye's 2027 budget debate begins with goals of faster growth and lower inflation.",
+     "what": "Budget debate opens.",
+     "why": "Frames fiscal stance against inflation.",
+     "next": "Budget vote.",
+     "importance": 2,
+     "event_type": "POLICY_ANNOUNCEMENT",
+     "entities": [
+      "Turkiye"
+     ],
+     "evidence": [
+      {
+       "item_id": "2d1720e2f518caf9",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUh4VkFsWVBxT2NldXlXQWZwZV9UQXNOMFE2RXctTy14ZzJOMUdDalBXUWlpaGlWQXE1Y3ZEUjJsODZzdEtUSGExUzhhVkxUTUxlWmExNzNpZjBXamw0V3RyT3VxV2pvem9QazlLVG1pRGpIeTZKT29EYWZvVkZuSHZCOFMtd0duUkR0N3hTaW5hbkpyM1RVcVJZcTRNYWFDdUxjNUR1VVFCa24yckhWZ01SSHNuWmY0V25B0gG7AUFVX3lxTE1xSHhWQWxZUHFPY2V1eVdBZnBlX1RBc04wUTZFdy1PLXhnMk4xR0NqUFdRaWloaVZBcTVjdkRSMmw4NnN0S1RIYTFTOGFWTFRNTGVaYTE3M2lmMFdqbDRXdHJPdXFXam96b1BrOUtUbWlEakh5NkpPb0RhZm9WRm5IdkI4Uy13R25SRHQ3eFNpbmFuSnIzVFVxUllxNE1hYUN1TGM1RHVVUUJrbjJySFZnTVJIc25aZjRXbkE?oc=5",
+       "source": "Daily Sabah"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.gdp",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Tesla and SpaceX end merger talks; Tesla shares drop about 10%",
+     "summary": "Tesla disclosed the talks are dead after special committees failed to agree on terms including valuation; shares fell roughly 10% on the day, wiping over $150bn of value premarket.",
+     "what": "Tesla filed that merger talks with SpaceX ended over valuation.",
+     "why": "Large single-stock move and a setback for a combined Musk entity.",
+     "next": "Whether talks revive; Tesla trading.",
+     "importance": 4,
+     "event_type": "MERGER_OR_ACQUISITION",
+     "entities": [
+      "Tesla",
+      "SpaceX",
+      "Elon Musk"
+     ],
+     "evidence": [
+      {
+       "item_id": "5532ea88df50a1ee",
+       "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+       "source": "Electrek"
+      },
+      {
+       "item_id": "web-4c29753b872a",
+       "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock",
+       "source": "Al Jazeera"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia shares fall again as Huang scandal delays quarterly filing",
+     "summary": "BBC reports Nvidia fell nearly 6% Monday after a similar drop Friday as it delayed its quarterly filing; Investment Week says US markets fell as Nvidia dived about 7%.",
+     "what": "Filing delay tied to the scandal around CEO Jensen Huang hit the stock.",
+     "why": "Nvidia's weight drags indices.",
+     "next": "Filing date; board and legal fallout.",
+     "importance": 4,
+     "event_type": "EARNINGS_OR_FINANCIAL_RESULTS",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "493b00bdfd78656b",
+       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "1f5b122183e4dfd4",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+       "source": "Investment Week"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bitcoin hovers near three-year low on AI encryption fears",
+     "summary": "Bitcoin traded near its lowest in almost three years as fears AI could crack encryption weighed on crypto and lifted cybersecurity stocks; Kitco and others confirm.",
+     "what": "Crypto sell-off tied to AI/encryption concerns.",
+     "why": "Spills into risk sentiment and cyber stocks.",
+     "next": "Whether safeguards calm markets.",
+     "importance": 4,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Bitcoin"
+     ],
+     "evidence": [
+      {
+       "item_id": "75cc0962172e38bd",
+       "url": "https://economictimes.indiatimes.com/tech/technology/bitcoin-hovers-near-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption/articleshow/136515763.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "web-2f9c5edacd93",
+       "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/bitcoin-steadies-above-near-3-year-low-worries-over-ai-risks-persist",
+       "source": "Kitco"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Five US exchanges begin 23-hour-a-day trading",
+     "summary": "BBC reports near-round-the-clock trading started on five US exchanges including Nasdaq, 23 hours a day, five days a week.",
+     "what": "Extended trading hours launched.",
+     "why": "Changes liquidity and retail access.",
+     "next": "Volume and volatility in extended hours.",
+     "importance": 3,
+     "event_type": "MARKET_STRUCTURE",
+     "entities": [
+      "Nasdaq"
+     ],
+     "evidence": [
+      {
+       "item_id": "423c82f667c90a75",
+       "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Crude pressured by risk-off mood and global glut fears",
+     "summary": "Nasdaq/Zacks reports oil prices fell on risk-off sentiment and glut concerns.",
+     "what": "Oil sold off.",
+     "why": "Feeds disinflation views.",
+     "next": "Oil prices into Fed week.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Crude oil"
+     ],
+     "evidence": [
+      {
+       "item_id": "ff182b55982736dc",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2JkVFhKN2RRUlAzWHVpNks4ZWw4UVg1anpEOUhUMjFNTFpmQ0dSWUFrLWdwY3pHRzJJeUtmM3dqOUtqU1Noa1VmOUl1OUVnN05KZzZtcEhjUkN0ZXNncU1JRzZwSWRGMmR1dzRmSTBFczVlcXk2VmxTSnhJUk0yRFBxVjBNQ3JrdVU4eGNvd29MNHlKMU5HZ3Nn?oc=5",
+       "source": "Nasdaq"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Pakistan blames India's spy agency for copper mine attack",
+     "summary": "BBC reports Pakistan accused India's intelligence agency of masterminding the copper mine attack.",
+     "what": "Attribution made.",
+     "why": "Security risk for mining projects.",
+     "next": "Response from India.",
+     "importance": 3,
+     "event_type": "GEOPOLITICAL_EVENT",
+     "entities": [
+      "Pakistan",
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "2de2a856b41331c2",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKLXp4Z1NkR2hWZ0t5TzdQNjJoZ1VmUmNCQlRrTXdWT0N0WEZKa3BHNm9pR0wyZ0YzaXQxTnlMd0p3T3hlZjhZV015NGhsbnBBaDdRZUx1YlZSOTg?oc=5",
+       "source": "BBC"
+      }
+     ],
+     "thread": {
+      "id": "barrick-pakistan-attack",
+      "title": "Pakistan mine attack",
+      "before": "06 Dec: Car bomb used in Barrick gold mine attack in Pakistan",
+      "today": "Pakistan names India's spy agency.",
+      "next": "Investigation"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dimon: AI could force banks into $25bn encryption rush",
+     "summary": "24/7 Wall St. reports Jamie Dimon likened the situation to buying a fire extinguisher from arsonists, with AI potentially forcing a $25bn bank encryption spend.",
+     "what": "Dimon warns of costly encryption upgrades.",
+     "why": "Links the AI/crypto fear to bank IT budgets.",
+     "next": "Bank capex disclosures.",
+     "importance": 3,
+     "event_type": "EXECUTIVE_STATEMENT",
+     "entities": [
+      "Jamie Dimon",
+      "JPMorgan"
+     ],
+     "evidence": [
+      {
+       "item_id": "1291f71ef010178d",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNejhCaEFaZ0VUTG1nNFNFdVVPNHlkWklMN0NlSFZrR2wwcnRtS2hQc0xFMkpDcFM5eXA5WndIN1kycHg2eFJ0NGk3QUNLQUtJT2lJX19mb2ZDUHQ0Rm80VWt0OFNsRFo2VzdNaGtPa2k0bTRDT2l5TWtoMTd5a2Fyd2Z1b0xLYkZMNkJYcDltbHVUZE9mbkJtMWF4LVRac21xTy1DbkxHNjZ0eGduMUJFck5GYldJSDRCbTJOTkZRRGJBLVlkanBpdXQ0YmNvT2xnaVZfVUZvLUFjQ2RaRUxoSTBvTHlpaHZZM1NhR3dDR1J3ZmM3b2d1dGNkRTMtVUFiYlJ3?oc=5",
+       "source": "24/7 Wall St."
+      }
+     ],
+     "thread": {
+      "id": "ai-bank-defences",
+      "title": "AI threat to banks",
+      "before": "06 Dec: Banks prepare defences against AI-triggered bank run",
+      "today": "Dimon puts a cost on encryption defences.",
+      "next": "Bank spending plans"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.macroeconomics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Italy warns tech bubble mirrors 2008 crisis risks",
+     "summary": "Crypto Briefing, citing Reuters, reports Italy warned of parallels between a tech bubble and the 2008 financial crisis.",
+     "what": "Official warning on bubble risk.",
+     "why": "Adds to valuation worries.",
+     "next": "Other regulators' statements.",
+     "importance": 3,
+     "event_type": "POLICY_ANNOUNCEMENT",
+     "entities": [
+      "Italy"
+     ],
+     "evidence": [
+      {
+       "item_id": "39a52d0c351ae2aa",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVpzR0tuUUR3dWh2N2JoRldhZVFqNUZENmlhNkoxLXVPbjk3NTV5TWNiTWhveXVVOUZPcUhlbnJXMXVCQmJtUWRpWV9nRHh1THRJaDBDR2plZXBPb28zN21Ta3MtNnNfWlZISGNHODZOckFtQnRZUFNfMFB5LXRJUnlHUzhPU3VBdkh5d3pRQVRhUkk?oc=5",
+       "source": "Crypto Briefing"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Eurozone investor confidence hits five-month low as Germany worsens",
+     "summary": "Anadolu reports eurozone investor confidence fell to a five-month low on a weaker German outlook.",
+     "what": "Sentix-type sentiment fell.",
+     "why": "Weak backdrop as the ECB prepares to hike.",
+     "next": "Next eurozone data.",
+     "importance": 3,
+     "event_type": "ECONOMIC_DATA",
+     "entities": [
+      "Eurozone",
+      "Germany"
+     ],
+     "evidence": [
+      {
+       "item_id": "36930b992ea71eab",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmVIUmhEQ09UNTc0R29GajVCYUVyNlJpSVlJRktoYnlsUlR6MlpKRk8xRldnNmJhOXdDTzFNTDQ0Nnh6YTFUWmhfNkozUl9ocDA3cVJtSzhGUThXRWlwZ2ZhY1pWNFlxQ3VCbUR0TDRkcUNVRHZwRW5PbWxWa21Yb010UzY5LWFrRE9MdUJ6R0JkRXk1ak9XbGFLZHFtejMySFZJSll3UUFVbmVMVzhHaWxwbGhGQQ?oc=5",
+       "source": "Anadolu Ajansı"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Brazil targets R$80bn savings by cutting congressional earmarks",
+     "summary": "Valor reports Brazil aims for R$80bn savings through earmark cuts.",
+     "what": "Fiscal measure.",
+     "why": "Fiscal credibility.",
+     "next": "Congress response.",
+     "importance": 2,
+     "event_type": "POLICY_ANNOUNCEMENT",
+     "entities": [
+      "Brazil"
+     ],
+     "evidence": [
+      {
+       "item_id": "1be7aa2bbc3c3a90",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSVo2eHB4eG00UzJkMHE4QnBtUlF0MWF2eXBsSW1NNFJKd1cxeTFZeUxIYkRHd3N4THNQeHJNSWJ4d3FPeDNIc2NvY2ZIVzJPSFR0Rk16RFpDTWJRRU9FZEpycFlIcFFmbXhvMU9val9pVlhRazJXTFpiTVN5Smo1VlFoVnFrTzhsZzZpeFU1aEUzd1N1aU9ycTlwRnYxaDI4czJ3Ul8wSHBqdkRHTG83bnJzMTZDZ0FtRzBLRmN0aFNRaHUxQlFpOGgzQ19UcjDSAd4BQVVfeXFMTmRYM3c1VzQzdmkwc0pWSGdBZXR1VUl1d3JxQ2tUbmJVZi1UejhmV21yMVB1TFhHVE85a1ZnY2hVcVg0M2Z2SGU1Y1FFeEVZSVI0Sm9mR3hORmJoUzAtaG1uVVh5cEJVenlPaTVEUV85NGtFSkgtbVk1SmFXVFVYWTEyUHh1YUtxWTNPdVduS21na0FtZ3d1RThvbDVMQ0pKcDZZaHNxcV9yOWVTRzVobUtrQnVCZ21nc3FwbVlRdFpidV9XVFRNY2c5LVAwamxETXp5X29zSHc1TjdPLXZ3?oc=5",
+       "source": "Valor International"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Fed decision and US November CPI this week",
+  "Bank of Canada decision this week",
+  "ECB and BOJ hikes expected next week (BOJ to 1.5% per 6 Dec report)"
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft warns of exploited Exchange Server OWA zero-day with no patch",
+     "summary": "CVE-2026-145693 (CVSS 9.3) lets a crafted email run JavaScript in an OWA session on Exchange Server SE; Microsoft says it is exploited, has re-enabled a temporary protection, and gives no patch date. CISA has added an Exchange flaw to KEV.",
+     "what": "Unauthenticated attackers can hijack OWA sessions, read and send mail.",
+     "why": "Actively exploited, unpatched, on-premises Exchange.",
+     "next": "Permanent patch; mitigation uptake.",
+     "importance": 5,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Microsoft",
+      "Exchange Server",
+      "CISA"
+     ],
+     "evidence": [
+      {
+       "item_id": "48d7f6b9cdbd455d",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHlHeEx2dEF4NEMyLUFZQU1Nc1pJQnNKODVfSWFlUmV2LWh1ZmVoQ3h5bXZya1VRMHpDWFFzTEVqZkJDekE5S1R6bm15dWl5UU45d2NJUEVpQi0tRWNQVjF0RVJKTU5FcU9JSHdUQm5CUjBGbnI4bWZCNTRKSS15N3hHZWNtVHF1ZWxaNWRhTldVZ183V2hEU3J4RFRad3htYzR3RVJ4Q0lURGRaM2c?oc=5",
+       "source": "gHacks"
+      },
+      {
+       "item_id": "7d1d0f431817c593",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+       "source": "Dark Reading"
+      },
+      {
+       "item_id": "7ba5cdccf5e30270",
+       "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "9cd2b758688d8bd2",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGdhLTdZTWdiUnFkV2k1UGtTLUVWd0lfVTBVUWg0U1VIOVdnZjJaRTZDeFFIbDA0cG5hUmdGbC1DSWFnbEVtRGdRZy1KdHFlT1QzLVpHTkNqUzN4aHQzTDFzMS1WTDR5Ym10dVpYN3poZnJRd3N5Q1dmZHJFa01aRjBnMHRoU3M1V1lINWU2eWZfNTlBMUVlVjdR?oc=5",
+       "source": "Help Net Security"
+      },
+      {
+       "item_id": "7f64502a69c3d9e3",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54ZEp5ZW1YR1hxczVNQXNrUjNHQmw0bTQ4bFBycDc2YzU3RjJES2o0cF82eVpBcE1uZ01kQkl1OTRSTDdobHFvZV9wS1NabGNjRkFNb1A5VWZidXE1bGxYcDlQaUVMRWI4TVQ5Ul9hYVFXbXpfcFZaNA?oc=5",
+       "source": "Infosecurity Magazine"
+      },
+      {
+       "item_id": "babc65db4a83b54a",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZHVza1RvSmtOaE9reHcwQ2lKVHVEMTVrbFl4OHBqWkpsM0FHVkhDbUdYNTBZVGR6Rmg4Y1JocE1yN2NRS1dZNGtvSl90emVvbFMyTlNRZ2dTSGZteC05UDZ0VVIxdUpoNUExRkpBbGxneVRCdG9rTDU0ZHBZSkZkOWV1MlQ5cjFFYk1zYkJxTWZFVmViSldYZlFBenpGLWxzMU0wbzFMRHY5UkZYZllwWUVBYjlUQUNpazgwY1VmQkRDRV9UaW5UR2hvaGJ4SlpqRXM2T1B30gHbAUFVX3lxTE5KRTNUREttay1HN1c5ZG1tYlA4Z1NGVGRTOGpRTVNPVF90eWRVVm5SSUtwZUlNVVc2NjdQbDZfVlN2VHJUMjVSTjN4NGRmeVhOdFRyaEludGIzRDJFZy1pcjJjN29rejQ5bUJVNzFSUU9UaVVzMGlzQXRtOFRHYVFPVXZBWjZnM2RhQUJ5ekhvLUtpZkhQZzl3UVhXd0FBVThGcXVqalVkS1Fja0tMX0pvakJHVWlXakotRl91ZXFDNGlXMDUxb2pKTFBKS3hPaC1udlEzMEN6X0dibw?oc=5",
+       "source": "Security Affairs"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "TeamViewer fixes CVSS 10.0 remote code execution chain",
+     "summary": "TeamViewer released updates for all supported platforms for CVE-2026-125690, reported via bug bounty on 4 Dec; technical details are withheld.",
+     "what": "Bug chain allows network code execution.",
+     "why": "Remote-access software is a prime target.",
+     "next": "Technical details and exploitation signs.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "TeamViewer"
+     ],
+     "evidence": [
+      {
+       "item_id": "cce461d972b04b2d",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTDJpQ1F6TTZxVXVDNzZmOGdCSXdyZnNnUjdsTlRhVW9FQmpOX2pEcTNuaTNxalhndi1VN0JtdnlBeWFoNmswbDR5MmoxM2xXU0szdlR0LXhtV3J3ZE1XY3FFNEYwQ1BMSUNTVmVCUzJfckx2OHBMM0hBT1pZUHN2dWFFUXNrN2pPcWlYdVhlN3B4NU81Q0VOTUJlYWplV3pLLU9iY3FUMHRiN3RXWW10TzFPZjJvbmtlRGow?oc=5",
+       "source": "The Register"
+      },
+      {
+       "item_id": "38986ea40c4c163b",
+       "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "0125536a0cb239cf",
+       "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+       "source": "Hacker News"
+      },
+      {
+       "item_id": "6f55bc39ccd52a28",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xUUhBaUVHNHc3T05FQzRzeGdYSjc5cGhqbFBDVkZVM1pTaUFlazVyV3RtbVpsMDJ5TTlHbVpEQllGRzZSNjlGOWRtUEN0VDRSLVJaVVRpZzlCZmxBekZnQ2lGUTQ1Uk1VaG82S19hNHhWaEk?oc=5",
+       "source": "Demokratis.co.id"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Critical PingIDM flaws exploited in attacks",
+     "summary": "SecurityWeek and Belgium's CCB report two critical PingIDM vulnerabilities, allowing arbitrary script execution, are exploited in the wild.",
+     "what": "Active exploitation of PingIDM.",
+     "why": "Identity management compromise.",
+     "next": "Patch status.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Ping Identity"
+     ],
+     "evidence": [
+      {
+       "item_id": "36d3a150ea6dbf7c",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzJvSE5yZ2dKYVNySmgzT1VFcXMzM2NzelBNQkljQ2pKenliYjl5Y25FMzFGX3lVSVJBZmcxOWllNFY0eUdxV3pVcHR4LXdNMUFCSVlEM1doQ3dvWHI5RmNQNkQybFRpM0VXVzBMNDRGM1M3VTVjRDRRMlNmYlU5QWh0cnBFTEM2dzZPcjV3WFDSAZABQVVfeXFMTkMyb0hOcmdnSmFTckpoM09VRXFzMzNjc3pQTUJJY0NqSnp5YmI5eWNuRTMxRl95VUlSQWZnMTlpZTRWNHlHcVd6VXB0eC13TTFBQklZRDNXaEN3b1hyOUZjUDZEMmxUaTNFV1cwTDQ0RjNTN1U1Y0Q0UTJTZmJVOUFodHJwRUxDNnc2T3I1d1hQ?oc=5",
+       "source": "SecurityWeek"
+      },
+      {
+       "item_id": "6eb042c7b9162865",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTkk1c18teVlMNXU5d0I4TE1lRkpwcmlieWc5dkhOdXhQa01zcHdhdi1lMU1Xc1djRUg2MThPYTRfOHBONTBabVhpVUtZdFVtNFpfclZnQ2RGdkQtUjR6YXZFM2R0d1FZS09SQWZoQk13Z25kTi1xaGF3eVlFU3owQ0dyQUtKUVotRHBTX2RNUEE2d25EX1lXSl82c3k0U1hORGVZb01nUTZQbndhbUp3WkhwVXlyU1ZUM2NmUzJB?oc=5",
+       "source": "CCB Belgium"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "CISA adds Azure API Management flaw to KEV",
+     "summary": "CVE-2026-139934 added to KEV; Microsoft issued a platform-side fix in November.",
+     "what": "KEV listing.",
+     "why": "Exploited in the wild.",
+     "next": "Rotate credentials per guidance.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "CISA",
+      "Microsoft Azure"
+     ],
+     "evidence": [
+      {
+       "item_id": "844d5a02c4c4828b",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.cves",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Exchange OWA zero-day gets CVE-2026-145693",
+     "summary": "Help Net Security and others carry the CVE for the Exchange OWA flaw.",
+     "what": "CVE assignment.",
+     "why": "Tracking ID.",
+     "next": "Patch.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "9cd2b758688d8bd2",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGdhLTdZTWdiUnFkV2k1UGtTLUVWd0lfVTBVUWg0U1VIOVdnZjJaRTZDeFFIbDA0cG5hUmdGbC1DSWFnbEVtRGdRZy1KdHFlT1QzLVpHTkNqUzN4aHQzTDFzMS1WTDR5Ym10dVpYN3poZnJRd3N5Q1dmZHJFa01aRjBnMHRoU3M1V1lINWU2eWZfNTlBMUVlVjdR?oc=5",
+       "source": "Help Net Security"
+      },
+      {
+       "item_id": "7ba5cdccf5e30270",
+       "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Apache Submarine critical flaw has no patch planned",
+     "summary": "CVE-2026-129817 (CVSS 9.8) improper authentication in Apache Submarine, a project retired to the Attic in July 2024, will not be fixed.",
+     "what": "Auth bypass in retired ML platform.",
+     "why": "Users must migrate.",
+     "next": "None.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Apache Submarine"
+     ],
+     "evidence": [
+      {
+       "item_id": "a41179952f244b51",
+       "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "DoorDash breach reportedly hits 274 million email addresses",
+     "summary": "Reuters, Engadget and others report a DoorDash breach linked to about 274 million emails; coverage calls it AI-enabled.",
+     "what": "Large consumer data exposure.",
+     "why": "Scale and AI-assisted method.",
+     "next": "Notification and litigation.",
+     "importance": 4,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "DoorDash"
+     ],
+     "evidence": [
+      {
+       "item_id": "1179ae67c9af9790",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjlfS2JkMk5RY1RST3NfVFFDM3RvU0N1TldtbFl2dHo4WmZaM2ZvMjhsd1BOSWpxbVlZSjhMRm9EQTV6V0NnVE8zSUpqLXVtTFpab2o5NTVrTngwUW4yOHBvVzBHX1VkamFPYkRoNjlaei1YVkExZENxU2VaRGpjTjJiMmtsc3pxdDNMLThoVThFZ25DdHNEOUw3Nnp2clIwV1pkUm1HWlFhdEZjSmc0OGwwdDk1cU5Pa010ay1WUG55SWxC?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "item_id": "1a933a810dc56d03",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWpxYy1vVGtDQWFLWEJsRDlwXzMzMHFyLUtZeGlGS2FtY2V1eEI3MDZhc3lvUWJxYm5PUXNZc0oxV1BJQzFmUURsbHBvZzJnd2V6VUJnaFBLTW5lM2V3d1Brc0pnNTlwanZITFEzakJUWmYtelpmMTJCclJFLVhmTFFGQlBSLVcwRG5IM2dCVmlBSEdsZ3FZWldRTWl6WkxzSGtSYjJFVjNyLWZxU21ISTNkMDI?oc=5",
+       "source": "Engadget"
+      },
+      {
+       "item_id": "1a9bd4e2e5079dd6",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeHoxYW9mUklaZGVaOUY4b1UtNUU2c20xaV9EenRhS1BGeFk5Y2VkdDI4eThRY1NkZUw0QU16LWFuUEg2RUJycEhrZWNwTGxCcHYtdEp4QTdidnlPYmpscTVLUGJDTHdDWGYzXy1mM2tmM0l2NG1pQW5MX0FoMXEtMA?oc=5",
+       "source": "Program Business"
+      },
+      {
+       "item_id": "a545ca3b982378a2",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYndBR1J4ZUpYX01nZm1WVFFIT2lvZFZncjVramR2a1NDZDN5dXctT1NheW9ydEFnbnEtLW1jUVhVX0VZM2xGeWk0ZmU0SWVXWkhPVHFxNjNZNktVcm1qcWxIbzBMMlB5ZmY3T1hQMGFkTU9CTjlHVnZOV2VfbEZVdU9nOHhrclFPOXhsMlZjWkZGdXpIU2F0TjhCMW94eVJ6Q0xPUEVSWWdnTTY4ZGthWEhhb3N2aTJCa3BUTFIzUUtQUGREVFdyQm5yTmJZZ05OZEpLLVFobw?oc=5",
+       "source": "Tom's Guide"
+      }
+     ],
+     "thread": {
+      "id": "doordash-breach",
+      "title": "DoorDash breach",
+      "before": "06 Dec: DoorDash data breach in AI-assisted attack hits four data types",
+      "today": "Reported scale of about 274M email addresses.",
+      "next": "Official count and notifications."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "HashiCorp GitHub breach exposes Terraform and Vault release keys",
+     "summary": "Reports say attackers hit HashiCorp via GitHub, putting keys used to publish software at risk.",
+     "what": "CI breach exposing signing keys.",
+     "why": "Supply-chain risk.",
+     "next": "Key rotation.",
+     "importance": 4,
+     "event_type": "SUPPLY_CHAIN_ATTACK",
+     "entities": [
+      "HashiCorp"
+     ],
+     "evidence": [
+      {
+       "item_id": "d002ca506a49d15d",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUE5heE84azJPeFRza3BOTS1qTExyRk42Vnl6dE9TRTJaeFQwTm1IV0h4VnN2ZFNCMTlnUW9jNXVDczExVVU3dFNYZnRGYTViRk5KU1A3MjMzRHhvd3dSWWJXVjRnTHR3Z3lMRUxPZUdRejZjMUw1OUR6WmFGUi1CVERTaGhybXZIWjNNazA5S0xBQmJORlZrNENOcXg?oc=5",
+       "source": "Pasquale Pillitteri"
+      },
+      {
+       "item_id": "5f656b1981aacbd4",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnExd2xVZ2VJdkJmZGRsUngtUS1pck9LZWhkRVhkbk1XN3A5c2pGNXZOVDlHcEdISTFkWXlqSHpuVVFrQlQxOS1hNEtVekRLa2phYzdYVERtYXlhSkI3SW9mazdJN3NXZ1EzUDhCMmhuUVZ1Q2pWX2drckxTQUEwV2FMdU1BeGk0ekxZUTd2WWxYU1o3SklDODNlRmthbFpJWmhGcDhfVEV4eEVaUnc?oc=5",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "95634614bf08132a",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3M1LWZPMTZJVk0tNVZWbXVoa1FrNXRIS0RRR0xhUlBYYmlxVzFtVXdHWS00a3cxQXNUMktNU2VnNHRNV3FXVC1kM1dzVDdMeGlrbGJpcWJJUFlnM0p2X254eEFjS2pka3BpYW9GUUtEQnFCT2ZGQVBPUEk2TlUyVEln?oc=5",
+       "source": "Infosecurity Magazine"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.application-security"
+    },
+    {
+     "headline": "Apereo CAS servers breached by AI-assisted attacker, about 9,000 MFA secrets stolen",
+     "summary": "CrowdStrike says a human-guided agentic attack on 4-9 Oct compromised Apereo CAS across three entities.",
+     "what": "LLM-assisted intrusions.",
+     "why": "Machine-speed adaptation.",
+     "next": "Rotate keys.",
+     "importance": 4,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "CrowdStrike",
+      "Apereo CAS"
+     ],
+     "evidence": [
+      {
+       "item_id": "c70e756845d948e9",
+       "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "28b4de02a832fca8",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGgxUkVrVmRWcDVXUjVsSTBSU04tZEF0bDFGaDREMVVCc1JVRlBIQ3doWGt0dFotNjNBVWQ3QnZjWFFzRVN2WTQ2UjdmdjFSRklCRTVsQjFQR2x4ajd3Q19vdEtJRVZ0SjlHUzdxMS1ncEJiX3NGQ0V5STNlSlhRNkYxNmNGRmxETjllaFJrZm9BY3pLcEp5cDRNU2d6T055Nzcw?oc=5",
+       "source": "Rescana"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "LG battery plants and South African ports operator hit by cyberattacks",
+     "summary": "Al Jazeera reports LG battery plants hit; Transnet working to restore container terminals.",
+     "what": "Operational disruption.",
+     "why": "Industrial impact.",
+     "next": "Recovery.",
+     "importance": 3,
+     "event_type": "CYBERATTACK",
+     "entities": [
+      "LG",
+      "Transnet"
+     ],
+     "evidence": [
+      {
+       "item_id": "9738f04efd992cae",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1pfbFgxLW5SSXhBV3VMRXppeXRvYXlFalZrNzhMcXZnU0E0UVljREFkaGctRk9pb0VyT2kwWlhhVnB1U0pfV2NHbmtGREt2MFZGamVLcnVjZHFIVEtjaWhPRGlmZWdPbVpqclpGcXYxdV9VVk9lSi1Dc2RudmZDVVdsR1NIeXBCUGVPNVEyYzNFM1oxZFh1b3cxNlFkSE9VejhtLVNR0gGrAUFVX3lxTE9WVGFZTDNvNkFMc3JoenY4bHNkU1Y4MDVNWnEzWUszSUNVQ2tXTTJ6SG1Ccm03VE5SdXlqV0xQNmRXOWw5dEFQeC1Yak5NaGFrOWpILWYtZXBUYmw5LWMyVHRTeHU0NndqbXNOaWtpaHJwYTJsazM2dHRBN3RLbHJwSUJzQ2laMXlMSTZuSnlDc2t1SWl2bUpZS3FXejlQZDQxaW1qR1ZvWnktMA?oc=5",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "8b4f285940dcc7a3",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVHd2SlJVMXNEcGNuUjkzUUFVQWpzQThiTmdQYnZrSTYwN2paRFZtdnBNYjBmVXpUajMwVHhoaW4zOEM0cFhVVDBYYlBZdEJqVG53N1BvRG5wY1VHMFN6U3pQUmhPa3JoOHNCd1I4TTlmUi1teExRZkRoa1F3eGZYTVU4dkU3YXZjYjk3cl9sdkJReGlVWUpVZGVzNWwtUVRyTHpUd2lvSkwxa0hIanZsQVpWR1pfYXVQNDdWeFNLdXNwREVmbnNnRlM5eWlSbENUX1dNWEpNcmloMWFSbXlyaFc4c0Q4Tms?oc=5",
+       "source": "U.S. News & World Report"
+      }
+     ],
+     "thread": {
+      "id": "transnet-cyberattack",
+      "title": "Transnet cyberattack",
+      "before": "06 Dec: Transnet declares force majeure after cyberattack",
+      "today": "Operator races to restore terminals.",
+      "next": "Full restoration."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "NRG Energy, UNHCR and others disclose breaches",
+     "summary": "NRG customer data exposed; UNHCR says 660,000 affected; a financial firm 3.3M; Delta sued over 139,000 passport numbers.",
+     "what": "Several disclosures.",
+     "why": "Individual exposure.",
+     "next": "Notices.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "NRG Energy",
+      "UNHCR",
+      "Delta"
+     ],
+     "evidence": [
+      {
+       "item_id": "af37aae022469229",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHlBRHFKZVp5MGhMcHlrVnVrS1dTUEtLRVFwSXhtZEdhRF90X2pBZ3NjbnlaZ3l0NTdoZm5Na21iSlZCSHdfQjZNT21RR2x0SmpWOTdFOUNMTTZkaUtrcFoxenhESlkwRTRxY3JHVzJhQXhzdkllc1YwZmdPUEdjXy0wZGZubFQ1X3Z5MElDVFczellQMDZ3Y2ttbXdYYTlzX05CY3VzOXN4M0F2R1lj0gG0AUFVX3lxTE1EWE9OZGpUX3lpeWFJX1dQM0hZTy1ybmlaM1RIYmJqRHcwcGt6WXJWeHcyYnNNRHh3UEJqLW8xRHUzODN4c2hyelBRQWltZndtNENraDZ0T2o1MWdlOVpYVzJ2TWIwM3NPOWtWS3phZzh6b0dxNl9udm5qa0xkM29YX2V4WDZTREZfRHJ0UVBrNlppY19pMGVLWExkNFQxNGFMak5YTmpja0Y0eFJLYmdoZE53Vg?oc=5",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "3141b88bf6e6c261",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oVWxOZWxxSlFCb2ZQSkRtNE5QcXhEU3ZWSzQ0dktZd1J2aVVUaDlieWtUeFZSbmxmREFELThESkpZajVxZ1o1SkZNYUxjVkJIS2hRdlJyeWNRNzQ5UkV0Y1RQVmoySkhjeTY4azZVWlk3aUlldjB0NWtLVQ?oc=5",
+       "source": "The Record from Recorded Future News"
+      },
+      {
+       "item_id": "415bfd5b0226dfaf",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb2VxR2p0VVVFMjR4VXFvbHhRWkhrRWRMTnRlSXhGUGwxb1dwcGlSci1ZNGp1RGxGcnlZS2hxRzduT3g1OVREaG5LYmloQzBkcmRxRjBabGppWFZsREtaNzJ3MksyTjRZN1YyQm5sTzR1SlhXUUYxYXhsTkV3QdIBgwFBVV95cUxPT3g4TmFzcTN5enpSaERoUzV3X21CeTEtb0FDZ2VsRXRtd3RQU2thazVsMm1RSXRPNzJIY1RrVWJyLXRjZGFSc1ExWWptSmhleDYxREJLX3Z4UGtCcnU2ZUZkNTlWNG5IbmhGcmZhMlBKOUFBUFpjbGNWRFpCVXdPNWg2Yw?oc=5",
+       "source": "Fox News"
+      },
+      {
+       "item_id": "58bcfc95d08c5805",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ192enlDY3NMYnpOWEFqakFLbmFrbld1d3ltNVc0WWZNSW5fcFFOTnpYQmx2cDBXbXRpWVNISEJGYzJrNTFaLWw0YUZibHVxUHpkMnBzeEg4ZEp3RWFWR0Nfa3ZlQ1ZYWnY4M1JrRFNsTi1oM3NLaTdMX3lSbnNBanNHckRmWUxyXzRUcXF5SHBPZWNSbVUyWHBQSGZteThQWW1TVmxGa0gyaUhMQTJzMWo4TVgwZTc5NVBqSTd6eFRiRDJYeXlZRWtfX3MyN2NHWjlNSUl0TXJYQdIB7gFBVV95cUxNVmFVM0pEdzh4ODd2T3JBQ2ZsRmhRZzJ5OGFQbHFhdzdFZUFyWVE4a3NybzRsR1ZRT2c3NEliWVpJWGo3YndySnFadWNFV3JwVmpacTE0blVwZXlLSzR6UmtFZENHbGc2cmc4Y1JPYm1ZY3d0U2oxSEstUUR3NFRtOVV3UHJBODFGdE5hYzE3UWxjUEwwakk1NW5SbllmT25QVVBsdHQ2Y1FfYXhCUF9rWWZ3MzhtRXEzeHBaeG1LVGt0Nk43bVM1a0NwUHBTVDFxV3pqYmZuelJyLWY1d0VMdks1dE9tWG9kaVlfLUVn?oc=5",
+       "source": "95.5 WSB"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Poland's PM says NSO Group had full access to Pegasus data",
+     "summary": "Tusk said NSO had complete access to data PiS-era authorities gathered on opponents.",
+     "what": "Pegasus findings.",
+     "why": "Vendor access to victim data.",
+     "next": "Prosecutions.",
+     "importance": 3,
+     "event_type": "POLICY_OR_LEGAL",
+     "entities": [
+      "NSO Group",
+      "Donald Tusk"
+     ],
+     "evidence": [
+      {
+       "item_id": "422d5eee7de2ad27",
+       "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.campaigns",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Patchwork targets 123 organizations with BADNEWS backdoor",
+     "summary": "Group-IB: India-nexus Patchwork spear-phishing against Pakistan, China, Sri Lanka, mainly Pakistani government and telecoms.",
+     "what": "Espionage campaigns.",
+     "why": "Regional espionage.",
+     "next": "New IOCs.",
+     "importance": 3,
+     "event_type": "THREAT_ACTOR_CAMPAIGN",
+     "entities": [
+      "Patchwork",
+      "Group-IB"
+     ],
+     "evidence": [
+      {
+       "item_id": "3b2f098769486fa4",
+       "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "patchwork",
+      "title": "Espionage campaigns",
+      "before": "06 Dec: Operation ShadowCloud espionage campaign uses GitHub for C2",
+      "today": "Group-IB reports Patchwork campaigns.",
+      "next": "Attribution."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI-assisted attacks feature in DoorDash and Apereo incidents",
+     "summary": "DoorDash and Apereo CAS reports describe AI-assisted intrusions; Singapore reports AI-fuelled breach surge.",
+     "what": "Pattern.",
+     "why": "AI speeds attacks.",
+     "next": "Defences.",
+     "importance": 3,
+     "event_type": "THREAT_TREND",
+     "entities": [
+      "CrowdStrike"
+     ],
+     "evidence": [
+      {
+       "item_id": "c70e756845d948e9",
+       "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "b23a60b115b9f506",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DZWpqTXlFM3AyN2JnMlBUYzVwYkRtUWQ5NWhIdkRjeTFaeFBOYmxWNlNqTERXR3J5Z2kweklkUXdZdklsN3lxOG1tZWI5Vkl2Rll0X3VIZzdSdw?oc=5",
+       "source": "chinadailyhk"
+      }
+     ],
+     "thread": {
+      "id": "ai-assisted-attacks",
+      "title": "AI-assisted attacks",
+      "before": "06 Dec: Interac detects AI-assisted data security incident",
+      "today": "More AI-assisted intrusions reported.",
+      "next": "Defender guidance."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.identity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Opinion: access reviews are compliance theater",
+     "summary": "Dark Reading opinion argues reviews focus on compliance.",
+     "what": "Opinion.",
+     "why": "Identity hygiene.",
+     "next": "None.",
+     "importance": 1,
+     "event_type": "COMMENTARY",
+     "entities": [
+      "Dark Reading"
+     ],
+     "evidence": [
+      {
+       "item_id": "27603cde70b2b227",
+       "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt--b2jCL6Cio8",
+   "url": "https://www.youtube.com/watch?v=-b2jCL6Cio8",
+   "channel": "Black Hat",
+   "title": "How We Built the NOC",
+   "transcript_state": "available",
+   "micro_topic": "cybersecurity.security-tools",
+   "points": [
+    "Hosts describe running the NOC/SOC for Black Hat events",
+    "Episode one covers how the NOC began and how both got involved",
+    "NOC provides stable network for trainings, talks and Arsenal"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Permanent Microsoft patch for CVE-2026-145693",
+  "TeamViewer technical details",
+  "HashiCorp key rotation"
+ ]
+}

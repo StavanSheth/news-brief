@@ -1,0 +1,320 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "HashiCorp CI breach exposes Terraform and Vault release signing keys",
+     "summary": "Infosecurity and StepSecurity report attackers hijacked CI workflows; Aikido says hijacked bot accounts hit 12 repos and advises holding upgrades until keys are rotated.",
+     "what": "Release signing keys and tokens stolen from CI.",
+     "why": "Signed trojanised providers could pass verification.",
+     "next": "HashiCorp advisory and key rotation.",
+     "importance": 5,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "HashiCorp",
+      "Terraform",
+      "Vault"
+     ],
+     "evidence": [
+      {
+       "item_id": "95634614bf08132a",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3M1LWZPMTZJVk0tNVZWbXVoa1FrNXRIS0RRR0xhUlBYYmlxVzFtVXdHWS00a3cxQXNUMktNU2VnNHRNV3FXVC1kM1dzVDdMeGlrbGJpcWJJUFlnM0p2X254eEFjS2pka3BpYW9GUUtEQnFCT2ZGQVBPUEk2TlUyVEln?oc=5",
+       "source": "Infosecurity Magazine"
+      },
+      {
+       "item_id": "2779214a9e8fc10d",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yZWx2SllTOUJqb3J0ZVNtdFlMVG9Lb3RIVi14ZkZKMzg0enJLcFdKN0J5REVLbHRWLTNoUHJzNWdNODZLb2J4dHpMOW5BR2ZfekVLV1BqQjVrbEdiaFV1Zi11N3RIM1BjbWJpbUdKTHlmZ1I5MmVLZw?oc=5",
+       "source": "StepSecurity"
+      },
+      {
+       "item_id": "web-e8e1852cc46b",
+       "url": "https://aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+       "source": "Aikido"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CISA adds exploited Azure API Management flaw to KEV",
+     "summary": "Dark Reading and SecurityWeek report CISA listed a critical Azure API Management vulnerability; Microsoft fixed it platform-side in November.",
+     "what": "Known-exploited listing.",
+     "why": "Federal remediation deadline.",
+     "next": "Details and exploitation.",
+     "importance": 4,
+     "event_type": "VULNERABILITY",
+     "entities": [
+      "CISA",
+      "Microsoft Azure"
+     ],
+     "evidence": [
+      {
+       "item_id": "844d5a02c4c4828b",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+       "source": "Dark Reading"
+      },
+      {
+       "item_id": "cf9cb17dc9f73c60",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWnI5eXd3VG0zWktHTEc4aVQycFNQYXBpQ0JMQzFJWDRESm91RXA3Ry1Yak5mbEdrd0xZa2htN1JMczNfeGtIRlRrcDhJemZrSVpiREpaYjZIMTJfejA1dHA5aGw5ZHZQMlpvMTVuOG1pTGRwRlN5U2xacEtrYUNFbEtLTDFpOW5iSnhfT2JXZnY4OVFSUHfSAZsBQVVfeXFMUDNSWWFUS3VoT2dJYjIyTW5kUFozelhUeE0zOV9TYmEyVHJjXzJNTXBLM2QwX3RDQlhKZkZPdEVfS2dJWFo5WkZNeGU3RUpWdFFOLWh1Mi1xSzV5eDhPWXA5Mk1Tc29ZaFVuUHZxMTdBQ3JodFBpLUVURV9uM1pyME04MUl2Zlh1cG5DNVhyN1czekFDM0NwRVQtcFU?oc=5",
+       "source": "SecurityWeek"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Apache warns of 9.8 Submarine flaw with no patch planned",
+     "summary": "The Hacker News reports CVE-2026-129817 lets attackers bypass API access restrictions in Apache Submarine (single source).",
+     "what": "Unpatched critical auth flaw.",
+     "why": "Users must mitigate.",
+     "next": "Mitigations.",
+     "importance": 3,
+     "event_type": "VULNERABILITY",
+     "entities": [
+      "Apache Submarine"
+     ],
+     "evidence": [
+      {
+       "item_id": "a41179952f244b51",
+       "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Amazon Bedrock gets new console for the bedrock-runtime endpoint",
+     "summary": "AWS says the new console offers model discovery, testing, API access and monitoring.",
+     "what": "Console redesign.",
+     "why": "Developer workflow.",
+     "next": "Rollout.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon Bedrock"
+     ],
+     "evidence": [
+      {
+       "item_id": "c219f20ae3f08a43",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Poettering presents varlink and systemd native Linux config API",
+     "summary": "LWN covers an Open Source Summit talk on varlink-based remote APIs in systemd.",
+     "what": "Conference talk.",
+     "why": "Alternative to D-Bus.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "CONFERENCE",
+     "entities": [
+      "Lennart Poettering",
+      "systemd"
+     ],
+     "evidence": [
+      {
+       "item_id": "9695e67351c1f09f",
+       "url": "https://lwn.net/Articles/1107815/",
+       "source": "LWN.net"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.frontend",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Chrome 154 adds frame-sizing CSS for responsive iframes",
+     "summary": "InfoQ says Chrome 154 lets iframes size to their embedded content, replacing postMessage hacks.",
+     "what": "Browser feature.",
+     "why": "Simplifies embeds.",
+     "next": "Other browsers.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google Chrome"
+     ],
+     "evidence": [
+      {
+       "item_id": "a6d45892eb3b8581",
+       "url": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "JDK 28 enters rampdown; ZGC adaptive heap sizing (JEP 546) integrated",
+     "summary": "InfoQ reports JDK 28 rampdown phase one, a JDK 29 expert group, and JEP 546 for ZGC behind -XX:+ZAdaptiveHeapSizing.",
+     "what": "Java release milestones.",
+     "why": "Sets JDK 28 feature set.",
+     "next": "JDK 28 release.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "OpenJDK"
+     ],
+     "evidence": [
+      {
+       "item_id": "bae4dffd8cb59377",
+       "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      },
+      {
+       "item_id": "71a3ba8d6ccf9d4e",
+       "url": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": "software-engineering.apis"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Linux 7.4-rc6 released; Torvalds expects a leisurely merge window",
+     "summary": "LWN carries the rc6 prepatch.",
+     "what": "Kernel release candidate.",
+     "why": "Release timing.",
+     "next": "7.4 final.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Linus Torvalds"
+     ],
+     "evidence": [
+      {
+       "item_id": "fcc2e7a07c6984f5",
+       "url": "https://lwn.net/Articles/1111669/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": {
+      "id": "linux-kernel-releases",
+      "title": "Linux kernel releases",
+      "before": "06 Dec: Five more stable Linux kernel updates released",
+      "today": "rc6 arrives.",
+      "next": "7.4 final"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ElastiCache for Valkey durability reaches AWS European Sovereign Cloud",
+     "summary": "AWS says durability is available in the Germany sovereign region.",
+     "what": "Regional availability.",
+     "why": "Sovereign workloads.",
+     "next": "More regions.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "d078ac7d8aa671d6",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS HealthOmics adds 60K run parameters, runtime Nextflow config, custom output prefixes",
+     "summary": "Three HealthOmics updates.",
+     "what": "Workflow features.",
+     "why": "Large cohorts.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS HealthOmics"
+     ],
+     "evidence": [
+      {
+       "item_id": "22e7d782d3f88dbb",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "5a1722be08c267bd",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "c213349587b42cac",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.frameworks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FBI warns agentic security frameworks like Artex outpace human containment",
+     "summary": "Dark Reading reports an FBI PSA arguing automated credential revocation and isolation may be necessary.",
+     "what": "Advisory.",
+     "why": "Defence automation.",
+     "next": "Guidance.",
+     "importance": 3,
+     "event_type": "SECURITY_ADVISORY",
+     "entities": [
+      "FBI",
+      "Artex"
+     ],
+     "evidence": [
+      {
+       "item_id": "e925b63703b4e1b0",
+       "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+       "source": "Dark Reading"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.observability",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "HashiCorp key rotation advisory",
+  "JDK 28 GA"
+ ]
+}

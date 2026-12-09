@@ -1,0 +1,489 @@
+{
+ "domain": "shipping-logistics",
+ "micro_topics": [
+  {
+   "micro_topic": "shipping-logistics.ports",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Transnet expects full port operations to resume Monday after cyberattack",
+     "summary": "Reuters reports South Africa's Transnet expects full port operations to resume Monday after the cyberattack; Kuehne+Nagel says the target is full recovery at five container terminals, and minister Creecy addressed the force majeure declaration.",
+     "what": "Transnet Port Terminals is restoring container terminals after a cyber disruption and a force majeure declaration.",
+     "why": "Port stoppage affects South African container and cargo flows.",
+     "next": "Whether terminals actually resume Monday and whether force majeure is lifted.",
+     "importance": 4,
+     "event_type": "INCIDENT",
+     "entities": [
+      "Transnet Port Terminals",
+      "Barbara Creecy",
+      "South Africa"
+     ],
+     "evidence": [
+      {
+       "item_id": "6dd85846772bf82f",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "item_id": "a49e0ebcb07db27f",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNVQxNjZCWmNReHFOSV9TTzkxOWFEeXFqUWhKRk1aQUNtTGdRblEtS1NjeUVtc2VzX0hzUVRFdWxoM1pDLUVyb3I2YzdKeE9sSG5hSjJKSFIxdXdCbVNGMGRjVVBmZVF4cTJ5NDFkc0hRcTVsWXc4dmFGMHpzamRianpYWFFleE5O?oc=5",
+       "source": "Kuehne+Nagel"
+      },
+      {
+       "item_id": "628a2ebe24e4316a",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUtPc3JjdWxvRnRXTVQ5YjZfek5xYlFpX1NJZDI4VWFEbkhNUU1tdngwR0kyMzFxZ3hELThDZU9DLTRuODRiVkNuTFFkVGRVV084R0xHMlJVZnFuLVloODNwN1NCUkpxNjRwTlMtdUU1M1hDWkcwLVpQR0d5Q3BpNFoxUENLemp5bDl5U3hRdWZvbjNWOTE2S0c4LTlTMDUzZ1c5OG9CVjZBWXlfLXhwejdycnJvZ2RjU3Z5cFdROXRaaEpJWE0zMFFGRFR5SGJh?oc=5",
+       "source": "Pan African Visions"
+      },
+      {
+       "item_id": "8b4f285940dcc7a3",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVHd2SlJVMXNEcGNuUjkzUUFVQWpzQThiTmdQYnZrSTYwN2paRFZtdnBNYjBmVXpUajMwVHhoaW4zOEM0cFhVVDBYYlBZdEJqVG53N1BvRG5wY1VHMFN6U3pQUmhPa3JoOHNCd1I4TTlmUi1teExRZkRoa1F3eGZYTVU4dkU3YXZjYjk3cl9sdkJReGlVWUpVZGVzNWwtUVRyTHpUd2lvSkwxa0hIanZsQVpWR1pfYXVQNDdWeFNLdXNwREVmbnNnRlM5eWlSbENUX1dNWEpNcmloMWFSbXlyaFc4c0Q4Tms?oc=5",
+       "source": "U.S. News & World Report"
+      }
+     ],
+     "thread": {
+      "id": "transnet-cyberattack-force-majeure",
+      "title": "Transnet port cyberattack",
+      "before": "06 Dec: Transnet Port Terminals declares force majeure after cyber disruption",
+      "today": "Transnet expects full operations to resume Monday; five container terminals targeted for full recovery",
+      "next": "Confirmation of restored operations and lifting of force majeure"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Hydrogen pipeline fire halts port activity at Rotterdam Maasvlakte",
+     "summary": "The Loadstar and Kuehne+Nagel report a hydrogen pipeline fire shut down operations at Rotterdam's Maasvlakte.",
+     "what": "Fire on a hydrogen pipeline brought Maasvlakte operations to a standstill.",
+     "why": "Maasvlakte hosts major container terminals; stoppage can delay European flows.",
+     "next": "Restart timing and cause.",
+     "importance": 3,
+     "event_type": "INCIDENT",
+     "entities": [
+      "Rotterdam",
+      "Maasvlakte"
+     ],
+     "evidence": [
+      {
+       "item_id": "ef9acd2d3b2338a7",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa1Z2Ti1kNGJ3N3prS2ZERzRGdEVBVWVpZGNhUmREMW5taE1qTEp3SGtYNXlrSVcwRUNqTmx6TlVpMno1UF9PbUo1bFl4Yjd3TUtJY2hUX19KaGFmLVY3RFc0eDBhYm01eDFLQ1Nrd2kzd05FQUZtOFV2cFdILUlGV09iU1dZeVVSZE53YzZUdw?oc=5",
+       "source": "The Loadstar"
+      },
+      {
+       "item_id": "a63a3e6eef29b7ec",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUNQYTNFQkpaam9ZUWxOTHctMHpxUS1Ca3UtMTFfUjdDd0JTeWkyYWRkUU53RUw0VjZBSkxRV2NpRUM3UjBjR1J5N0VUclZOd2tHUGx0bGlBRmlWV1pnOUdOaE1yMHVMUHgxSlNrWEk5T2w3V2x3WlVEMllNeEN6UnJJRk94ckIxemJxUjNXNA?oc=5",
+       "source": "Kuehne+Nagel"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Egypt clarifies claim Ethiopia rejected Somali port offer",
+     "summary": "Military Africa reports Egypt clarified a claim that Ethiopia rejected a Somali port offer.",
+     "what": "Egypt issued a clarification on Ethiopia and a Somali port offer.",
+     "why": "Horn of Africa port access is politically sensitive.",
+     "next": "Ethiopian response.",
+     "importance": 2,
+     "event_type": "REGULATORY_OR_POLICY",
+     "entities": [
+      "Egypt",
+      "Ethiopia",
+      "Somalia"
+     ],
+     "evidence": [
+      {
+       "item_id": "2a6ee52d5495340f",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlZFdnViaGFBVW80emNhbVRoRDhWcVVqeWZ3dzloQkZoak92X09pRXBfSENJTk82X2R1emlZOU1iR3FHVVNCX1VWNTNFWjEzY2Y5QVJ5Mk5TSjhraFdoa1EzMHF4MnhyZjdpYlZzZHhLY0w3dlNhMU5ybW11YVVQbi1GRlVleGpFMjFtVFVuRXlmZw?oc=5",
+       "source": "Military Africa"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.shipping-lines",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Maersk and ESL launch weekly India-Red Sea shuttle to Jeddah",
+     "summary": "The Loadstar reports Maersk and ESL are teaming up on a weekly shuttle from India via the Red Sea to Jeddah.",
+     "what": "New weekly India to Jeddah service by Maersk and ESL.",
+     "why": "Shows carriers adding Red Sea capacity.",
+     "next": "Start date and uptake.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Maersk",
+      "ESL",
+      "Jeddah"
+     ],
+     "evidence": [
+      {
+       "item_id": "2be12c953c376fab",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnBUZXk3ZDQ3endmREhTYnJvQ0E1NmI1dkNxbmZ1eUdrTkxTenNHZEV4ZXZ1UGo0TWlnNlNEU3RzVkpPZlM5azRpY1pTMTJSc1F5MVZrOU50M2tQQThsSEVGN3FSOW1HZ2VyTWd1OFNaMnRGdHEwS3pkaExnSWZjZFp0NkRXeHBSbkF5UThwMzBmZ2Zh?oc=5",
+       "source": "The Loadstar"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.freight",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gulf of Oman and US Gulf Coast set tanker market pace as Asia replaces lost supply",
+     "summary": "Hellenic Shipping News says the Gulf of Oman sets the pace for the VLCC market, while EnergyNow says US Gulf Coast tankers tighten as Asia seeks replacement supply; Open Magazine covers costly routes for Indian refiners.",
+     "what": "Tanker rates are driven by rerouted supply from Hormuz disruption.",
+     "why": "Higher freight costs flow into energy importers.",
+     "next": "VLCC rates and Jefferies freight data.",
+     "importance": 3,
+     "event_type": "MARKET_TREND",
+     "entities": [
+      "VLCC",
+      "Indian refiners"
+     ],
+     "evidence": [
+      {
+       "item_id": "ac195f484dfa1d30",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUd2Z3RtRjFIaWhBRld5SzA1VG96aDNseUhBR0lzd3dzcUJJMXpIanVYS1NCb002ZmlkczA1S3BZNUpfRkE1UzlOS2o3YVRtQkhIdlRVUTBEQVJFTUIxS25QTGpjVWI3SGJWUnAtUGd6MW9pbWRRMWdDYjcyemN6TUNhZWxGZDNMZHAyOUNpSjFrMjRrbWc?oc=5",
+       "source": "Hellenic Shipping News"
+      },
+      {
+       "item_id": "b948ee11ab9c8ea8",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSHNUeGRJcVdXVV9weXJWczRac1dHZmw2ZkRkbm9XdFhlN3N1V0xMRmxRSVM2c2M0elNtT2FtblVTTEVjQUJJMVBfcGNycGNEU1ZhRExjMVNOZkJCYmM1bUlTbjhvZjhRMS1id29ZWnNQX1c5dDg2NWlnUVlienBBSm9wQWk1Zk9RajRPajFYT1hWSkJHVFRMTGJaTXRTQndrcnJnZ1ZWcw?oc=5",
+       "source": "EnergyNow.com"
+      },
+      {
+       "item_id": "ae3579ab7341229e",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOUhyUTZINEVEdld1d09zUkpCYTh3TDdWRTRVLVl5akNVRHZLUUhaaUJjQzlBSEdwLTU2YmxuZDc3eDZmYzFTaXNHZXBHcmgtRldWdU9SQmlzQ2J6a240OWp3UXRER3llVTBKTEhramxhYUlqWW8wSGt5ck9PazZlb1hfZURQVFZoUExrVzhiVWFnNHVnT0w4N0oxX2tEclVvSEt2S3NUUFpWckJ2cWRCWUZUT0JGZw?oc=5",
+       "source": "Open Magazine"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-freight-rates",
+      "title": "Hormuz-driven tanker freight",
+      "before": "06 Dec: Jefferies says freight rates seven times pre-conflict",
+      "today": "VLCC and US Gulf tanker markets tighten as buyers seek replacement supply",
+      "next": "Next freight data and Platts 2027 base rates"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Cheaper ocean freight expected in 2027 but shippers sceptical",
+     "summary": "FreightWaves reports cheaper ocean freight is forecast for 2027; Platts published 2027 tanker base rates and Maersk outlines LCL trends.",
+     "what": "Outlook pieces on 2027 ocean freight and LCL.",
+     "why": "Shapes contract planning.",
+     "next": "Contract season.",
+     "importance": 2,
+     "event_type": "MARKET_TREND",
+     "entities": [
+      "FreightWaves",
+      "Platts",
+      "Maersk"
+     ],
+     "evidence": [
+      {
+       "item_id": "824fd7dc04da7540",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc25GTkc5bV9RamhuZ3pxbEk1d3R6ZmVQWVl4d1BYeF9PZVZNcWM1TDktN183QjJEb2FiVWNWcm9OSWtfcEZ6V0tkNVlIUVBHcnVVeFNzOW5wbmprVXVpWGJVazNhSG1xQUViWE45V1BPcnNUb0dFMVFLQUM5VGI0UlJBNkVVbHdtaUdrX3ZrQ1YySEVLSVp0d3pIR0JZdUt2elhlUEd3?oc=5",
+       "source": "FreightWaves"
+      },
+      {
+       "item_id": "c77dacb15bc263e8",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNelpBU0RuRy10dE4yUWd1cTc5bUtlUE9wZU1oczhyVE9zQm0xb3FPOGxVM09tOVJZR051RFk5MV94MURrdHRqUFFIMHdlSGRodG82M1BwdUtRZ1NKQkd4TGZ1SFVMQ0dnVExQSmI5WnhhZXpPUDlQbVRoeEVkVGNzeGZrUFNUM2Y0RFZkM2JFcEtsbl9HbzlmaFl4YW1HOEdjeXo5alZiY1JFZHJNeDMza3lOYmplR3MySWVZMlFFYmtXTWNzNHNxank1M0otNmNsVzlhZjZ5ejl3UTJOQWxXamJxWnF6b3FnR1F0WUZVcVR5bUxzTXhr?oc=5",
+       "source": "S&P Global"
+      },
+      {
+       "item_id": "db6bb52c76f8ed55",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWJlZGlHOUdxS0JQUW1jM0RRTDItal8wN21kdXJMMDA1NjdMVDR0QmxhSnRsVGdWZlJiXzBrbWs0ZU1Wd2lwUTFNaGMzdE9LVkZmUFVVUU85bWZKRXBrTjNKRFhjWTVjcVdoQ0RtVWhFb2hCbThWb2JESC1rS2FYZ2hIMzRjVlJGNkFITVhndU80UVU?oc=5",
+       "source": "Maersk"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.chokepoints",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Qatar says Hormuz disruption has cost it billions and delays North Field LNG expansion",
+     "summary": "Yahoo Finance, Marine Insight and Semafor report Qatar's energy minister says it lost billions with years of repairs ahead, delaying North Field expansion.",
+     "what": "Qatar's energy minister quantified Hormuz losses; LNG expansion delayed.",
+     "why": "Hormuz blockage hits global LNG supply plans.",
+     "next": "Repair timelines and Hormuz status.",
+     "importance": 4,
+     "event_type": "MARKET_TREND",
+     "entities": [
+      "Qatar",
+      "North Field"
+     ],
+     "evidence": [
+      {
+       "item_id": "5f1fd998350b10f5",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXpGbmZhd0tNZDZ5TVJqWWFMclpsSXdjX1RYRTYxV0hEQ0J0eFFJMjVvSERvMzVWQnR2N05QTnhQQjI3R2gwM3Y1R3hSUlpFZzRfR2VNQ1F5Z0JMd0ZjUnNmZ0Q1WkJFZ1pNQnhzUnJmNExvMWxNUEtoSVQwWEdUWGREVllRRjF3SFpnT1ZPbGxTMG96?oc=5",
+       "source": "Yahoo Finance"
+      },
+      {
+       "item_id": "1922f556fd880678",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdy1zU01Vdmp5NjYzcVNGLXpUOGhuZTFYMk5oc3lTNTN1aE11dURKbzZtOUpUSjRqR0ZmaUh3M2tpSC1fVDhteTlaUUpMY2owSm5HWWZ0U1lWRlY4c0ItNjAzNzVDc1IzbVVMb3NoX0h5OWNUWExQRDhlNk9ZYmtGUGJDVlptaTZJ?oc=5",
+       "source": "Marine Insight"
+      },
+      {
+       "item_id": "c975da2c0fc322e8",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2c4VjNlWVNrMUd0SXAwdktPUm5sbEZGX21yd2FmN2tBU3NTYlpOdEs5cGdkU3RZXzgxQnhvaDhYUkZ4RDZzLUlTMm1CaWI1MmFKTVcwQTRsVk5CN18zTkU3REp3YnZvbzRWU0pOQ2tWZHVUVzNMbUdtQ0RiNEZHd2dYYVAwTmVuQ3NvaWdB?oc=5",
+       "source": "Semafor"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-blockade",
+      "title": "Strait of Hormuz disruption",
+      "before": "06 Dec: Five tankers on fire in Hormuz as Iran tightens control; Trump orders renewed blockade",
+      "today": "Qatar says it has lost billions and North Field LNG expansion is delayed",
+      "next": "Blockade developments and oil price"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Oil plunges 20% while Hormuz still blocked; Salman Canal floated as bypass",
+     "summary": "Business Insider asks why oil fell 20% with Hormuz blocked; Breakbulk reports on Saudi Salman Canal as a Hormuz bypass.",
+     "what": "Price drop despite blockage; bypass proposal debated.",
+     "why": "Price and routing signals diverge.",
+     "next": "Oil price direction, bypass feasibility.",
+     "importance": 3,
+     "event_type": "MARKET_TREND",
+     "entities": [
+      "Saudi Arabia",
+      "Hormuz"
+     ],
+     "evidence": [
+      {
+       "item_id": "a9c10b3392361937",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3JmTHM2TFlmS0sybGY1aXZhNGpnR0dNXzFmUl9XX3VDZVNFVnRRUmdwZ3lSU0haV1QtTE5qUlZrSjcwcFV2SDczaktuTnBfRHQ5ZTVMTl9PWGxMejEyTFgyYi1WaEZaTDFlaC1TZGU1djNJanJWSVlzLUdabmc1Qzc5MWVzQTVVMHI1NmUtUUdPQ2R5SGc?oc=5",
+       "source": "Business Insider"
+      },
+      {
+       "item_id": "bdf288548538e42a",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0NGZmM3Z2tMSGw5ZnYxX3NSbnViTmcxNnlQV3M2OEtVTTBQMzhvTkJhZVZRbllZRVFWelVHcFd0WEl2YmlUSDB0UWNwQUpjU0FGelNNcFhiWDV4aVZ5RW9MS1ppcFJ4NGFOVUZ4b2trd3dfYjJleDhxSmFTVHdxT3YxN0p6eHMtMEUwX3hrZWpBUGZwUE1LZXYwN2kyenpIZ3NoeUJmaw?oc=5",
+       "source": "Breakbulk.News"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-blockade",
+      "title": "Strait of Hormuz disruption",
+      "before": "06 Dec: Iran threatens more seaways; oil above $100",
+      "today": "Oil has plunged 20% despite continued blockage",
+      "next": "Oil price trend"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Red Sea transits hit post-crisis highs; Houthi network and Somali piracy risks persist",
+     "summary": "Lloyd's List says Red Sea transits hit post-crisis highs despite Houthi threat; Kpler covers Houthi illicit networks; Marsa Virgo crew foiled a hijacking.",
+     "what": "Red Sea traffic recovering amid piracy and Houthi risk.",
+     "why": "Recovery is fragile.",
+     "next": "Further attacks, Saudi Red Sea export assessment.",
+     "importance": 3,
+     "event_type": "MARKET_DATA",
+     "entities": [
+      "Houthis",
+      "Lloyd's List",
+      "Kpler"
+     ],
+     "evidence": [
+      {
+       "item_id": "ef71976e7dd76a56",
+       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRFdpRExnS0NNVnkweENTZDJYUmZabFlnZDlKNEo2UjRkdmlyR1F4MTd0NUZGRmRtZGdMR0l4TVdJWFBhc3B4SGNzYlVwOWprLUJpVjQ1SHEtbjdCTUlKcDRpaWJpU1NoaVlEVUxHdXJrbThPci1OaERKWUx6dmZsUW1fR2pjd2x6bExMRzhEejVHejMyLVB2YWl1aWZCRkJwSjdDOVhkQzdPcWtzMGdJdXlrZXk3S0R1YnBpcWtDQ0R2Y2twYnowdndERW9xVzh2SjR2dTdpa0ZBaWJfSDh4NXFTVGpGMDhLRnQ2aFExaml5VFNhRVJNZFBrbS1LTmxmOEYtT2g5eVZEV3FtMXJZTENYOA?oc=5",
+       "source": "Lloyd's List"
+      },
+      {
+       "item_id": "86a066d5b85b7c07",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eXQ4TEZyS082d3dad3BoWm0tbUFOYkhpelZ3b3Y2dDZWVzNyc0p3cDV0Y0lUd1JkRU9OOEk2c2tpYnctODF3eE5iNnRTdTBlSjNNVG5fcnUwNjRoalVmS1o2Y0ZBSEc5aE1rbTNB?oc=5",
+       "source": "Kpler"
+      },
+      {
+       "item_id": "e7cdb231b7609b4d",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOVNZZ0RZOERTdDNfQWh2blNpcGU1bGJyVFA4QnRjdGNUa21aUWs0WlJKRWhVeC1tOFZwZXZVUWlfeVhOMmN5NFpqQ2hiUXhLRTVtVjNSTFJkZ0szRlYyUk1ZS09ySFM5LTI2YzhzRjhHbjNRYmQwSUY2a3BJMDNGb2ZJMmhsQ1M0N0x5ckxmVWFTbUxSbFJETERKMF8taWlIZ2VkbFhPOThOV3dqSVE?oc=5",
+       "source": "Breakbulk.News"
+      },
+      {
+       "item_id": "d7eb5c04c3a414f7",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nd1RSUDFaQXdWR0l6VTRKTnpVbDNwWG1reFhUVkhYTXVTMy1hUGotWFFLNlVuaXNVamNrSnR1NjRKOHNCc2JTcU52bDJ0QUcxc2xEbERXd201MmRnSm96THhEMk1ybE9P?oc=5",
+       "source": "https://houseofsaud.com/"
+      }
+     ],
+     "thread": {
+      "id": "saudi-red-sea-bypass",
+      "title": "Red Sea as Hormuz alternative",
+      "before": "06 Dec: Saudi Red Sea oil exports assessed for next 90 days",
+      "today": "Red Sea transits at post-crisis highs; Houthi and piracy threats noted",
+      "next": "Saudi export flows"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.maritime-trade",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India tells UN 20 Indian seafarers killed in shipping attacks this year",
+     "summary": "ChemAnalyst reports India told the UN Security Council 20 Indian seafarers were killed this year; Bahrain and Greece lead a push to protect shipping lanes.",
+     "what": "Seafarer deaths and an international push on lane protection.",
+     "why": "Crew safety driving diplomacy.",
+     "next": "UNSC outcome.",
+     "importance": 3,
+     "event_type": "REGULATORY_OR_POLICY",
+     "entities": [
+      "India",
+      "Bahrain",
+      "Greece",
+      "UN Security Council"
+     ],
+     "evidence": [
+      {
+       "item_id": "133ec2abd8878832",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTzFneGJKZzVSMm9tdWo1QmFScFpBd2JKdnhxR2o1WjlvUGRrajJWbGhlZkJ5aUdrdFlJWFIta0lMXzU2cWl6emsxOTE5dHJja3B0TWUwWUdEMHFUaGpjTWU5Z0JZZlBVRDlmT0EwV2JTcmJpNV9kTnhSd3VtQndUUWZ6WFE4OHBJS1RIeDJNWktWWGR5UEpLaEdKODNCam1xekZlQ3ZmUXBrTlNLNnVv?oc=5",
+       "source": "ChemAnalyst"
+      },
+      {
+       "item_id": "53df55074719dcb2",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOblZmZWVUaEE3NlVoRzZoM1Y1TFQtSHJJRHRoWE1LRmppMklVSDVYWE5OWFJxSWR2QzdMUTN0YUNsY3VBTU5hX29WOHlPUWpyYzIweDJvSnpRZWUwWXUwaFk3NzhpX2VicUtQbTBMZjZCamhLZF9zV1lUREJiOXNtT2sySlBQdzdqV0hDMURQSTI?oc=5",
+       "source": "The Arab Weekly"
+      },
+      {
+       "item_id": "b25118dce2dd6e41",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NWlJSWU1SWW82REtKWjRUVHI2ZlJjM1E2S21FUVFIV2RPazJtdXRyaFhRVEw5WmxrSXBYVFY3dzE2czBoejB6aVk0em1TaHlmWmc3TS1adVF4S0U?oc=5",
+       "source": "allAfrica.com"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.disruptions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Six possible tanker attacks reported off UAE",
+     "summary": "Marine News Magazine reports six possible tanker attacks off the UAE.",
+     "what": "Possible attacks on six tankers.",
+     "why": "Raises war-risk concerns.",
+     "next": "Attribution and insurance response.",
+     "importance": 3,
+     "event_type": "INCIDENT",
+     "entities": [
+      "UAE"
+     ],
+     "evidence": [
+      {
+       "item_id": "79402f58c55f0c7a",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1pFT25DQjlxTnVxNzk3ajdfT1lQNUZYSEVwLUVHQWt5SmRidVh6UGZuUGl2V1dka3dyOTFCdkxYelJnd2QwVVRtekRUdGIzeWNCUWo4MmZqQk5nam5PVHFkQmNsdnlra2Q4SVZSVzgwdnB6RTMxUjlrTUZLbTM5U01xLU5DZkU?oc=5",
+       "source": "Marine News Magazine"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-blockade",
+      "title": "Strait of Hormuz disruption",
+      "before": "06 Dec: Five tankers on fire in Hormuz",
+      "today": "Six possible tanker attacks off UAE",
+      "next": "Attribution"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Small businesses and grain trade feel shipping disruption",
+     "summary": "Air Cargo Week says 93% of small businesses were negatively affected; Miller Magazine says grain trade braces for higher costs.",
+     "what": "Surveys and trade commentary on disruption costs.",
+     "why": "Cost pass-through.",
+     "next": "Further surveys.",
+     "importance": 2,
+     "event_type": "MARKET_DATA",
+     "entities": [
+      "Air Cargo Week"
+     ],
+     "evidence": [
+      {
+       "item_id": "5687c9622502ac54",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkxGbWtnUUVkcTktaXlYVVhqbWNqOC1NWlRYSTJ4cVlQNktsZVJ1RzlwWm51NEVzLWRRbzFPa09CVF83a3dQYjcwSWp4Nm8tM09PZ2l3cGh1SndPc2NUalBhSjlva2dyczI3T1B1NkFkU3BRQ3dxa3kyMHBWM2kycG8xXzBsRVJRMVRaTzBCQ0ZscUxYdlhXWWE3VUdWbTA2T0NRRVU0em12cnJ2ZjVzc0x3?oc=5",
+       "source": "Air Cargo Week"
+      },
+      {
+       "item_id": "68e1062c0b66f135",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUDg0TFFrdUhYSEYteVhHc2g4LU5Id19TMEh4bEx0RXEzYW1wWFRDdVhwcV9TNU53akxXVmdITGduYzJwUjB0NGZSQXQ5Si10NDE4bjRPc1hVMWg1LU9VeEpyTFpKaHc5UV9sVFo1Z0tZX0lCZnNRTjhjZVdTd3gtekdja1RDemlTcHEwZ3BsQjh2N0pGYVhTVlIyUGVjRHhBWTkyMjlxUFcxQ3g0a1JR?oc=5",
+       "source": "Miller Magazine"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.resilience",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": [
+    {
+     "headline": "Port readiness lessons for Europe and America",
+     "summary": "Marine News Magazine published an opinion on port resilience lessons.",
+     "what": "Commentary on port readiness.",
+     "why": "Resilience planning.",
+     "next": "n/a",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Marine News Magazine"
+     ],
+     "evidence": [
+      {
+       "item_id": "809d065cc58c4d81",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMWotcmJKcUloTlltbnA0Z1c1UkVPU2RrRWF4anluSU5Ld0pxdUxhdG5iVjNzMDRjRGlURFEtRHBBNEcyM0FFRlc0LXpnblM5czJBMXdKcmk4NGdDWktnMTVCQmc5eG1SQzVwdVNQaGlGUEgyT2xxYzZQeFBEby11NzQ5elF3QdIBiwFBVV95cUxPWXpXcGVOeENCYjgzeXc4MVJrVFlHVzhyUnlUYnoyWVBSbHVZaG9kM2ZSUzIwT3FENDZHMkMxTUdlWHNPSjJvb0s0SE1TTmo5akhzZTNTZEgxbUhJb3AyalBhN2pPSW5pNVIxSUpsdG0wTFNVQUFZZ1Z1aWlxMHo0MlluUXluUDB4clow?oc=5",
+       "source": "Marine News Magazine"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.logistics-infrastructure",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "shipping-logistics.container-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Container volumes hit another record in October",
+     "summary": "The Loadstar reports global container volumes reached a new high in October.",
+     "what": "Global container throughput set a new monthly record.",
+     "why": "Indicates demand strength despite disruptions.",
+     "next": "November data.",
+     "importance": 3,
+     "event_type": "MARKET_DATA",
+     "entities": [
+      "The Loadstar"
+     ],
+     "evidence": [
+      {
+       "item_id": "0236187c343b3b58",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2VEeGpfdGNGeGVlV3NrR2hzdUdyOUNyLXN2Z0FGTVZVZHlHYVNvbFgxZWRpYnczTUR4dlZlVHh5SF8wS0Y1aDU2cnUzWmtidGNIZXJacVJ0SUt5dENhRlJLaUpXVEdPN2ZGUkZOWnFkeHFIMFdRMkZXRzVhb2VUc05oZDZqMlds?oc=5",
+       "source": "The Loadstar"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Transnet terminal restart Monday",
+  "Hormuz blockade and oil price",
+  "Red Sea piracy and Houthi activity"
+ ]
+}

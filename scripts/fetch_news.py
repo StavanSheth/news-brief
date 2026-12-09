@@ -28,14 +28,19 @@ def entry_time(e) -> datetime | None:
     return datetime.fromtimestamp(calendar.timegm(t), timezone.utc) if t else None
 
 
-def extract(url: str) -> str:
+def extract(url: str) -> tuple[str, str | None]:
+    """Article text plus the page's own date (YYYY-MM-DD) when trafilatura finds one."""
     try:
         req = urllib.request.Request(url, headers={"User-Agent": common.UA})
         with urllib.request.urlopen(req, timeout=15) as r:
             html = r.read(3_000_000).decode("utf-8", "replace")
-        return (trafilatura.extract(html, include_comments=False, include_tables=False) or "") if html else ""
+        if not html:
+            return "", None
+        text = trafilatura.extract(html, include_comments=False, include_tables=False) or ""
+        meta = trafilatura.extract_metadata(html)
+        return text, (meta.date if meta and meta.date else None)
     except Exception:  # noqa: BLE001 - extraction is best effort
-        return ""
+        return "", None
 
 
 def main() -> None:
@@ -83,11 +88,22 @@ def main() -> None:
         with ThreadPoolExecutor(8) as pool:
             texts = list(pool.map(lambda c: extract(c["url"]), candidates))
     else:
-        texts = [""] * len(candidates)
+        texts = [("", None)] * len(candidates)
 
     saved, unclassified, by_domain = 0, 0, {}
-    for c, text in zip(candidates, texts):
+    stale = 0
+    for c, (text, page_date) in zip(candidates, texts):
         e, src = c["e"], c["src"]
+        # Stale guard: undated feed entries are dated from the page itself; old pages are skipped.
+        if c["t"] is None and page_date:
+            try:
+                pd = datetime.fromisoformat(page_date[:10]).replace(tzinfo=timezone.utc)
+                if pd.timestamp() < cutoff - 86400:
+                    stale += 1
+                    continue
+                c["t"] = pd
+            except ValueError:
+                pass
         title = e.get("title", "").strip()
         summary = html_lib.unescape(re.sub(r"<[^>]+>", " ", e.get("summary", "") or ""))
         summary = re.sub(r"\s+", " ", summary).strip()
@@ -116,7 +132,7 @@ def main() -> None:
     state["seen_urls"] = sorted(seen)[-50000:]
     state["last_news_fetch"] = fetched_at
     common.save_json(common.STATE, state)
-    print(json.dumps({"sources": len(sources), "candidates": len(candidates), "saved": saved,
+    print(json.dumps({"sources": len(sources), "candidates": len(candidates), "saved": saved, "stale_skipped": stale,
                       "unclassified_skipped": unclassified, "by_domain": by_domain,
                       "source_errors": errors}, ensure_ascii=False))
 

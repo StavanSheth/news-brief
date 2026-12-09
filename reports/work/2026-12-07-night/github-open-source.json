@@ -1,0 +1,168 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FreeCAD 26.3 released, project moves to three releases a year",
+     "summary": "FreeCAD 26.3 was released and the project is moving to three releases a year. Single source (Hacker News, 344 points).",
+     "what": "FreeCAD tagged 26.3 on GitHub and changed its cadence.",
+     "why": "Release cadence change affects downstream packagers and CAD users.",
+     "next": "Watch the next release date under the new schedule.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "FreeCAD"
+     ],
+     "thread": null,
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "58dcfc7a885a2564",
+       "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+       "source": "Hacker News"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "MiniMax open-sources MFlashKV to store KV caches on NVMe SSDs",
+     "summary": "MiniMax released the open-source MFlashKV engine, which stores KV caches on NVMe SSDs and claims HBM-level inference speed. Single source (Wccftech); claim not independently verified.",
+     "what": "MiniMax open-sourced a KV-cache engine using SSDs.",
+     "why": "Cheaper long-context serving if the speed claim holds.",
+     "next": "Look for independent benchmarks and repo adoption.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "MiniMax",
+      "MFlashKV"
+     ],
+     "thread": null,
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "dde2debc39b69e57",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVR5Qk1BczFaQXFIZHVnaEpCMFFHWV80ZHJHUjJXSVdFcDRfYmltZ0Voelo4UDlsa040NTJlSy1hOVhiYjRQN3k0SlVKZFkzU2dVeE9JOElxLURfVTlmZXNoRm9ITzdsM05ZSlFPRGdCT1ZZSDV3eEF2N1duZnRoZklWRkVxckpkM2VFTS10ZzRaalXSAZgBQVVfeXFMTzEwenVuYWRtNTNyeFRmem1XazhyNHFVYTdjaXpLakZ2b2ZGX2x0eWtnMTJGZFplS2ZmbjMtV0xMandwLXJ1enpPOVlhVi1xU3ZmS3lIVjN3bnZRUEVFSFk4WlF1QjNUQ2l1bEs4TGxxT2o2c0JDekJoaUhPTnp4ZXRTX2hRU0ViMGRBcUNLNVZnZVZleUFTNzg?oc=5",
+       "source": "Wccftech"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft opens WARP software renderer for redistribution via NuGet",
+     "summary": "Microsoft opened its WARP software renderer so apps can redistribute it through NuGet. Single source (BigGo Finance).",
+     "what": "WARP is now available for app redistribution via NuGet.",
+     "why": "Gives developers a bundled fallback renderer.",
+     "next": "Watch for licence details and developer uptake.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Microsoft",
+      "WARP"
+     ],
+     "thread": null,
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "c675d3c8ab1d6893",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yU1dybml5UkczcmRkZWpHVkQtY1BKM09XVnY5N2dfcFAyZFV6TW1peEd2Zy1kZUZwVWlxelRkZjBzTld0NXpKaDhOaGl5SXd2VzRSbUgyRmdSZEI4NG1SODZqTVNBMldwSmFJNHQzRkVOaU1uY1E?oc=5",
+       "source": "BigGo Finance"
+      }
+     ]
+    },
+    {
+     "headline": "Free Rust-based Explorer alternative claims 200x faster file deletion",
+     "summary": "Wccftech reports a free Rust-based Windows 11 file manager sent 20,000 files to the Recycle Bin in 0.2 seconds, over 200x faster than Explorer. Single source; headline only.",
+     "what": "A Rust file manager benchmark was reported.",
+     "why": "Shows Rust tools targeting Windows shell performance.",
+     "next": "Independent benchmarks.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Windows 11"
+     ],
+     "thread": null,
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "6d9e5f15679d4ac7",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTnJMYk83SFRvRkhoSGFrOEo1cnRtM00wbWhFbE45MF9CTV95TGJSUFpTVS1BZnV2YlF0M3lpSXQ1MW0wSDZxTGZhY1RqVHJxWTRxUmNTWDVQVk12VGYtVF93NDNtSm5DUmE4djZjMndtMWxqU1VJTS1DaHZmN09lOGt1SHdyRHU1eVRIbUxfRGVON3BLZ05HR3pmZWVZU0hTcnlSamQyR1g4SGh0N05WR21WeU1DNVRnZmtfWldtdWxjR3JhQWJYeVdKZXgwd0lGZXlOOW5JNkl1MU1sNGRHMl92YVRrQzhLalRVdlZaMUZNTFRWTU9FQlBjV05aaXFCei1r0gGIAkFVX3lxTE1BTnpOV3lzZmNVQzEteFhvSlNMaHB5Q0Q1LXdndFFldFltNEdpbzVOaENxUkR0Q3I0VnZfMEdjSV9XSC00OFZoUlV1QVEtR3dHdXdZU0ktbkNCRlBsaEhmamNaOWdzZVQybWY2RzM0Y2tITjM0MXVfSUh5N1VZYkRzTVFRUUpRYXZTVjg2bmVmR1FFZC01VFFldnJackZ0V1ZVTmV3ckJ2c0ExckpTbEJkNjMyTmpFSERxRjZsdFM0Q1p1bm9DdF9aakVEWUw1blpqZUVSU0drYldsVWVMLW5jYnpxV3A5Q1pZMnVMLWtRc3NUaE9iRTBRWWNaaGtOdHpjMEtHamJhZg?oc=5",
+       "source": "Wccftech"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Materia-UI, a Final Fantasy VII-styled UI component library, tops Hacker News",
+     "summary": "Materia-UI, a Final Fantasy VII UI component library, drew 771 points and 162 comments on Hacker News.",
+     "what": "A themed UI component library launched.",
+     "why": "Signals developer interest in novelty design systems.",
+     "next": "Repo stars and adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Materia-UI"
+     ],
+     "thread": null,
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "0a1a413bcc151e23",
+       "url": "https://www.materia-ui.com/",
+       "source": "Hacker News"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Essay argues GitHub needs collective moderation primitives",
+     "summary": "A blog post titled 'GitHub needs collective moderation primitives' drew 217 points and 129 comments on Hacker News; only the title was available.",
+     "what": "An essay calls for shared moderation tooling on GitHub.",
+     "why": "Maintainer burden from abusive or spam contributions is a recurring issue.",
+     "next": "Whether GitHub responds.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "GitHub"
+     ],
+     "thread": null,
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "ab94efdc8b9d8e60",
+       "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+       "source": "Hacker News"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Independent benchmarks for MiniMax MFlashKV"
+ ]
+}
