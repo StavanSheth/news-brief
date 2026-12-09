@@ -1,0 +1,377 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US lawmakers press Lutnick over Nvidia chip exports to China",
+     "summary": "Outlets including Reuters, Forbes, NYT and the Washington Examiner report Republican and other lawmakers pressing Commerce Secretary Lutnick over Nvidia chips reaching China; Sen. Kennedy reportedly threatens to strip Lutnick of export-control authority. A Hacker News-linked item says Lutnick meddled in Nvidia probes so much his deputies went to the FBI.",
+     "what": "Congressional scrutiny of Lutnick's handling of Nvidia China exports intensified, with talk of tighter controls and shifting export-control authority.",
+     "why": "It puts the main US chip-export enforcer under political pressure and could reshape who controls AI chip licensing.",
+     "next": "Lutnick responses; any legislation or transfer of authority; a chipmaking-equipment bill that Politico.eu says may slip to next year.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Howard Lutnick",
+      "Nvidia",
+      "John Kennedy",
+      "US Commerce Department"
+     ],
+     "evidence": [
+      {
+       "item_id": "71a23c5f339749e1",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkxrbmg4RkdadTdCemxNeDFxeFdmMXE2S3JCLXBhX3llQVBUb1lwNVI1Q2Y4NGZJR01QelJjWC1fTGlzNGRFdTNwRmVwYTVmRkFSeVJ5N2l6QmdHNVUwNWZHMGhCRl9Ka3J1cU1TMThwX2w0UHNwRGRVY1FpMy1kTkVUQ0I?oc=5",
+       "source": "The New York Times"
+      },
+      {
+       "item_id": "5a4edd24b66cf58c",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQnNMa29JWFA5Wk5sQnRubXdOdWozbk4yMl8wMEludmRCREc4TE1iZzhnT1NuOUJyeWJiWEJuYUktalJMdVQ0aHdqSTd5REdFekhUa0RhMF9GTHYxbk9JVnluY0tQOTJZekFpV0IzVE9qZHJCdG9Bd2RqaDhsOC1za3NNQU9sQzdCYlVYaS1ETFNKbGxadm93SVRzd3ktNjZma3ByWk5kem9CWGE2dlFuWHdnRG9TRnM0VVZhdGJFVjgyTkhQOEh1cVh0ZmJTMDcwZEJHanNlYlc4UFpwYk5sbFR4RVd0dw?oc=5",
+       "source": "Inquirer.com"
+      },
+      {
+       "item_id": "7ae7e08aae60ba5f",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "item_id": "6f12d6ccd25288da",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVEloSm92bkxuTGVtQ1dic0pOeU1SMnI4T1NpLVVoWFJJV04zZWxkMHUxYzA1VUtwd1VQd01HLTM1UTF5Ukl1VDdMVkRJX2JkMl9EdUFnQzZWY1pHRVpMLWZZRHMwWVJMeTNjVWpLUU1OMEpsbWliaHdQZ2pNZldDbDlyLVUzN2NVd3JKbzhsenB5S0pjQmNhS0Z3Y2UzM0FiX3RhMllCZmQxSUFOalpMRF9QbXJ1WG1GOHhndGtZUHlBeVdabHBGUFRKeVdCUVYxTlpMR0h4WlhINnA3RmR6S1Z6dlNkWHEzNUE?oc=5",
+       "source": "Forbes"
+      },
+      {
+       "item_id": "eb237f605d83016c",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOXZZNVpuUG9mdWMzdHhCS2Jfanh1Y1NKamsyOUtxMVhJODEwcUFwek9lc2kza2xOemlRaTVPZWgxVlp5c1F5ZnNjb25uQm9IVGZyamRuaTBiT1FlWmc3eVNaOFA1bF9sdTNLSGxjb2NjckNrcDJPXzJidXZTaWhZRkNvWjROb2tGVTNKT1NNSXgyUFdtT0hiQWo3V1huNkpFM3h3d2hpWjNwZw?oc=5",
+       "source": "Washington Examiner"
+      },
+      {
+       "item_id": "3faf4668edf9a024",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM2FsZDAtTlBmOGtLQjJLUXJ4ZllqQzlSNTJkY3R1eDdySWNfZjMzU0FfWmg5Y21LSi1ZQkRXNFV5NXNhaHhPSzY2RFJRZ0JMX3lmUEhCdDlZMlVEUXcxZUt4Tm1kOGJqWDh6TnFPX19rTnhzTFRBVG9BSEZGaUdLa0E0Tm55TUIxNzU0UWJvWEpSRUpSZjRUSlNuUkl4cnVYeUJUZURkOGMtLWdXWkZzWFhQTGROTDh5WmZCbVgwMDRnZ1ZiQlRleHR4alRLVHVfR25RRFNPTGVRTzc3NnNQN2N1c0lxdw?oc=5",
+       "source": "TradingView"
+      },
+      {
+       "item_id": "80938b3515038bd9",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeGdJR3VMMlJrMnd4QXk3TDE3Wmd4eUt2ZmVlandwRW4tLV9pTUh6bnRQUXA1aVcySWM4UWMyVVZCLU1nT3Rkd1VWVnZCMnhHWlUzSlo2QXY3cFNqWDJyUkJ2MkxmeHA3ckJBaVVyZFhHQ25ES0tHRk10RUJLVWtxanBCNVpUMHZ3NFZaMQ?oc=5",
+       "source": "NeoTeo"
+      },
+      {
+       "item_id": "51f17c9e819cda79",
+       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+       "source": "Hacker News"
+      },
+      {
+       "item_id": "1be888e92228a5f2",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXN5amtXejZPUnhxVU1ndDNoQ1NsdzBCa2ZHT2hFMk1zNzg4T1dIYnlHOHNwUkZSdUpRWTkzNEo2d2NoOTZzbWVwOXlteVVKQnJDanJ5NlJkWGs1X1Jubk9FM1FiTTFnMGdtYnZ0LTVqaTJqcVdKN3NUXzItdVFaLTh0aHFHa2Q0MFZkQ3FELTcybHRvQWU1SlZTQ3dQNElES0FsS3lWSVF3VDFPcGNaOUdR?oc=5",
+       "source": "POLITICO.eu"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Taiwan weighs tighter chip export controls, probes AI-server transshipment to China",
+     "summary": "Taipei Times says Taiwan is mulling tighter export controls for chips; the Tri-City Herald item says Taiwan is working with the US to investigate transshipment of AI servers to China. Single-source for each.",
+     "what": "Taiwan is considering stricter controls and cooperating with the US on transshipment probes.",
+     "why": "Transshipment is a key leak path for restricted AI hardware.",
+     "next": "Any formal Taiwan rule change or case announcements.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Taiwan",
+      "United States"
+     ],
+     "evidence": [
+      {
+       "item_id": "78f0263e71ef83fe",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ldjl0dkpLTTRmRDh0dXFnczdVSGdIRjJJWnZvM0xtZnRRUWU1VG5BVmhMeEhrazFqTl90aG84c1FydGFBTkN4eXlZVllZTDBqMEZCOVZtSzA4SERVZ2FqLTViOWptbzl4VmI4Tkh2bk5xcnphQVdJUQ?oc=5",
+       "source": "Taipei Times"
+      },
+      {
+       "item_id": "02de57987f1e6d7a",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hVm1sWXBWQWRJU1BwclBscTJ1Ql9DTGpwV2lzQkN0X3hwUEZ5aGdSM2RKSHlCeVQ2OGdMNFd0dFVUZklXXzFWOGhFQ3ZGaFFpeElDQWNSOFd0SlZjT01MTGpYUndlRmdOYk0yUmFxeVZ6WDBU?oc=5",
+       "source": "Tri-City Herald"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bloomberg Intelligence: new chip curbs likely to widen China's AI gap with US",
+     "summary": "Bloomberg reports BI says the China AI gap with the US is likely to widen on new chip curbs; CGTN argues controls cannot contain China's AI development.",
+     "what": "Analyst and state-media views on the effect of new curbs.",
+     "why": "Shows contrasting assessments of control effectiveness.",
+     "next": "Details of the new curbs.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Bloomberg Intelligence",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "683cb69895a97db0",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOalQ4ckpRQy0zQktLLUVnYUJKZGZSYWxvWXdYeXdZcEY0RG1NVG05c0RfcUdOSV8zaGNld3hQM1dGQTFkTWlGSEVXUldpMUgyVFhaeUZNbFhNanJlekFCU0h3dk85eWcyUGpidTNMbWVDTVJ5WWF2ZGtuODg4clhLZUtnTUFoSjBwNjZfRkQxTktYN293OWtCU2pndTlxcS1mLU1scFBIWVJBM1dJeHVJaS0zTQ?oc=5",
+       "source": "Bloomberg"
+      },
+      {
+       "item_id": "ce265bc1d2775bae",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlcwekdvZEJpeUhsUkpJazBvMlZ1LUF3TXIyUkNKakhMMWpTVFlYbThNTWZBM3l6QVRpSHpkT2x3Z2d4TFJNcTRZc2RZd0tmYUIyWDNqZHJzeVhNeXAzSTNMRllRbUx4TVlTdmVkMWZuT3ZGSlBhZDRuS1k4WWpyVVZ6UmtyckJGZkZDc0dkX3I4LUE3RkNiN3pRUUFTSHFqNWh2U2hETTljbFNOWnNEa01KMWpjY0h0bVEtVA?oc=5",
+       "source": "CGTN"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia misses 10-Q deadline, flags control weaknesses amid Huang investigation",
+     "summary": "MS NOW reports Nvidia said it cannot meet its earnings-report filing deadline. Web search (247WallSt) confirms a late 10-Q notice on 4 Dec, material weaknesses in financial controls, and a board investigation tied to CEO Jensen Huang; the filing was indicated for about 9 Dec. BBC and France 24 note Huang's Congress appearance.",
+     "what": "Nvidia delayed its quarterly filing and said prior internal-control sign-offs should not be relied on, per web reports.",
+     "why": "It adds financial-reporting and governance risk to the dominant AI GPU vendor alongside the export-control scrutiny.",
+     "next": "Whether the 10-Q is filed by about 9 Dec; board investigation findings.",
+     "importance": 4,
+     "event_type": "CORPORATE_GOVERNANCE",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "6031365876d71683",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWTJjR0pGRzZpMDRfYWJfUXdvVUdwOGJ0VTZ2TlY2LXhvbzlCUWgxM2RidDFoSmVsaVMxUmoxenZDb1B3d2NiVE5ISWVFcGRXdW8xMmdLX3hSVG16TWxjNG5FazFLMXdMb3NEeWk4T1IzaGVqMnlfdVpWWnIydXhyTzV3THVHaUdvdVZiZ2xwSlFQRkFYb2ZoSzRWOVdzUGtneFpGVjFpM01VTl8wX2JiLWxyTGp5R0J2MHQ1WE1WVUFjYW5yRlUxOWd4RUpraGZFY2tNazNtc08yeGxYck40U1AxRWRaZw?oc=5",
+       "source": "MS NOW"
+      },
+      {
+       "item_id": "6706288ddad515d3",
+       "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "ae8ce11ca90c8973",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV3h2aGgxYkFidHRKYnNCR29PYlNjdDVfb19wTjNpT3N5aWE4UTk0RTBzVkNsMmdfX0RLbHloUkFlblkzRkNWSDdiSkZIcVJYS05YQlZ0eDc1Rm5mQzRlaVVpOU5kRGhndXpwM1lPQlFsTll3LVFUdThHYlVQT2JnMmc4NC1hcDJ1MlBLMTdvOHY1ZmRFSFVfSFNYYlhfZV9mRm1TWVVQZEVVcGVOMEktaWI3VjViWmtNR19OcUhjS0NET2V3STN5MzRJR0M2UEMwa1Qw?oc=5",
+       "source": "France 24"
+      },
+      {
+       "item_id": "web-741f33ccb17c",
+       "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/",
+       "source": "247WallSt"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Open-source Nvidia GPU driver for Windows reported",
+     "summary": "Tom's Hardware and KarloBag report an open-source Nvidia driver (NVDRIVER) for Windows aimed at desktop and gaming use, reducing software limitations on GeForce cards.",
+     "what": "An open-source Nvidia driver is coming to Windows.",
+     "why": "Could unlock features currently limited on Windows.",
+     "next": "Release details and Nvidia's position.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Nvidia",
+      "Microsoft Windows"
+     ],
+     "evidence": [
+      {
+       "item_id": "48f43810e7cd2497",
+       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOaDdwbEUwMGk1UFRDcVlvRUhsa29OWmZ3U3NDcXVpQ1hoc3BLa1huOFctMm80TmtETGlyYUlEU0h4YWRmeWZ6UmhaYl9USjc5dFM1STI3elZTLXMteVZtbHFnX3pseW9RaVQ4VG1TZlphakhTSmM5TmRMTFM2UUV3cGRaU2xTaEZsOWRaUlRUeURKWFpxbXRQU2RtQVF0WEFIQ2RscjVWVk8wdWhLbC10bEpiMDkybXF4VnNxNVZITHJpaVFRSUxTdi1saEl6aUdHYVdRam1NRl9vdV9Wd2JqRjNpNWZZS3ZpSzVkYjZoVlZkMUdJOU1tM01BWXdMR1hldHhYdFVKZVhkcHJFTFd0UXVWUnVHWXR6VlMwMVk3M2ZqMGFReEhiVmJVcXNzWWF5OHVnNU5nWGRfaHZzUVlOM25JZFpnVkRnVmExeFRRU1pucW93Zm9KcFdjRXQ?oc=5",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "7b672d2a3de960d5",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1ZLSkVNaFpYZTFaSHhaeGtQNHcyRklNTW1CbmRydHZYR2g3blNoSXllWW9TOXNnbnptVDVkVTVoOW1OUnNpdXpCRzV3WjFvTkx1RUhFZ3Y3QlJYRU9sNzJhbHFtUW1BOG9YQUVjUWRUTG5DazM2OEZILWVzcmN1RkotaGFZQ3BFLV9uMnhwaVphN01IbnMyd3F6dVZaSVNuQXdKemY4V2dGMzVEdzNxNUZaOHNwQ1pxSFZ1Yg?oc=5",
+       "source": "KarloBag.eu"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.cpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Intel confirms hyper-threading erratum across several CPU generations, no fix listed",
+     "summary": "Hacker News item says Intel confirmed a hyper-threading flaw across multiple generations; web search (TechPowerUp, TechSpot, Guru3D) says Intel's spec update lists a Hyper-Threading erratum, status No Fix, covering 12th to 14th Gen, Meteor Lake and some Core Ultra 200U parts.",
+     "what": "Intel documented a bug where one logical thread can be delayed by its sibling thread.",
+     "why": "Affects widely deployed client and some Xeon parts with no stated fix.",
+     "next": "Whether Intel adds a mitigation or BIOS fix.",
+     "importance": 3,
+     "event_type": "SECURITY_OR_BUG",
+     "entities": [
+      "Intel"
+     ],
+     "evidence": [
+      {
+       "item_id": "10459c1a0e32a6ab",
+       "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+       "source": "Hacker News"
+      },
+      {
+       "item_id": "web-c0c53f3dc3ce",
+       "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned?cp=1",
+       "source": "TechPowerUp"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.fabs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Bechtel to build $100bn US semiconductor plant, billed biggest in US",
+     "summary": "Global Construction Review reports Bechtel will build a $100bn semiconductor plant, the biggest in the US; web search (ENR) identifies it as Micron's New York megafab.",
+     "what": "Bechtel selected as construction partner for the $100bn plant.",
+     "why": "Largest US fab project.",
+     "next": "Construction milestones.",
+     "importance": 3,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "Bechtel",
+      "Micron"
+     ],
+     "evidence": [
+      {
+       "item_id": "17f129f5d8f640be",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONlNyQ0FhQ3RJNEp6MXRlakFsUmFkb0hPNFM0Y2tzVXlTQ3dpZmEyVjFPR1B6dmRjR2RXbUZsS19ibndIcUo2TjNyWkVCZURta1d4WDczSHNjbFFBVFVCVXFOX3VNWUFNY0hWb25XS0Rmejh4OFA0ZUd0ZGdvSU1jbTVYOWE5NjRqU0gwX0piQy11RkhscTYtS2oyckxLeUU?oc=5",
+       "source": "Global Construction Review"
+      },
+      {
+       "item_id": "web-6b5d27138061",
+       "url": "https://www.enr.com/articles/63140-bechtel-award-advances-micron-100b-new-york-megafab-toward-first-construction",
+       "source": "ENR"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.foundries",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "TSMC Arizona investment reported at conflicting $365bn and $265bn figures",
+     "summary": "BusinessToday Malaysia cites a US$365 billion TSMC Arizona facility; Vietnam.vn cites $265 billion of US investment. Figures conflict and each is single-source.",
+     "what": "Two outlets give different totals for TSMC's US investment.",
+     "why": "TSMC's US build-out size is a key reshoring indicator.",
+     "next": "Official TSMC figures.",
+     "importance": 2,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "TSMC",
+      "Donald Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "705fd0fad4c325f2",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdzhnWlFkM1pIQ2hoOWNfeWtCVFRGcHZPMjNZX095dXZ3X3dCamc5dnN1RnpNZ0hGMjdLWF81MnU0VzIxUFVXdTl3cnBFNXA1RXNrWFRha1I5cjF0NGdPaUZSeENnOWl1OXQ0Z1k4NWdPeG9kbXJ1eGJYckg3WGZrZDZ0RWs2bnQwYkY1YzVvWkN2eHoyNEJOLWdSMVdWVk1LOURaRGg1NUYybnRvN0U3M1IzM2xNN0JxcWNTQXlQc2xZRmlmVWotVVgxWDlFb1ZMNUVZ?oc=5",
+       "source": "BusinessToday Malaysia"
+      },
+      {
+       "item_id": "73b76dfe8407ce65",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vWENBSWFVbjdyUTFmaGFlWWpFQVFTeEVQa3VEcnVxSllqZlJlbHNRdmZhalNibnNOSTJPN1JaV214cktMbHl4Mm5iNnZjcERvazk3RE8zSV9zRzNLVEFQMHdaaG9BS2tzc3NZdzg4dEYxdjA?oc=5",
+       "source": "Vietnam.vn"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.manufacturing-equipment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "KLA sees 2027 growth outpacing chip equipment market as backlog builds",
+     "summary": "TradingView reports KLA expects 2027 growth to outpace the chip equipment market, with backlog building. Single source.",
+     "what": "KLA guided to above-market growth.",
+     "why": "Signals strength in process-control demand.",
+     "next": "KLA results and guidance details.",
+     "importance": 3,
+     "event_type": "EARNINGS_OR_GUIDANCE",
+     "entities": [
+      "KLA"
+     ],
+     "evidence": [
+      {
+       "item_id": "ab62914902cc178e",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU0lLTzlPZllpRnJGR3dROXNMU2hYZGpSc2dVUzF1eVBudFRueXJlZ0lwa0xpVGtSdktGMEVBaFBuandydEhVWnBvb3JQM1ltdDFzQmZUbWRqNHpva3huZXo4LUg2WlluLUVhZVJ5VDNjdGdGM3huQlR3ZnNvV1RWSElkbVF3dUkxdGhJRVFic3RTdU9tYW9XM2RGUERIUUZYOEt4SEdzNUFNLXBrdGFqakN5UGJUaDhVMGpIR1lBUnptdmtBVElvVnU3Zw?oc=5",
+       "source": "TradingView"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.chip-design",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "Leak: Pixel 11a to use Tensor G6 and Titan M3, due March 2027",
+     "summary": "Shattered.io reports a leak that Pixel 11a carries Tensor G6 and Titan M3 chips, due March 2027. Single source, leak only.",
+     "what": "Unconfirmed leak of next Google mid-range phone silicon.",
+     "why": "Hints at Google's chip roadmap.",
+     "next": "Official confirmation.",
+     "importance": 1,
+     "event_type": "RUMOR",
+     "entities": [
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "3acf8f0332bc06ec",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0xSX2FlZmxkUHdMSGFzWi1BNmVYYlFtb1VXVDhVdExMNTlfVjVFd1Q3ckJEallmR3FNbm13LXdXQkJqNk1ldmx4UGJRdkJHNmVMTmRWSUZnZWJBXzdrTzd3RENkb1RGbDBGbkFSSHBpRGExTktsQjlpeTRUNDA2Ui1DSkduQk9EZlZaNA?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.accelerators",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.packaging",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.supply-chains",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Nvidia 10-Q filing (indicated around 9 Dec)",
+  "Lutnick and export-control authority fight in Congress"
+ ]
+}

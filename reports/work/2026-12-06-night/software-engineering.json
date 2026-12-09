@@ -1,0 +1,217 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Pipedream stays offline after attackers stole API keys used by AI agents",
+     "summary": "MLQ.ai reports Pipedream remains offline after attackers stole API keys used by AI agents. Single source.",
+     "what": "Pipedream's service is down following a credential theft.",
+     "why": "Stolen agent API keys can expose connected third-party accounts.",
+     "next": "Pipedream disclosure and restoration timeline.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Pipedream"
+     ],
+     "evidence": [
+      {
+       "item_id": "2412b328389a840b",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXoxZEZGYTg4amRxQXA3dHVVME84dTBtSWVUYkxpcVUwck9MR1FLTE5iTW1nejBlSjBWOE16MnVYYVN2ZmZ5TjB5dDNKNEtvLWpsalAycFlKU0d4S1FGN2luNGpwT1Fmc2tZcUMydkhIb1RyTVBNd1VnemJ4d2J5b1Nlc3ZUT2J3Z21tWExqeTVXY0RiQ0xXcg?oc=5",
+       "source": "MLQ.ai"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gemini API doc covers mid-conversation system instructions",
+     "summary": "A Hacker News item titled 'Mid-conversation system instructions in the Gemini API' points to documentation or a write-up on the feature; headline only. Single source.",
+     "what": "Gemini API behaviour on system instructions mid-conversation was discussed.",
+     "why": "Affects how developers manage multi-turn prompts.",
+     "next": "Details of the feature.",
+     "importance": 2,
+     "event_type": "API_CHANGE",
+     "entities": [
+      "Google Gemini"
+     ],
+     "evidence": [
+      {
+       "item_id": "75e5dd0c4a7c72c1",
+       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+       "source": "Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS re:Invent: Amazon Ergo aimed at expensive AI costs",
+     "summary": "Gadget reports that at AWS re:Invent, Amazon Ergo takes aim at expensive AI. Single source.",
+     "what": "Amazon introduced a product named Ergo targeting AI cost.",
+     "why": "Cost control is a major cloud AI buying factor.",
+     "next": "Pricing and availability details.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon",
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "69fcb76f0f532a40",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LUEUxZ0dmYlpxWTdRY0JfSmRVWHdNc1JpR0hHSGswUVctbWpBTDVMakZiLXhiblNpLW02aTFTb1MzbTFQOGxSdXBNUknSAVRBVV95cUxPLWt2X21MVUZhMU1tMXJRTHRVWmdYVVBEN3ZUaTJBV1BvQ2NKUFBRWFJ6dm5qbldsa3R6RnhFY1dlT21mcW84SllZSWVVeng4VUh5ekQ?oc=5",
+       "source": "Gadget"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Kuwait unifies government cloud services to cut spending",
+     "summary": "Kuwait Times reports Kuwait is unifying government cloud services to boost efficiency and optimise spending. Single source.",
+     "what": "Government cloud consolidation in Kuwait.",
+     "why": "Public-sector cloud centralisation example.",
+     "next": "Rollout milestones.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Kuwait"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c31c7c4a3d27265",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaDFrYVpkYWRSYVhUUGFNQ0FtUF94QTBneHJJWmJxb1V5LVBYU3ZTMXBzN1FicmFranhEbXFlSHFwT3N0TmlsM2hKazNUbWJJVnZxTjQzbU11V21FTTlvNkR6MU1LNVc5ODVUZjdZN0d6Q2puaE5aOHhSNXBqeVBSWXBxZ1JaOFQ2Sm5aYlVOcWtGLVpSQjBIWU94UUx1Z0oxaXlBb0FINVJaRFJyR0R4Tl9uNTJuVlBIUDNxNjdsVmJqcUtQdGxhTC13V3o3RGNEQ1dDOG1R0gHaAUFVX3lxTE9QVzBGNjhfYkVpdE10dDFuUHJBWWJyNWZLX0NjUXpxR3NIeEcwLUU3Z2lVYnZibno1Wm54b3U2UTdQQy1WWGw1V3BtV1lNTVh0Rkd4dUVEblJnWE93aklVd0Izejl6TTRWTExVNHVWeURrV3FDNTV3QXNQVWI1WUs2ZlhCTC12ZWRsNDEzQXlXTjAwc3dXalRUOXpPaUl5TTYyT25OOUxSUzdSbGRHVVB2a04tV0FiaUZ2ZkV3MVVzWmNLV2NXbVVzS3RTbUZYbS1nRmlQLV9Jdy13?oc=5",
+       "source": "Kuwait Times"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic merged 30,401 software changes in one day, up from 2,500 a day in May",
+     "summary": "Business Insider reports Anthropic was incorporating 2,500 software changes a day in May and hit 30,401 in a single day. Single source.",
+     "what": "Anthropic's daily change volume rose roughly twelvefold.",
+     "why": "Illustrates AI-assisted development throughput pressure on CI/CD and review.",
+     "next": "How review and release processes scale.",
+     "importance": 3,
+     "event_type": "INDUSTRY_TREND",
+     "entities": [
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "e0a443a53f2def12",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWU5cUwzbWpXX2ltOEpCSy1sOXQ5aUt3VVhMdzAxeDVWQ0VWeHVXYzMwZEQ3d3FxV3U1MFhuQXhHanltMW81elNJRF9YOGdyZ3BSVUhXQXRkNk9TNHBqLVlXQ3pmUE1iVFBUTFVBR0gyYzQ3Yl85MERCRzhDdlVuM25R?oc=5",
+       "source": "Business Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "'The Last Human Release of SQLite' circulates on Hacker News",
+     "summary": "Headline only; content and claims unknown from the item. Single source.",
+     "what": "A Hacker News item titled 'The Last Human Release of SQLite'.",
+     "why": "Unclear without the text.",
+     "next": "Read the source.",
+     "importance": 1,
+     "event_type": "OTHER",
+     "entities": [
+      "SQLite"
+     ],
+     "evidence": [
+      {
+       "item_id": "f64db4179e5c07b2",
+       "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+       "source": "Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.frameworks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "pnpm vs npm: '6.7x faster' claim set against 56.8% usage",
+     "summary": "Shattered.io compares pnpm's 6.7x speed claim with 56.8% usage. Single source.",
+     "what": "A comparison of pnpm and npm speed claim versus adoption.",
+     "why": "Package-manager choice affects install time.",
+     "next": "Benchmarks.",
+     "importance": 1,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "pnpm",
+      "npm"
+     ],
+     "evidence": [
+      {
+       "item_id": "b07e708cba4981d7",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWU1tekx4dGYzX01JRzBWdDVjUUhZemtidTdNd3lWeVhLT2t3eDFBSGdzMnpxaGdPZGd1Q1dnNzl3eG9mVDhUTzUtYWZWZmJZbDRsVmYtVU1hdUpLeG1iUzVoc1M1ZkF6MGRDYk5iUVVWbU8wcXJEcEVyVVhVZHpmRWIyWGV1UV80aWlRMUx5aXlqazQw?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Five more stable Linux kernel updates released",
+     "summary": "LWN.net reports five more stable kernel updates. Single source.",
+     "what": "Five stable kernel releases were published.",
+     "why": "Routine fixes for supported kernel branches.",
+     "next": "Next stable updates.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Linux kernel",
+      "LWN.net"
+     ],
+     "evidence": [
+      {
+       "item_id": "7927ad4150d99a0d",
+       "url": "https://lwn.net/Articles/1111654/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Pipedream restoration and breach disclosure"
+ ]
+}

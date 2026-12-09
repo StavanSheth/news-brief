@@ -52,7 +52,7 @@ the snippet as `text`, `classification` with the micro-topic, and `countries`.
 ## 2. Analyse, one domain at a time, one micro-topic at a time
 
 Split the domains into batches of 3 and run up to 3 subagents in parallel (general-purpose). For each
-domain the subagent runs `PY scripts/digest.py --domain <id> --date D` (live runs: add `--days 2`) and writes
+domain the subagent runs `PY scripts/digest.py --domain <id> --date D` (live runs: add `--days 2`; it keeps the 40 most relevant items, ranked by how many outlets carry the story, source tier and confidence) and writes
 `reports/work/<run_id>/<domain>.json`. Give each subagent this brief, with the run id and its domains:
 
 > For each domain: read the digest. For EACH micro-topic in `micro_topics`, using the items tagged with it,
@@ -87,6 +87,16 @@ Use the `sonnet` model for these subagents to keep usage down.
 
 Check every domain file exists and parses; rerun a failed domain once, else write it with status `ERROR`
 for its micro-topics.
+
+
+## 2b. Corroborate with web search
+
+Multiple sources matter more than any single collector. The digest shows `also_reported_by` (other outlets
+carrying the same story). In each analysis subagent, for every story with `importance` >= 4 that has only
+ONE outlet: run one WebSearch for the event (names + date). If an independent outlet confirms it, add that
+result to `evidence` as `{"item_id": "web-<first 12 chars of sha256(url)>", "url": ..., "source": ...}`.
+If nothing confirms it, keep the story but cap `importance` at 3 and say "single source" in `summary`.
+Limit: 6 web searches per domain per run.
 
 ## 3. Front page
 

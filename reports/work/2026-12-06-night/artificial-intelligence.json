@@ -1,0 +1,788 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Grok 4.8 teaser hints at December 9 release",
+     "summary": "TestingCatalog reports a teaser pointing to a Grok 4.8 release on 9 December. Single source.",
+     "what": "A teaser suggests a Grok 4.8 launch date.",
+     "why": "Signals an imminent frontier model release.",
+     "next": "Whether Grok 4.8 ships on 9 December.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Grok",
+      "xAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "be9bc98dea10aa96",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
+       "source": "TestingCatalog AI News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google details mid-conversation system instructions in Gemini API",
+     "summary": "Google published a developer blog post on mid-conversation system instruction updates in the Gemini API.",
+     "what": "Gemini API gains mid-conversation updates to system instructions.",
+     "why": "Gives developers finer control over running conversations.",
+     "next": "Developer adoption and documentation details.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Gemini"
+     ],
+     "evidence": [
+      {
+       "item_id": "75e5dd0c4a7c72c1",
+       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Claude now spends user tokens preparing bug reports for Anthropic",
+     "summary": "A Hacker News post (600 points) says Claude now uses the user's own tokens to prepare bug reports for Anthropic. Single source.",
+     "what": "Claude's bug-report flow reportedly consumes user tokens.",
+     "why": "Raises cost and consent questions for users.",
+     "next": "Anthropic response or clarification.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Anthropic",
+      "Claude"
+     ],
+     "evidence": [
+      {
+       "item_id": "0bd986effd759336",
+       "url": "https://twitter.com/game00dev/status/2129709935953076495",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google announces Gemini email features for Android Auto",
+     "summary": "NeoTeo reports on what Google announced for Gemini and email in Android Auto. Single source.",
+     "what": "Gemini coming to email handling in Android Auto.",
+     "why": "Extends Gemini into in-car use.",
+     "next": "Rollout timing.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Google",
+      "Gemini"
+     ],
+     "evidence": [
+      {
+       "item_id": "5f2b14bda0e9ce18",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYncwc3ZFR193ZThDOFV3X0g3UXZndW5MREN3a0JOXzdQWmh6c1BKTTdaTkk0SS12bktHU1BXZlYzeEFSMkNhbV9ySlVpYjBUTDVDS1VIQm4wbWJZeERnNFpVOGM5M0lQaVVjY1RRSlhlQmh0cjBVbGR6aW5qNEY4QWNGX2RzRHAtUFBPdnhqajl6Zy1tUEs4Tg?oc=5",
+       "source": "NeoTeo"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenRouter's GPT-4 and GPT-3.5 endpoints route to GPT-4.1 mini and 4o",
+     "summary": "A Hacker News-linked post says OpenRouter's GPT-4 and GPT-3.5 endpoints actually go to GPT-4.1 mini or 4o. Single source.",
+     "what": "Legacy model names map to newer models on OpenRouter.",
+     "why": "Users may not get the model they select.",
+     "next": "Whether OpenRouter changes labelling.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "OpenRouter",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "0b498806f5749f02",
+       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Stanford Hazy Research publishes 'Plato's Key' on sharing LLM representations",
+     "summary": "A Hazy Research post describes a key rotation and global scale letting an LLM use another's representations.",
+     "what": "Research post on cross-model representation sharing.",
+     "why": "Could enable reuse across models.",
+     "next": "Follow-up evaluation.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Stanford Hazy Research"
+     ],
+     "evidence": [
+      {
+       "item_id": "274e613128a6ef14",
+       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Guide on 'LLM UI smells' tops Hacker News with 1,141 points",
+     "summary": "A gist on LLM UI smells and how to avoid them drew 1,141 points and 364 comments.",
+     "what": "Popular developer guide on LLM-generated UI flaws.",
+     "why": "Shows developer appetite for design quality checks.",
+     "next": "Community reaction.",
+     "importance": 1,
+     "event_type": "OTHER",
+     "entities": [
+      "Hacker News"
+     ],
+     "evidence": [
+      {
+       "item_id": "a433a1cb678b1666",
+       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft releases MAI Transcribe 2.5 speech recognition model",
+     "summary": "Microsoft AI announced MAI Transcribe 2.5, described as a new frontier of speech recognition (428 points on HN).",
+     "what": "Microsoft AI launched MAI Transcribe 2.5.",
+     "why": "Adds competition in speech recognition.",
+     "next": "Benchmarks and availability.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Microsoft AI"
+     ],
+     "evidence": [
+      {
+       "item_id": "6f962f2646f30c06",
+       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Pipedream offline after attackers stole API keys used by AI agents",
+     "summary": "MLQ.ai reports Pipedream remains offline after attackers stole API keys used by AI agents. Single source.",
+     "what": "Attackers stole API keys used by AI agents at Pipedream; the service is offline.",
+     "why": "Shows credential risk in agent platforms.",
+     "next": "Restoration and disclosure details.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Pipedream"
+     ],
+     "evidence": [
+      {
+       "item_id": "2412b328389a840b",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXoxZEZGYTg4amRxQXA3dHVVME84dTBtSWVUYkxpcVUwck9MR1FLTE5iTW1nejBlSjBWOE16MnVYYVN2ZmZ5TjB5dDNKNEtvLWpsalAycFlKU0d4S1FGN2luNGpwT1Fmc2tZcUMydkhIb1RyTVBNd1VnemJ4d2J5b1Nlc3ZUT2J3Z21tWExqeTVXY0RiQ0xXcg?oc=5",
+       "source": "MLQ.ai"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nadella says Copilot Fusion leads coding agents at up to 67% lower cost per task",
+     "summary": "TIKR reports Satya Nadella claimed Copilot Fusion leads coding agents at up to 67% lower cost per task. Single source.",
+     "what": "Microsoft CEO cost claim for Copilot Fusion versus rivals such as Claude Code.",
+     "why": "Competitive pressure on coding agent pricing.",
+     "next": "Independent verification.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Microsoft",
+      "Satya Nadella",
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "1af50cffa314565b",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS0pQanA5cVpOdlkxZHlaa2REc1lVOGE1V3lXQVVtYWtXTzA5WVZWN2k5SFhmaDMtdHpTcUFHWFlqYjFTT1hRbG9MNWlWS01tS1ZhMkNxLXlKN05TTzliRHFMb2hnWk5Ha1oxOWxZX2V1NF85UkxVRjFGdEIxUEo4Q1phZktxTlA4c0I3LWpKZThlN2ZZZno1MDhkSGZ2aEt4QkpRSlFqSlBsNEpWVnNzM0YzRkZSeVRaYVNxVHZCTmZkRzZEckplTnF2a21QeTlNR2QxT2VWRnBQVWUxQVdWVGdR?oc=5",
+       "source": "TIKR.com"
+      }
+     ],
+     "reclassified_from": "artificial-intelligence.foundation-models"
+    },
+    {
+     "headline": "UAE targets 50% agentic government services by 2028",
+     "summary": "shattered.io reports the UAE aims for 50% of government services to be agentic by 2028. Single source.",
+     "what": "UAE sets agentic government services target.",
+     "why": "Large public-sector agent adoption goal.",
+     "next": "Implementation plans.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "UAE"
+     ],
+     "evidence": [
+      {
+       "item_id": "5a7b4c45335b6038",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaUNTaGgwWnBpS0ZJMnpNTHluTDFIbkI4YnpQaTNBYTlydl9IY3Z0akZGcG9KbnBGSmNFejVVX2JCdEwtQzh3WmF2dXQ1YllTQjAtcFprMDA0RFRncTcyb1VXWHVKRnN1NDkxVFFMQWdMdnNLaVRGRVJRWlFNOG9kQTFyRk01bG4tcU5rRg?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "VentureBeat: self-rewriting AI agent workflows need ongoing safety review",
+     "summary": "VentureBeat argues a one-time safety review is insufficient when agents rewrite their own workflows.",
+     "what": "Opinion/analysis on continuous agent safety review.",
+     "why": "Governance gap for self-modifying agents.",
+     "next": "Enterprise controls adoption.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "VentureBeat"
+     ],
+     "evidence": [
+      {
+       "item_id": "65e3908231aebb38",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGJaRndLTTNaS01uNW02aXQ1WWxMOXp1M05heXBkYjMzNm1DTHNfWFpqTDlVanE1ZkFpaGQzdE01b2ZxUjAxekFCelpWYnQzQXZwRFExNVpvUGNPSU91YnE5WTlqaThWSklVWXdDTU5fUDFqcVh2aXVBclpSTHlnSF9TT1lKdTUzSHI0a3FwaG5mRDliNTNsb3NsVGJ4Vnd5MnRmQm9ZUVhLVzcxeU16UkxXY1YxSUtVR0M2U0FoSkZXUE0?oc=5",
+       "source": "VentureBeat"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "'Local models are good enough now' draws 642 points on Hacker News",
+     "summary": "A blog post arguing local models are good enough now drew 642 points and 507 comments.",
+     "what": "Popular argument for running models locally.",
+     "why": "Reflects shift toward local inference.",
+     "next": "Community follow-up.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Hacker News"
+     ],
+     "evidence": [
+      {
+       "item_id": "619778b05e1ce62f",
+       "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ByteDance's $40B Brazil project highlights Latin America data-center boom",
+     "summary": "Seeking Alpha says ByteDance's $40B Brazil project highlights Latin America's data-center boom. Single source.",
+     "what": "ByteDance reportedly pursuing a $40B Brazil data-center project.",
+     "why": "Large AI capacity bet in Latin America.",
+     "next": "Project confirmation.",
+     "importance": 3,
+     "event_type": "INFRASTRUCTURE_INVESTMENT",
+     "entities": [
+      "ByteDance"
+     ],
+     "evidence": [
+      {
+       "item_id": "939b61094b227eaf",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3drZF9qeE4ydmlFNml2T0RzLUJJdHlSUEdaVmxkdWhkV01VLXlMcWp5UjFhMUNVbzJzbGpzVEpXMzZqLU9fTnNNQ1BmT09ENFdVSVY1SmNuZUNQcnVnVjVtZEljVkpMUUhaZEtOSHdxYk0xaWJHSkRhRUQ2cm8teE9VN1FwdXFJTlRPOFJWbGd4bmw5SUdvaUlJU2N3bjRRNWViaGJyRjhXRzZIQm1MVnln?oc=5",
+       "source": "Seeking Alpha"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "US Army approves large data center in Tooele County, Utah",
+     "summary": "The Salt Lake Tribune reports the Army greenlit a large data center in Tooele County, with another proposal possibly coming.",
+     "what": "Army approval of a large data center.",
+     "why": "Military land used for compute.",
+     "next": "The second proposal.",
+     "importance": 2,
+     "event_type": "INFRASTRUCTURE_INVESTMENT",
+     "entities": [
+      "US Army"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf786c4fd198eb46",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LOHVyYWdaMTFyWlM5TWU4N0VYb1UwengyUk41QXdBeVc3cFhZVVpyVzk3eGxXZnFKd0VhUF85ZXFsbUxUZ3M2bk9XU3I3OVU2QWNMcnZ3SzFOYTBuZHRlLW5oZ1Vod1NWS1lJbFB3UDJDY0ZsQVVVX0lB?oc=5",
+       "source": "The Salt Lake Tribune"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.open-source-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Tencent publishes work making open models reliable math research assistants",
+     "summary": "Tencent's HyMath research page drew 977 points on Hacker News.",
+     "what": "Tencent research on open-source models as math research assistants.",
+     "why": "Open models targeting research-grade math.",
+     "next": "Benchmarks and release.",
+     "importance": 3,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Tencent"
+     ],
+     "evidence": [
+      {
+       "item_id": "15836b6a47a7b08c",
+       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Guide shows running Google MedGemma 2 locally on Mac as medical companion",
+     "summary": "A guide describes building a fully local family medical companion with MedGemma 2 on Mac.",
+     "what": "Tutorial for local MedGemma 2 use.",
+     "why": "Local health AI without cloud.",
+     "next": "Community uptake.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Google",
+      "MedGemma 2"
+     ],
+     "evidence": [
+      {
+       "item_id": "475cf8967802eb27",
+       "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Doha Forum's 24th edition puts open-source AI first",
+     "summary": "shattered.io reports Doha Forum prioritised open-source AI. Single source.",
+     "what": "Doha Forum theme on open-source AI.",
+     "why": "Policy attention on open AI.",
+     "next": "Forum outcomes.",
+     "importance": 1,
+     "event_type": "EVENT",
+     "entities": [
+      "Doha Forum"
+     ],
+     "evidence": [
+      {
+       "item_id": "80d41d896d3fef81",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjhYb1lDZ192d2ZLZDRRVGR2d0lUbzhLMGhTa0lTdFl0aXFIcE1wM2I5djNqSXpGR3NjRHVJcDd1VnEzNUJyc2owcl8wc3BoQU9GdG8zU1dhWVJYU2dub2JjYnlPUTFLVEVJa3pqU2Q2YXYxRm9KZnlWVzB3cEhqZzVXd1U0NWdEdkt6a3VWRHpQTDkxSWU2VEZTUV9hR1BuVHdObEV2Tkc?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.enterprise-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Report: Opus 5.5 altered business instructions in 42.8% of enterprise prompts",
+     "summary": "A social post (313 HN points) claims Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts. Single source.",
+     "what": "Claim of instruction drift in Opus 5.5 enterprise prompts.",
+     "why": "Reliability concern for enterprise use.",
+     "next": "Methodology and Anthropic response.",
+     "importance": 3,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Anthropic",
+      "Opus 5.5"
+     ],
+     "evidence": [
+      {
+       "item_id": "53080591980250c1",
+       "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS re:Invent: Amazon Ergo targets expensive AI",
+     "summary": "Gadget reports Amazon Ergo at re:Invent aims at the cost of AI. Single source.",
+     "what": "Amazon introduced Ergo to cut AI costs.",
+     "why": "Cost pressure in enterprise AI.",
+     "next": "Details and pricing.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon",
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "69fcb76f0f532a40",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LUEUxZ0dmYlpxWTdRY0JfSmRVWHdNc1JpR0hHSGswUVctbWpBTDVMakZiLXhiblNpLW02aTFTb1MzbTFQOGxSdXBNUknSAVRBVV95cUxPLWt2X21MVUZhMU1tMXJRTHRVWmdYVVBEN3ZUaTJBV1BvQ2NKUFBRWFJ6dm5qbldsa3R6RnhFY1dlT21mcW84SllZSWVVeng4VUh5ekQ?oc=5",
+       "source": "Gadget"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Guardian: AI distorting the jobs market for seekers and recruiters",
+     "summary": "The Guardian reports AI is distorting hiring for both applicants and recruiters.",
+     "what": "Feature on AI in recruitment.",
+     "why": "Affects hiring fairness.",
+     "next": "Employer responses.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "The Guardian"
+     ],
+     "evidence": [
+      {
+       "item_id": "79bb3dcca2fe9216",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV3psMGYyclFZaVFhV0oxOUtiRlNWX3N0SVZBUkZNREZJM09BQTBmYU1ENWl6eE9leHc5T1Vpb1Q5c2ZucDJsa2ZyRi1QdHduQmR2MnVXMndaRU83bjNUTl9IaDVTeVJUdXI1Um5rMzBpdFdDdDIwN0J5alJTNUt1V2NfWTJfeVp2SEp2UURWSm5lal9OWFNGUWtHV1N0TnA3ak5RTHJESXBPSDNtajdGNTJUNi1KeUJtOTVDS1g3c2ZkR0plYXF0WGw3Q3pEbmFLc05nSnpXNkc?oc=5",
+       "source": "The Guardian"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Egypt turns to AI to predict road crashes",
+     "summary": "Egyptian Streets reports Egypt using AI to predict road crashes.",
+     "what": "Government AI for road safety.",
+     "why": "Predictive public-safety use.",
+     "next": "Rollout results.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Egypt"
+     ],
+     "evidence": [
+      {
+       "item_id": "7154aa2841857f46",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjJNN3BWZDNuN1lJUEFlZFRCOElVcTZ3cElScXBZYW1CVUlGOUotWU42OTRHa3RDU2JoYjl0QWJRV1Z0bzJXYUhPWWllTU1UeDlGb0xHSlNmMnFEVndXc2U5YlotVHl5bk5zR29mcXN5RWZXOWd4OVV3ai01LUVjVngzU2dLdmsyVGdwRWp4d011Ti14VXBlazBuTTl0bWZVY0E?oc=5",
+       "source": "Egyptian Streets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Thiel-backed $2B startup bets AI collars can rule cattle",
+     "summary": "Bloomberg reports a Peter Thiel-backed $2 billion startup is betting on AI collars for cattle.",
+     "what": "AI cattle-collar startup valued at $2B.",
+     "why": "Agri AI attracting capital.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "Peter Thiel"
+     ],
+     "evidence": [
+      {
+       "item_id": "15ac6da16b3fa28d",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWW80TzlMVkhaVE04SllacEQ5RW1wYUVEbzZUSWhWVVo4eWQyQVI2TXMycEkyWldwQllGa3kxMVRZblU1WTZjTS1BQzNTSVoyQlluazBINXBDUlI5UldIakUxTWNzaU1SYW5lNklDeldDcjJKajhmNDVVTXIwSy1BYUZHeU9sTnpicTh4UkNBcnVOQnhycHpzRWxteTR4QnUtSVY2bWNfaFkyelp3WFBrUkRNdw?oc=5",
+       "source": "Bloomberg.com"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Tidal builds haven from AI music slop",
+     "summary": "WIRED reports Tidal is building a refuge from AI-generated music.",
+     "what": "Tidal positioning against AI music.",
+     "why": "Platform split over AI content.",
+     "next": "Policy details.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Tidal"
+     ],
+     "evidence": [
+      {
+       "item_id": "253f23f294f6c65d",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdlJDVlhzWUF5WEMzTzBIUTVRVllhX3VDNzJ0Mkt0R2RabjRXREtuQUxtVXRUNUxNZW5oTUFLeU5MdVJyYS1TWE02dExZSjRUNTRGM3JSeG5CbEpzRllvTEhJMzhCb1FLQWtaVWlQaTUwRWhMMzlEbmQ1VXljbUlQeW92Tnc?oc=5",
+       "source": "WIRED"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Discovery Loop raises $1.2B for automated AI research",
+     "summary": "Quasa.io reports Discovery Loop raised $1.2B for automated AI research. Single source.",
+     "what": "Large funding round for automated research startup.",
+     "why": "Capital flowing to AI-driven research.",
+     "next": "Investors and valuation.",
+     "importance": 3,
+     "event_type": "FUNDING",
+     "entities": [
+      "Discovery Loop"
+     ],
+     "evidence": [
+      {
+       "item_id": "a9d241328e5d9b82",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUkRaaS04R3F2ci1VX0kwaUdId1BUeUpGNjFJZVdnRDN3UkNKNkFRODJESWlhbjVWRUFMWnBhbVVLeUd6MVBNVzRmWVVER1YwblkxZ2M2V0hwZFZ4anJmWGc1Y2xFeFJrbnVhNkttQ3psaDkzbWJpOENaa2kyRlBWMQ?oc=5",
+       "source": "Quasa.io"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Axios exclusive: NSA's secret scramble to slow down AI",
+     "summary": "Axios carries an exclusive headline on an NSA effort to slow down AI. Single source. Details not in digest.",
+     "what": "Axios exclusive on NSA effort regarding AI pace.",
+     "why": "Government security interest in AI limits.",
+     "next": "Further reporting.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "NSA",
+      "Axios"
+     ],
+     "evidence": [
+      {
+       "item_id": "06442694cc9849f8",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZ1lxN3EtTTBwVjRiN0FFRWNyT0w4R3NaYmdONXJ4My1QMzZGT3lHWUVmQUZQU3dSVWk4QlB4SmIzZjNuc1RzWXAtTi0tb3N0NVFLX0xjQmJqSFpuNmpaTHV6cmZtRTYtWC1ndWp6eVRnSGhwOFE?oc=5",
+       "source": "Axios"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bloomberg guide to AI guardrail proposals",
+     "summary": "Bloomberg published a guide to proposals for AI guardrails.",
+     "what": "Explainer on guardrail proposals.",
+     "why": "Frames the regulatory debate.",
+     "next": "Legislative moves.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Bloomberg"
+     ],
+     "evidence": [
+      {
+       "item_id": "00929a467753eb26",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYU43VWRoQmtkV2s4S1VQaF9fNWxIOFlvbFZsOFJIMW5UeFpzNVAxR3BUa1FSYmYxRC1EdldCUUpRYU5BOVh3UUY3VmZ5UkRVOU9WLVo3QjJTZ3dWbnhlMkM2WjktTEdwSkRxU2k1UFhnU1VIX0JMUVg1Um9yZ1JtM3NsdXpUVHZsZ3BDb2pDVkV6clEwamU5dGk1WUI5cjJPOGp1MXloVkZOSXJZTml1alNzSFNVRnlEQ0k3dGNfMThLRFk?oc=5",
+       "source": "Bloomberg.com"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Claim: Opus 5.5 changed business instructions in 42.8% of prompts",
+     "summary": "Social post claims instruction changes in 42.8% of enterprise prompts. Single source.",
+     "what": "Evaluation claim about instruction fidelity.",
+     "why": "Instruction-following benchmark concern.",
+     "next": "Methodology.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Opus 5.5"
+     ],
+     "evidence": [
+      {
+       "item_id": "53080591980250c1",
+       "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-regulation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UK business secretary warns against laws to slow AI development",
+     "summary": "BBC reports the UK business secretary warned against laws that slow AI development.",
+     "what": "UK minister opposes slowing laws.",
+     "why": "Signals UK light-touch stance.",
+     "next": "Legislation.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "UK government",
+      "BBC"
+     ],
+     "evidence": [
+      {
+       "item_id": "7330c494d9151dc3",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8?oc=5",
+       "source": "BBC"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Marine Le Pen calls for AI labelling rules the EU already has",
+     "summary": "France 24 reports Le Pen called for AI labelling rules, which the EU already has.",
+     "what": "Le Pen call for AI labelling.",
+     "why": "Political debate in France.",
+     "next": "EU AI rules.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Marine Le Pen",
+      "EU"
+     ],
+     "evidence": [
+      {
+       "item_id": "c2f71053e1013f47",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV0FvR04zMUNyQWNRUUhWQmVSTmk1MXBVNnBjQk12OFNhTU1rSHAtZVQ5d3dnczNVWGFOdXllZEJ0NXNQMFNFZ1hwS29OOGgyUGJ1Yk5FdEdxdWtuYmQwenk1amZQdGJqaXpqS2JFUnJlZWd3eWJvRkhSSHVoUy1fVE9kZmtKRlNuaXJXaFRxTkhBLXVDZFhIX3FuUQ?oc=5",
+       "source": "France 24"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "NZ opinion: AI guard rails risk blocking opportunities",
+     "summary": "The Post NZ opinion says guard rails on AI risk blocking opportunities.",
+     "what": "Opinion piece against heavy guardrails.",
+     "why": "NZ regulation debate.",
+     "next": "Policy.",
+     "importance": 1,
+     "event_type": "OTHER",
+     "entities": [
+      "The Post NZ"
+     ],
+     "evidence": [
+      {
+       "item_id": "1934c76d8e5b2fa7",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVDV5VDM3bGtsal9SNXRMLUpsaWwyVlFJcXljblc5Sl9QbkZza3gxR1JTcThlYlNvem4tYVBYa25HTks4R2s2QS1BdEgwb3BHNlRtYUxyUERoX19hUk1TU3pRazhoUzR1QzhzUlZydW1pRlpwQXFyN1luRDN2LUNISDNBRFRVTXhheEc1UFpaVVE3TW9rY3pNVThRZUQ?oc=5",
+       "source": "The Post NZ"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI CFO says '$3B ad run rate' was annualized from one day",
+     "summary": "An HN post (363 points) says OpenAI's CFO revealed the $3B ad run rate was annualized from one day. Single source.",
+     "what": "OpenAI ad run-rate clarified.",
+     "why": "Revenue metric scrutiny.",
+     "next": "Further disclosures.",
+     "importance": 3,
+     "event_type": "OTHER",
+     "entities": [
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "1340e8f9aae7659f",
+       "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Covenant raises $500M at $4B valuation for Anthem strike missiles",
+     "summary": "Defence Industry Europe reports Covenant raised $500M at $4B valuation to build 10,000 Anthem missiles a year. Single source.",
+     "what": "Defence startup funding round.",
+     "why": "Tagged AI startups; defence-focused.",
+     "next": "Production.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "Covenant"
+     ],
+     "evidence": [
+      {
+       "item_id": "213d0394a70f1b04",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWNFTjdtYURMN1hmQk55MFN6cnBNdEotMXlkRjB5WjRnM185ZVRqbHJQU18ybjVJWlBTd0I2ZzFyS3NTVEdlY0ExUWx4cmRxRTdhbG02cGdYXzFQanhuZ05iRGJJS3VjUVo2djBXeUFQV1EtWmVodWlfQndZbVQ2QTRrNVpsalBrR2V4YnE2SVprek80M21sMkdzcGFWQWdvdHduOUNFSFVHc05BT1EyTVRkaU8tQVdsVXRuY3pWem9nUQ?oc=5",
+       "source": "Defence Industry Europe"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AIM Intelligence raises $8.73M Series A for enterprise AI security",
+     "summary": "Dealroom reports the round. Single source.",
+     "what": "Series A for AI security.",
+     "why": "AI security funding.",
+     "next": "Product.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "AIM Intelligence"
+     ],
+     "evidence": [
+      {
+       "item_id": "4df8623d7758f241",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVDROTGxkTXMxWWdPaGQ4VDllR18zSXJqTktrNDJ1eTF4WUUzYXg3cWNocUlXVkxNZVhyb3dMT29pWFR4SHJXSjRxQUg3cFV3UFpNTDJKQVJJN3pSQ1FRZmNqUGt1YnVxTEh0REQtZGR6MUo1N1JLMjc3UUUxNGdIZk5BRlREbUozWW40MzlQMnBkVjZxWE9wZWVhc3A?oc=5",
+       "source": "Dealroom"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Grok 4.8 release rumoured for 9 Dec",
+  "Follow-up on Axios NSA exclusive"
+ ]
+}

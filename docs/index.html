@@ -181,7 +181,7 @@ $('d-all').addEventListener('click',()=>{G.off.clear();save();renderAll()});
 $('d-none').addEventListener('click',()=>{DATA.today.board.forEach(b=>G.off.add(b.domain));save();renderAll()});
 $('g-c').addEventListener('change',e=>{G.c=e.target.value;save();renderAll()});
 $('g-r').addEventListener('change',e=>{G.r=e.target.value;save();renderAll()});
-$('chips').addEventListener('click',e=>{const k=(e.target.closest('[data-k]')||{}).dataset?.k;if(!k)return;if(k==='c')G.c='';else if(k==='r')G.r='';else G.off.delete(k.slice(2));save();renderAll()});
+$('chips').addEventListener('click',e=>{const kb=e.target.closest('[data-k]');const k=kb&&kb.dataset.k;if(!k)return;if(k==='c')G.c='';else if(k==='r')G.r='';else G.off.delete(k.slice(2));save();renderAll()});
 document.addEventListener('click',e=>{const p=$('dpop');if(p.open&&!p.contains(e.target))p.open=false});
 function today(R0){
   const R=filtered(R0);

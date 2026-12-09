@@ -1,0 +1,684 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.cves",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Researcher discloses SignDrop Windows zero-day",
+     "summary": "A researcher disclosed a Windows zero-day named SignDrop. Single source.",
+     "what": "Public disclosure of the SignDrop Windows zero-day.",
+     "why": "Unpatched Windows flaw.",
+     "next": "Microsoft patch or advisory.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Microsoft",
+      "Windows"
+     ],
+     "evidence": [
+      {
+       "item_id": "087fc0ab1c968d75",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNckV1aXE5VmlDSnRpczBqOWFXOW9tVTc0blFKQmRHajNFREZmTXMyRzhPbWhXVkpCdWhBQUNKdU5DTWoxZG5NMjM4ZjlXdkRvcndqcDhRZGxGb0xSY0lsQ3VhemU3ZHlJVXRFdXN6SDNPWDBwenpoalU2aEUtRHpZOA?oc=5",
+       "source": "Wisevoter"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Acronis patches actively exploited flaw in backup plugins",
+     "summary": "SC Media and Wisevoter report Acronis patched an actively exploited vulnerability in its backup plugins.",
+     "what": "Acronis fixed an actively exploited backup-plugin flaw.",
+     "why": "Exploited in the wild; patch urgently.",
+     "next": "Further exploitation details.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Acronis"
+     ],
+     "evidence": [
+      {
+       "item_id": "38a3b20958c5c425",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2hWQzFDNGdvV2VRbDlrVXNsYlZvQmlUN2RZbUJCR0xkRzAxazhSaFZDTmttVWgxUTlaOXZQbHNyS3pMaFF1VThzUldYZmdRclhab0drWFpvNmdsVTZrb1FWOXdwUENTMm5OTEdVUW0zcHhPQm5ucThVdUpVZ0tyVmlUZlJFVXNaZkYwRVY5TGJPc294RUVGSzN2T2Q?oc=5",
+       "source": "SC Media"
+      },
+      {
+       "item_id": "25ba6039cd751ca4",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ3g1M05TZVI1MXpIUEpQU3Q2ZWZ0bW1NckFmSWpMUUU3bU9LaUFOWDIwOWJyMlFnQlV0SjlZZnhpUzc2TFpvdWphelhYM3hKQ20tYmo2T215TGxCd2lLZ0lJSXRjQzlzengwWE5EZ2FGQ19JQm1ORDdCRi05ay1fc3ZrZnJJTzZMSGFoY0F2cw?oc=5",
+       "source": "Wisevoter"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Veeam vulnerabilities under active exploitation",
+     "summary": "SC Media reports Veeam vulnerabilities are being actively exploited. Single source.",
+     "what": "Active exploitation of Veeam flaws.",
+     "why": "Backup software is a ransomware target.",
+     "next": "Vendor patch guidance.",
+     "importance": 3,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "Veeam"
+     ],
+     "evidence": [
+      {
+       "item_id": "38d014a16c267c43",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTQtc003a0pDblhrV0tJbTFNNmNFTW40RHMxUEgxUkJ1YWZlYjU0QzBiZ2J5ZlVMMWE5N2wxQ0tPRjFKRU1mLU1lc3FTV2ZzaElfWjIwam0yc0R2MDBwdGFtR3FRcFhLem9MN0pKMFpwaXVqOWpJZTB5NnpudE1tYlVLWQ?oc=5",
+       "source": "SC Media"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Intel confirms hyper-threading flaw across multiple CPU generations",
+     "summary": "Intel confirmed a hyper-threading flaw affecting multiple CPU generations (Hacker News). Single source.",
+     "what": "Intel acknowledged an HT flaw.",
+     "why": "Hardware flaw hard to patch.",
+     "next": "Microcode and mitigations.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Intel"
+     ],
+     "evidence": [
+      {
+       "item_id": "10459c1a0e32a6ab",
+       "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft Copilot flaws could have exposed confidential enterprise data",
+     "summary": "The 420.in reports Copilot flaws could have exposed confidential enterprise data. Single source.",
+     "what": "Copilot vulnerabilities reported.",
+     "why": "Enterprise data exposure risk.",
+     "next": "Microsoft confirmation.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Microsoft",
+      "Copilot"
+     ],
+     "evidence": [
+      {
+       "item_id": "2db1214ec2de6900",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92UnNuZGgtanRpbWRBV0NBZS0xeVNlZkNIRVdxWHF2eENyTFBIcmdlLU0zaEUyTjEzeGl4cHp0bjIyaS1CRFdRakYtWHV3UDdPdmFPSlByU2ZfRWFVdjhrUW9HazFKcWY2anctYk5TRkJtVXJpQkhUYTRn?oc=5",
+       "source": "The 420.in"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Brotli and Node.js vulnerabilities flagged by Esri",
+     "summary": "Esri published an advisory on Brotli / Node.js vulnerabilities.",
+     "what": "Advisory on Brotli/Node.js flaws.",
+     "why": "Affects downstream products.",
+     "next": "Patches.",
+     "importance": 2,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Esri",
+      "Node.js"
+     ],
+     "evidence": [
+      {
+       "item_id": "89c77d66d1cba14e",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkVNTUlXenk5WVBMN3FReFlYb0JBakctc0dCYjhENFJVb0FMMmlFLTNUbUNWbWU3dkxGWHhyd19DU3hoaEpUUnh5c3BaaUNxQjlnbzF1TE1hNENoMU1QeFJKRENEazRITHBHSHJGeUpqbVdoa3lyWm9nVkZsVmJyT0VvMkx5ZnU5N18wYTluSmNBN0xUTlpIdTVlN0xkeDRzWnZ6YzRhVnphSDQ?oc=5",
+       "source": "Esri"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "PAN-OS firewalls: five branches hit by PHP2Shell",
+     "summary": "shattered.io reports five PAN-OS firewall branches were hit by PHP2Shell. Single source.",
+     "what": "PHP2Shell exploitation against PAN-OS.",
+     "why": "Perimeter devices targeted.",
+     "next": "Palo Alto guidance.",
+     "importance": 3,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "Palo Alto Networks"
+     ],
+     "evidence": [
+      {
+       "item_id": "aeebc80dfdb9eba2",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZlZWekU3TWp3am5hdlNZSVUtcEs5cTlveU5kckF0N2ZLWWhFSmM4QmphTmZLSmRZRWVqZHc0T0JYZVpIRFd5RGs5TUF4Q3I3U0dTMnp3Y2JsaGRUbzhoT1BEcHR4c09kaVZRUWpCTkFIRWtXWmhia0RyVm51VEc3SDNEQ3Jwd3R2WFE?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Warning over Steam exploit that can leave PCs vulnerable",
+     "summary": "GAMINGbible warns of a major Steam exploit. Single source.",
+     "what": "Steam exploit warning.",
+     "why": "Gamer PCs at risk.",
+     "next": "Valve fix.",
+     "importance": 2,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "Steam"
+     ],
+     "evidence": [
+      {
+       "item_id": "f9c09ff68d5f06f0",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
+       "source": "GAMINGbible"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "WhatsApp and Telegram urge iPhone users to update iOS",
+     "summary": "Aktualita.co reports WhatsApp and Telegram urged iPhone users to update iOS immediately. Single source.",
+     "what": "Update warnings for iOS.",
+     "why": "Possible patched flaw.",
+     "next": "Details of the fix.",
+     "importance": 2,
+     "event_type": "ADVISORY",
+     "entities": [
+      "WhatsApp",
+      "Telegram",
+      "Apple"
+     ],
+     "evidence": [
+      {
+       "item_id": "6422558a0fd084ee",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLYS1sQXVpeU9XQzlPdWZpbnAxQU5idVpQQ2NEOExaMDBxRHZYQnZmNmlRcWRzNEVpWGc2clhZWmVtRXZpN0x0ekRvRGVNUFpkN3JfbE5NaEhvN1hTc1kwaHJOTEthUVdPQzRENlFIT090ZmFQVlN1dQ?oc=5",
+       "source": "Aktualita.co"
+      }
+     ],
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "summary": "BleepingComputer reports Principal Financial Group took systems offline after a cyberattack.",
+     "what": "Cyberattack at Principal Financial.",
+     "why": "Financial-sector disruption.",
+     "next": "Impact disclosure.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Principal Financial Group"
+     ],
+     "evidence": [
+      {
+       "item_id": "5ad43e5b2a82cfcf",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRExQRkhRSWNDeXY2d19td1ZrYVhEMnFMMHJDNHpGUlFGSFlrSzU2aGJjMW40bkswSXV0UnpvMFhVSk8wN3RZOU82NUxXRWJzaFVDQ3lQXzZsOWMzdkxfZ1psOHVMRkdWQTZONEpTNVhlZ0VkVm96cDVkaDQwU20zNV91ek40VWdqQkx6dUFUNlpxZGZIQjIwWXhZQmNiU0FXQTBqLW4tQV9jV2hQ?oc=5",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Transnet declares force majeure after cyberattack",
+     "summary": "Bloomberg reports South Africa's Transnet declared force majeure after a cyberattack. Single source.",
+     "what": "Transnet cyberattack leads to force majeure.",
+     "why": "Critical logistics operator disrupted.",
+     "next": "Recovery timeline.",
+     "importance": 3,
+     "event_type": "CYBER_ATTACK",
+     "entities": [
+      "Transnet"
+     ],
+     "evidence": [
+      {
+       "item_id": "26d341f48f50aed6",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObV96Q2NMOG9hODkwcFpFc0hZZlJzYVFmRDV4WUxER1IzMlQ0STFMc0ZnczZIQ0NrZTY3MXRFamd1UUJBc3RUYWdXMmY0VU9IOXdOOGVFSUwyZTV6OG81TVRLbHBKTlRxRmZweEdncTJxOFNINUZuN2hWenZMUE5LMDRoR0Z4ZnFEQ1V6elEtOXdQT1VxWjBka2JuOTFZVk1aNkdZbk9UTHRoamJBa2NtNENSMWZoZw?oc=5",
+       "source": "Bloomberg.com"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "DoorDash data breach in AI-assisted attack hits four data types",
+     "summary": "Fox News and shattered.io report DoorDash's AI-assisted hack exposed personal info; reportedly 4 data types hit and 5 spared.",
+     "what": "DoorDash breach attributed to an AI attack.",
+     "why": "AI-assisted intrusion example.",
+     "next": "Notification scale.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "DoorDash"
+     ],
+     "evidence": [
+      {
+       "item_id": "c348c93ff2254d08",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVlFWmVQS21jOVNiajBkTDF3ZWs1NjRBNXE3V0V4ZzNlQVZ1VlpjRi1SQzJEMy0xazU3Z09FODJUNWdDSU5wbkR6THVXMi04ZGJOWUFVd1pTMWN6VlVUZTdrT21rUEhVRl9ITG1zazBiU0ZpeEtRaEg4WTlPRlpaU0xCUmJYN1k50gGOAUFVX3lxTE42c3d1U3pvQXhqU2hmQUxnU2VPV0VoQWxqclBDb0dSU1ZEX0tRVWk5ZGxIbkY1U1lTeVBmLVFNRFBTWmFCSVdtLU9PdllkT2FNV3ZPVVQxRm1vTnZMSUxxN3g5aTFHdlgxRjFDYlJXRHJLZVhPQ0MyX0YxWEdSOGlxQW04ZVJ5UFp6QTBxS0E?oc=5",
+       "source": "Fox News"
+      },
+      {
+       "item_id": "85a02e535dcb847f",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZEZlUFZxT0hmZ0tUY1NjbjRWUEVlaFhzek5YOTAzcEJZVzlNSDNOMEdZN3VXcnYxbUdXNjlBWXp1SzBCSDM2cmRsWGtqMF9HTnc3czBQdGRsZHN3S1h2N2xCTG96M0dzTVBQdmtmMUs5bmdGd0x2cVNoM0h2Q3RDMmJBRW9pTkk?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Interac detects AI-assisted data security incident",
+     "summary": "CBC reports Interac said an AI-assisted data security incident was detected and contained. Single source.",
+     "what": "Interac incident contained.",
+     "why": "Payments provider incident.",
+     "next": "Customer impact.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Interac"
+     ],
+     "evidence": [
+      {
+       "item_id": "7f45a2aa49541a0c",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jNVJja3JFc3RScUE3c1lVU0pQTWJNV0xMbnlhbGlleUx3Mndxb052b21GSEhnTnFac1R4WjBBdWhEZkhtNXBIRzhManNMaGV4NEdWRWhDVENHOTF4WWpDS19TOFVIMkI0eVJSLTNBTQ?oc=5",
+       "source": "CBC"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Liberty Mutual investigates breach after hackers email customers",
+     "summary": "BleepingComputer reports Liberty Mutual is investigating a breach after hackers emailed customers.",
+     "what": "Hackers emailed customers.",
+     "why": "Insurer data exposure.",
+     "next": "Findings.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Liberty Mutual"
+     ],
+     "evidence": [
+      {
+       "item_id": "1cd44da06d43fafc",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQU5JREVyVWM1WXNSSkdKQ0t3U1dySzZIRFBWMFRlYXFvU09oVm9ySmRnMUdJcDhpVGIxWlR3VVlieHlrSTZUZ0dQbnVva3FzYXZiWG12UDVmS3dDM2FVRUF2dnZVMHhka2EzQ1JpYThOMlJ5blhDU2lmcjZVMWVTLTMxQ005aU9hNEhUcHhrR19ZMEIydzNJMDZLQTk5elJxbWdUOFdzbXVQb0ZKMERCZkVCc2tVNmhJ?oc=5",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Monash IVF breach exposes fertility and patient data",
+     "summary": "BleepingComputer reports Monash IVF breach exposed patient data.",
+     "what": "Healthcare breach.",
+     "why": "Sensitive health data.",
+     "next": "Notifications.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Monash IVF"
+     ],
+     "evidence": [
+      {
+       "item_id": "2bb4408bb82a6f53",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEF0a0piaWJTeklwRHVVUG0wZzh6MEdYdHRTZ1pXY3pKS0N2bjJGYlRkc19MVkpRcm84RWZoMUJUZ1pTaEJPMy1LaENZNkJoQldBNUF1TWhEQWZEUHRLMS1BdmFqOGMyTl9tdFFlbmhOd2I5blVEZWJEalczb1FlbE45MXBic1ZPSkxaT0E1N0NpOURNOTVILVN5NnNuQkdMZ3cw?oc=5",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "StanChart outage persists as security measures put in place",
+     "summary": "Yahoo Finance Singapore reports StanChart outage continues amid security measures. Single source.",
+     "what": "Bank outage tied to security measures.",
+     "why": "Banking disruption.",
+     "next": "Restoration.",
+     "importance": 3,
+     "event_type": "CYBER_ATTACK",
+     "entities": [
+      "Standard Chartered"
+     ],
+     "evidence": [
+      {
+       "item_id": "eaa3d4ec95069456",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDV3Z19Kcy11dE9tYXQ5S0pOQkVzQ3BNTHJwRlFGdzZvTUNtZTRVN1N4UG1MMGlGWDlZcHE5R0V0UVllN0VoTUpSQk5YejlNazFGR1BRczVySXdyS3hucjdHY1JTY195a2ZrcnFUdWtBd3B1VE9ORHdpN1A2Zkc5N0xRRklsbTVHZzFIT0wwQlBfQTBONE9V?oc=5",
+       "source": "Yahoo Finance Singapore"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Taiwan life insurance system hit by unauthorized queries; CTBC files emergency notice",
+     "summary": "BigGo Finance reports unauthorized queries on a Taiwan life insurance policy system and an emergency CTBC filing. Single source.",
+     "what": "Unauthorized queries at CTBC unit.",
+     "why": "Financial data access.",
+     "next": "Scope.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "CTBC Financial Holding"
+     ],
+     "evidence": [
+      {
+       "item_id": "8d39edf89f1166c3",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jeHdzWVVGWXdWSUJORl9USVpBcTdtX1RnYlRQZENwS1ZvOHZCVzU0TlBCeVA1VGtWNmZwTWFjN1FiQkMtUno2aE5hNHpuQkRnMnVLajhia1lfSnVPaW9JcGdiYjMwc2E2ZWpkejNOb3AzQTJKZWc?oc=5",
+       "source": "BigGo Finance"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "NRG Energy discloses customer data breach",
+     "summary": "EnergyNow reports NRG Energy disclosed a breach affecting customers.",
+     "what": "NRG breach.",
+     "why": "Utility customer data.",
+     "next": "Scope.",
+     "importance": 2,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "NRG Energy"
+     ],
+     "evidence": [
+      {
+       "item_id": "6d6b136c78d1f4d5",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeHREazNNdUQwY081Qy1Mem1nc3FhUjFjMFhjci00N1dWZWJack5aWVU0aHlpLS1kT2RIWUhMUDJwRGVYS0s1VUllVG1UdGRXX09EZTI0djA4aGVvNElKTWFWbnJsUVZWZ29tVDExVkJyZnR6SEpRS2VRZFAwdzUyZ1RDT3VWdS11aHVF?oc=5",
+       "source": "EnergyNow.com"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "LifeStance confirms third-party data breach",
+     "summary": "Digital Watch reports LifeStance confirmed a third-party breach.",
+     "what": "Mental-health provider breach.",
+     "why": "Sensitive data.",
+     "next": "Details.",
+     "importance": 2,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "LifeStance"
+     ],
+     "evidence": [
+      {
+       "item_id": "d67da6cff77291a5",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JSjBGYUZQdTlNN1ZNTGM5Y0RfeWlJU19lVWR6bjFRRENtWGZQbEtiVEFCa3hHX2h3cDFYYmlfWUk5dUlBUlVGTmNlR2oxZVdiVG1NYXE3OUNaSFZWWkJwRnBsajZjOExPYkZZa0VrZE5zc3Y2OUt1TWVTX3BzUQ?oc=5",
+       "source": "Digital Watch Observatory"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Japan data leak wave traced to one marketing tool",
+     "summary": "Hacker News post says a wave of Japanese leaks comes from a single marketing tool. Single source.",
+     "what": "Common vendor behind leaks.",
+     "why": "Supply-chain exposure.",
+     "next": "Vendor response.",
+     "importance": 2,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "8be96b9b4a6dae8e",
+       "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Breach may have exposed 29,540 South Carolinians; notices came 18 months later",
+     "summary": "WLTX reports delayed notices of a breach affecting 29,540 people. Single source.",
+     "what": "Late breach notification.",
+     "why": "Notification delay.",
+     "next": "Regulatory response.",
+     "importance": 2,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "South Carolina"
+     ],
+     "evidence": [
+      {
+       "item_id": "516f0787c020ed61",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEo2X3FPcHJWcW0tdkdXcWRsdUxUNDlyMlBrYjZNd3dOY1QwWjgwVTNadnVEVTV2YkRFUHgzMGxYbzY5Ymc5dUhFZkxWUXprdnNqcUxKcDFpQ2dPMGZiaXZpcVZLTDBmVm5SdzRkWE1OQloxdmNoOGR2QjlxdmZzdVlPX2VPc2c4MHpUUzJfWTB2b1FKbUZhZXVtanBjd2hfUFFpSEFwMzZwSjdjaXJlVGxpMDRhMEpaUS00SFRrZXBOYmJJUjVieXk1SG83ODdDTFMw?oc=5",
+       "source": "WLTX"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Patient data exposed at Smart Eye Care, EZaccessMD, Skyline Hospital",
+     "summary": "HIPAA Journal reports incidents at three providers.",
+     "what": "Healthcare incidents.",
+     "why": "Patient data.",
+     "next": "Notifications.",
+     "importance": 2,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Smart Eye Care",
+      "EZaccessMD",
+      "Skyline Hospital"
+     ],
+     "evidence": [
+      {
+       "item_id": "8f53d49e3957059b",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSTBfUGxMR2NXTGo1dXVZeWdyQ2ViZXI2STFwbmh6bk54Q0FqN3B4aXNzX2g3UmJJM1hUM0J4cnBOTElIUER4cllKNURITVQ3QTJwMG9BNmpIWHFPc1pqZWNxaFVEcXNsRVZxVzBkRC0taEZ1YWRGZ2plYlEwdk51SlhPSURqQlRZeVVIV09nQQ?oc=5",
+       "source": "The HIPAA Journal"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SOCRadar profiles BravoX ransomware group",
+     "summary": "SOCRadar published victims, leak site, TTPs and IOCs for BravoX.",
+     "what": "Profile of BravoX.",
+     "why": "Gives defenders IOCs.",
+     "next": "New victims.",
+     "importance": 2,
+     "event_type": "THREAT_REPORT",
+     "entities": [
+      "BravoX",
+      "SOCRadar"
+     ],
+     "evidence": [
+      {
+       "item_id": "d4aace44e11cab0d",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHg2UVk5VTlwbGIyZ2I5aGtQaFNCS3ZERXhEUmRES3VWekxucG5McTl0R3dBbzhjLXJWeUs4bWtTR3MzT2pvajgwNHZYT2tvT2R2Qkg5Z2hhN0hHcExDOUhTRmVYVTdlZ2l1Q1F4UWp1X2c0T3NieFJsa0JHM29KOHl5aFpyQQ?oc=5",
+       "source": "SOCRadar"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.campaigns",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Operation ShadowCloud espionage campaign uses GitHub for command-and-control",
+     "summary": "SC Media reports the ShadowCloud espionage campaign uses GitHub for C2. Single source.",
+     "what": "New espionage campaign.",
+     "why": "Abuses trusted platform.",
+     "next": "Attribution.",
+     "importance": 3,
+     "event_type": "THREAT_REPORT",
+     "entities": [
+      "Operation ShadowCloud",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "88a1e44c8e207a38",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjhybnJxeGYxZlB3Sm1UamdXRW5TeU9PMVUzR2JxMExnMzUyd3dyRGhsYm5UdG1HNzJDSm94b3A5cUJxc0JPSFc3Sk15M2syRDcyMnJhdG9BSFNHSGNZVm0tbWNObUNVRGFFYTN2NERtR0ZjU3JnMTVYaXZCZDBmcTRqWG9FUmJNT0hmTVpjX3hZQ1ZXQ0hraUpDcFpsOE9Ka3VxdDJwcm5YZE5HQ1lB?oc=5",
+       "source": "SC Media"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI and Anthropic accelerate encryption overhaul to 2027",
+     "summary": "Fox Business reports OpenAI and Anthropic moved up an encryption overhaul to 2027 after AI models uncovered flaws; Axios ties encryption fears to a $200B crypto rout. Two outlets on related theme.",
+     "what": "Accelerated encryption migration after AI-found flaws.",
+     "why": "AI finding flaws drives crypto policy.",
+     "next": "Crypto market reaction.",
+     "importance": 3,
+     "event_type": "POLICY_OR_INDUSTRY",
+     "entities": [
+      "OpenAI",
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "f381ac773c409fde",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSnQ1ZEcwVGZCakRvcl83bGVVcUhLNDB0RUtSUTFad0RIQ0pRUjJZU2k4dDBIUDV2dC15VzlMTVVmNnFMUG0xbXlxLVU5Ul9jeHpqTXJBTDFEbURtVmZYYTEtaVNacHdjeXNMc3I4ZlJkX094Rml6NHFGaUxIUUcySmR0NHpUb1FKem5OMHFvNHRIcjFCVERLNkdPT0dIa3o0NWxzTXJudk5kaTA5NVZEMG1pN2pDdmlzdzF6eno2Qk1Ya2VtTGfSAcsBQVVfeXFMTUZJRXJNbHlja2JwVURsY19rNDZRN0hIM2dSSFVTVzBmZm5aVmhLSUM4UTJ0Sk5uNC1uc3RiXy1kbFczVm1fU2RvUTU0bndNNVdkMjloX3JyRWVxcy1EVEFHclBfQTJkcEkzazhEWnlMUGxscl9ORFR3d1R4Y3ZEQkZqSHphN09WQW5oeVZBMUMwX2pTWjJnbFFJU09jSVBKTXBvTDdOTHhRU1M5bTJJLTQwb1FxNVRaSmpxa1hBb0hveUFLczgzMzFPbHc?oc=5",
+       "source": "Fox Business"
+      },
+      {
+       "item_id": "ecf627125ae69051",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44ajg3eXhWRVNBYmNLWlB6Ul85UTNjdHMwMUIwR3hEMTBiSlVvVEVDX1dsRHY5bXA5d2FXYk9aM1g2c0lDdER2R1lvT1VfNkYzR2dvUEZfSnY1bVpLZzB0anJ6dXBUOW9mWDVXNkYxNkl6SG1Lay1EU2tOdDI?oc=5",
+       "source": "Axios"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Banks prepare defences against AI attack triggering a run",
+     "summary": "AFR reports banks are preparing for an AI-triggered bank run. Single source.",
+     "what": "Bank preparation.",
+     "why": "Systemic risk.",
+     "next": "Regulator action.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Banks"
+     ],
+     "evidence": [
+      {
+       "item_id": "455822dc7967f363",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcjU2cWlRVDNId2NLTzgxSWZudzZWMTVYWHhmYWV0dklCam9COUNLeWE1LTR6bFBPQktRRlRpdHZmZHJxblVLWmxyYU1Hd2VlWWYtS3ptSERPZGtpMWRSYnNoTTkycVRQODFULUFVMENWYVEtVnlOUTR6UTNtRWtIVlhWVDVQSy0yTVdIbFhnU0FSRHFjU1dQSFB2QTk2XzgweXdHMVQyR3dkc3JWTF9FZ29LTjlDVkplYVB5d0JISWpsVTA?oc=5",
+       "source": "AFR"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "SentinelOne surges 20% after earnings; Israeli AI security deal in focus",
+     "summary": "CTech reports SentinelOne jumped 20% after earnings. Single source.",
+     "what": "Stock jump after earnings.",
+     "why": "Market signal.",
+     "next": "Acquisition.",
+     "importance": 2,
+     "event_type": "CORPORATE",
+     "entities": [
+      "SentinelOne"
+     ],
+     "evidence": [
+      {
+       "item_id": "3c2b2d109ea5af7f",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFVVdSVU11VDJiazFSOG9rdmQ2YWdQYUxQaE0yS1NObC1rdVVsWVdQbnFrNTFQcDgwSnpKcEVrSGlmbTMyM1VDZHBSOTl0Vm9SRVpMUmc3QVFadjNMQkNTUVlYZWZlR1k?oc=5",
+       "source": "CTech"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "SC Media: mitigation-first strategies against AI-accelerated attacks",
+     "summary": "SC Media piece on mitigation-first defence.",
+     "what": "Analysis.",
+     "why": "Defence posture.",
+     "next": "Adoption.",
+     "importance": 1,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "SC Media"
+     ],
+     "evidence": [
+      {
+       "item_id": "8e637cd37afaffc8",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ3VPQ2N2V0RLNTNiVFROSHlBc2FzLUlPUG1uaXJHazdUUnZYSUZDZFNsQmhUY3JCTXpaZ3pSMnVpQUh0dHE3ME1icThTU3BmVXZJRThjRlhSSHNzbllUeElDVFZ5ckdrTjlONC1Sbm40VWMyamt3OWgtcVdPUkFldGhrbXlpM29rRGRKOHlZcFluLVZfNDRkaQ?oc=5",
+       "source": "SC Media"
+      }
+     ],
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.security-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Minisign 2 released",
+     "summary": "Hacker News reports Minisign 2 is out.",
+     "what": "Signing tool release.",
+     "why": "Tooling update.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Minisign"
+     ],
+     "evidence": [
+      {
+       "item_id": "2b02c0a5b70fda38",
+       "url": "https://00f.net/2026/12/04/minisign2/",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "OpenSSH adds composite ML-DSA 87 / ECDSA P-384 support",
+     "summary": "OpenSSH added support for composite ML-DSA 87 / ECDSA P-384.",
+     "what": "Post-quantum signature support.",
+     "why": "Quantum-readiness.",
+     "next": "Release.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "OpenSSH"
+     ],
+     "evidence": [
+      {
+       "item_id": "8716eaf93dc3ca3a",
+       "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Acronis and Veeam exploitation follow-ups",
+  "Principal Financial and Transnet recovery"
+ ]
+}

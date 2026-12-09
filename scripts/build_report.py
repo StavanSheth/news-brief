@@ -64,7 +64,7 @@ def main() -> None:
 
     domains, videos, opps, watch = {}, [], [], []
     for f in sorted(work.glob("*.json")):
-        if f.stem == "front":
+        if f.stem == "front" or f.stem.startswith(("triage", "_")):
             continue
         w = json.loads(f.read_text(encoding="utf-8"))
         did = w["domain"]
