@@ -1,0 +1,799 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic bars Claude from research that breaks widely used cryptography",
+     "summary": "Anthropic updated its usage policy to block Claude from developing new attacks on standard cryptography, post-quantum replacements or secure-protocol design, citing fast gains in AI math and cryptography ability. The move comes as the NSA reportedly weighs limits on AI-assisted cryptanalysis.",
+     "what": "Anthropic announced new safeguards on Tuesday; co-founder Sam McCandlish said safeguards must keep pace with capabilities.",
+     "why": "First explicit vendor-level block on AI cryptanalysis, following reports labs paused sensitive crypto research at NSA urging.",
+     "next": "Whether OpenAI and Google formalise similar rules and what the NSA formally requests.",
+     "importance": 4,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Anthropic",
+      "NSA",
+      "Sam McCandlish"
+     ],
+     "evidence": [
+      {
+       "item_id": "d52ecee2b6c8055a",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+       "source": "The Verge"
+      },
+      {
+       "item_id": "e82c8c3a486dfa10",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": {
+      "id": "nsa-ai-slowdown",
+      "title": "NSA push to slow AI",
+      "before": "07 Dec: Video coverage of Axios report on an NSA effort to slow AI and Reuters report that Google, Anthropic and OpenAI paused sensitive cryptographic research",
+      "today": "Anthropic publicly writes the restriction into its usage policy",
+      "next": "Other labs' policies; government restrictions on AI-assisted cryptography"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google DeepMind's Gemini Decision 1 answers up to 1,000 questions per call without generating text",
+     "summary": "The Gemini Decisions API scores yes/no, choice and rubric questions over mixed text, image, audio, video and PDF input in one forward pass, with 150-250 ms median latency and input-only billing (Google's figures). Single source.",
+     "what": "Google DeepMind introduced the Decisions API and gemini-decision-1, which returns calibrated probabilities and a confidence score.",
+     "why": "Targets bounded decisions such as tool selection and routing cheaply, an alternative to generating text.",
+     "next": "Independent latency and accuracy tests.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google DeepMind",
+      "Gemini Decision 1"
+     ],
+     "evidence": [
+      {
+       "item_id": "61ba9922d88a2d7a",
+       "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google launches Nano Banana 3 image model with layers and transparent backgrounds",
+     "summary": "Nano Banana 3 rolls out globally in Google Search and the Gemini app, adding layered non-destructive editing, transparent backgrounds, better character consistency and exact-hex recolouring.",
+     "what": "Google and DeepMind released the model on Tuesday; Wired says an ex-Apple designer led the Gemini app interface changes.",
+     "why": "Pushes AI image tools toward professional editing workflows and into Search at global scale.",
+     "next": "Adoption and how rivals respond.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Google DeepMind",
+      "Nano Banana 3",
+      "Johnnie Manzari"
+     ],
+     "evidence": [
+      {
+       "item_id": "8930167b62139fb9",
+       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+       "source": "Google AI Blog"
+      },
+      {
+       "item_id": "bc6025967d0f52e6",
+       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+       "source": "Google DeepMind"
+      },
+      {
+       "item_id": "8fefdde18e271abd",
+       "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "bae26c1bd09141cf",
+       "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+       "source": "Wired"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI's Codex-based Performance Factory has run 1,700 ChatGPT investigations",
+     "summary": "OpenAI built an autonomous system using Codex agents to investigate performance regressions; in just over three months it tracked 1,700+ investigations and found 600+ root causes.",
+     "what": "InfoQ describes the system that detects slowdowns, traces causes, proposes and verifies fixes.",
+     "why": "Concrete example of agents running production engineering at scale.",
+     "next": "Whether OpenAI productises the approach.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "OpenAI",
+      "Codex",
+      "ChatGPT"
+     ],
+     "evidence": [
+      {
+       "item_id": "683266cca38ac10f",
+       "url": "https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Concept emerges from stealth with $18M a16z-led seed to train agents as coworkers",
+     "summary": "Applied-AI research startup Concept raised $18M led by Andreessen Horowitz, aiming to rework model training so agents behave better as workplace colleagues.",
+     "what": "Seed round with Abstract, Definition, Conviction and Ramp's founders as angels.",
+     "why": "Part of a wave of startups attacking the gap between model intelligence and workplace usefulness.",
+     "next": "First product details.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "Concept",
+      "Andreessen Horowitz"
+     ],
+     "evidence": [
+      {
+       "item_id": "0f00f103776920d1",
+       "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nori launches SuperNori family agent for its home hub",
+     "summary": "San Francisco's Nori launched SuperNori, an agent living in its Family Hub screen to handle shopping, meal planning and other household tasks.",
+     "what": "Consumer agent aimed at families, competing with Skylight-style hubs.",
+     "why": "Shows agents moving into shared household devices.",
+     "next": "Uptake data from existing hub owners.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Nori"
+     ],
+     "evidence": [
+      {
+       "item_id": "ce34a5ed73c71f66",
+       "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google Analytics adds Gemini-based Ask Advisor year-end review agent",
+     "summary": "Ask Advisor is an agentic conversational experience that diagnoses why metrics changed, such as a Cyber Week conversion drop.",
+     "what": "Google blog post positioning it for 2027 planning.",
+     "why": "Agentic analytics inside a major marketing product.",
+     "next": "Wider rollout details.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Google",
+      "Google Analytics",
+      "Gemini"
+     ],
+     "evidence": [
+      {
+       "item_id": "c876d96cc3a8eb73",
+       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+       "source": "Google AI Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.open-source-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Amazon's Ergo, a 1.1T-parameter open-weight agentic model, leads US open models on coding benchmarks",
+     "summary": "Ergo is a 1.1T mixture-of-experts open-weight model that Amazon says tops US open-weight models on seven coding benchmarks and runs about 50% faster than Kimi K3.1 Pro at roughly 10% lower cost on Trainium3 (Amazon claims). Independent coverage notes Kimi K3.1 Pro still wins some tests.",
+     "what": "Announced at re:Invent, co-designed with Trainium3 and built in 11 months; on Bedrock and Hugging Face per other outlets.",
+     "why": "Amazon's first major open-weight entry, positioned as a US alternative to Chinese open models.",
+     "next": "Independent benchmarks and Bedrock adoption.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon",
+      "AWS",
+      "Ergo",
+      "Trainium3"
+     ],
+     "evidence": [
+      {
+       "item_id": "1ccdb6b97b6813b8",
+       "url": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      },
+      {
+       "item_id": "web-dddf86573b0c",
+       "url": "https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system",
+       "source": "GeekWire"
+      },
+      {
+       "item_id": "web-7d5b56232652",
+       "url": "https://neowin.net/news/amazon-releases-ergo-its-first-open-weight-ai-model-with-over-1t-parameters",
+       "source": "Neowin"
+      }
+     ],
+     "thread": {
+      "id": "amazon-ergo",
+      "title": "Amazon Ergo open-weight model",
+      "before": "06 Dec: Gadget reported Amazon Ergo at re:Invent aimed at AI cost",
+      "today": "InfoQ details the 1.1T MoE architecture and benchmark claims",
+      "next": "Third-party evaluations; further Ergo models Amazon says are coming"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Alibaba's Qwen4-35B-A3B open model uses an SSD-offloadable n-gram table to run on modest hardware",
+     "summary": "The 57B-on-disk model puts 20B parameters in an n-gram lookup table that can sit in RAM or SSD, so a 4-bit version needs 21-25GB combined memory; Alibaba released it as open weights on 4 Dec (confirmed by other outlets).",
+     "what": "Tom's Hardware and Two Minute Papers explain the architecture; web results confirm Apache-2.0 weights and 1M context.",
+     "why": "Lowers the hardware bar for local frontier-class open models.",
+     "next": "Independent benchmarks; a rumoured dense 27B variant is unconfirmed.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Alibaba",
+      "Qwen4-35B-A3B"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa6dc633b3310628",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "yt-9cAkSBXcPUk",
+       "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+       "source": "Two Minute Papers"
+      },
+      {
+       "item_id": "web-cca91603ca95",
+       "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+       "source": "MarkTechPost"
+      },
+      {
+       "item_id": "web-e386cec62763",
+       "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+       "source": "TechNode"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.foundation-models"
+    },
+    {
+     "headline": "Eric Raymond says Huang takedown effort was driven by Nvidia's open-weight push",
+     "summary": "Open-source figure Eric S. Raymond claims in a social post that the campaign against Nvidia's CEO was aimed at his open-weight AI push, not chip smuggling; this is opinion and unverified.",
+     "what": "Tom's Hardware summarises Raymond's post.",
+     "why": "Shows the Nvidia-Megaspeed affair being read through the open-vs-closed model fight.",
+     "next": "Any evidence offered for the claim.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Eric Raymond",
+      "Jensen Huang",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "25acd5352d2fc433",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.enterprise-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Canva launches Cora assistant to cut AI costs after 22% layoffs",
+     "summary": "Canva's new Cora assistant builds posters, websites, spreadsheets, presentations and charts across the platform; Canva says it sharply lowers AI costs after April's assistant revamp drove costs up.",
+     "what": "Launch follows a 22% staff cut and a lowered growth forecast.",
+     "why": "Illustrates AI inference costs forcing product redesigns at software firms.",
+     "next": "Cost and usage disclosures.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Canva",
+      "Cora"
+     ],
+     "evidence": [
+      {
+       "item_id": "c2895cba1ae6cbbb",
+       "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Millennium signs multiyear OpenAI deal for ChatGPT, Codex and expertise",
+     "summary": "Hedge fund Millennium expanded access to ChatGPT, Codex and OpenAI staff; OpenAI cites growing finance adoption of GPT-6 Astra and GPT-6.2 Sol (company statement).",
+     "what": "Multiyear agreement announced by OpenAI.",
+     "why": "Another large financial firm standardising on OpenAI.",
+     "next": "Deal terms are undisclosed.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP_OR_ALLIANCE",
+     "entities": [
+      "Millennium",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "9d9823e93f22dcd6",
+       "url": "https://openai.com/index/millennium-expands-openai-access",
+       "source": "OpenAI News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Roblox brings AI game-creation tool Build to the US",
+     "summary": "Build turns text prompts into basic mobile games; 1.3M players have made 300,000+ games in earlier markets, with global rollout planned next year.",
+     "what": "Roblox US launch on Tuesday.",
+     "why": "Mass-market prompt-to-game creation.",
+     "next": "Global rollout in 2027.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Roblox"
+     ],
+     "evidence": [
+      {
+       "item_id": "8a866b97ebd47b05",
+       "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nothing launches $199 earbuds that record and transcribe meetings",
+     "summary": "Nothing's first AI device competes with Plaud and Pocket in AI note-taking hardware.",
+     "what": "Launch announced Tuesday.",
+     "why": "Hardware makers diversifying into AI capture devices amid a slow phone market.",
+     "next": "Shipping and reviews.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Nothing",
+      "Carl Pei"
+     ],
+     "evidence": [
+      {
+       "item_id": "7142d3f0558832da",
+       "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Quiver newsreader uses AI to organise feeds by topic",
+     "summary": "New app merges RSS, YouTube, podcasts and social posts into one AI-organised feed.",
+     "what": "Debut reported by TechCrunch.",
+     "why": "Minor consumer launch.",
+     "next": "Adoption.",
+     "importance": 1,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Quiver"
+     ],
+     "evidence": [
+      {
+       "item_id": "5a794977e42c6052",
+       "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "New York Times sues Musk's SpaceXAI over Grok training on its articles",
+     "summary": "The Times filed in San Francisco federal court seeking billions in damages, alleging Grok was trained on millions of its articles and recites them verbatim.",
+     "what": "Suit filed Monday; the Times has similar cases against OpenAI, Microsoft and Perplexity.",
+     "why": "Extends the copyright fight over training data to xAI.",
+     "next": "Response from SpaceXAI and any motion to dismiss.",
+     "importance": 3,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "New York Times",
+      "SpaceXAI",
+      "Grok"
+     ],
+     "evidence": [
+      {
+       "item_id": "2fd3e4519903d76f",
+       "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "846bd283e62fe1d9",
+       "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ai2 releases SPECTER3 embeddings for scientific and patent search",
+     "summary": "SPECTER3 is a family of LLM-based embedding models for papers and patents, released with SPECTER-Bench evaluation tasks, models, data and code.",
+     "what": "Published on the Hugging Face blog.",
+     "why": "Open models and benchmark for scientific retrieval.",
+     "next": "Independent benchmark results.",
+     "importance": 3,
+     "event_type": "RESEARCH_RELEASE",
+     "entities": [
+      "Allen Institute for AI",
+      "Hugging Face"
+     ],
+     "evidence": [
+      {
+       "item_id": "4816f202c85eefc0",
+       "url": "https://huggingface.co/blog/allenai/specter3",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US charges three over diverting Nvidia servers to China for Megaspeed",
+     "summary": "DOJ unsealed an indictment against three people, including a Chinese executive allegedly acting for Singapore-based Megaspeed and a firm making components for Chinese missile and radar systems.",
+     "what": "Charges announced Tuesday in the Megaspeed affair that has also involved Jensen Huang.",
+     "why": "Most aggressive US charges yet in the AI chip diversion scandal.",
+     "next": "Court proceedings and further export-control moves.",
+     "importance": 4,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "Megaspeed",
+      "Nvidia",
+      "DOJ",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "f5bd89f375d06e8e",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-megaspeed-export-controls",
+      "title": "Nvidia chip diversion and export controls",
+      "before": "07 Dec: Vance urged Congress to tighten AI chip export controls and said Huang was told he is not under DOJ investigation",
+      "today": "DOJ indicts three over diverting Nvidia servers to China",
+      "next": "Congressional export-control action"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia halts GPU shipments to four Southeast Asian states; smugglers eye Europe",
+     "summary": "Per the FT as relayed by Tom's Hardware, Nvidia stopped shipments to Singapore, Thailand, Malaysia and Indonesia as BIS curbed Chinese access to overseas AI data centres. Single source.",
+     "what": "Smugglers reportedly shift to buying in Europe and shipping to Hong Kong.",
+     "why": "China's AI chip shortage and enforcement gaps.",
+     "next": "Further BIS rules.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Nvidia",
+      "BIS"
+     ],
+     "evidence": [
+      {
+       "item_id": "c3fd6a86c37e0cce",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-megaspeed-export-controls",
+      "title": "Nvidia chip diversion and export controls",
+      "before": "07 Dec: Vance urged Congress to tighten AI chip export controls",
+      "today": "Reports of Nvidia halting SE Asia shipments and smuggling rerouting",
+      "next": "Congressional export-control action"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Meta ends NDAs with local officials on AI data centre projects",
+     "summary": "Meta will stop requiring officials to sign NDAs on data centre projects, joining Amazon and Microsoft, per the NYT via Tom's Hardware.",
+     "what": "Policy reversal after community backlash.",
+     "why": "Signals local resistance to secretive AI buildout.",
+     "next": "Whether other firms follow.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "e9d17345477c8b8e",
+       "url": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "a16z: US data centre capacity set to nearly double by 2028 despite moratoriums",
+     "summary": "Active and under-construction projects could exceed 100 GW; bans take years to bite (a16z newsletter via Tom's Hardware).",
+     "what": "Projection published in a16z's Charts of the Week.",
+     "why": "Backlash after midterms has not yet slowed buildout.",
+     "next": "Moratorium effects.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "a16z"
+     ],
+     "evidence": [
+      {
+       "item_id": "865772a02d6b1432",
+       "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft warns AI is 'slipping beyond our control' and urges global safety laws",
+     "summary": "Microsoft told the BBC unchecked AI could enable a cyber-attack on a city water supply as soon as 2027 and called for urgent action, as Trump has dismissed tighter regulation.",
+     "what": "Brad Smith-led call reported by BBC and Guardian.",
+     "why": "Big-tech lobbying for rules against the US administration's stance.",
+     "next": "Government responses.",
+     "importance": 4,
+     "event_type": "EXECUTIVE_STATEMENT",
+     "entities": [
+      "Microsoft",
+      "Brad Smith"
+     ],
+     "evidence": [
+      {
+       "item_id": "81f2818add1b4440",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "a108088d9a5d68a9",
+       "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "ai-guardrails-debate",
+      "title": "AI guardrails debate",
+      "before": "06 Dec: UK business secretary warned against laws that slow AI; Bloomberg published a guide to guardrail proposals",
+      "today": "Microsoft calls for urgent safety laws",
+      "next": "Responses from Washington and London"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-regulation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Global union federation ITUC calls for AI regulation to protect workers",
+     "summary": "The 200-million-member ITUC report, released before next week's L20 summit in Miami, urges robust, enforced AI rules.",
+     "what": "Report released Tuesday.",
+     "why": "Labour joins the regulation push ahead of the G20.",
+     "next": "L20/G20 Miami summit next week.",
+     "importance": 3,
+     "event_type": "REPORT",
+     "entities": [
+      "ITUC",
+      "AFL-CIO"
+     ],
+     "evidence": [
+      {
+       "item_id": "7c7bbf45c771cad4",
+       "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nick Clegg urges ministers to protect children from deceptive AI chatbots",
+     "summary": "Headline-only: Guardian page failed to load; Clegg called on ministers to act on chatbots that 'dupe' users.",
+     "what": "Single source, details unavailable.",
+     "why": "Child-safety pressure on UK chatbot rules.",
+     "next": "Government response.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Nick Clegg"
+     ],
+     "evidence": [
+      {
+       "item_id": "13e006d46eda0736",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Mecka raises $126M Series C at $1.4B valuation two months after Series B",
+     "summary": "Lightspeed led the round for the robotics-data startup that sells egocentric video to AI labs.",
+     "what": "Follows a $60M Sequoia-led Series B.",
+     "why": "Humanoid-robot training data is attracting fast capital.",
+     "next": "Customer disclosures.",
+     "importance": 3,
+     "event_type": "FUNDING",
+     "entities": [
+      "Mecka",
+      "Lightspeed"
+     ],
+     "evidence": [
+      {
+       "item_id": "6174dbb245d94cba",
+       "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Crunchbase: startup M&A tops $300B in 2026; agentic AI startups likely targets",
+     "summary": "Crunchbase data show deals above $300B this year, with generative and agentic AI startups seen as likeliest 2027 targets.",
+     "what": "Crunchbase prediction piece.",
+     "why": "Build-versus-buy shifting toward acquisition.",
+     "next": "2027 deal flow.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Crunchbase"
+     ],
+     "evidence": [
+      {
+       "item_id": "27a6187a0c72babb",
+       "url": "https://news.crunchbase.com/ma/ai-startup-acquisition-predictions-outlook-2027-companies-agentic-genai/",
+       "source": "Crunchbase News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cryptographer Paul Grubbs argues restricting LLM crypto research is a mistake",
+     "summary": "A Hacker News-featured essay says LLM-assisted cryptanalysis has already prompted US government calls to migrate cryptography, and that sweeping restrictions on its use would harm research.",
+     "what": "Essay dated 8 Dec.",
+     "why": "Pushback on the restriction push.",
+     "next": "Lab and NSA responses.",
+     "importance": 2,
+     "event_type": "OPINION",
+     "entities": [
+      "Paul Grubbs"
+     ],
+     "evidence": [
+      {
+       "item_id": "c065b1239f22ca6f",
+       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "nsa-ai-slowdown",
+      "title": "NSA push to slow AI",
+      "before": "07 Dec: NSA reportedly asked labs to pause sensitive cryptography research",
+      "today": "Researcher criticism of restrictions",
+      "next": "Lab policies"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-9cAkSBXcPUk",
+   "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+   "channel": "Two Minute Papers",
+   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "transcript_state": "available",
+   "micro_topic": "artificial-intelligence.open-source-ai",
+   "points": [
+    "Qwen 4 35B MoE is open weights and codes and builds small games well",
+    "An n-gram lookup table makes the model about 57B on disk but it can be offloaded to disk or RAM",
+    "Fits in 24GB GPU memory and is competitive with open models three to four times larger",
+    "Reported to run on 32GB MacBook Airs and rank well on an independent hallucination test"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Grok 4.8 release rumoured for 9 Dec (single-source teaser)",
+  "L20/G20 Miami summit next week and AI-regulation statements",
+  "Any formal NSA restriction on AI cryptography research and other labs' policy changes",
+  "Court steps in the Megaspeed indictment and congressional chip-export action"
+ ]
+}

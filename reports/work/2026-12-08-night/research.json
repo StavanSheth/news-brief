@@ -1,0 +1,374 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google DeepMind open-sources CellGemma cell-response prediction model",
+     "summary": "InfoQ reports DeepMind open-sourced CellGemma, a biological foundation model predicting how a cell's gene expression changes after a drug, gene edit, immune signal or treatment. Single source.",
+     "what": "DeepMind released the model weights openly.",
+     "why": "An open model for predicting perturbation responses could be reused by outside labs.",
+     "next": "Independent benchmarks and uptake.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google DeepMind",
+      "CellGemma"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "65c4e8df8c327e3d",
+       "url": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ]
+    },
+    {
+     "headline": "Neural Deformable Optimizer: learned iterative solver for cloth simulation",
+     "summary": "A project page on Hacker News (173 points, 23 comments) presents a learned iterative solver for cloth simulation. Item text gives no results.",
+     "what": "A learned optimizer for cloth simulation was shared.",
+     "why": "Learned solvers aim to speed up physics simulation.",
+     "next": "Paper details and comparisons.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Neural Deformable Optimizer"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "88c9ca7a6d92cfa7",
+       "url": "https://zhoujingyu.com/nedo/",
+       "source": "Hacker News"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.medicine",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "WHO Africa confirms Nigeria ended Ebola outbreak after halting transmission",
+     "summary": "WHO Regional Office for Africa states Nigeria has ended its Ebola outbreak after stopping further transmission, following the 7 Dec report of 42 days without infection.",
+     "what": "WHO published its end-of-outbreak notice.",
+     "why": "Formal closure of an outbreak.",
+     "next": "Post-outbreak surveillance.",
+     "importance": 3,
+     "event_type": "HEALTH_ANNOUNCEMENT",
+     "entities": [
+      "WHO",
+      "Nigeria"
+     ],
+     "reclassified_from": null,
+     "thread": {
+      "id": "nigeria-ebola-outbreak-end",
+      "title": "Nigeria Ebola outbreak ends",
+      "before": "07 Dec: Nigeria declared Ebola-free after 42 days without infection",
+      "today": "08 Dec: WHO Africa publishes notice that the outbreak has ended",
+      "next": "Post-outbreak surveillance"
+     },
+     "evidence": [
+      {
+       "item_id": "61d0881cc0304cd2",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk80bW4yWUYyZnk2QUVTbXZBUl90eV9QaW9CeWs4UU82VmRjaTFuQkwzcjItdXlpZlFPdFI2R3MzS3pXV2Z4YWNMZ29VcjVVQkhCMEVBVW85M2FIWUlDUFdZM1dEX3hnR0RteGtuQTM2RWwyRFJfVGxWMlpuNE9tN2sxSGZsTTVQa0g1Z2dKQ2ZpemYxdUJmcEtxbmgxSVdKQTlXWGJsT1lfLWw5SW5oYQ?oc=5",
+       "source": "WHO | Regional Office for Africa"
+      }
+     ]
+    },
+    {
+     "headline": "Studies link food colouring and additives to heart disease and high blood pressure",
+     "summary": "The Hindu and Channels Television report studies highlighting cardiovascular risk from food colouring and additives. Item text gives no study details.",
+     "what": "Two outlets covered studies on additives and heart risk.",
+     "why": "Diet-related cardiovascular risk.",
+     "next": "Original study and sample sizes.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Food additives"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "54f4f66505ed62c8",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMHkyVXVselRIUkE4Q2JicHAwQ1VWR0l2VU5xdGtlWFpvcnlnbmNWX2xxaWIyMWViQm9tS3dYSndGekdENjdEbmJVdklpR19hLVZGcjVGMUx4Yl9DcW96Vk5JV0hBY196VXBsNE14YUIxQ0dZMktCTDFrcGxhLVgtSnZUandPTnUyUzB3c0ZVU19ianlVYi0tcVFSWi1wYkNkYlpYWDE2OGVOLUZRTzZZSUZvd2hMZUxTOHBKejJ1c9IBvwFBVV95cUxPMHkyVXVselRIUkE4Q2JicHAwQ1VWR0l2VU5xdGtlWFpvcnlnbmNWX2xxaWIyMWViQm9tS3dYSndGekdENjdEbmJVdklpR19hLVZGcjVGMUx4Yl9DcW96Vk5JV0hBY196VXBsNE14YUIxQ0dZMktCTDFrcGxhLVgtSnZUandPTnUyUzB3c0ZVU19ianlVYi0tcVFSWi1wYkNkYlpYWDE2OGVOLUZRTzZZSUZvd2hMZUxTOHBKejJ1cw?oc=5",
+       "source": "The Hindu"
+      },
+      {
+       "item_id": "9f9173e82426417e",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2xVaThIcXFVVUhoZF9qM1JZNTdjcHFWT04wVTBXWEpmQnkwRmwxWWFfNGg4b185NnFrc1daOGMzUnpDTml0dXBCamZReUNaRnVhRjFoR1lmSGc4YmpmbE1wMHhhdHI2SkpsQW9jeFpUQWVvNDdIUEdFSExpS1lIQ1FobFRCbndHRVQzU3c2S3labEF1MWNVakY5NF9mUUlkTXg1dEcyQS1Hc1dKUVpTSTRBNUdMQmJ5Y2U4UzRpWUNuVVROc2c?oc=5",
+       "source": "Channels Television"
+      }
+     ]
+    },
+    {
+     "headline": "MIT scientists reported converting one blood type into another",
+     "summary": "Indianweb2.com reports MIT scientists are turning one blood type into another, with possible use in emergency medicine. Single source, no detail.",
+     "what": "Blood type conversion research reported.",
+     "why": "Could ease transfusion supply.",
+     "next": "Peer-reviewed publication.",
+     "importance": 3,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "MIT"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "9537e80dfc8ba979",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeEpMVWl0aHhRd3dJNC1rS3hjdHp3dVVfNGRfc3pHaGFFR0xTMWd4NGlHR05sbXBWcVVBNlFoQVY5UmU1dHJwRk1KVlotYWc0NmlQdmp4THVDd0dBdmw5SkZxRS1FQlREeDBxcnlOSVFGcTljbHBYWG1MZGFKbzlNeWJ3?oc=5",
+       "source": "Indianweb2.com"
+      }
+     ]
+    },
+    {
+     "headline": "Scientists engineer tobacco plants to produce chemotherapy drug paclitaxel",
+     "summary": "The Indian Practitioner reports engineered tobacco plants producing paclitaxel. Single source.",
+     "what": "Plant-based production of a key chemotherapy drug.",
+     "why": "Alternative supply route.",
+     "next": "Yield data.",
+     "importance": 3,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Paclitaxel"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "78e5112459cc5d99",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjdsc0d0d0J6TGVXUk8xLU9XdUlBLVpkT1lOc2owRFI4UkxfUkRiUjFpQTVkM2p6R2JBMXNxQ19aaEF0TEJncThzb015cDRVUW5WRWF4LXY3Vkd1dm5MeE5MdjRhcGp1S0lIMFBQYnFfM0NqT2VlNGw0UzVUbDh6eHJQTW52QnhJRjRQREpZSDlHN2hKTGxBcFBHSEJ2LU9nSjZzdUx5dFEtc2R6MG5rU0NhOA?oc=5",
+       "source": "The Indian Practitioner"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ars Technica: Toba supervolcano holds fuel for eruptions, but smaller than past ones",
+     "summary": "Ars Technica reports a map of Toba's plumbing shows fresh magma and remains of past eruptions.",
+     "what": "Imaging of the Toba magma system.",
+     "why": "Assesses current eruption potential.",
+     "next": "Follow-up studies.",
+     "importance": 3,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Toba"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "6fdb28a257684eb5",
+       "url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+       "source": "Ars Technica"
+      }
+     ]
+    },
+    {
+     "headline": "Interactive explainer on fusion plasma power flows and Lawson criteria",
+     "summary": "Fusion Energy Base published part 2 of an interactive walkthrough of plasma power flows; it was on the Hacker News front page.",
+     "what": "Educational explainer.",
+     "why": "Context for fusion progress.",
+     "next": "Further parts.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Fusion Energy Base"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "958e1d9dac31fe25",
+       "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+       "source": "Hacker News front page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Tokyo logs highest annual rainfall since records began in 1875",
+     "summary": "AFP reports the JMA says central Tokyo's 2026 rainfall beats the 1938 record, noted under the 2026-2027 El Nino event.",
+     "what": "Record annual rainfall in central Tokyo.",
+     "why": "Extreme precipitation linked to El Nino conditions.",
+     "next": "JMA end-of-year summary.",
+     "importance": 3,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "Japan Meteorological Agency"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "68794e7624536692",
+       "url": "https://www.afp.com/en/central-tokyo-logs-record-annual-rainfall-japan-weather-agency",
+       "source": "AFP (via Wikipedia Current events)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "InfoQ series on building dependable AI systems amid changing models",
+     "summary": "InfoQ's series examines engineering for systems whose outputs vary and whose underlying models change with new releases.",
+     "what": "New article series published.",
+     "why": "Reliability practice for AI systems.",
+     "next": "Later articles.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "InfoQ"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "8100eaed71a12ca5",
+       "url": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI customer story: Perplexity builds and secures search with Codex and Daybreak",
+     "summary": "OpenAI says Perplexity uses GPT-6 Astra and GPT-6 Sol for users and Codex and Daybreak for engineering. Vendor-authored.",
+     "what": "OpenAI published a customer story.",
+     "why": "Shows vendor-claimed enterprise use.",
+     "next": "Independent confirmation.",
+     "importance": 2,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "OpenAI",
+      "Perplexity"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "6e720a665ec56d08",
+       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+       "source": "OpenAI News"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Atlanta Fed GDPNow cuts Q4 US growth estimate to 1.6% from 3.1%",
+     "summary": "TradingView reports GDPNow now sees Q4 GDP growth at 1.6%, down from 3.1%, after latest data. Single source.",
+     "what": "Large downward nowcast revision.",
+     "why": "Signals slowing growth.",
+     "next": "Next GDPNow update.",
+     "importance": 3,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "Atlanta Fed"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "2c5374cc970db903",
+       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQd19mWlJmdU9wYVBiTms0NGlsUXhibUdfYUNuN3BhWW96cllzbkVlLVdtTGxyWWRWWUowTlJWbmk1aVotc3RRcUprbW1hUmdkcGE3aDAwRF80SnU5dUpkWjY3ZkFFR012NGhJRWl0UHo2SXI5SFRCTXluWFV0YVdncXNaT2RqSEtnUW1SdjJJLXZBcVFDazVwdFpBUFdqWHJHTXpBcTFNV3prTTVpQ1lqRUNuN2lrOFBZU1lVbWJERldFY1JyRVNTSHowLWxUS1h1bVFYc0lKSFRTaEpfLXZpcm9ZZGRVMzNFMlBWdDgzM213SGhwWUZNZDU3MWdkajZja1BfM3lZbGU1WTVD?oc=5",
+       "source": "TradingView"
+      }
+     ]
+    },
+    {
+     "headline": "Bessent says Iran is in a depression as US raises economic pressure",
+     "summary": "CNBC and WCIV report Bessent marking 100 days of Operation Economic Outcast, saying Iran's economy is in a depression.",
+     "what": "Treasury Secretary statement on sanctions pressure.",
+     "why": "Sanctions policy signal.",
+     "next": "Further measures.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_ACTION",
+     "entities": [
+      "Bessent",
+      "Iran"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "a9eff788387e4465",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVbEVuWEVVenZLUUU3bE4tQnE0aUdKYkFnTEZuNDFPY0tYVkRMTmJFUjNXbl9jYTFuaTZCQlpYS2ZSbXZQZUVOQzdZOEg0QmNJQ29iRllyUG9sX0pOdkk4ZS1tcExOQzh2eV9lZVU2WXhNTEEzaXJrUnljRzLSAYIBQVVfeXFMUGdvU2VUNTAwV3Q3emlNZnVlVFdPOUxpM2RCdGlmSmxKRTRoaGpzd2RyaWlrTWJyNENwMTU0UHFJbGkxWmJsSjgxTlV2bVVHTE9XU05KZ1F1LUp6bU9TWnVrbzZidkg1SzVyZHplV1RsVXE4TzgycU5qQjBzUGZIcHJTZw?oc=5",
+       "source": "CNBC"
+      },
+      {
+       "item_id": "8e84a6ffce5e5805",
+       "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQVVdtVFZOSXBNQ1M1Q1VETUQxN1lKUi1ncVRFVTM1eDZ3Rk1BdzVPeF9jSUU3cW1QTzdSWVVHWXhtNjlSMERqRWJBeWpWRl8xUlplbmNmeVpTMjhVRy1xQWFfVlFVOEJpekhmWnpVekt3aER2ZkdlTTdEdkJrZm54SEtWWEFlUEZjQTZaV1Q5VXoyWUZTajNXbWtnYXlvcG1HVXZMUXRVTUdDWnBCT3pjT1NMOThxelBWU3puUzlHelIyMVJ3Z2NBODJlS18xQnVUdzRGOFVveVBlam9SNDR1dXB2dWVWeU1tNGNKLWFoTjRNNFJ0d0RwYUlQd3dzMDRpMXk5M1pfUGVidzd2NjlVc215RktWMDliMDdGbXRVb182dUZrb0FiTE8ydTVSRjgwYTlMcUpWMUR5UlEySExYZWF0NEtkYkc0aDFVeGhvYTlFVUhKSmZHSlVESm9ETU43QXRfeVRDMEphRGQx?oc=5",
+       "source": "WCIV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.breakthroughs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Chinese scientists report creating an unbreakable diamond",
+     "summary": "VnExpress International reports Chinese scientists created an unbreakable diamond. Single source, no detail.",
+     "what": "Materials claim reported.",
+     "why": "Could affect hard-materials applications.",
+     "next": "Journal publication.",
+     "importance": 3,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "China"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "74d47638f718771a",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcVlodXE4UENwSU1YLTVKTFlHdk9uSUc3ZFI5N054Tjd3UExEb2NqQ2t4bDlNMXI2OVFoR0xIYWdBdk8zb09kU0ZLR3dnNmJtX1BQWjBPQ1lTYnhUNEZJVk5sTVVaQTd4MGtfX2JnejJTZVVnZVB4emtqMl9KSjhtTUliREhEYUlYckZXWHJJZVhVWkY4TGV6N1piaFNnZEhQNEE?oc=5",
+       "source": "VnExpress International"
+      }
+     ]
+    },
+    {
+     "headline": "Vaccine reported against canine Chagas disease",
+     "summary": "News-Medical reports scientists created a vaccine to fight canine Chagas disease.",
+     "what": "Veterinary vaccine reported.",
+     "why": "Chagas control.",
+     "next": "Trial data.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Chagas"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "838fcfab62709bbf",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhyTXM0aWFsSnBuUzMwMEFFYmFiaUhWc3k3am9odXJMam9yUlRHZDhPcnROQk05aklXaU1Ba3AzLUhKSEV1X1BjVWxuSTJSOV85Z1JIb0pBbW5uMUxhYWt4SlhwLTZXMTVGQXZDZU4wRFdTTHB4SVRVWGlMSU1LNEI1M0lKeldzZDI5UzRxd3liSEw1RHE3WkRrVi1ObnVBZzJqbkhhX1RTLWRLNDYxeVVwdWp1NW5x?oc=5",
+       "source": "News-Medical"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Nigeria Ebola post-outbreak surveillance",
+  "Journal publication of MIT blood-type conversion work"
+ ]
+}

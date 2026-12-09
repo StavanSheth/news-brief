@@ -1,0 +1,315 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GitHub Security Lab releases gh secure to enable repo security settings",
+     "summary": "GitHub Security Lab released gh secure, a free CLI extension that checks and enables five core security features on public repositories, including branch protection and secret scanning.",
+     "what": "A free GitHub CLI extension audits a public repo and configures missing protections in one pass.",
+     "why": "Lowers the barrier for maintainers who do not know where to start with repository security settings.",
+     "next": "Adoption by maintainers and any expansion beyond the five features.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "GitHub",
+      "GitHub Security Lab"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "03c2db5bfcdf675f",
+       "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+       "source": "GitHub Blog"
+      },
+      {
+       "item_id": "b6c0851c3b2868f1",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjNQNnp4M0JYOVZpaHdFSUtKQUljcnFqbGZQVmk4OHRwb0xSMDFucGhhQ0h4dDR2M1ROMmE3Ym9BWVlDb3Fqdnp2bmlQc1ozRFVnOW8wNUF5RUJmRm9FWEs5VnVlYlFjdmhVRnFQTl9qOHBFNDVfS1MtU3RwTWhadXJnTmpXLTZ3?oc=5",
+       "source": "The GitHub Blog"
+      }
+     ]
+    },
+    {
+     "headline": "Google open-sources ABFS for very large Git repositories",
+     "summary": "Google open-sourced ABFS, a system aimed at massive Git repositories (i-programmer report, headline only).",
+     "what": "Google released ABFS as open source for handling very large Git repos.",
+     "why": "Could matter for monorepo-scale teams; details are thin.",
+     "next": "Repo and technical details; single source.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "ABFS"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "a9f8d041b5da8bbc",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUW5Dd1BxT2l0VThWem9FdmJiblBQV0ltUHdrSGRXSjY1bW1TcWxoZExDUFVKSTBDRDdXVzdKU1lBSWJMaGUtbU5BaU13TVZoUG1rdVhfLUZYOWtBekxLSjdRNjBWYkdfdkZvODFhaXdDaUNVa1hId2thT1lldHdFbnBpZFlad3FCbkpER0pOOTJUYzM0UnBUeEx6RDJ4b1BJOUV1a1R0RXpONGhSQjc4aQ?oc=5",
+       "source": "i-programmer.info"
+      }
+     ]
+    },
+    {
+     "headline": "Debian APT to drop some legacy repository formats from 2027 after CVE-2026-109518",
+     "summary": "After a critical APT flaw (CVE-2026-109518) allowing attacker-controlled package install was patched, maintainer Julian Andres Klode announced legacy repository format support may be removed from Debian stable from 2027.",
+     "what": "APT maintainers plan to remove some legacy repo formats starting 2027.",
+     "why": "Debian users and third-party repository owners may need configuration changes.",
+     "next": "Final list of affected formats and the 2027 timeline.",
+     "importance": 3,
+     "event_type": "SECURITY_OR_POLICY",
+     "entities": [
+      "Debian",
+      "APT",
+      "Julian Andres Klode"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "d0bced030c28d156",
+       "url": "https://lwn.net/Articles/1108845/",
+       "source": "LWN.net"
+      }
+     ]
+    },
+    {
+     "headline": "Dependabot alerts now pause on inactive repositories",
+     "summary": "GitHub says Dependabot alerts will pause on inactive repositories (headline only, via Google News).",
+     "what": "GitHub changed Dependabot so alerts pause for inactive repos.",
+     "why": "Reduces alert noise on dormant projects.",
+     "next": "Inactivity threshold and re-enable behaviour; single source.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "GitHub",
+      "Dependabot"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "b4221caf2541f9bb",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbHlrUF9zM0VKMURENDNGYzZrUUdkeFZodkQwUlhEV3ZDRVZlc0liOGU5QWRIV2xiWVRZMXlXVW1iRUtpRDFUYktWY3Q1UU1RdW5MQjVUM3NzbjZoVGVVWU9GY0Y3Mm5VdEpQU0Y0NDlTUlpMU0l0VUMtQUVnWG8zRlA0QkU4dERYMkFoRG5feXNVUm4wQWEyUDJPMUxCcGd2RUFnUjUzdnhqc0pQV3dJSlk1WDJFZi1UVmpV?oc=5",
+       "source": "The GitHub Blog"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dependabot self-hosted runners will require Docker 23 or newer",
+     "summary": "GitHub Blog notes Dependabot self-hosted runners will require Docker 23+ (headline only).",
+     "what": "GitHub announced a minimum Docker version for Dependabot self-hosted runners.",
+     "why": "Self-hosted runner operators on older Docker will need to upgrade.",
+     "next": "Effective date of the requirement; single source.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "GitHub",
+      "Dependabot",
+      "Docker"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "04789caff7ee0b43",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPakt4X1hYeHFfVWRGRVJLZlZzUl9tYjZqU3d0aXBsbTU0MjVuMmhJYXRwVUxoZFdrenM1QUhaS2lkREQ5RlltZ0hyeEl5a181ak5IeXJpSWZYQzVIbWRkcThuTHpvdzZYQWZWbC1kS19HS1RIZ0M4YXRray1UU1ROc2I5SkNOY0ROY1VKeFExZGFxRmlMLUdvdg?oc=5",
+       "source": "The GitHub Blog"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenRouter: weekly tokens hit 250 trillion in late November 2026",
+     "summary": "OpenRouter's State of AI 2026 says it processed 250 trillion tokens in the last full week of November 2026 versus 5.4 trillion in the first week of December 2025.",
+     "what": "OpenRouter reports roughly 46x growth in weekly token volume in a year, attributed first to autonomous agents.",
+     "why": "Shows the scale of agent-driven inference demand; figures are OpenRouter's own.",
+     "next": "Independent confirmation of usage trends; single source.",
+     "importance": 3,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "OpenRouter"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "c4edf539eef4135c",
+       "url": "https://openrouter.ai/state-of-ai/2026",
+       "source": "Hacker News front page"
+      }
+     ]
+    },
+    {
+     "headline": "Rust-powered project runs a 180B model on a 64GB MacBook",
+     "summary": "TechRadar reports a Rust-powered project lets a 64GB MacBook run a 180B-parameter AI model (headline only).",
+     "what": "A Rust project claims local inference of a 180B model on a 64GB laptop.",
+     "why": "If true, big-model local inference gets cheaper; claim unverified.",
+     "next": "Project name and benchmarks; single source.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "TechRadar"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "40a27a7ef29da426",
+       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPR21yRURrNWo3eFMwM2JHY3hVV25CMjRPM0xHQ0gzOXJKN3hVR1pQanFEZExqMTRyX3l2NDZ0anprY2dqendzOGl0elhhVlVzZ1J0OGN4U0llWHBWZkp2dmhtT1Myc1JYRF9jWjBhMVFzckVmSUxtRldZLU9qTERKLVR3eU1yZk53UTJaaXdHRERUNGVlYzNjZ3hSUEFFbmlGdzZtb2tGN3NBQ2UxdXd1SElzNS1uemN1WFdYblllMVVYaFpPNDA2TFZwMUNac2xuekNpSEFPQWl5ZWJJTzRmcUFYN3dIQXE1cy1EX1YwbkozU2k4bjVicDV3UUxLNmdtb19BQTAxVQ?oc=5",
+       "source": "TechRadar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "HashiCorp restricts new software releases after credential theft in build systems",
+     "summary": "HashiCorp restricted new software releases after a cyberattack on its CI/build systems in which credentials were stolen, per CyberScoop, SecurityWeek and others.",
+     "what": "HashiCorp limited release of new software following credential theft in its build systems.",
+     "why": "HashiCorp tooling underpins much cloud infrastructure, raising supply-chain trust concerns.",
+     "next": "Resumption of releases, scope of stolen credentials and artifact verification guidance.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "HashiCorp"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "7edb7caa0889cbd0",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOTQwUm1BNnl0NTl2ZWl4R3lDemJZUWhya2sxbkZxSms1WmpLQVh1SWd2TzRGTmh1UW1UM3Voc3IyeXVybVpRSURoSnVvMGtja19XREU0TTNGbXNybVd3T25SU1JqeUlUOEs5ZUM0TzRPcWpRU2RDT29uUHhxNFVucWwwZXFOdzZVc0ctdw?oc=5",
+       "source": "CyberScoop"
+      },
+      {
+       "item_id": "c826477e0a9f7ae0",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeU9XUWk1RkZfZHFvYUdOeGplb2dPNkk0QmtHUGRqTzM4ekJyM3VWT2JjMWxOTnhCbEtTczJjZXRiTk5BUmZCLUVBdzA1NHBadXN6bnNoY0lGSG03U1dfSzAxVHg2YVYydm54cnFrWUNwSWZQNjlCdEc1MVczU2dPWjZnVkg1NVlFeTlxeUNrVGFraUnSAZgBQVVfeXFMTll2NUotcHV6TnF6cWZka2pWZEM3YVJURmowalVieGw1d3hhSWFIc0hrY2dTeGpKcDc3TU1hcTEtMDJuU1hBVld1NmVsZ19mUjdUcDN0TGhUR3I4XzYzRndRSEY2MkNGQ2JDRVoxWW0wcUNITTV2Q1dZREhDNFMtY3gxSlBpVWZPT0M1REFtNUNoQnZPVGg0Skk?oc=5",
+       "source": "SecurityWeek"
+      },
+      {
+       "item_id": "76c167a8d7db7979",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvZWtIWTVSaVJHZ1pfTlZmLVEtUEs5T0RXeGxqdFZtcWhRMDFrNTVKUWtsY3ZCTGNmTXdvR3YxazdXaXBVUmR4aDBrT2J1MjZicjljUG5WVElNaHE1SE90YkI3b19YenppQXFESE1LUXczWWQz?oc=5",
+       "source": "App Developer Magazine"
+      },
+      {
+       "item_id": "ba7e5657ad5d724c",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FRWFfVWFORkdIQjRVbGxlV2NsMU1oeWk4MzloRXNLajFoMzBWMW9vbDZDTUY2dWhXZEpB?oc=5",
+       "source": "Howl.Link"
+      },
+      {
+       "item_id": "e8380d78f67e3852",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGpWbE9Fak1ocFBQRnRBX2JlZ2xPeFpVZjN0ZUM3VmRNVGpQTW1rUy1JcWY1eTVvZ1pnYmxxMUVsT0ZiVW4wMno0ekpYVnI3RGVzbVJYVFc0UzZIREE1MUQxNzVyYTZYSUl3M1NTbnZidEgwampLRHNIT2x3SzByZG9JS05WdkJYSDJNUjN3T1ZRYmQ4WDQtMno0ZTczdmM0V2sydDdsX3A4Y3o2ajAtNkRiMA?oc=5",
+       "source": "The 420.in"
+      }
+     ]
+    },
+    {
+     "headline": "Google releases A2UI 1.0 with bidirectional agent function calls",
+     "summary": "Dataconomy reports Google released A2UI 1.0 with bidirectional agent function calls (headline only).",
+     "what": "Google shipped version 1.0 of A2UI.",
+     "why": "A stable release for agent-to-UI interaction.",
+     "next": "Spec details and adoption; single source.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "A2UI"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "e6f64f3120da01f3",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHNrZUt6LWt1aEo1VWFONm9sNGVwQ25rUFR4RUNZc1dIVGdMYl9yY1B6dHVxblhPVTJKTWFOanV1U05NWFN3UDBOQ2R2UXVtZHI2LWJHb3pzNDdXWUVKQ1RVd2oyeGZJejFRZlkyX1QwNWFlY21QRHpic0JlWXBJV0R6YVMtODMtRWxNWUdHX2ZlVll6Rk9J?oc=5",
+       "source": "Dataconomy"
+      }
+     ]
+    },
+    {
+     "headline": "Microsoft releases Sico-GUI models for controlling Android phones",
+     "summary": "Mobidevices reports Microsoft released Sico-GUI AI models for controlling Android smartphones (headline only).",
+     "what": "Microsoft released GUI-control models for Android.",
+     "why": "Adds to agentic phone-control tooling.",
+     "next": "Licence and benchmarks; single source.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Microsoft",
+      "Sico-GUI"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "f51a7feda642779f",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nX0pyRGZiUmJwX0JwTmZVWlZ2U1pZc0NHdXh5UVZsUXFsc3NiTllraFJPLUplRzgzRUJaN2hlWVpsWFpjZVZuWlRwQWxLMUY5VVlfVXFvaDZFRUNBZG1JN2tSQ1A?oc=5",
+       "source": "mobidevices.com"
+      }
+     ]
+    },
+    {
+     "headline": "QuEra releases open-source quantum digital-twin framework",
+     "summary": "Quantum Zeitgeist reports QuEra Computing released an open-source quantum digital-twin framework (headline only).",
+     "what": "QuEra open-sourced a quantum digital-twin framework.",
+     "why": "Open tooling for quantum hardware simulation.",
+     "next": "Repo and licence; single source.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "QuEra Computing"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "4d751b781f4fa6e7",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ2ZzZ1dOZElCYVM0OHRvZDZsUW1fbFRrazZfVzM1MHN2MW1jcWlvRlBuMXVBSTd0TVB0RXl3WkRvSmd3dDl5Q1pDaV9mMHZ6LV9idXVzaHV4OEwzdDlEa1p3TkdGNy1hZ2xXZl8tSXBOT2RFMHA4dFBHaldJN3dkZHlHV2s?oc=5",
+       "source": "Quantum Zeitgeist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.adoption",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "European organizations join forces on a resilient open-source alternative",
+     "summary": "Cigref reports European organizations are joining forces to advance a resilient open-source alternative (headline only).",
+     "what": "A group of European organizations announced cooperation on an open-source alternative.",
+     "why": "Reflects European digital-sovereignty push toward open source.",
+     "next": "Which organizations and which product; single source.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Cigref"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "9d9950003e3971d0",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbTlORkgySVk1d0tOZ3lNTTZ1UHZLZjF6ZWJSNmFFYVJtbFJUdlFGNEF4Y0h4bHR4ZlVfblF3SS1lMkJjR0VqYnZrYTFWdkNtZUJ1QmJ4Q2pWMEV0YlVOX3c2V2QzbWt0Q3MxNUR3dHNjQVBFQVFfeUNNRjFWbW9fazNrdzd4OUJmU0FBQmVXNnhVUWE3VUZRRXVUVHNJRWJmNi1JbHJn?oc=5",
+       "source": "Cigref"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "HashiCorp: whether releases resume and what credential-rotation guidance is issued",
+  "Debian APT legacy repository format removal planned for 2027"
+ ]
+}

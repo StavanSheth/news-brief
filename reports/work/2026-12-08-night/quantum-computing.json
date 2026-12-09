@@ -1,0 +1,312 @@
+{
+ "domain": "quantum-computing",
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "NSA decision on limits to AI-assisted cryptography research and any reaction to Anthropic's policy change",
+  "Independent validation of BlueQubit/RIKEN quantum-advantage claim on Quantinuum Helios",
+  "Details and timeline of IBM's 120-qubit system for Amaravati"
+ ],
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic bars Claude from developing new methods to break cryptography",
+     "summary": "Anthropic updated its usage policy and cyber safeguards to stop Claude developing new or improved ways to break widely used cryptography, citing models' accelerating mathematical capability. Coverage ties it to fears of an elliptic-curve (ECC) weakness and a reported NSA review of AI cryptography research.",
+     "what": "Policy and safeguard change announced 8 Dec blocking AI-assisted cryptanalysis of deployed cryptography.",
+     "why": "First major AI lab restriction on cryptanalysis amid a week of fear over broken web encryption; cryptographers such as Paul Grubbs argue it harms research.",
+     "next": "Whether NSA or other labs impose similar limits; clarification of the reported ECC weakness.",
+     "importance": 4,
+     "event_type": "SECURITY_OR_POLICY",
+     "entities": [
+      "Anthropic",
+      "Claude",
+      "NSA",
+      "Paul Grubbs"
+     ],
+     "thread": {
+      "id": "ai-cryptography-oversight",
+      "title": "AI cryptography scare and oversight",
+      "before": "07 Dec: Altman said US government to oversee AI firms' cryptography work; NSA reportedly weighing limits",
+      "today": "Anthropic formally restricts Claude from cryptanalysis research; TechCrunch tries to make sense of the fears",
+      "next": "NSA action and other labs' policies"
+     },
+     "evidence": [
+      {
+       "item_id": "bca5bf63b0e2abb5",
+       "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "e82c8c3a486dfa10",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "433d32e698ddc97a",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "d52ecee2b6c8055a",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+       "source": "The Verge"
+      },
+      {
+       "item_id": "c065b1239f22ca6f",
+       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "TechCrunch unpacks Silicon Valley fears of broken web encryption",
+     "summary": "Since Thanksgiving, tech giants, officials and cryptographers have been gripped by fear that internet encryption was broken, fuelled by a cryptic warning from a US spy agency.",
+     "what": "Explainer on the scare and what security experts actually know.",
+     "why": "Frames the cryptography and post-quantum push behind recent market moves.",
+     "next": "Further clarification from the agency or cryptographers.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_REPORT",
+     "entities": [
+      "NSA"
+     ],
+     "thread": {
+      "id": "ai-cryptography-oversight",
+      "title": "AI cryptography scare and oversight",
+      "before": "07 Dec: Altman said US government to oversee AI firms' cryptography work; NSA reportedly weighing limits",
+      "today": "TechCrunch explainer on the encryption scare",
+      "next": "NSA action and other labs' policies"
+     },
+     "evidence": [
+      {
+       "item_id": "f5e1e1caf7dae23f",
+       "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+       "source": "TechCrunch"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "GovTech: quantum computing technology in focus amid cyber attacks",
+     "summary": "GovTech piece links quantum computing technology to current cyber-attack concerns; only the headline was available.",
+     "what": "Commentary on quantum and cyber risk.",
+     "why": "Shows the quantum-security theme spreading into government IT coverage.",
+     "next": "Full-text details unavailable.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_REPORT",
+     "entities": [
+      "GovTech"
+     ],
+     "evidence": [
+      {
+       "item_id": "2f99d20faf5a6b69",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUFNlODlRYlk4WUJwRVd6LVJqbk5HeHNIczVIV2RhcFZzX2pHSlgxRHFURVc5NHF1Q1JYZWlPRmFDcFNlenUzbnJkX2s0LTliUV9sYWlrNTUzWmttS2JELTMxNUJuaEVBTTN0aXRwd0ZyVmVIRU1rN0RaZWs0WGtvZ2VSTzR1ZnQxUjhr?oc=5",
+       "source": "GovTech"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "QuEra releases open-source GPU-accelerated digital twin framework PPVM with NVIDIA",
+     "summary": "QuEra released PPVM, an open-source GPU-accelerated framework developed with NVIDIA to simulate digital twins of quantum processors, modelling program execution and hardware noise.",
+     "what": "Open-source simulator for neutral-atom processor digital twins.",
+     "why": "Lets developers test programs against realistic noise without hardware access.",
+     "next": "Community adoption and benchmarks.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "QuEra",
+      "NVIDIA"
+     ],
+     "evidence": [
+      {
+       "item_id": "5380d2332cdd5d19",
+       "url": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Quantum Machines launches Quanta AI for autonomous processor calibration",
+     "summary": "Quantum Machines launched Quanta AI, a system for autonomous quantum processor calibration, per The Quantum Insider.",
+     "what": "AI-driven calibration product launch.",
+     "why": "Calibration is a scaling bottleneck for larger processors.",
+     "next": "Customer deployments.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Quantum Machines"
+     ],
+     "evidence": [
+      {
+       "item_id": "12f5789bb810eb37",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSmJBTEpDcU41d2s4YUFsUlFhYThpQWJISUNKMFAwSHZkZXVMVG1UUmIyYTRHRDRia3VCSWNzQU55bjZXOGxPRWV4SUdzbVVBaEc0THFxUHVINVJrUWRtc09saDBkM29QNnVmLXdmZDJJU24tVFBmRXIyb2xvU2VxVFc1U09mS01OOFotc1JldXlDRzYxV3pRU3RUTzRmbTBpWFF2MUJkWFlNZ1E?oc=5",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Amaravati set to get 120-qubit IBM quantum computer",
+     "summary": "The Hindu and Times of India report Amaravati, Andhra Pradesh is set to host a 120-qubit IBM quantum computer.",
+     "what": "IBM system planned for Amaravati.",
+     "why": "A concrete Indian state-level quantum hardware deployment.",
+     "next": "Installation timeline and partners.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "IBM",
+      "Amaravati"
+     ],
+     "reclassified_from": null,
+     "evidence": [
+      {
+       "item_id": "0402103f5bdc2839",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR2JpeDRWMl92MXFNdEhlTWNfQ0NxbDZsN1BYSE13R1NTTDY1WERTVXc3ckJ0c3hjdjhFUnpKMmx1c3FVX3hCeDE4R1FNc0dVS013Mjd4bklFZWJldlZlLUFfaV9VZ2tCcHB4MHRVd2c3b1ZHaVRMcGw4bE9ubGxNTERBTXVZdG91QzFjRjFUUVE0b2JDbGhrT1pLMUJkbE5xRHBoMlM5UkVUSFdLVnNIRHNydGVnejMtOW9xYnJTOElQSFnSAcoBQVVfeXFMTkxkMTZwVExBMVhhN0NoLUwwcUR1ZU1vZExGcmVudkFlc3pxUWw3OERZV1dqWDcwdmZRRGFGdGxMMVpULWl5N1BTdDRPUXZVWTVjRndQcm9ZSElWWVVTUGk3b3htY0V6bjRTREJ5NmswSkF1RjJfQTZ2dDFjWk0xVzUyTFBOeFpocVFBdE5mZkRZbW9PSlJyaVpfMG5Rc3ZZUVVWWS1EQU5uem9FUW44TkZHWWtMcXVKOGpoN0xvWngtTlh1RUU3UVpZQQ?oc=5",
+       "source": "The Hindu"
+      }
+     ]
+    },
+    {
+     "headline": "Transmon design improves single-qubit gates as coherence rises; FinFET qubit model matches 60 MHz Rabi",
+     "summary": "Quantum Zeitgeist reports a new transmon design with better single-qubit gates and a simulation of FinFET qubits matching a measured 60 MHz Rabi frequency.",
+     "what": "Two academic qubit-hardware results.",
+     "why": "Incremental progress in superconducting and silicon-CMOS qubits.",
+     "next": "Peer-reviewed details.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_REPORT",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "05b7dc3c17707dc8",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYTRZYWU4WUN6WFNQczQtZVV0YlB0S1Y2SEd0LTdWZlBXUXcwN3VINy1tRG0zd3BBUzhYaGxvdjdTMEJ6TlNlaklMaHgtOWJ4aVZGMThWNEFtdkF4TVlpc1l1OTYwd2NfaW82ZzJpY0dsQ0F3QjVnU0xvdVBvdnF5VzJB?oc=5",
+       "source": "Quantum Zeitgeist"
+      },
+      {
+       "item_id": "1a93f6e0404a43ef",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN19vdFVqZHlzamI3b2V3emJRdWNJMGJOZ0NhcDlBamMweVo0V1dLeS1sVFdjZ0w0UDZIdGFJc0FvdXJpclMzS2ZUeXFUUVktajFvYUJFS2hkVm5nNmJReUd1M0dPM3NFdWpDbjJ5YlJVUkRoYmhUNmpWN1BFZ20yNk0xSQ?oc=5",
+       "source": "Quantum Zeitgeist"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "BlueQubit and RIKEN claim quantum advantage on Quantinuum Helios using AI",
+     "summary": "A Yahoo Finance press release says BlueQubit and RIKEN achieved quantum advantage on Quantinuum's Helios using AI; single source, and web search found no independent December confirmation (Quantinuum has said earlier validation was not an advantage claim).",
+     "what": "Company-announced quantum advantage claim.",
+     "why": "Advantage claims are contested and need independent validation.",
+     "next": "Paper or independent replication.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_REPORT",
+     "entities": [
+      "BlueQubit",
+      "RIKEN",
+      "Quantinuum"
+     ],
+     "evidence": [
+      {
+       "item_id": "080418c5427beba7",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNUIyd1lDWkhRYnVfeEEzcGZ2by0xRlNjRGZsY0U3NDRzYjAycmY4X1V1eGh2dkhrVVprTzRkUW8wOFFuZE1qZUdxT203RVFDV1pCV1BhVnNHczgwVkxlMzBscVVKMVNpRmxLRXRrQzNWTjQ4Sjk4T0J3LVM1Zy1fRy1QZHJ4bkk1c1IwNm11V2RPV2YtZXMySkp4UFNOd25kM0hTTWU3QWg?oc=5",
+       "source": "Yahoo Finance"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "QuEra joins Wellcome Leap's $40M Quantum for Bio 2.0 as hardware partner",
+     "summary": "QuEra joined Wellcome Leap's three-year, $40 million programme as hardware partner, supporting research into how the body metabolises medicines.",
+     "what": "Partnership in a funded quantum-for-biology programme.",
+     "why": "Ties neutral-atom hardware to pharmacology use cases.",
+     "next": "First results from the programme.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "QuEra",
+      "Wellcome Leap"
+     ],
+     "evidence": [
+      {
+       "item_id": "34e9b1ef5fadde0a",
+       "url": "https://thequantuminsider.com/2026/12/08/quera-wellcome-leap-40-million-quantum-for-bio-2-programme/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Sparrow Quantum and Singapore's CQT team up on quantum networks",
+     "summary": "Sparrow Quantum and Singapore's Centre for Quantum Technologies announced a collaboration on quantum networks.",
+     "what": "Research partnership.",
+     "why": "Links photonic source maker with an Asian quantum network research hub.",
+     "next": "Joint demonstration.",
+     "importance": 2,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "Sparrow Quantum",
+      "CQT"
+     ],
+     "evidence": [
+      {
+       "item_id": "1357a69cddfd1dba",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV1JINm51UnQ0WDNuSE5LTmtsUkRaelZKRGtmS2FPdk9RZlhkWlQxYks5N0VvWFR2VGozMmlfcVlCbXhVWU11a0lyc0M2UVB1T1M5V1l4UF9ValdrMWRlY1p4WDhpZUJ5d1UxbWI2bEstNG41WElWUldFMzA0YnJhZXlrUkx5cHZpemNTZmh5ZkFGQlpmNDJpeGoxSHA3YWRLYkRmZ2FwOA?oc=5",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.government-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Yahoo Finance: quantum defense may kick off multi-year spending boom",
+     "summary": "A Yahoo Finance analysis argues quantum computing defense spending may start a multi-year boom; only the headline was available.",
+     "what": "Market commentary on defense quantum budgets.",
+     "why": "Signals investor focus on government demand.",
+     "next": "Budget and contract announcements.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "2f86c6634b227762",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNODhuZWEtYVgzWEFnbGpaVnlkbVdDT3M1TVVGb0xpcmNYS2E0aE1EdkRMdFF1ZC1PNDc3Q1NyUk5ENjRWdy15MjZobW1KaWVnRmsxZDRrUGtSckJWYmhURHZIc2Y5Y3ctaUlTNHFERzZHOTRsLWlBS2g0aXljeGEtUER3WXBhbGNKUmN1MnZOTFhLTnlfVkM5dm5XTGtUWHU0UXo1SzZUUF9vLTZyVHJTUDNUMlZ0VG9OMVpQbU1SOFV3R2NwclpWOFBxcw?oc=5",
+       "source": "Yahoo Finance"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ]
+}

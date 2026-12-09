@@ -1,0 +1,338 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "HashiCorp pauses Terraform and Vault releases after CI attack",
+     "summary": "HashiCorp restricted new releases and told users to pause automated Terraform and Vault upgrades after attackers used its own CI automation accounts to run credential-stealing code; it says it has found no evidence published releases were compromised, while Techzine and GitGuardian frame it as stolen release signing keys.",
+     "what": "CI compromise late last week; release freeze and investigation ongoing.",
+     "why": "Stolen signing keys would let attackers ship trusted malicious binaries; users must hold auto-upgrades and hunt for copies of the keys.",
+     "next": "HashiCorp's findings on key exposure, key rotation and when releases resume.",
+     "importance": 5,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "HashiCorp",
+      "Terraform",
+      "Vault"
+     ],
+     "evidence": [
+      {
+       "item_id": "70d03caf778b3247",
+       "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "5e42c031e7f660f9",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1F2cWphV0NQeGh3MVRWVzdxNVNhYVdmRkxFbU43bkpmanplUG9aZ1k2MkQyLW9PTTBnZkszdXBvTlE2WmdUOFdhQWhERHM3Tk9FNHVBNUN1Q3NSOEZXREhyWW1UUTJON0ZhNzBtWXp0a3p0dG9fNENoR0RRa3BMNHV1OWZfMkxYa1p4OXVSNDdhQUNzOHFkUUxKUVZVLVFJV2tqYmt4SQ?oc=5",
+       "source": "Techzine Global"
+      },
+      {
+       "item_id": "f1c8472d0ea4e3be",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81U2RlREtXc0Y5QTZxUUJWSjNWSFhDUzdQYlRjVjNRREJ1d3k0UE9zUTYxNGZMc0tjU2xUTFVJNGdCNzUxVUs4bE1YSlhhNnlXU1VLdU5FS2ZZWXNpajNCSzVMcWQ5ZTZLWlZFZG43UQ?oc=5",
+       "source": "GitGuardian Blog"
+      }
+     ],
+     "thread": {
+      "id": "hashicorp-ci-breach",
+      "title": "HashiCorp CI breach",
+      "before": "07 Dec: HashiCorp CI breach exposed Terraform and Vault release signing keys",
+      "today": "HashiCorp restricts releases and advises pausing automated upgrades",
+      "next": "Key rotation and release resumption"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Dependabot self-hosted runners will require Docker 23 or newer",
+     "summary": "GitHub Blog announces Dependabot self-hosted runners will require Docker 23+.",
+     "what": "Minimum Docker version raised.",
+     "why": "Older runners will stop working.",
+     "next": "Effective date in the GitHub changelog.",
+     "importance": 2,
+     "event_type": "PRODUCT_CHANGE",
+     "entities": [
+      "GitHub",
+      "Dependabot"
+     ],
+     "evidence": [
+      {
+       "item_id": "04789caff7ee0b43",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPakt4X1hYeHFfVWRGRVJLZlZzUl9tYjZqU3d0aXBsbTU0MjVuMmhJYXRwVUxoZFdrenM1QUhaS2lkREQ5RlltZ0hyeEl5a181ak5IeXJpSWZYQzVIbWRkcThuTHpvdzZYQWZWbC1kS19HS1RIZ0M4YXRray1UU1ROc2I5SkNOY0ROY1VKeFExZGFxRmlMLUdvdg?oc=5",
+       "source": "The GitHub Blog"
+      }
+     ],
+     "reclassified_from": "software-engineering.devops"
+    },
+    {
+     "headline": "Hugging Face rotates Hub SSH host keys with post-quantum key on 9 Dec",
+     "summary": "Hugging Face will rotate SSH host keys for hf.co, ssh.hf.space and ssh.hf.jobs on 9 Dec 09:00 UTC, adding a post-quantum host key; a correction warns OpenSSH older than 10.6 users not to add the ssh-mldsa44-ed25519 lines to known_hosts.",
+     "what": "Host-key rotation with PQ key and a known_hosts pitfall.",
+     "why": "Older clients can break known_hosts handling if they follow the wrong instructions.",
+     "next": "Rotation 9 Dec 09:00 UTC.",
+     "importance": 3,
+     "event_type": "SECURITY_CHANGE",
+     "entities": [
+      "Hugging Face",
+      "OpenSSH"
+     ],
+     "evidence": [
+      {
+       "item_id": "21baa3a3dd6fd4ff",
+       "url": "https://huggingface.co/blog/ssh-post-quantum",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google DeepMind launches Gemini Decisions API for millisecond multimodal choices",
+     "summary": "The Gemini Decisions API (gemini-decision-1) scores up to 1,000 yes/no, choice and rubric questions per request over mixed text, image, audio, video and PDF input in one forward pass, with median 150-250 ms latency and billing on input tokens only.",
+     "what": "New API returning calibrated probabilities instead of generated text.",
+     "why": "Suited to tool selection and model routing cheaply.",
+     "next": "Pricing and adoption.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google DeepMind",
+      "Gemini"
+     ],
+     "evidence": [
+      {
+       "item_id": "61ba9922d88a2d7a",
+       "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Cloudflare CLI cf 1.0 reaches general availability with 2,900 commands",
+     "summary": "cf 1.0 is now the recommended default CLI for Cloudflare, with over 2,900 commands generated from the API schema and structured JSON output for agents.",
+     "what": "GA of cf 1.0.",
+     "why": "Becomes the default for new and existing projects.",
+     "next": "Migration from wrangler-style tooling.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Cloudflare"
+     ],
+     "evidence": [
+      {
+       "item_id": "b7dfc2088c8bfefa",
+       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Amazon API Gateway adds API Portal to inventory APIs, MCP and LLM endpoints",
+     "summary": "API Portal discovers APIs behind API Gateway, ALB and CloudFront from AWS logs and config, flags which are MCP servers, A2A servers or LLM endpoints, and lists them as shadow APIs until promoted.",
+     "what": "New discovery feature, no agents or log forwarding needed.",
+     "why": "Helps find unmanaged AI endpoints.",
+     "next": "Rollout across regions.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS",
+      "API Gateway"
+     ],
+     "evidence": [
+      {
+       "item_id": "f8ed9c1a1b9c8ad3",
+       "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS STS adds OIDC federation controls over assumable roles and session duration",
+     "summary": "IdPs can now use AWS-namespaced claims in OIDC tokens to limit which IAM roles a principal can assume and set session name and maximum duration.",
+     "what": "New STS controls for AssumeRoleWithWebIdentity.",
+     "why": "Tightens CI/CD federation.",
+     "next": "Adoption by IdPs.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS STS"
+     ],
+     "evidence": [
+      {
+       "item_id": "fc973ce93e842d19",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google Nano Banana 3 image model adds exact colour and transparent export",
+     "summary": "Google introduces Nano Banana 3 with finer controls, transparent backgrounds, character consistency and multi-turn edits.",
+     "what": "New image model announced.",
+     "why": "Raises the bar for design tooling APIs.",
+     "next": "API availability.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "27ce1697ffd873f2",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google AI Studio can now generate full-stack Firebase Android apps in Kotlin",
+     "summary": "The AI Studio build agent generates Kotlin apps with Cloud Firestore, Google sign-in, keyless Gemini API access and an emulator with audio and HD video.",
+     "what": "Android app generation now includes backend.",
+     "why": "Moves from prototypes to production-ready scaffolds.",
+     "next": "Developer feedback.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google AI Studio",
+      "Firebase"
+     ],
+     "evidence": [
+      {
+       "item_id": "9367afa88899d900",
+       "url": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": "software-engineering.apis"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Aurora PostgreSQL 19.0 enters RDS preview with BM25 pg_textsearch",
+     "summary": "Aurora PostgreSQL 19.0 is in the RDS Database Preview Environment with the pg_textsearch extension for BM25 ranking to combine with pgvector for hybrid RAG search; Aurora DSQL previews always-online major upgrades to MVR 2026.1 on PostgreSQL 18.",
+     "what": "Two Aurora previews.",
+     "why": "Brings hybrid search into SQL and zero-downtime upgrades.",
+     "next": "GA dates.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon Aurora",
+      "PostgreSQL"
+     ],
+     "evidence": [
+      {
+       "item_id": "588ad6096995ea4c",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "73479216f4435d06",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cloudflare announces R2 pricing updates for 2027",
+     "summary": "Cloudflare's changelog posts updates to R2 pricing in 2027; the thread drew over 100 HN comments.",
+     "what": "Pricing change announcement.",
+     "why": "Affects storage cost planning.",
+     "next": "Effective dates.",
+     "importance": 3,
+     "event_type": "PRICING_CHANGE",
+     "entities": [
+      "Cloudflare R2"
+     ],
+     "evidence": [
+      {
+       "item_id": "7968dcae6a3e0fec",
+       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Firefox 162.0 adds streaming uploads and declarative push",
+     "summary": "Firefox 162 and ESR support streaming uploads and declarative push notifications and strips tracking parameters when copying a tab URL.",
+     "what": "Release.",
+     "why": "Web platform additions.",
+     "next": "Rollout.",
+     "importance": 2,
+     "event_type": "SOFTWARE_RELEASE",
+     "entities": [
+      "Mozilla Firefox"
+     ],
+     "evidence": [
+      {
+       "item_id": "087f0c3571e698e5",
+       "url": "https://lwn.net/Articles/1112323/",
+       "source": "LWN.net"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "LibreOffice reports record downloads and donations",
+     "summary": "The Document Foundation reports record downloads and donations.",
+     "what": "Milestone.",
+     "why": "Community funding signal.",
+     "next": "None.",
+     "importance": 1,
+     "event_type": "MILESTONE",
+     "entities": [
+      "LibreOffice"
+     ],
+     "evidence": [
+      {
+       "item_id": "439133a7d6540fb9",
+       "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+       "source": "Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "HashiCorp key rotation and release resumption",
+  "Hugging Face SSH host-key rotation 9 Dec 09:00 UTC",
+  "Cloudflare R2 pricing effective dates"
+ ]
+}

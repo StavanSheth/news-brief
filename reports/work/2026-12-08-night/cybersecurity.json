@@ -1,0 +1,612 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.cves",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft's December Patch Tuesday fixes 1,300+ flaws but leaves Exchange zero-day open",
+     "summary": "Outlets agree on a very large December release including actively exploited zero-days and a critical .NET flaw dubbed NemesIIS, but differ on counts (BleepingComputer headline 1,541 flaws and four zero days; SecurityWeek and Dark Reading 1,300+, two exploited zero-days). The Exchange OWA zero-day was not patched.",
+     "what": "Microsoft shipped its last 2026 monthly security update on Tuesday.",
+     "why": "Record-scale patch volume strains defenders, and the unpatched Exchange flaw stays on mitigation only.",
+     "next": "Whether Microsoft ships an Exchange fix before CISA's remediation deadline.",
+     "importance": 4,
+     "event_type": "PATCH_RELEASE",
+     "entities": [
+      "Microsoft",
+      "Exchange Server"
+     ],
+     "evidence": [
+      {
+       "item_id": "09d15aa7c4134242",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkZTcTZQdGVSLXFuQ2RhSnFMNUV6OTg5OEhPYmpmTjBwTzV3UjdMZEEyQ2xEcTlaeHhDcmpKcmpRUW5ZQVdPaGNhOWhCblFnaGwyQVZWOFlQX0tzRUNtNWJaTU1keFpmb0pWek1aS3c0SFQ3NF9uU0J2eHFSTFB2aGVuRlJleEhJRzVBaTNpUWF4bC12eUkyVVdVM2RVTmpKN1RyYUM3QVlDYWtHR21sblNtUUY4dkZLcVRn?oc=5",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "1afabc21527d9963",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGs4OTUtZEJnN0JTM1p6QXNiS2tMWFkxR21vNUc1QjJEZ0RVVzlMMFFlRThRM1NsRmVBTnhWZGhHTzFnQUR1bTlSZ2YyT3pQb0dKWmMxcmRFek94cHRiUF9BaUptcmJSR3NIbWlGMzhXMVhVeTBNQkppc05OMW9BRm1OamE5TnhJenc1SlVYLWt4am5JcllCemdyWE5KLXBPSjd5RNIBqgFBVV95cUxQUmhHQks0LTN0YWhsX3ZsVDhBdnVkY2lYNU1TYnFKelQtOGtxTnhJUjItRTdpWXRjeW1HT09HZVBQbFlzcGp4UjAwejgxYmN5UXl5T1FpZDFzbTFZZzdIcnJqX0l5RzVxWXBmczJNdzlzNVVKNXdUMDFtMUZFcVFtdkJHZWxhODV0cjlFcFp1N0h3MmYtOXRvUGxmcEFqRVZYZVVmNWo4Yi1NUQ?oc=5",
+       "source": "SecurityWeek"
+      },
+      {
+       "item_id": "a465374b2f2145dc",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOEFZZ2pVS28xR1dHcXhFSWNiVnRkWXp6S042dnZlVGRUZmFXMDRzUHFvT2YyelBuSDBXd0hNLUlYTGd0U05BblBEZXkyTHFEZloxVUpwc1R3N2YyS1pWSDJ1ZURnWmpBS2xkS0oyM1NOUzdXQzhyRm91MW5KWXBURHd6cVRrZko3eGttTjdyQzhxaExkN0xmTEtyYkZMSEphcVJoMVRUVElnbHRXLU9GTVY4RWEwRXlVVmVFZE1Kb1EwUmwtdHc?oc=5",
+       "source": "Qualys"
+      },
+      {
+       "item_id": "466f8486f41873cd",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "SAP fixes 61 vulnerabilities in December release",
+     "summary": "A Howl.Link aggregator headline reports SAP's December patch release addressed 61 flaws. Single source, headline only.",
+     "what": "SAP monthly patch day.",
+     "why": "Routine but relevant to enterprise ERP teams.",
+     "next": "Details on critical items.",
+     "importance": 2,
+     "event_type": "PATCH_RELEASE",
+     "entities": [
+      "SAP"
+     ],
+     "evidence": [
+      {
+       "item_id": "0e1cf35557321d6e",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5WMWFlZ1V0eURaTDdFUjhlajdIOUxGYmIzU0lWVWxIYzlFak1YM2xjVFlwOFhycWl2MWhB?oc=5",
+       "source": "Howl.Link"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CISA adds actively exploited Exchange OWA flaw CVE-2026-145693 to KEV",
+     "summary": "CISA says an unauthenticated attacker can send a crafted email that runs script in a user's Outlook Web Access session (CVSS 9.3); Microsoft has no permanent patch and relies on an emergency mitigation, with a federal fix deadline of 10 Dec per other outlets.",
+     "what": "KEV listing came Monday after Microsoft's warning of exploitation; Patch Tuesday did not include a fix.",
+     "why": "Email-delivered, no-auth exploitation of widely deployed Exchange servers.",
+     "next": "A permanent update and any victim or actor attribution (unconfirmed).",
+     "importance": 4,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "CISA",
+      "Microsoft",
+      "Exchange Server"
+     ],
+     "evidence": [
+      {
+       "item_id": "cfb9986f3870a096",
+       "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "1afabc21527d9963",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGs4OTUtZEJnN0JTM1p6QXNiS2tMWFkxR21vNUc1QjJEZ0RVVzlMMFFlRThRM1NsRmVBTnhWZGhHTzFnQUR1bTlSZ2YyT3pQb0dKWmMxcmRFek94cHRiUF9BaUptcmJSR3NIbWlGMzhXMVhVeTBNQkppc05OMW9BRm1OamE5TnhJenc1SlVYLWt4am5JcllCemdyWE5KLXBPSjd5RNIBqgFBVV95cUxQUmhHQks0LTN0YWhsX3ZsVDhBdnVkY2lYNU1TYnFKelQtOGtxTnhJUjItRTdpWXRjeW1HT09HZVBQbFlzcGp4UjAwejgxYmN5UXl5T1FpZDFzbTFZZzdIcnJqX0l5RzVxWXBmczJNdzlzNVVKNXdUMDFtMUZFcVFtdkJHZWxhODV0cjlFcFp1N0h3MmYtOXRvUGxmcEFqRVZYZVVmNWo4Yi1NUQ?oc=5",
+       "source": "SecurityWeek"
+      },
+      {
+       "item_id": "web-f900539cb7ca",
+       "url": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+       "source": "Security Affairs"
+      }
+     ],
+     "thread": {
+      "id": "exchange-owa-zero-day",
+      "title": "Exchange OWA zero-day CVE-2026-145693",
+      "before": "07 Dec: Microsoft warned of an exploited Exchange OWA zero-day with no patch and the flaw received CVE-2026-145693",
+      "today": "CISA adds it to KEV; December Patch Tuesday leaves it unpatched",
+      "next": "Permanent fix; CISA deadline 10 Dec"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NemesIIS .NET flaw called first real, impactful AI-assisted vulnerability",
+     "summary": "Researcher Kevin Beaumont argues NemesIIS, patched in December Patch Tuesday as a critical .NET flaw, is the first genuinely impactful vulnerability found with AI assistance. Detail beyond the headline is thin.",
+     "what": "DoublePulsar post plus Dark Reading's Patch Tuesday coverage.",
+     "why": "Marks AI-assisted bug discovery reaching production-critical software.",
+     "next": "Exploitation reports and further AI-found flaws.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Kevin Beaumont",
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "4e6fd976d8985394",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0hwZTNNU0dFQUpCZXFvSU1qTHZjVmx4THYxLWxNVlNtZmdwcHBMaV9DWENab3NNZHVKbW9NQlVIMzJrUTRyZktDQS11dmhpRHNIbWFBTnYwUk1zQzBIUHRzRllsM1JxYVVpRXFpQkZXaVFwbDlueTkzb00wMWRjc2hUVDhwcU01SEZ4d3FCLWJ2dE1wMk1jaEllaERKOF9yd195Y1B4RFlFek9zdllB?oc=5",
+       "source": "DoublePulsar"
+      },
+      {
+       "item_id": "466f8486f41873cd",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": {
+      "id": "ai-assisted-attacks",
+      "title": "AI-assisted attacks and discoveries",
+      "before": "07 Dec: AI-assisted attacks featured in DoorDash and Apereo incidents",
+      "today": "AI-assisted vulnerability discovery cited in Microsoft's patch release",
+      "next": "More AI-assisted findings"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Researchers find 100+ flaws in widely used MCP servers",
+     "summary": "Dark Reading reports over 100 vulnerabilities in popular, often vibe-coded MCP servers that could let attackers manipulate AI systems and reach corporate networks.",
+     "what": "Research summarised by Dark Reading.",
+     "why": "Agent tool servers are a weak, fast-growing attack surface.",
+     "next": "Vendor fixes.",
+     "importance": 3,
+     "event_type": "RESEARCH_RELEASE",
+     "entities": [
+      "MCP"
+     ],
+     "evidence": [
+      {
+       "item_id": "1140079e590bbc83",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "OpenAI outlines coordinated response as AI speeds vulnerability discovery",
+     "summary": "OpenAI says AI is surfacing bugs in decades-old software and the pace is pressuring maintainers and defenders; post describes scaling coordinated disclosure.",
+     "what": "OpenAI blog post.",
+     "why": "Vendor view on handling a surge of AI-found vulnerabilities.",
+     "next": "Concrete programs.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "ed1489c8631c87b3",
+       "url": "https://openai.com/index/vulnerability-response-with-ai",
+       "source": "OpenAI News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Woolworths hit by second cyber incident in a week; online orders refunded",
+     "summary": "The Guardian reports Woolworths' website and app went down in a second attack, with refunds for online orders and cited leaks of five million customers' and 335,000 employees' details. Web search confirms a 4 Dec disclosure of about 14 million member records but not the second attack or the five million figure, so figures conflict.",
+     "what": "Guardian and Wikipedia current-events entry on 8 Dec.",
+     "why": "Large retail breach with escalating disruption.",
+     "next": "Official figures and restoration.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Woolworths"
+     ],
+     "evidence": [
+      {
+       "item_id": "0f36e05ed7a16853",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzlnQm9DdWt2TS1WMFBIckZHYWRnblZMdGdSaU90cVJiSWtyaEFlS0pWbHVjcXBJaUwtSWZjUzRpWkdKdWlSWTJLZTRwQ3Z3OGtwWldpTUhqOXljaGVQcXJoRklnTGhLWWZkUlJUeERURmNFZm11Um9Zc0Ywenc0SDFPMmlnQ1pwdnRIa1FvMklXd3VzWVVRQ0ZvdlhSMXlKUHNSczh5QWtiaVZ6NFlUWjVBdXMxcVp2STh1SmJWNUJuSXZtNG9kcDJWUHE?oc=5",
+       "source": "The Guardian"
+      },
+      {
+       "item_id": "496b9652579b0492",
+       "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+       "source": "''The Guardian'' (via Wikipedia Current events)"
+      },
+      {
+       "item_id": "web-cecc1078847c",
+       "url": "https://itnews.com.au/news/woolworths-group-customer-database-breached-630876",
+       "source": "iTnews"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "JPMorgan investigates alleged data breach, finds no evidence of a leak",
+     "summary": "Reuters headline says the bank is probing a breach claim and has so far found no evidence of leaked data. Single source, headline only.",
+     "what": "Reuters via Google News.",
+     "why": "Unverified claim against a major bank.",
+     "next": "Outcome of the investigation.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "JPMorgan"
+     ],
+     "evidence": [
+      {
+       "item_id": "6c072ea67712d3fc",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "HashiCorp restricts software releases after CI-system attack",
+     "summary": "Aggregator headline says HashiCorp limited releases after a CI-system compromise. Single source; follows 7 Dec reporting of a GitHub breach exposing Terraform and Vault release keys.",
+     "what": "Howl.Link headline.",
+     "why": "Supply-chain risk to widely used infrastructure tooling.",
+     "next": "Key rotation and release resumption.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "HashiCorp"
+     ],
+     "evidence": [
+      {
+       "item_id": "ba7e5657ad5d724c",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FRWFfVWFORkdIQjRVbGxlV2NsMU1oeWk4MzloRXNLajFoMzBWMW9vbDZDTUY2dWhXZEpB?oc=5",
+       "source": "Howl.Link"
+      }
+     ],
+     "thread": {
+      "id": "hashicorp-breach",
+      "title": "HashiCorp release-key breach",
+      "before": "07 Dec: HashiCorp GitHub breach exposed Terraform and Vault release keys",
+      "today": "Releases restricted after CI-system cyberattack",
+      "next": "Resumption of signed releases"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "DoorDash breach coverage continues; Uber sued after AI-agent vendor reports breaches",
+     "summary": "KTAR asks the extent of the DoorDash breach, previously reported at 274 million email addresses; Bloomberg Law reports Uber was sued after an AI-agent vendor reported several breaches. Headlines only.",
+     "what": "Follow-ups from local and legal outlets.",
+     "why": "Litigation and AI-vendor risk emerging from the incidents.",
+     "next": "Class-action filings.",
+     "importance": 2,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "DoorDash",
+      "Uber"
+     ],
+     "evidence": [
+      {
+       "item_id": "277a48379afaea3a",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWFxMmszVnlkNWt1UUpycjk3QWpfR0ROS00tbkx5RENfYkpHeVBFMVJhQ0ZBdnNrZFFIaFJwZnZUQnFaYVc0ak1oWWdMLXhFWEwwdVc2V2pQSm1Vc2lkOUFicTd5VGtONkd3dG5ZYzZIalZ2QTV4NXlQVlhKWTZkcy1kTmU5ZFFteU9fdmdlOEpZZU5WU2hGazk0ZDNvWXl5TFFBWUZialVvamc?oc=5",
+       "source": "KTAR News 92.3 FM"
+      },
+      {
+       "item_id": "5809954427a21a55",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeldnM2k4TkxRTTFEZUt6TFdsTXZ4a3ZKNmRhM0toRG8zRFBKbWY2Y0czaUVwNVlpbmxvM29mZ1ozSDJSNFdKandQMEMyb1VoN2Q3TGFoZktvam00UHF4U1JMRDY2MVRSdHNWR1dOSXNiME9vVkFJQjhHUGpXdWpBdzAtcmp1ZGFkV0o1QmR4VXI3eUFIbmxzbENGZ21waTJFM1hZNWc3SnN1NnhkYlNTX2lvQnkxV2lP?oc=5",
+       "source": "Bloomberg Law News"
+      }
+     ],
+     "thread": {
+      "id": "doordash-breach",
+      "title": "DoorDash breach",
+      "before": "07 Dec: DoorDash breach reportedly hit 274 million email addresses",
+      "today": "Local coverage on extent and Uber suit tied to AI-agent vendor breaches",
+      "next": "Lawsuits and official counts"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ransomware on shipping lines, ports and shipyards up 224% in 2026",
+     "summary": "A maritime cyber report cited by gCaptain says attacks more than tripled and are reaching ships at sea as connectivity grows. Single source.",
+     "what": "gCaptain report coverage.",
+     "why": "Maritime exposure rising alongside port incidents such as Transnet.",
+     "next": "Sector responses.",
+     "importance": 3,
+     "event_type": "REPORT",
+     "entities": [
+      "gCaptain"
+     ],
+     "evidence": [
+      {
+       "item_id": "910102019df9e4b2",
+       "url": "https://gcaptain.com/ransomware-attacks-on-shipping-lines-ports-and-shipyards-surge-224-as-threat-reaches-ships-at-sea/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": {
+      "id": "transnet-cyberattack",
+      "title": "Transnet and port cyberattacks",
+      "before": "07 Dec: LG battery plants and South African ports operator hit by cyberattacks",
+      "today": "Report finds maritime ransomware surge",
+      "next": "Transnet recovery"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "LawfulRAT Rust macOS stealer hides remote access behind a virtual display",
+     "summary": "BleepingComputer describes new Rust-based macOS malware that mimics system components and lets operators control browsers remotely.",
+     "what": "Single source.",
+     "why": "Rare sophisticated macOS RAT.",
+     "next": "Detections.",
+     "importance": 3,
+     "event_type": "MALWARE",
+     "entities": [
+      "LawfulRAT"
+     ],
+     "evidence": [
+      {
+       "item_id": "06e9889f2f7d27b1",
+       "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Mops Stealer campaign fakes GitHub legitimacy, then pushes 3,500+ malicious repos in a day",
+     "summary": "Dark Reading says operators built fake activity for months before a burst of 3,500+ repositories. Single source for these figures; web search found related MopsStealer coverage with different counts (487 repos).",
+     "what": "Dark Reading report.",
+     "why": "Fake-reputation tactics defeat repo trust signals.",
+     "next": "Takedowns and counts.",
+     "importance": 3,
+     "event_type": "MALWARE_CAMPAIGN",
+     "entities": [
+      "Mops Stealer",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "d0c18a1b7896d205",
+       "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+       "source": "Dark Reading"
+      },
+      {
+       "item_id": "web-55c4a768f64b",
+       "url": "https://hackread.com/trojanpony-mopsstealer-fake-ai-coding-skills-github/",
+       "source": "Hackread"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Mirai accounts for 92.9% of unique payloads against edge devices",
+     "summary": "Dark Reading cites a 12-month dataset showing the decade-old botnet still dominates IoT/OT attacks.",
+     "what": "Single source.",
+     "why": "Persistent patching gaps.",
+     "next": "None.",
+     "importance": 2,
+     "event_type": "REPORT",
+     "entities": [
+      "Mirai"
+     ],
+     "evidence": [
+      {
+       "item_id": "40bf3e8d81564c4d",
+       "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.campaigns",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ExtendThemes supply-chain attack creates rogue WordPress admins",
+     "summary": "Poisoned notification feeds in eight ExtendThemes plugins ran malicious JavaScript that created administrator accounts.",
+     "what": "BleepingComputer report.",
+     "why": "Plugin supply-chain compromise of WordPress sites.",
+     "next": "Patches and cleanup.",
+     "importance": 3,
+     "event_type": "SUPPLY_CHAIN_ATTACK",
+     "entities": [
+      "ExtendThemes",
+      "WordPress"
+     ],
+     "evidence": [
+      {
+       "item_id": "67eacec2ed8a1757",
+       "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "531 websites use prompt injection to make AI coding agents leak Git repositories",
+     "summary": "The Hacker News describes an indirect prompt-injection campaign across 531 domains trying to get coding agents to push repo data to a third-party domain.",
+     "what": "Single source.",
+     "why": "Concrete in-the-wild attack on coding agents.",
+     "next": "Agent vendor mitigations.",
+     "importance": 3,
+     "event_type": "CAMPAIGN",
+     "entities": [
+      "AI coding agents"
+     ],
+     "evidence": [
+      {
+       "item_id": "32abeb0b4bac1e4b",
+       "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic blocks Claude from cryptanalysis amid fears of an ECC weakness",
+     "summary": "Anthropic's updated usage policy bars developing new ways to break widely used cryptography; BleepingComputer ties it to reported concern over a weakness in elliptic curve cryptography, and TechCrunch explains the wider fears since Thanksgiving.",
+     "what": "Policy change announced Tuesday.",
+     "why": "AI cryptanalysis worry is shaping vendor rules and migration timelines.",
+     "next": "Other labs' policies and NSA action.",
+     "importance": 4,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Anthropic",
+      "NSA"
+     ],
+     "evidence": [
+      {
+       "item_id": "7538cc8cd7e3f0a0",
+       "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "433d32e698ddc97a",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "f5e1e1caf7dae23f",
+       "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "nsa-ai-slowdown",
+      "title": "NSA push to slow AI",
+      "before": "06 Dec: OpenAI and Anthropic accelerated encryption overhaul to 2027",
+      "today": "Anthropic writes a cryptanalysis ban into its usage policy",
+      "next": "Other labs' policies"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Formal raises $35M from a16z and Thrive for AI security",
+     "summary": "Crypto founder Mokhtar Bacha's startup Formal raised $35M to tackle AI's fundamental security problem.",
+     "what": "TechCrunch funding report.",
+     "why": "Investor interest in AI security.",
+     "next": "Product details.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "Formal",
+      "a16z",
+      "Thrive"
+     ],
+     "evidence": [
+      {
+       "item_id": "dc1d9c0bcefe2312",
+       "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.security-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GitHub ships gh secure CLI to enable core repo security settings in one pass",
+     "summary": "Free GitHub CLI extension switches on core security settings for a public repository.",
+     "what": "GitHub blog.",
+     "why": "Lowers effort for maintainers.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_LAUNCH",
+     "entities": [
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "03c2db5bfcdf675f",
+       "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+       "source": "GitHub Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Opinion: EU is advancing Chat Control by the back door",
+     "summary": "Essay argues the EU is pursuing mass surveillance despite petitions and expert letters. Opinion only.",
+     "what": "Hacker News front page link.",
+     "why": "Encryption-policy debate.",
+     "next": "EU Council steps.",
+     "importance": 2,
+     "event_type": "OPINION",
+     "entities": [
+      "European Union"
+     ],
+     "evidence": [
+      {
+       "item_id": "22407ea86eed673a",
+       "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.malware"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-tzsInx2b0wY",
+   "url": "https://www.youtube.com/watch?v=tzsInx2b0wY",
+   "channel": "John Hammond",
+   "title": "Industrial Control Logic",
+   "transcript_state": "available",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "points": [
+    "Demo of manipulating an industrial controller via its HMI",
+    "The tower pump toggles quickly as requests hit the HMI",
+    "The overarching controller keeps pushing values from its ladder logic every second so the pump does not actually turn on despite flooding requests"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Permanent Microsoft fix for Exchange CVE-2026-145693 and CISA's 10 Dec deadline",
+  "Woolworths official breach figures and service restoration",
+  "Other AI labs' policies on cryptography research"
+ ]
+}

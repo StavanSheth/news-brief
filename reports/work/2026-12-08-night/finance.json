@@ -1,0 +1,432 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Fed expected to hike again at final 2026 meeting as markets eye 2027 path",
+     "summary": "Bloomberg, CBS and Reuters coverage ahead of the Fed's last decision of the year say another rate hike is expected on Wednesday, with Trump hostile to it; CBS asks how many more hikes could follow in 2027. A PBS item describing a Warsh press conference 'after the decision' is dated 8 Dec and conflicts with the Wednesday timing, so it is treated as unreliable.",
+     "what": "Fed decision due Wednesday 9 Dec with a hike widely expected; gold slipped as traders positioned.",
+     "why": "Sets the tone for the year-end round of global central-bank hikes and for 2027 rate expectations.",
+     "next": "Fed statement, Warsh press conference and updated projections on 9 Dec.",
+     "importance": 4,
+     "event_type": "CENTRAL_BANK_POLICY",
+     "entities": [
+      "Federal Reserve",
+      "Kevin Warsh",
+      "Donald Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "22420e89827170f5",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZFo5UGN1eG1UbXFPb0IxSGpCMXJNLVBDdldyNGNCdTBIT3FIWEFmV2h1NGZmV0pQTXg2N3NiZTNsSTA0dGpVNE5BWEljWGFRZXpoRnk2dE5qaU8xRy1EeXVleDRWb09leC1ObF9KMFp4TFpKU1FqU2JBbFN1bllJM3NTNkJlc2NURVVQVU5VUzlRZUhKM05EcUlaZVVQa2tQbXdIdGlvbGF0X1hUeFRnUlJfLUNqcDQ?oc=5",
+       "source": "Bloomberg.com"
+      },
+      {
+       "item_id": "aec9983c8f0ff6ec",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
+       "source": "CBS News"
+      },
+      {
+       "item_id": "0b474d201e0330d2",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "thread": {
+      "id": "fed-dec-2026-hike",
+      "title": "Fed December hike",
+      "before": "07 Dec: multiple outlets said a Fed hike was anticipated this week alongside US inflation data",
+      "today": "Eve of decision: hike still expected; focus shifts to how many hikes follow in 2027",
+      "next": "Decision and Warsh press conference 9 Dec"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Morningstar asks whether Bank of England keeps hiking into next year",
+     "summary": "Morningstar frames the BoE as already in a hiking cycle and questions whether it continues in 2027; follows the earlier UBS call for a December hike.",
+     "what": "Analysis piece on the BoE rate path after the UBS December-hike forecast.",
+     "why": "Signals the BoE hiking debate is moving from December to 2027.",
+     "next": "BoE December decision.",
+     "importance": 2,
+     "event_type": "CENTRAL_BANK_POLICY",
+     "entities": [
+      "Bank of England",
+      "Morningstar"
+     ],
+     "evidence": [
+      {
+       "item_id": "64ed3c7ab8135ccc",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclE4d1dhbFdLVFo2bkFqUmMzamdmaXdrUDQwNVRDUkpaRXR6Wmtuc1dZTkk5MW1aNUdsNENkWUEzOHdMekZGQlYyMXBqeWE2U1hBSjEtWUdTdWQ2UXVjckdDM3NVSFZJUVlobkl4Q1ZMeTZLS1VOX2hmaU0xSE1RbFZteGlVY3NWb1NtaU9iZzBPYjdZREczcERyRU1rQTU4?oc=5",
+       "source": "Morningstar"
+      }
+     ],
+     "thread": {
+      "id": "boe-dec-2026-hike",
+      "title": "Bank of England December hike",
+      "before": "07 Dec: UBS saw the BoE raising rates in December",
+      "today": "Morningstar debates whether hikes continue into next year",
+      "next": "BoE December decision"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ECB's Lane says eurozone growth of about 1.2% is resilient despite oil shock",
+     "summary": "In an ECB-published Le Monde interview, Lane says eurozone growth around 1.2% this year is fairly robust given the energy shock, aided by German fiscal stimulus and final-year NextGenEU spending, and expects low growth to continue.",
+     "what": "Lane interview (conducted 5 Dec, published 8 Dec) on growth resilience.",
+     "why": "Context for the ECB's expected December hike, following Nagel and Moulin comments.",
+     "next": "ECB decision next week.",
+     "importance": 2,
+     "event_type": "CENTRAL_BANK_POLICY",
+     "entities": [
+      "ECB",
+      "Philip Lane"
+     ],
+     "evidence": [
+      {
+       "item_id": "7547f1ebafbfe780",
+       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+       "source": "ECB press releases"
+      }
+     ],
+     "thread": {
+      "id": "ecb-dec-2026-hike",
+      "title": "ECB December hike",
+      "before": "07 Dec: Nagel said a hike next week should not surprise; 06 Dec Moulin called it probably necessary",
+      "today": "Lane stresses growth resilience despite the oil shock",
+      "next": "ECB decision next week"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.inflation",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.gdp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Japan's Q3 GDP contraction widens on weak exports and inventories",
+     "summary": "Reuters reports Japan's third-quarter GDP contraction was revised wider, driven by weak exports and inventories.",
+     "what": "Japan Q3 GDP contraction widened.",
+     "why": "A deeper contraction complicates the BOJ's planned rate rise to 1.5% flagged on 6 Dec.",
+     "next": "BOJ decision next week.",
+     "importance": 3,
+     "event_type": "ECONOMIC_DATA",
+     "entities": [
+      "Japan",
+      "Reuters",
+      "Bank of Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "026a7c52da67743e",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktveG9CZWlSWjAwdWFmRVpHdVdTOFpSV1JlRGVWa1pWRjhjSDlSQmlPWERJUkE3QmEzMnYyeG5JTkF1Q2RRV2lzcDVaS0FQajNTUWlrV1JFOEZMSFNOSkVCV1F1NlR0ZlJjRzlpOFU3UGQ0cDJBS1FaVHZ5U1FFSHZYT1liUnNRbXAzeWRMbG9rVFlsaW9Ccg?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.employment",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Wall Street rebounds as tech and cybersecurity lead; Dow up 313 points",
+     "summary": "Invezz says the Dow closed 313 points higher on a tech-led rebound; CNBC notes AI-infrastructure names still struggling while Apple, Amazon, Meta and Microsoft helped, and the S&P 500 is down more than 5% in Q4.",
+     "what": "Tech-led rebound ended a two-session losing streak.",
+     "why": "Q4 is on track to be negative on losses tied to the AI trade.",
+     "next": "Fed decision 9 Dec.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Dow Jones",
+      "S&P 500",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "1636c214d2032885",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUGdGRXdWWENRZTdVR1BTYVBFdmJPaGJLMk9jLVFTbDExYXBTNEJEcl9oQ3JRVE05MXJCbUx4REVUbDF1dWlnVl9fS1JyazhmaFpsYWlRRFB3MjdEXzJHeHNVY0tpMi1kaHV6aG85OHdaZFZlYTlGcWpfbGs0V3FUN1dRWW1mWUNwY0NiRGFSa09hMGQ3eXA5WTc3OFhuZzZxeWtTNHZfd1NVVGxuQnJpOWZtbXZ5aXM5MUhz?oc=5",
+       "source": "Invezz"
+      },
+      {
+       "item_id": "41b8a3e57ea03169",
+       "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "a13a7568d7c402c8",
+       "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Lululemon shares fall after-hours on Q3 earnings and revenue decline",
+     "summary": "Moomoo reports Lululemon fiscal Q3 earnings and revenue fell, with shares dropping after hours; Seeking Alpha says the new CEO is retreating from shoes.",
+     "what": "Lululemon missed on the quarter; new CEO narrowing priorities.",
+     "why": "Shows consumer discretionary strain.",
+     "next": "Guidance and CEO strategy details.",
+     "importance": 3,
+     "event_type": "EARNINGS",
+     "entities": [
+      "Lululemon"
+     ],
+     "evidence": [
+      {
+       "item_id": "4dd356a4899a41f7",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZlQ5UXczOXMtM1lmdTNvSDBidkkxbTQtVUxlbm1iNTZZM0t0cF91bTU0aDRqbkNpenAwNXdtLWZDdjBBVzB4ZUwwbnh1VmYzbVVHY3ltREVLX3JHQzFpV0xuVFFVQjhYMmt1ZHo3RHMzRFpCOGprVmVCSEpDNFNHNzIxSURETEZFVk1nR2ozTERsRExXbHdxaTRmdWt4VFhpQ3A3SlVMb0c2MktXZEE3YkdGbEs?oc=5",
+       "source": "Moomoo"
+      },
+      {
+       "item_id": "0bc60badd6e1497e",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT1d2bG5ManYtNnhIMlVHeGhqcGJRLTFHSW5Yb0VjVFgyNWFQTW5fbDlmdTJ5cFZRUXRfamdDNURhNUR6NUs2NXBxdy1VaUFQd2ZaRnhIcTN3cERPV05xWHBOU2VnZXNUVWtDNl90U21XNmx6azA3WUxxUzNDSVlsWUFTUVE1UE5HaWNWMWlGUl8zUmFBcmxjVjB3NGRHMTNMQktCbTZLeV80OGd3?oc=5",
+       "source": "Seeking Alpha"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "House Republicans push stock trading ban before Democrats take control",
+     "summary": "Two GOP proposals could reach the House floor this week; neither forces lawmakers to sell existing holdings, which Democrats oppose, and Democrats plan their own bill next month.",
+     "what": "Last-ditch GOP effort in the 119th Congress.",
+     "why": "Bipartisan appetite for restricting congressional stock trading.",
+     "next": "House vote this week.",
+     "importance": 3,
+     "event_type": "POLICY_ANNOUNCEMENT",
+     "entities": [
+      "US House",
+      "Republicans",
+      "Democrats"
+     ],
+     "evidence": [
+      {
+       "item_id": "8b74ea66419c46fe",
+       "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "UK Conservatives pledge to scrap stamp duty on most share purchases",
+     "summary": "The Conservatives say stamp duty on most company shares should be abolished to boost investment.",
+     "what": "Opposition party pledge on share stamp duty.",
+     "why": "Would cut trading costs for UK-listed companies if enacted.",
+     "next": "Government response.",
+     "importance": 2,
+     "event_type": "POLICY_ANNOUNCEMENT",
+     "entities": [
+      "Conservative Party"
+     ],
+     "evidence": [
+      {
+       "item_id": "9953666cc23a9b4b",
+       "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US 10-year yield back above 5% as investors urged to revisit bonds",
+     "summary": "CNBC says Treasury yields have risen steadily into year-end with the 10-year back above 5%, as the S&P 500 heads for a losing Q4.",
+     "what": "10-year Treasury yield above 5%.",
+     "why": "High yields are drawing investors toward bonds as equities wobble.",
+     "next": "Fed decision effect on yields.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "US Treasury"
+     ],
+     "evidence": [
+      {
+       "item_id": "a13a7568d7c402c8",
+       "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Milei floats sovereign bond buyback after Argentina debt rout",
+     "summary": "Buenos Aires Times and Bloomberg report Milei is considering buying back sovereign bonds after a selloff in Argentine debt.",
+     "what": "Buyback floated after rout.",
+     "why": "Tests Argentina's market access.",
+     "next": "Details and timing of any buyback.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Javier Milei",
+      "Argentina"
+     ],
+     "evidence": [
+      {
+       "item_id": "6606ee196f94709a",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbmhLSmwtVkhkc1hWdFVWc2JHaFNGWnQ0SERQdXpaWEcwa002X2w5MkpqVkZhMW9QNjVMUXZmSzg0M29vcVZyX1lVUHNXXy14TEtaTXB2eG9BZnpmMGhyOTRQR2RaU1lyMHVibkYxVHB2ZHlPcEZGaEFLWXROX2dxVGhZXzhjMFlrM2gydkRzc2lvNHNDVzJ0cnFXY3d5TENZbjhyYTdXZ2hLRDTSAbABQVVfeXFMUFhkUHBTa1FqWWpfU3RBTnNrUWRhUGJYM3dPeEdiR1BLUHZJRzUzQ2t1MXI1b3lLekloOExuTFNLSC1qVnEyNDM4LTNSY01Odm9XdVpYVTVRM2ZVUFR6LWJBTzNXTGctZW9EcVN4VWpWNFdSUTBnZVYwdVg5THp2THluN0cxYTM3MC1PbWVVT0NRaF84MERPRlhLaFpUTGlmb0JDRWR4QklEYy05WExMdVU?oc=5",
+       "source": "Buenos Aires Times"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Oil near $89 on Iran-US stalemate; Brent down ~$5.50 in three days",
+     "summary": "investingLive says oil holds near $89 with a surprise crude stock build; FreightWaves says Brent fell almost $5.50/barrel in three days to Monday and US retail diesel fell 18.8 cents to $5.286/gal, lowest since 10 Aug. TradingView cites dollar strength and risk-off mood; Basra crude jumped against the trend.",
+     "what": "Crude and diesel fall on glut and risk-off; analysts doubt the decline lasts.",
+     "why": "Lower fuel costs feed inflation expectations and fuel surcharges.",
+     "next": "Iran-US talks, crude inventories.",
+     "importance": 3,
+     "event_type": "COMMODITY_PRICE_MOVE",
+     "entities": [
+      "Brent",
+      "Chevron",
+      "Iran",
+      "US"
+     ],
+     "evidence": [
+      {
+       "item_id": "90e8aa2dd8c2de33",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjdxMUdWa3ljTmhybllrWmVndEFmVUFIYkM5bkFXcHJtQ056ZTkxMWN3Ui05R1BocmlhbEMyUktmNlZYX29fd0FoWVhUWlBkWjQyS3pXcnV4ME94bXZFZlBSNE5UZXNYdUNRbmpvQlk3Qm9RWVFkUnBNMVRyYUE1QjVlUFlCdnVHYXlpalB5NXNOV1hxaUg3QXZUWVFTd2tXWXVYXzA0VmpaOUstMWUzN1NGanBTR2lTZ0pzQkZqVVRrQ1U?oc=5",
+       "source": "investingLive"
+      },
+      {
+       "item_id": "491f83c43739edf7",
+       "url": "https://www.freightwaves.com/news/diesel-prices-continue-to-fall-chevrons-wirth-doubts-new-normal",
+       "source": "FreightWaves"
+      },
+      {
+       "item_id": "db73dedb114f0a03",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb3VMMGFkWXdHMEpIT1FQSHFtendKaEt4d01JcGI1NHRVRnNSc0V1ZkRISFhVa25fV0N5eTdRX3FtRGNMNW1hTTVCdU5DNnhjSFRETmN1dzBjMkFuS1YxOWZ0aHBqM1JrdWVNV3RrclhHcElJUXBqbm5INm5MeldaNC15UElxTU51VWI1Sm1LS21hSkZJbUctWVUxbnNYdUlTUmw2dVdrTE51dEhCRnRtQjVxM0ppY3VVbVIzcnQzT2dFWDgyUkE?oc=5",
+       "source": "TradingView"
+      },
+      {
+       "item_id": "65df0699d08a91df",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQnhJSzE0S0EwX0c1ZDhFTURtSHpPcTQ2WE1uOERyQ05VVDdCcmpTTEpIOWppYWZRR2EwM01ORDVHYXlyc1VZZ0tDZFc2bUt1bmdXN2syVW1NQWp2d24ydU1yU0MwLTNRNFkxQk1IOV9WSnFBakVEcGI4VU1YTzRXdENHUDU1RWxuZWd0VXdEbFp6QWVROFBOYTRHenJvQzFDdGdiWlRITHBOZEJyejR5M21FWFdpeUs0TUNsV1FFNTBScEJwdmxtUWdDV0w4V2VnaEluMQ?oc=5",
+       "source": "صوت الإمارات"
+      }
+     ],
+     "thread": {
+      "id": "crude-glut-dec-2026",
+      "title": "Crude pressured by glut fears",
+      "before": "07 Dec: crude pressured by risk-off mood and global glut fears",
+      "today": "Brent down ~$5.50 in three days, near $89",
+      "next": "Inventories and Iran-US talks"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gold slips as traders brace for Fed's final decision of 2026",
+     "summary": "Reuters says gold edged down ahead of the Fed decision.",
+     "what": "Gold edged lower pre-Fed.",
+     "why": "Gold is sensitive to the Fed hike path.",
+     "next": "Fed decision 9 Dec.",
+     "importance": 2,
+     "event_type": "COMMODITY_PRICE_MOVE",
+     "entities": [
+      "Gold",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "0b474d201e0330d2",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.credit",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia's AA rating on S&P CreditWatch negative amid Huang governance scandal",
+     "summary": "CNBC reports S&P put Nvidia's AA rating on CreditWatch negative in late November on governance risk; Nvidia then delayed its 10-Q citing material weaknesses in internal control. SCMP and others confirm the delayed filing; the CreditWatch detail is from CNBC only.",
+     "what": "Possible downgrade after the 10-Q delay and Huang probe.",
+     "why": "Rare credit risk for a mega-cap; stocks down over 40% in Q4.",
+     "next": "10-Q filing within extension, about 9 Dec; S&P action.",
+     "importance": 4,
+     "event_type": "CREDIT_RATING",
+     "entities": [
+      "Nvidia",
+      "S&P Global Ratings",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "bd940629dc8c070f",
+       "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "web-f49877442d69",
+       "url": "https://scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
+       "source": "SCMP"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-scandal",
+      "title": "Nvidia and the Huang scandal",
+      "before": "07 Dec: Nvidia shares fell again as the Huang scandal delayed its quarterly filing",
+      "today": "CNBC: credit rating could be next casualty",
+      "next": "10-Q filing and S&P decision"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.macroeconomics",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Fed decision and Warsh press conference, 9 Dec",
+  "ECB decision next week",
+  "BOJ decision next week (hike to 1.5% flagged)",
+  "Nvidia 10-Q due about 9 Dec"
+ ]
+}

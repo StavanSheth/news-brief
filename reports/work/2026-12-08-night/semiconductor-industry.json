@@ -1,0 +1,319 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US indicts three over $2.5bn Nvidia server diversion to Megaspeed",
+     "summary": "DOJ unsealed a New York indictment against Shuwei Shao, Yih-Shyan Liaw and Ruei-Tsang Chang for allegedly buying about $2.5bn of server equipment with B200 and H200 GPUs for resale to Megaspeed in China, after Nvidia put Megaspeed on a supplier hold in Feb 2025. Shao runs a company developing components for Chinese missile and radar systems.",
+     "what": "First known Nvidia-related chip diversion prosecution since the Huang affair surfaced; first to allege Megaspeed involvement directly.",
+     "why": "Escalates the Nvidia export-control scandal from congressional scrutiny to criminal enforcement.",
+     "next": "Further charges, Huang's return to Congress later this week.",
+     "importance": 5,
+     "event_type": "ENFORCEMENT_ACTION",
+     "entities": [
+      "Megaspeed",
+      "Nvidia",
+      "DOJ",
+      "Shuwei Shao",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "f5bd89f375d06e8e",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "c4b8f21d7862f15d",
+       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "f68bb12198f8ccc7",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges",
+       "source": "SCMP China"
+      },
+      {
+       "item_id": "35bebc41092bb514",
+       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "c1892ef1eaabffa5",
+       "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+       "source": "The Verge"
+      },
+      {
+       "item_id": "681427a44729d05c",
+       "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "d04d2571a900c9cc",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1piYXZzYWRyRFMwSkdUUlRtVDBKR0tXWTRpNmhndzUzc29Cek14OE93ZkNQdkcwblhZWmhCdTZDc1NuYV9ad2FsbERVdVBtS3BObjhkc3M4R0J2RG44eGFEX21uWmo0LVlpdzNvVEZjMDllWTlNVHVDNTlNMUloT0ZvOEo4aHhSczljSlpZU0tjS25VeHVfRDBFS2ZkejlpU29F?oc=5",
+       "source": "Yahoo Finance"
+      }
+     ],
+     "thread": {
+      "id": "us-chip-export-pressure",
+      "title": "US chip export pressure",
+      "before": "07 Dec: Congress moved toward tighter AI chip export rules after the Nvidia scandal; 06 Dec lawmakers pressed Lutnick",
+      "today": "DOJ criminal indictment ties Megaspeed to $2.5bn diversion; Vance urges Congress to act",
+      "next": "Huang congressional appearance; export legislation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia agreed to 'non public' conditions with China to win approval, lawyer testifies",
+     "summary": "Released testimony from Nvidia's top lawyer says the company accepted non-public conditions with Chinese regulators to secure approval of a key deal; Huang is due back at Congress for more questions.",
+     "what": "Transcript published Monday; BBC and ET report it.",
+     "why": "Adds a national-security angle to the scandal and raises disclosure questions.",
+     "next": "Huang's congressional questioning.",
+     "importance": 4,
+     "event_type": "REGULATORY_DISCLOSURE",
+     "entities": [
+      "Nvidia",
+      "Tim Teter",
+      "Chinese regulators"
+     ],
+     "evidence": [
+      {
+       "item_id": "f565c8ad5b1c29b9",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/articleshow/136546337.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "881b34dbb2639003",
+       "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang scandal",
+      "before": "07 Dec: CBS reported Nvidia's Mellanox deal came with a secret pledge to Beijing",
+      "today": "Lawyer's testimony confirms 'non public' conditions",
+      "next": "Huang testimony"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Taiwan indictments: 64 Nvidia B300 servers routed via Japan; smugglers eye Europe",
+     "summary": "Taiwan's indictment of nine over 130 B300 servers shows at least 64 went through Japan, 8 slipping through and 56 intercepted over paperwork; FT says smugglers now target Europe after Nvidia halted shipments to Singapore, Thailand, Malaysia and Indonesia.",
+     "what": "Smuggling routes shifting after new BIS rules.",
+     "why": "Shows controls displacing rather than stopping diversion.",
+     "next": "Taiwan tighter export controls.",
+     "importance": 3,
+     "event_type": "ENFORCEMENT_ACTION",
+     "entities": [
+      "Nvidia",
+      "Taiwan",
+      "BIS"
+     ],
+     "evidence": [
+      {
+       "item_id": "6f6ea3ae7d16b55d",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "c3fd6a86c37e0cce",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "taiwan-transshipment",
+      "title": "Taiwan transshipment probe",
+      "before": "07 Dec: Taiwan cooperated with US probe of AI server transshipment",
+      "today": "Indictment details B300 routing through Japan",
+      "next": "Taiwan control tightening"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Vance urges Congress to act on chip export controls; rental bill stalled",
+     "summary": "Tech Times says Vance urged Congress to act while a bill on renting Nvidia chips abroad has not cleared; Digitimes says tighter US curbs will pressure Southeast Asia air freight in 2027.",
+     "what": "Legislative push continues without a cleared bill.",
+     "why": "Cloud rental is a remaining loophole.",
+     "next": "Congressional action.",
+     "importance": 3,
+     "event_type": "POLICY_ANNOUNCEMENT",
+     "entities": [
+      "JD Vance",
+      "Congress"
+     ],
+     "evidence": [
+      {
+       "item_id": "646646c1045b1dee",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWXVEa2dpOFl2akI0VFR4YWI3dFA2TGNKQU5HdGZxd2FOS3c3XzhLekFKZTlVN1o1elFtSlN2ZXJtaVoteC1yYVRySXlOcFBLNVdJWXR5SkNqYlpORFh5SmdmWlY4VEdjVU1aM3ZXc2ZGb3VkVVAwZzVHcml4TV82aDhLZm9OcGFrTjF0TFBwNHpoWkFMbDhyeHBZWEtQeFVEZElIT0JVQTN2N3ZEWG96OUMxdlBVSGtPMzc1WFZrUXJmdFE0cTd1bXp4dlBiRTFTSWl3UWlMZXNPSnVoQXc?oc=5",
+       "source": "Tech Times"
+      },
+      {
+       "item_id": "17d311a5a540c77c",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTG5KZDZCY3Q5RFh0ZEg4RkVoVGtON1B0RV9PSUpHbWRtYkIwQmJuSzRjRVJzd0dEV2FFdUNqTElmaVBTQlU0dEp5VlpSQnlvY0cwb3h1ZWt4UjVXUUVrVy1ZV1F2clVfeWpSMTl5MXFvd1k4S3lpRFRMR052RF81MHhhVHVsYnEtU2VKbWswaw?oc=5",
+       "source": "digitimes"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia credit rating could follow stock lower; 10-Q delayed over control weaknesses",
+     "summary": "CNBC: S&P put Nvidia's AA on CreditWatch negative in late November; Nvidia delayed its 10-Q on material weaknesses. Nvidia is down over 40% in Q4 per CNBC.",
+     "what": "Credit risk from the Huang governance scandal.",
+     "why": "Financing and governance risk for the main AI GPU supplier.",
+     "next": "10-Q filing, S&P decision.",
+     "importance": 3,
+     "event_type": "CREDIT_RATING",
+     "entities": [
+      "Nvidia",
+      "S&P Global Ratings"
+     ],
+     "evidence": [
+      {
+       "item_id": "bd940629dc8c070f",
+       "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang scandal",
+      "before": "07 Dec: Nvidia delayed its quarterly filing; shares fell again",
+      "today": "Credit rating under review",
+      "next": "10-Q filing"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia suppliers prioritise US data centres as export curbs tighten",
+     "summary": "Anadolu reports Nvidia's chip suppliers are prioritising US data centres as curbs tighten.",
+     "what": "Supply allocation shifting to US.",
+     "why": "Asian AI data centres may see tighter GPU supply.",
+     "next": "Supplier allocation reports.",
+     "importance": 2,
+     "event_type": "SUPPLY_CHAIN",
+     "entities": [
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "2d81f5d7325e88e6",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUZYc1duU1ZZWS0xSzV0M3o5YmtNWnRfLUxNQ0JsU0k4clRGQWRtdnRyb2ljOEU1QlBQeGhxQURTbldBb3NUaFlUM3VHNVhibVQ2OTlLMm5uSHVVNF84TmE1OWJQVnBwMnRaV1FPS1BlY1hmaTI0dmY2dDlUak1fWHQtTjBaZGRDX1RHb29rckVvdnp2T0owYWhjNjV3cXZxWTlpQkxmUFUzeENCS1plQ3N5YmliWTA?oc=5",
+       "source": "Anadolu Ajansı"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Intel 28-core Core Ultra 9 4950K Nova Lake leaks in Geekbench AI",
+     "summary": "Tom's Hardware says a Geekbench AI listing shows Intel's Nova Lake Core Ultra 9 4950K with a large NPU.",
+     "what": "Benchmark leak of unreleased CPU.",
+     "why": "Early look at Intel's next desktop generation.",
+     "next": "Intel launch details.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Intel"
+     ],
+     "evidence": [
+      {
+       "item_id": "1051982155453556",
+       "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI data centres' chip demand to add about $300 to new car prices",
+     "summary": "Ars Technica reports the memory chip shortage is reaching automakers as AI data centres absorb supply, adding to new car prices.",
+     "what": "Memory shortage spills into auto.",
+     "why": "Another downstream cost of the AI buildout.",
+     "next": "Automaker price moves.",
+     "importance": 3,
+     "event_type": "SUPPLY_CHAIN",
+     "entities": [
+      "automakers"
+     ],
+     "evidence": [
+      {
+       "item_id": "c3fa0b8576ebf1bb",
+       "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+       "source": "Ars Technica"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.capacity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US data centre capacity set to nearly double by 2028 despite bans",
+     "summary": "a16z data cited by Tom's Hardware show active and under-construction projects could take capacity past 100 GW; bans and moratoriums will bite only years later.",
+     "what": "Capacity projection.",
+     "why": "Sustains demand for AI chips.",
+     "next": "Moratorium effects.",
+     "importance": 2,
+     "event_type": "INDUSTRY_PROJECTION",
+     "entities": [
+      "a16z"
+     ],
+     "evidence": [
+      {
+       "item_id": "865772a02d6b1432",
+       "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.fabs",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.packaging",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.chip-design",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.cpus",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Huang congressional appearance later this week",
+  "Nvidia 10-Q within extension, about 9 Dec",
+  "US government funding deadline Friday 11:59pm ET (CNBC)"
+ ]
+}
