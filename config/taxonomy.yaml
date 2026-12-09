@@ -1,0 +1,1262 @@
+taxonomy_version: 1
+max_micro_topics_per_content: 2
+domains:
+- id: artificial-intelligence
+  name: Artificial Intelligence
+  priority: P0
+  micro_topics:
+  - id: artificial-intelligence.foundation-models
+    name: foundation models
+    keywords:
+    - foundation models
+    negative_keywords: []
+  - id: artificial-intelligence.llms
+    name: LLMs
+    keywords:
+    - llms
+    negative_keywords: []
+  - id: artificial-intelligence.multimodal-ai
+    name: multimodal AI
+    keywords:
+    - multimodal ai
+    negative_keywords: []
+  - id: artificial-intelligence.reasoning-models
+    name: reasoning models
+    keywords:
+    - reasoning models
+    negative_keywords: []
+  - id: artificial-intelligence.ai-agents
+    name: AI agents
+    keywords:
+    - ai agents
+    negative_keywords: []
+  - id: artificial-intelligence.agentic-workflows
+    name: agentic workflows
+    keywords:
+    - agentic workflows
+    negative_keywords: []
+  - id: artificial-intelligence.coding-models
+    name: coding models
+    keywords:
+    - coding models
+    negative_keywords: []
+  - id: artificial-intelligence.rag
+    name: RAG
+    keywords:
+    - rag
+    negative_keywords: []
+  - id: artificial-intelligence.embeddings
+    name: embeddings
+    keywords:
+    - embeddings
+    negative_keywords: []
+  - id: artificial-intelligence.training
+    name: training
+    keywords:
+    - training
+    negative_keywords: []
+  - id: artificial-intelligence.inference
+    name: inference
+    keywords:
+    - inference
+    negative_keywords: []
+  - id: artificial-intelligence.fine-tuning
+    name: fine-tuning
+    keywords:
+    - fine-tuning
+    negative_keywords: []
+  - id: artificial-intelligence.ai-infrastructure
+    name: AI infrastructure
+    keywords:
+    - ai infrastructure
+    negative_keywords: []
+  - id: artificial-intelligence.ai-tooling
+    name: AI tooling
+    keywords:
+    - ai tooling
+    negative_keywords: []
+  - id: artificial-intelligence.open-source-ai
+    name: open-source AI
+    keywords:
+    - open-source ai
+    negative_keywords: []
+  - id: artificial-intelligence.enterprise-ai
+    name: enterprise AI
+    keywords:
+    - enterprise ai
+    negative_keywords: []
+  - id: artificial-intelligence.ai-applications
+    name: AI applications
+    keywords:
+    - ai applications
+    negative_keywords: []
+  - id: artificial-intelligence.ai-research
+    name: AI research
+    keywords:
+    - ai research
+    negative_keywords: []
+  - id: artificial-intelligence.ai-safety-alignment
+    name: AI safety / alignment
+    keywords:
+    - ai safety
+    - ai safety / alignment
+    - alignment
+    negative_keywords: []
+  - id: artificial-intelligence.ai-evaluation
+    name: AI evaluation
+    keywords:
+    - ai evaluation
+    negative_keywords: []
+  - id: artificial-intelligence.ai-regulation
+    name: AI regulation
+    keywords:
+    - ai regulation
+    negative_keywords: []
+  - id: artificial-intelligence.ai-startups
+    name: AI startups
+    keywords:
+    - ai startups
+    negative_keywords: []
+- id: software-engineering
+  name: Software Engineering
+  priority: P1
+  micro_topics:
+  - id: software-engineering.programming-languages
+    name: programming languages
+    keywords:
+    - programming languages
+    negative_keywords: []
+  - id: software-engineering.frameworks
+    name: frameworks
+    keywords:
+    - frameworks
+    negative_keywords: []
+  - id: software-engineering.ide-and-developer-tools
+    name: IDE and developer tools
+    keywords:
+    - ide and developer tools
+    negative_keywords: []
+  - id: software-engineering.apis
+    name: APIs
+    keywords:
+    - apis
+    negative_keywords: []
+  - id: software-engineering.sdks
+    name: SDKs
+    keywords:
+    - sdks
+    negative_keywords: []
+  - id: software-engineering.backend
+    name: backend
+    keywords:
+    - backend
+    negative_keywords: []
+  - id: software-engineering.frontend
+    name: frontend
+    keywords:
+    - frontend
+    negative_keywords: []
+  - id: software-engineering.databases
+    name: databases
+    keywords:
+    - databases
+    negative_keywords: []
+  - id: software-engineering.architecture
+    name: architecture
+    keywords:
+    - architecture
+    negative_keywords: []
+  - id: software-engineering.devops
+    name: DevOps
+    keywords:
+    - devops
+    negative_keywords: []
+  - id: software-engineering.ci-cd
+    name: CI/CD
+    keywords:
+    - cd
+    - ci
+    - ci/cd
+    negative_keywords: []
+  - id: software-engineering.testing
+    name: testing
+    keywords:
+    - testing
+    negative_keywords: []
+  - id: software-engineering.observability
+    name: observability
+    keywords:
+    - observability
+    negative_keywords: []
+  - id: software-engineering.cloud-infrastructure
+    name: cloud / infrastructure
+    keywords:
+    - cloud
+    - cloud / infrastructure
+    - infrastructure
+    negative_keywords: []
+  - id: software-engineering.open-source-releases
+    name: open-source releases
+    keywords:
+    - open-source releases
+    negative_keywords: []
+- id: github-open-source
+  name: GitHub / Open Source
+  priority: P1
+  micro_topics:
+  - id: github-open-source.repositories
+    name: repositories
+    keywords:
+    - repositories
+    negative_keywords: []
+  - id: github-open-source.model-tooling
+    name: model tooling
+    keywords:
+    - model tooling
+    negative_keywords: []
+  - id: github-open-source.agent-frameworks
+    name: agent frameworks
+    keywords:
+    - agent frameworks
+    negative_keywords: []
+  - id: github-open-source.mcp
+    name: MCP
+    keywords:
+    - mcp
+    negative_keywords: []
+  - id: github-open-source.developer-tools
+    name: developer tools
+    keywords:
+    - developer tools
+    negative_keywords: []
+  - id: github-open-source.inference-serving
+    name: inference / serving
+    keywords:
+    - inference
+    - inference / serving
+    - serving
+    negative_keywords: []
+  - id: github-open-source.libraries
+    name: libraries
+    keywords:
+    - libraries
+    negative_keywords: []
+  - id: github-open-source.adoption
+    name: adoption
+    keywords:
+    - adoption
+    negative_keywords: []
+  - id: github-open-source.high-impact-projects
+    name: high-impact projects
+    keywords:
+    - high-impact projects
+    negative_keywords: []
+  - id: github-open-source.releases
+    name: releases
+    keywords:
+    - releases
+    negative_keywords: []
+  - id: github-open-source.maintainers
+    name: maintainers
+    keywords:
+    - maintainers
+    negative_keywords: []
+- id: quantum-computing
+  name: Quantum Computing
+  priority: P2
+  micro_topics:
+  - id: quantum-computing.hardware
+    name: hardware
+    keywords:
+    - hardware
+    negative_keywords: []
+  - id: quantum-computing.processors
+    name: processors
+    keywords:
+    - processors
+    negative_keywords: []
+  - id: quantum-computing.algorithms
+    name: algorithms
+    keywords:
+    - algorithms
+    negative_keywords: []
+  - id: quantum-computing.error-correction
+    name: error correction
+    keywords:
+    - error correction
+    negative_keywords: []
+  - id: quantum-computing.networking
+    name: networking
+    keywords:
+    - networking
+    negative_keywords: []
+  - id: quantum-computing.cryptography
+    name: cryptography
+    keywords:
+    - cryptography
+    negative_keywords: []
+  - id: quantum-computing.research
+    name: research
+    keywords:
+    - research
+    negative_keywords: []
+  - id: quantum-computing.government-programs
+    name: government programs
+    keywords:
+    - government programs
+    negative_keywords: []
+  - id: quantum-computing.applications
+    name: applications
+    keywords:
+    - applications
+    negative_keywords: []
+- id: space
+  name: Space
+  priority: P1
+  micro_topics:
+  - id: space.launches
+    name: launches
+    keywords:
+    - launches
+    negative_keywords: []
+  - id: space.rockets
+    name: rockets
+    keywords:
+    - rockets
+    negative_keywords: []
+  - id: space.spacecraft
+    name: spacecraft
+    keywords:
+    - spacecraft
+    negative_keywords: []
+  - id: space.satellites
+    name: satellites
+    keywords:
+    - satellites
+    negative_keywords: []
+  - id: space.missions
+    name: missions
+    keywords:
+    - missions
+    negative_keywords: []
+  - id: space.earth-observation
+    name: Earth observation
+    keywords:
+    - earth observation
+    negative_keywords: []
+  - id: space.lunar-programs
+    name: lunar programs
+    keywords:
+    - lunar programs
+    negative_keywords: []
+  - id: space.mars-deep-space
+    name: Mars / deep space
+    keywords:
+    - deep space
+    - mars
+    - mars / deep space
+    negative_keywords: []
+  - id: space.exploration
+    name: exploration
+    keywords:
+    - exploration
+    negative_keywords: []
+  - id: space.commercial-space
+    name: commercial space
+    keywords:
+    - commercial space
+    negative_keywords: []
+  - id: space.space-infrastructure
+    name: space infrastructure
+    keywords:
+    - space infrastructure
+    negative_keywords: []
+  - id: space.space-policy
+    name: space policy
+    keywords:
+    - space policy
+    negative_keywords: []
+- id: defence
+  name: Defence
+  priority: P1
+  micro_topics:
+  - id: defence.procurement
+    name: procurement
+    keywords:
+    - procurement
+    negative_keywords: []
+  - id: defence.military-technology
+    name: military technology
+    keywords:
+    - military technology
+    negative_keywords: []
+  - id: defence.drones
+    name: drones
+    keywords:
+    - drones
+    negative_keywords: []
+  - id: defence.missiles
+    name: missiles
+    keywords:
+    - missiles
+    negative_keywords: []
+  - id: defence.air-defence
+    name: air defence
+    keywords:
+    - air defence
+    negative_keywords: []
+  - id: defence.naval-systems
+    name: naval systems
+    keywords:
+    - naval systems
+    negative_keywords: []
+  - id: defence.electronic-warfare
+    name: electronic warfare
+    keywords:
+    - electronic warfare
+    negative_keywords: []
+  - id: defence.cyber-warfare
+    name: cyber warfare
+    keywords:
+    - cyber warfare
+    negative_keywords: []
+  - id: defence.military-ai
+    name: military AI
+    keywords:
+    - military ai
+    negative_keywords: []
+  - id: defence.defence-policy
+    name: defence policy
+    keywords:
+    - defence policy
+    negative_keywords: []
+  - id: defence.strategic-capabilities
+    name: strategic capabilities
+    keywords:
+    - strategic capabilities
+    negative_keywords: []
+- id: cybersecurity
+  name: Cybersecurity
+  priority: P0
+  micro_topics:
+  - id: cybersecurity.cves
+    name: CVEs
+    keywords:
+    - cves
+    negative_keywords: []
+  - id: cybersecurity.vulnerabilities
+    name: vulnerabilities
+    keywords:
+    - vulnerabilities
+    negative_keywords: []
+  - id: cybersecurity.exploits
+    name: exploits
+    keywords:
+    - exploits
+    negative_keywords: []
+  - id: cybersecurity.breaches
+    name: breaches
+    keywords:
+    - breaches
+    negative_keywords: []
+  - id: cybersecurity.ransomware
+    name: ransomware
+    keywords:
+    - ransomware
+    negative_keywords: []
+  - id: cybersecurity.malware
+    name: malware
+    keywords:
+    - malware
+    negative_keywords: []
+  - id: cybersecurity.threat-actors
+    name: threat actors
+    keywords:
+    - threat actors
+    negative_keywords: []
+  - id: cybersecurity.campaigns
+    name: campaigns
+    keywords:
+    - campaigns
+    negative_keywords: []
+  - id: cybersecurity.identity
+    name: identity
+    keywords:
+    - identity
+    negative_keywords: []
+  - id: cybersecurity.cloud-security
+    name: cloud security
+    keywords:
+    - cloud security
+    negative_keywords: []
+  - id: cybersecurity.application-security
+    name: application security
+    keywords:
+    - application security
+    negative_keywords: []
+  - id: cybersecurity.ai-security
+    name: AI security
+    keywords:
+    - ai security
+    negative_keywords: []
+  - id: cybersecurity.security-tools
+    name: security tools
+    keywords:
+    - security tools
+    negative_keywords: []
+  - id: cybersecurity.national-cybersecurity-policy
+    name: national cybersecurity policy
+    keywords:
+    - national cybersecurity policy
+    negative_keywords: []
+- id: semiconductor-industry
+  name: Semiconductor Industry
+  priority: P1
+  micro_topics:
+  - id: semiconductor-industry.chip-design
+    name: chip design
+    keywords:
+    - chip design
+    negative_keywords: []
+  - id: semiconductor-industry.fabs
+    name: fabs
+    keywords:
+    - fabs
+    negative_keywords: []
+  - id: semiconductor-industry.foundries
+    name: foundries
+    keywords:
+    - foundries
+    negative_keywords: []
+  - id: semiconductor-industry.gpus
+    name: GPUs
+    keywords:
+    - gpus
+    negative_keywords: []
+  - id: semiconductor-industry.cpus
+    name: CPUs
+    keywords:
+    - cpus
+    negative_keywords: []
+  - id: semiconductor-industry.accelerators
+    name: accelerators
+    keywords:
+    - accelerators
+    negative_keywords: []
+  - id: semiconductor-industry.memory
+    name: memory
+    keywords:
+    - memory
+    negative_keywords: []
+  - id: semiconductor-industry.hbm
+    name: HBM
+    keywords:
+    - hbm
+    negative_keywords: []
+  - id: semiconductor-industry.manufacturing-equipment
+    name: manufacturing equipment
+    keywords:
+    - manufacturing equipment
+    negative_keywords: []
+  - id: semiconductor-industry.packaging
+    name: packaging
+    keywords:
+    - packaging
+    negative_keywords: []
+  - id: semiconductor-industry.process-nodes
+    name: process nodes
+    keywords:
+    - process nodes
+    negative_keywords: []
+  - id: semiconductor-industry.export-controls
+    name: export controls
+    keywords:
+    - export controls
+    negative_keywords: []
+  - id: semiconductor-industry.supply-chains
+    name: supply chains
+    keywords:
+    - supply chains
+    negative_keywords: []
+  - id: semiconductor-industry.capacity
+    name: capacity
+    keywords:
+    - capacity
+    negative_keywords: []
+- id: startups-venture-capital
+  name: Startups / Venture Capital
+  priority: P2
+  micro_topics:
+  - id: startups-venture-capital.funding
+    name: funding
+    keywords:
+    - funding
+    negative_keywords: []
+  - id: startups-venture-capital.seed-series-rounds
+    name: seed / Series rounds
+    keywords:
+    - seed
+    - seed / series rounds
+    - series rounds
+    negative_keywords: []
+  - id: startups-venture-capital.vc-activity
+    name: VC activity
+    keywords:
+    - vc activity
+    negative_keywords: []
+  - id: startups-venture-capital.acquisitions
+    name: acquisitions
+    keywords:
+    - acquisitions
+    negative_keywords: []
+  - id: startups-venture-capital.ipos
+    name: IPOs
+    keywords:
+    - ipos
+    negative_keywords: []
+  - id: startups-venture-capital.accelerators
+    name: accelerators
+    keywords:
+    - accelerators
+    negative_keywords: []
+  - id: startups-venture-capital.valuation
+    name: valuation
+    keywords:
+    - valuation
+    negative_keywords: []
+  - id: startups-venture-capital.exits
+    name: exits
+    keywords:
+    - exits
+    negative_keywords: []
+  - id: startups-venture-capital.launches
+    name: launches
+    keywords:
+    - launches
+    negative_keywords: []
+  - id: startups-venture-capital.failures
+    name: failures
+    keywords:
+    - failures
+    negative_keywords: []
+- id: government-policy
+  name: Government / Policy
+  priority: P1
+  micro_topics:
+  - id: government-policy.regulation
+    name: regulation
+    keywords:
+    - regulation
+    negative_keywords: []
+  - id: government-policy.legislation
+    name: legislation
+    keywords:
+    - legislation
+    negative_keywords: []
+  - id: government-policy.ministries
+    name: ministries
+    keywords:
+    - ministries
+    negative_keywords: []
+  - id: government-policy.digital-policy
+    name: digital policy
+    keywords:
+    - digital policy
+    negative_keywords: []
+  - id: government-policy.ai-policy
+    name: AI policy
+    keywords:
+    - ai policy
+    negative_keywords: []
+  - id: government-policy.semiconductor-policy
+    name: semiconductor policy
+    keywords:
+    - semiconductor policy
+    negative_keywords: []
+  - id: government-policy.industrial-policy
+    name: industrial policy
+    keywords:
+    - industrial policy
+    negative_keywords: []
+  - id: government-policy.subsidies
+    name: subsidies
+    keywords:
+    - subsidies
+    negative_keywords: []
+  - id: government-policy.grants
+    name: grants
+    keywords:
+    - grants
+    negative_keywords: []
+  - id: government-policy.tenders
+    name: tenders
+    keywords:
+    - tenders
+    negative_keywords: []
+  - id: government-policy.implementation
+    name: implementation
+    keywords:
+    - implementation
+    negative_keywords: []
+- id: regional-subnational-government
+  name: Regional / Subnational Government
+  priority: P2
+  micro_topics:
+  - id: regional-subnational-government.state-provincial-policy
+    name: state/provincial policy
+    keywords:
+    - provincial policy
+    - state
+    - state/provincial policy
+    negative_keywords: []
+  - id: regional-subnational-government.incentives
+    name: incentives
+    keywords:
+    - incentives
+    negative_keywords: []
+  - id: regional-subnational-government.industrial-parks
+    name: industrial parks
+    keywords:
+    - industrial parks
+    negative_keywords: []
+  - id: regional-subnational-government.infrastructure
+    name: infrastructure
+    keywords:
+    - infrastructure
+    negative_keywords: []
+  - id: regional-subnational-government.local-regulation
+    name: local regulation
+    keywords:
+    - local regulation
+    negative_keywords: []
+  - id: regional-subnational-government.regional-investment
+    name: regional investment
+    keywords:
+    - regional investment
+    negative_keywords: []
+  - id: regional-subnational-government.regional-technology-policy
+    name: regional technology policy
+    keywords:
+    - regional technology policy
+    negative_keywords: []
+- id: geopolitics
+  name: Geopolitics
+  priority: P0
+  micro_topics:
+  - id: geopolitics.bilateral-relations
+    name: bilateral relations
+    keywords:
+    - bilateral relations
+    negative_keywords: []
+  - id: geopolitics.alliances
+    name: alliances
+    keywords:
+    - alliances
+    negative_keywords: []
+  - id: geopolitics.sanctions
+    name: sanctions
+    keywords:
+    - sanctions
+    negative_keywords: []
+  - id: geopolitics.wars-conflicts
+    name: wars/conflicts
+    keywords:
+    - conflicts
+    - wars
+    - wars/conflicts
+    negative_keywords: []
+  - id: geopolitics.diplomacy
+    name: diplomacy
+    keywords:
+    - diplomacy
+    negative_keywords: []
+  - id: geopolitics.trade
+    name: trade
+    keywords:
+    - trade
+    negative_keywords: []
+  - id: geopolitics.technology-restrictions
+    name: technology restrictions
+    keywords:
+    - technology restrictions
+    negative_keywords: []
+  - id: geopolitics.strategic-supply-chains
+    name: strategic supply chains
+    keywords:
+    - strategic supply chains
+    negative_keywords: []
+  - id: geopolitics.strategic-competition
+    name: strategic competition
+    keywords:
+    - strategic competition
+    negative_keywords: []
+  - id: geopolitics.regional-blocs
+    name: regional blocs
+    keywords:
+    - regional blocs
+    negative_keywords: []
+- id: energy
+  name: Energy
+  priority: P1
+  micro_topics:
+  - id: energy.oil
+    name: oil
+    keywords:
+    - oil
+    negative_keywords: []
+  - id: energy.gas
+    name: gas
+    keywords:
+    - gas
+    negative_keywords: []
+  - id: energy.electricity
+    name: electricity
+    keywords:
+    - electricity
+    negative_keywords: []
+  - id: energy.renewables
+    name: renewables
+    keywords:
+    - renewables
+    negative_keywords: []
+  - id: energy.nuclear
+    name: nuclear
+    keywords:
+    - nuclear
+    negative_keywords: []
+  - id: energy.batteries
+    name: batteries
+    keywords:
+    - batteries
+    negative_keywords: []
+  - id: energy.grids
+    name: grids
+    keywords:
+    - grids
+    negative_keywords: []
+  - id: energy.energy-companies
+    name: energy companies
+    keywords:
+    - energy companies
+    negative_keywords: []
+  - id: energy.energy-markets
+    name: energy markets
+    keywords:
+    - energy markets
+    negative_keywords: []
+  - id: energy.production
+    name: production
+    keywords:
+    - production
+    negative_keywords: []
+  - id: energy.energy-transition
+    name: energy transition
+    keywords:
+    - energy transition
+    negative_keywords: []
+  - id: energy.energy-security
+    name: energy security
+    keywords:
+    - energy security
+    negative_keywords: []
+- id: shipping-logistics
+  name: Shipping / Logistics
+  priority: P2
+  micro_topics:
+  - id: shipping-logistics.ports
+    name: ports
+    keywords:
+    - ports
+    negative_keywords: []
+  - id: shipping-logistics.shipping-lines
+    name: shipping lines
+    keywords:
+    - shipping lines
+    negative_keywords: []
+  - id: shipping-logistics.freight
+    name: freight
+    keywords:
+    - freight
+    negative_keywords: []
+  - id: shipping-logistics.logistics-infrastructure
+    name: logistics infrastructure
+    keywords:
+    - logistics infrastructure
+    negative_keywords: []
+  - id: shipping-logistics.chokepoints
+    name: chokepoints
+    keywords:
+    - chokepoints
+    negative_keywords: []
+  - id: shipping-logistics.maritime-trade
+    name: maritime trade
+    keywords:
+    - maritime trade
+    negative_keywords: []
+  - id: shipping-logistics.container-rates
+    name: container rates
+    keywords:
+    - container rates
+    negative_keywords: []
+  - id: shipping-logistics.disruptions
+    name: disruptions
+    keywords:
+    - disruptions
+    negative_keywords: []
+  - id: shipping-logistics.resilience
+    name: resilience
+    keywords:
+    - resilience
+    negative_keywords: []
+- id: manufacturing-industrial-policy
+  name: Manufacturing / Industrial Policy
+  priority: P2
+  micro_topics:
+  - id: manufacturing-industrial-policy.factories
+    name: factories
+    keywords:
+    - factories
+    negative_keywords: []
+  - id: manufacturing-industrial-policy.industrial-corridors
+    name: industrial corridors
+    keywords:
+    - industrial corridors
+    negative_keywords: []
+  - id: manufacturing-industrial-policy.incentives
+    name: incentives
+    keywords:
+    - incentives
+    negative_keywords: []
+  - id: manufacturing-industrial-policy.reshoring
+    name: reshoring
+    keywords:
+    - reshoring
+    negative_keywords: []
+  - id: manufacturing-industrial-policy.localization
+    name: localization
+    keywords:
+    - localization
+    negative_keywords: []
+  - id: manufacturing-industrial-policy.capacity
+    name: capacity
+    keywords:
+    - capacity
+    negative_keywords: []
+  - id: manufacturing-industrial-policy.exports
+    name: exports
+    keywords:
+    - exports
+    negative_keywords: []
+  - id: manufacturing-industrial-policy.industrial-strategy
+    name: industrial strategy
+    keywords:
+    - industrial strategy
+    negative_keywords: []
+- id: leaders-people
+  name: Leaders / People
+  priority: P2
+  micro_topics:
+  - id: leaders-people.executives
+    name: executives
+    keywords:
+    - executives
+    negative_keywords: []
+  - id: leaders-people.founders
+    name: founders
+    keywords:
+    - founders
+    negative_keywords: []
+  - id: leaders-people.researchers
+    name: researchers
+    keywords:
+    - researchers
+    negative_keywords: []
+  - id: leaders-people.government-leaders
+    name: government leaders
+    keywords:
+    - government leaders
+    negative_keywords: []
+  - id: leaders-people.appointments
+    name: appointments
+    keywords:
+    - appointments
+    negative_keywords: []
+  - id: leaders-people.departures
+    name: departures
+    keywords:
+    - departures
+    negative_keywords: []
+  - id: leaders-people.statements
+    name: statements
+    keywords:
+    - statements
+    negative_keywords: []
+  - id: leaders-people.strategic-decisions
+    name: strategic decisions
+    keywords:
+    - strategic decisions
+    negative_keywords: []
+- id: technology-companies
+  name: Technology Companies
+  priority: P1
+  micro_topics:
+  - id: technology-companies.product-launches
+    name: product launches
+    keywords:
+    - product launches
+    negative_keywords: []
+  - id: technology-companies.strategy
+    name: strategy
+    keywords:
+    - strategy
+    negative_keywords: []
+  - id: technology-companies.acquisitions
+    name: acquisitions
+    keywords:
+    - acquisitions
+    negative_keywords: []
+  - id: technology-companies.partnerships
+    name: partnerships
+    keywords:
+    - partnerships
+    negative_keywords: []
+  - id: technology-companies.earnings
+    name: earnings
+    keywords:
+    - earnings
+    negative_keywords: []
+  - id: technology-companies.infrastructure
+    name: infrastructure
+    keywords:
+    - infrastructure
+    negative_keywords: []
+  - id: technology-companies.platform-changes
+    name: platform changes
+    keywords:
+    - platform changes
+    negative_keywords: []
+  - id: technology-companies.corporate-ai-technology-strategy
+    name: corporate AI / technology strategy
+    keywords:
+    - corporate ai
+    - corporate ai / technology strategy
+    - technology strategy
+    negative_keywords: []
+- id: conferences
+  name: Conferences
+  priority: P2
+  micro_topics:
+  - id: conferences.google-i-o
+    name: Google I/O
+    keywords:
+    - google i
+    - google i/o
+    - o
+    negative_keywords: []
+  - id: conferences.gtc
+    name: GTC
+    keywords:
+    - gtc
+    negative_keywords: []
+  - id: conferences.wwdc
+    name: WWDC
+    keywords:
+    - wwdc
+    negative_keywords: []
+  - id: conferences.neurips
+    name: NeurIPS
+    keywords:
+    - neurips
+    negative_keywords: []
+  - id: conferences.icml
+    name: ICML
+    keywords:
+    - icml
+    negative_keywords: []
+  - id: conferences.cvpr
+    name: CVPR
+    keywords:
+    - cvpr
+    negative_keywords: []
+  - id: conferences.major-industry-events
+    name: major industry events
+    keywords:
+    - major industry events
+    negative_keywords: []
+  - id: conferences.keynotes
+    name: keynotes
+    keywords:
+    - keynotes
+    negative_keywords: []
+- id: research
+  name: Research
+  priority: P2
+  micro_topics:
+  - id: research.ai-research
+    name: AI research
+    keywords:
+    - ai research
+    negative_keywords: []
+  - id: research.computer-science
+    name: computer science
+    keywords:
+    - computer science
+    negative_keywords: []
+  - id: research.medicine
+    name: medicine
+    keywords:
+    - medicine
+    negative_keywords: []
+  - id: research.economics
+    name: economics
+    keywords:
+    - economics
+    negative_keywords: []
+  - id: research.physics
+    name: physics
+    keywords:
+    - physics
+    negative_keywords: []
+  - id: research.climate
+    name: climate
+    keywords:
+    - climate
+    negative_keywords: []
+  - id: research.engineering
+    name: engineering
+    keywords:
+    - engineering
+    negative_keywords: []
+  - id: research.breakthroughs
+    name: breakthroughs
+    keywords:
+    - breakthroughs
+    negative_keywords: []
+  - id: research.preprints
+    name: preprints
+    keywords:
+    - preprints
+    negative_keywords: []
+  - id: research.peer-reviewed-papers
+    name: peer-reviewed papers
+    keywords:
+    - peer-reviewed papers
+    negative_keywords: []
+- id: opportunities
+  name: Opportunities
+  priority: P2
+  micro_topics:
+  - id: opportunities.grants
+    name: grants
+    keywords:
+    - grants
+    negative_keywords: []
+  - id: opportunities.tenders
+    name: tenders
+    keywords:
+    - tenders
+    negative_keywords: []
+  - id: opportunities.scholarships
+    name: scholarships
+    keywords:
+    - scholarships
+    negative_keywords: []
+  - id: opportunities.fellowships
+    name: fellowships
+    keywords:
+    - fellowships
+    negative_keywords: []
+  - id: opportunities.accelerators
+    name: accelerators
+    keywords:
+    - accelerators
+    negative_keywords: []
+  - id: opportunities.hackathons
+    name: hackathons
+    keywords:
+    - hackathons
+    negative_keywords: []
+  - id: opportunities.funding-programs
+    name: funding programs
+    keywords:
+    - funding programs
+    negative_keywords: []
+  - id: opportunities.government-schemes
+    name: government schemes
+    keywords:
+    - government schemes
+    negative_keywords: []
+  - id: opportunities.calls-for-participation
+    name: calls for participation
+    keywords:
+    - calls for participation
+    negative_keywords: []
+- id: finance
+  name: Finance
+  priority: P0
+  micro_topics:
+  - id: finance.central-banks
+    name: central banks
+    keywords:
+    - central banks
+    negative_keywords: []
+  - id: finance.interest-rates
+    name: interest rates
+    keywords:
+    - interest rates
+    negative_keywords: []
+  - id: finance.inflation
+    name: inflation
+    keywords:
+    - inflation
+    negative_keywords: []
+  - id: finance.gdp
+    name: GDP
+    keywords:
+    - gdp
+    negative_keywords: []
+  - id: finance.employment
+    name: employment
+    keywords:
+    - employment
+    negative_keywords: []
+  - id: finance.equities
+    name: equities
+    keywords:
+    - equities
+    negative_keywords: []
+  - id: finance.bonds
+    name: bonds
+    keywords:
+    - bonds
+    negative_keywords: []
+  - id: finance.currencies
+    name: currencies
+    keywords:
+    - currencies
+    negative_keywords: []
+  - id: finance.commodities
+    name: commodities
+    keywords:
+    - commodities
+    negative_keywords: []
+  - id: finance.banking
+    name: banking
+    keywords:
+    - banking
+    negative_keywords: []
+  - id: finance.credit
+    name: credit
+    keywords:
+    - credit
+    negative_keywords: []
+  - id: finance.asset-managers
+    name: asset managers
+    keywords:
+    - asset managers
+    negative_keywords: []
+  - id: finance.macroeconomics
+    name: macroeconomics
+    keywords:
+    - macroeconomics
+    negative_keywords: []

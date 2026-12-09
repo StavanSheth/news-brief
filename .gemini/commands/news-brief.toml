@@ -1,0 +1,5 @@
+description = "Run the News Brief: collect news and YouTube, analyse per micro-topic with sources, build the report and push it."
+prompt = """
+Run the News Brief pipeline in this repository by following GEMINI.md exactly.
+Arguments (optional domain ids, morning/night, news-only): {{args}}
+"""

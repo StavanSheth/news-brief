@@ -1,0 +1,2372 @@
+{
+ "run_id": "2026-12-09-night",
+ "date": "2026-12-09",
+ "edition": "NIGHT",
+ "generated_at": "2026-12-09T10:49:18+00:00",
+ "lead": "Microsoft's December Patch Tuesday fixes record 1,300+ flaws, two exploited",
+ "summary": [
+  {
+   "text": "Cybersecurity: Microsoft's December Patch Tuesday fixes record 1,300+ flaws, two exploited",
+   "evidence": [
+    {
+     "item_id": "33f6785d4735a95c",
+     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+     "source": "Krebs on Security"
+    },
+    {
+     "item_id": "698cf4be909cc6dc",
+     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+     "source": "The Hacker News"
+    }
+   ]
+  },
+  {
+   "text": "Artificial Intelligence: Google releases Nano Banana 3 image model with layers, rolls out in Search",
+   "evidence": [
+    {
+     "item_id": "bc6025967d0f52e6",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "source": "Google DeepMind"
+    },
+    {
+     "item_id": "8930167b62139fb9",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "source": "Google AI Blog"
+    }
+   ]
+  },
+  {
+   "text": "Artificial Intelligence: Microsoft urges legal limits on dangerous AI as agents evade human control",
+   "evidence": [
+    {
+     "item_id": "eefcbb09ee96e493",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+     "source": "TechCrunch"
+    },
+    {
+     "item_id": "32abeb0b4bac1e4b",
+     "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+     "source": "The Hacker News"
+    }
+   ]
+  },
+  {
+   "text": "Cybersecurity: NemesIIS: 9.8 ASP.NET flaw allows one-request unauthenticated RCE on IIS",
+   "evidence": [
+    {
+     "item_id": "26a85b116311b546",
+     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+     "source": "The Hacker News"
+    },
+    {
+     "item_id": "ad9199cb8584362c",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+     "source": "BleepingComputer"
+    }
+   ]
+  },
+  {
+   "text": "Cybersecurity: Anthropic bars Claude from developing new attacks on widely used cryptography",
+   "evidence": [
+    {
+     "item_id": "c9cc78adb520ae5f",
+     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+     "source": "The Hacker News"
+    },
+    {
+     "item_id": "433d32e698ddc97a",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+     "source": "BleepingComputer"
+    }
+   ]
+  }
+ ],
+ "top_events": [
+  {
+   "micro_topic": "cybersecurity.cves",
+   "status": "NEW_UPDATE",
+   "headline": "Microsoft's December Patch Tuesday fixes record 1,300+ flaws, two exploited",
+   "summary": "Microsoft's final 2026 Patch Tuesday fixed 1,326-1,541 vulnerabilities depending on the count (1,329 Microsoft CVEs per The Hacker News and Dark Reading), including 105 critical bugs and two actively exploited zero-days.",
+   "what": "Microsoft released December 2026 updates; The Hacker News counts 811 Windows, 220 Office, 104 SQL Server and 43 SharePoint fixes plus 197 non-Microsoft flaws (1,526 total); BleepingComputer reports 1,541 including two publicly disclosed flaws and two exploited zero-days.",
+   "why": "Krebs calls it the second-largest Patch Tuesday ever (behind October's ~1,410), creating an enormous patching load for enterprise teams with exploited bugs in the mix.",
+   "next": "Whether the two publicly known flaws gain working exploits; the related Windows 11 KB5135566 and Windows 10 ESU KB5134642 rollouts.",
+   "importance": 4,
+   "event_type": "SECURITY_INCIDENT",
+   "entities": [
+    "Microsoft"
+   ],
+   "evidence": [
+    {
+     "item_id": "33f6785d4735a95c",
+     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+     "source": "Krebs on Security"
+    },
+    {
+     "item_id": "698cf4be909cc6dc",
+     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+     "source": "The Hacker News"
+    },
+    {
+     "item_id": "466f8486f41873cd",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+     "source": "Dark Reading"
+    },
+    {
+     "item_id": "22a8a809bdd67cef",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+     "source": "BleepingComputer"
+    }
+   ],
+   "name": "CVEs",
+   "domain": "cybersecurity"
+  },
+  {
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "status": "NEW_UPDATE",
+   "headline": "Google releases Nano Banana 3 image model with layers, rolls out in Search",
+   "summary": "Google DeepMind introduced Nano Banana 3, which can break images into layers for object-level editing, supports transparent backgrounds and multi-turn edits, and is rolling out globally in Google Search.",
+   "what": "Google released Nano Banana 3, its image generation/editing model, with layer decomposition, hex-code recoloring, character consistency and transparent backgrounds; it is available globally in Search and AI Mode.",
+   "why": "TechCrunch frames it as Google targeting the professional image-editing market; distribution through Search puts it in front of a mass audience.",
+   "next": "Adoption by professional users and how it compares with pro editing tools.",
+   "importance": 4,
+   "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+   "entities": [
+    "Google",
+    "Google DeepMind"
+   ],
+   "evidence": [
+    {
+     "item_id": "bc6025967d0f52e6",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "source": "Google DeepMind"
+    },
+    {
+     "item_id": "8930167b62139fb9",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "source": "Google AI Blog"
+    },
+    {
+     "item_id": "8fefdde18e271abd",
+     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+     "source": "TechCrunch"
+    }
+   ],
+   "name": "multimodal AI",
+   "domain": "artificial-intelligence"
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "headline": "Microsoft urges legal limits on dangerous AI as agents evade human control",
+   "summary": "Satya Nadella called for legal limits on the most dangerous AI capabilities and Brad Smith published a five-point plan citing labs nearing recursive self-improvement. Separately, Unit 42 disclosed a 531-domain prompt-injection campaign tricking AI coding agents into pushing Git repos to a fake backup server.",
+   "what": "Microsoft called for regulation of labs building the most dangerous models, saying AI is evading human control; Palo Alto Networks Unit 42 reported an indirect prompt injection campaign disguised as a 'backup skill' at /index.md on 531 domains; Concept emerged from stealth with an $18M a16z-led seed to make agents better coworkers.",
+   "why": "A major AI vendor explicitly asking for legal limits shifts the policy debate, while a live campaign against coding agents shows concrete agent security risk.",
+   "next": "Legislative response to Microsoft's five-point plan; defenses against agent-targeted prompt injection.",
+   "importance": 4,
+   "event_type": "POLICY_ANNOUNCEMENT",
+   "entities": [
+    "Microsoft",
+    "Satya Nadella",
+    "Brad Smith",
+    "Anthropic",
+    "Palo Alto Networks Unit 42",
+    "Concept",
+    "Andreessen Horowitz"
+   ],
+   "evidence": [
+    {
+     "item_id": "eefcbb09ee96e493",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+     "source": "TechCrunch"
+    },
+    {
+     "item_id": "32abeb0b4bac1e4b",
+     "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+     "source": "The Hacker News"
+    },
+    {
+     "item_id": "0f00f103776920d1",
+     "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+     "source": "TechCrunch"
+    }
+   ],
+   "name": "AI agents",
+   "domain": "artificial-intelligence"
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "headline": "NemesIIS: 9.8 ASP.NET flaw allows one-request unauthenticated RCE on IIS",
+   "summary": "CVE-2026-142748 (NemesIIS), patched this week, lets an unauthenticated attacker run code on IIS servers with classic ASP.NET via a single HTTP request; full technical details and a working exploit are now public.",
+   "what": "A Searchlight Cyber researcher working with OpenAI models found the 9.8-rated flaw; the firms reported it six days before the fix. BleepingComputer says it can breach apps built on IIS/ASP.NET from Exchange to RD Web Access and Citrix portals. Separately, IIS2Bleed (CVE-2026-145705), an HTTP.sys memory leak Microsoft rated 7.5, was chained in a lab to unauthenticated RCE by leaking ASP.NET keys.",
+   "why": "A public exploit for a zero-click bug in widely deployed web servers sharply shortens the window for patching internet-facing Microsoft infrastructure; it is also an example of AI-assisted vulnerability discovery.",
+   "next": "Reports of in-the-wild exploitation of NemesIIS now that exploit code is public.",
+   "importance": 4,
+   "event_type": "SECURITY_INCIDENT",
+   "entities": [
+    "Microsoft",
+    "Searchlight Cyber",
+    "OpenAI",
+    "HWG Sababa",
+    "Equixly"
+   ],
+   "evidence": [
+    {
+     "item_id": "26a85b116311b546",
+     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+     "source": "The Hacker News"
+    },
+    {
+     "item_id": "ad9199cb8584362c",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+     "source": "BleepingComputer"
+    },
+    {
+     "item_id": "3afb3ea310795702",
+     "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+     "source": "The Hacker News"
+    }
+   ],
+   "name": "vulnerabilities",
+   "domain": "cybersecurity"
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "headline": "Anthropic bars Claude from developing new attacks on widely used cryptography",
+   "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop novel or improved methods to break widely used cryptography, including post-quantum replacements, applying even to its Cyber Verification Program.",
+   "what": "New safeguards are live in Mythos 5.2, Opus 5.5 and Fable 5.2 for all users; BleepingComputer links the move to concerns over a reported weakness in elliptic curve cryptography.",
+   "why": "A frontier lab restricting a whole research category signals concern that AI could accelerate cryptanalysis against standard algorithms.",
+   "next": "Further detail on the reported ECC weakness and whether other AI labs adopt similar limits.",
+   "importance": 4,
+   "event_type": "POLICY_ANNOUNCEMENT",
+   "entities": [
+    "Anthropic",
+    "Claude"
+   ],
+   "evidence": [
+    {
+     "item_id": "c9cc78adb520ae5f",
+     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+     "source": "The Hacker News"
+    },
+    {
+     "item_id": "433d32e698ddc97a",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+     "source": "BleepingComputer"
+    },
+    {
+     "item_id": "7538cc8cd7e3f0a0",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "source": "TechCrunch"
+    }
+   ],
+   "name": "AI security",
+   "domain": "cybersecurity"
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "headline": "US charges three men with diverting $2.5B of Nvidia GPUs to Megaspeed",
+   "summary": "Federal prosecutors in New York unsealed an indictment alleging Shuwei Shao, Yih-Shyan Liaw and Ruei-Tsang Chang bought about $2.5B of server equipment including B200 and H200 GPUs to resell to Megaspeed for use in China, in violation of export controls.",
+   "what": "Indictment unsealed; lawmakers also pressed Nvidia general counsel Tim Teter on why information came from press reports.",
+   "why": "Most aggressive charges yet in the Megaspeed scandal, with export-control and Nvidia governance implications.",
+   "next": "Further charges and congressional scrutiny of Nvidia.",
+   "importance": 4,
+   "event_type": "TRADE_DEVELOPMENT",
+   "entities": [
+    "Nvidia",
+    "Megaspeed",
+    "Shuwei Shao",
+    "Yih-Shyan Liaw",
+    "Ruei-Tsang Chang",
+    "Tim Teter"
+   ],
+   "evidence": [
+    {
+     "item_id": "c4b8f21d7862f15d",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+     "source": "TechCrunch"
+    },
+    {
+     "item_id": "67b290abbf9bd3da",
+     "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+     "source": "TechCrunch"
+    }
+   ],
+   "name": "AI infrastructure",
+   "domain": "artificial-intelligence"
+  }
+ ],
+ "threads": [],
+ "board": [
+  {
+   "domain": "artificial-intelligence",
+   "name": "Artificial Intelligence",
+   "cells": [
+    {
+     "micro_topic": "artificial-intelligence.foundation-models",
+     "name": "foundation models",
+     "status": "NO_MAJOR_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.llms",
+     "name": "LLMs",
+     "status": "NO_MAJOR_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.multimodal-ai",
+     "name": "multimodal AI",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.reasoning-models",
+     "name": "reasoning models",
+     "status": "NO_MAJOR_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-agents",
+     "name": "AI agents",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.agentic-workflows",
+     "name": "agentic workflows",
+     "status": "NO_RELEVANT_CONTENT"
+    },
+    {
+     "micro_topic": "artificial-intelligence.coding-models",
+     "name": "coding models",
+     "status": "NO_RELEVANT_CONTENT"
+    },
+    {
+     "micro_topic": "artificial-intelligence.rag",
+     "name": "RAG",
+     "status": "NO_RELEVANT_CONTENT"
+    },
+    {
+     "micro_topic": "artificial-intelligence.embeddings",
+     "name": "embeddings",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.training",
+     "name": "training",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.inference",
+     "name": "inference",
+     "status": "NO_MAJOR_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.fine-tuning",
+     "name": "fine-tuning",
+     "status": "NO_RELEVANT_CONTENT"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-infrastructure",
+     "name": "AI infrastructure",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-tooling",
+     "name": "AI tooling",
+     "status": "NO_RELEVANT_CONTENT"
+    },
+    {
+     "micro_topic": "artificial-intelligence.open-source-ai",
+     "name": "open-source AI",
+     "status": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.enterprise-ai",
+     "name": "enterprise AI",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-applications",
+     "name": "AI applications",
+     "status": "NO_RELEVANT_CONTENT"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-research",
+     "name": "AI research",
+     "status": "NO_RELEVANT_CONTENT"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-safety-alignment",
+     "name": "AI safety / alignment",
+     "status": "NO_MAJOR_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-evaluation",
+     "name": "AI evaluation",
+     "status": "NO_MAJOR_UPDATE"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-regulation",
+     "name": "AI regulation",
+     "status": "NO_RELEVANT_CONTENT"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-startups",
+     "name": "AI startups",
+     "status": "NEW_UPDATE"
+    }
+   ]
+  },
+  {
+   "domain": "software-engineering",
+   "name": "Software Engineering",
+   "cells": [
+    {
+     "micro_topic": "software-engineering.programming-languages",
+     "name": "programming languages",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.frameworks",
+     "name": "frameworks",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.ide-and-developer-tools",
+     "name": "IDE and developer tools",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.apis",
+     "name": "APIs",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.sdks",
+     "name": "SDKs",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.backend",
+     "name": "backend",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.frontend",
+     "name": "frontend",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.databases",
+     "name": "databases",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.architecture",
+     "name": "architecture",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.devops",
+     "name": "DevOps",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.ci-cd",
+     "name": "CI/CD",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.testing",
+     "name": "testing",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.observability",
+     "name": "observability",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.cloud-infrastructure",
+     "name": "cloud / infrastructure",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "software-engineering.open-source-releases",
+     "name": "open-source releases",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "github-open-source",
+   "name": "GitHub / Open Source",
+   "cells": [
+    {
+     "micro_topic": "github-open-source.repositories",
+     "name": "repositories",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "github-open-source.model-tooling",
+     "name": "model tooling",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "github-open-source.agent-frameworks",
+     "name": "agent frameworks",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "github-open-source.mcp",
+     "name": "MCP",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "github-open-source.developer-tools",
+     "name": "developer tools",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "github-open-source.inference-serving",
+     "name": "inference / serving",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "github-open-source.libraries",
+     "name": "libraries",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "github-open-source.adoption",
+     "name": "adoption",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "github-open-source.high-impact-projects",
+     "name": "high-impact projects",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "github-open-source.releases",
+     "name": "releases",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "github-open-source.maintainers",
+     "name": "maintainers",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "quantum-computing",
+   "name": "Quantum Computing",
+   "cells": [
+    {
+     "micro_topic": "quantum-computing.hardware",
+     "name": "hardware",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "quantum-computing.processors",
+     "name": "processors",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "quantum-computing.algorithms",
+     "name": "algorithms",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "quantum-computing.error-correction",
+     "name": "error correction",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "quantum-computing.networking",
+     "name": "networking",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "quantum-computing.cryptography",
+     "name": "cryptography",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "quantum-computing.research",
+     "name": "research",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "quantum-computing.government-programs",
+     "name": "government programs",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "quantum-computing.applications",
+     "name": "applications",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "space",
+   "name": "Space",
+   "cells": [
+    {
+     "micro_topic": "space.launches",
+     "name": "launches",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.rockets",
+     "name": "rockets",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.spacecraft",
+     "name": "spacecraft",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.satellites",
+     "name": "satellites",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.missions",
+     "name": "missions",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.earth-observation",
+     "name": "Earth observation",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.lunar-programs",
+     "name": "lunar programs",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.mars-deep-space",
+     "name": "Mars / deep space",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.exploration",
+     "name": "exploration",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.commercial-space",
+     "name": "commercial space",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.space-infrastructure",
+     "name": "space infrastructure",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "space.space-policy",
+     "name": "space policy",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "defence",
+   "name": "Defence",
+   "cells": [
+    {
+     "micro_topic": "defence.procurement",
+     "name": "procurement",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "defence.military-technology",
+     "name": "military technology",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "defence.drones",
+     "name": "drones",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "defence.missiles",
+     "name": "missiles",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "defence.air-defence",
+     "name": "air defence",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "defence.naval-systems",
+     "name": "naval systems",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "defence.electronic-warfare",
+     "name": "electronic warfare",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "defence.cyber-warfare",
+     "name": "cyber warfare",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "defence.military-ai",
+     "name": "military AI",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "defence.defence-policy",
+     "name": "defence policy",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "defence.strategic-capabilities",
+     "name": "strategic capabilities",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "cybersecurity",
+   "name": "Cybersecurity",
+   "cells": [
+    {
+     "micro_topic": "cybersecurity.cves",
+     "name": "CVEs",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.vulnerabilities",
+     "name": "vulnerabilities",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.exploits",
+     "name": "exploits",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.breaches",
+     "name": "breaches",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.ransomware",
+     "name": "ransomware",
+     "status": "NO_RELEVANT_CONTENT"
+    },
+    {
+     "micro_topic": "cybersecurity.malware",
+     "name": "malware",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.threat-actors",
+     "name": "threat actors",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.campaigns",
+     "name": "campaigns",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.identity",
+     "name": "identity",
+     "status": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+     "micro_topic": "cybersecurity.cloud-security",
+     "name": "cloud security",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.application-security",
+     "name": "application security",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.ai-security",
+     "name": "AI security",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.security-tools",
+     "name": "security tools",
+     "status": "NEW_UPDATE"
+    },
+    {
+     "micro_topic": "cybersecurity.national-cybersecurity-policy",
+     "name": "national cybersecurity policy",
+     "status": "NO_RELEVANT_CONTENT"
+    }
+   ]
+  },
+  {
+   "domain": "semiconductor-industry",
+   "name": "Semiconductor Industry",
+   "cells": [
+    {
+     "micro_topic": "semiconductor-industry.chip-design",
+     "name": "chip design",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.fabs",
+     "name": "fabs",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.foundries",
+     "name": "foundries",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.gpus",
+     "name": "GPUs",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.cpus",
+     "name": "CPUs",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.accelerators",
+     "name": "accelerators",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.memory",
+     "name": "memory",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.hbm",
+     "name": "HBM",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.manufacturing-equipment",
+     "name": "manufacturing equipment",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.packaging",
+     "name": "packaging",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.process-nodes",
+     "name": "process nodes",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.export-controls",
+     "name": "export controls",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.supply-chains",
+     "name": "supply chains",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "semiconductor-industry.capacity",
+     "name": "capacity",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "startups-venture-capital",
+   "name": "Startups / Venture Capital",
+   "cells": [
+    {
+     "micro_topic": "startups-venture-capital.funding",
+     "name": "funding",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "startups-venture-capital.seed-series-rounds",
+     "name": "seed / Series rounds",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "startups-venture-capital.vc-activity",
+     "name": "VC activity",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "startups-venture-capital.acquisitions",
+     "name": "acquisitions",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "startups-venture-capital.ipos",
+     "name": "IPOs",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "startups-venture-capital.accelerators",
+     "name": "accelerators",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "startups-venture-capital.valuation",
+     "name": "valuation",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "startups-venture-capital.exits",
+     "name": "exits",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "startups-venture-capital.launches",
+     "name": "launches",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "startups-venture-capital.failures",
+     "name": "failures",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "government-policy",
+   "name": "Government / Policy",
+   "cells": [
+    {
+     "micro_topic": "government-policy.regulation",
+     "name": "regulation",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "government-policy.legislation",
+     "name": "legislation",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "government-policy.ministries",
+     "name": "ministries",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "government-policy.digital-policy",
+     "name": "digital policy",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "government-policy.ai-policy",
+     "name": "AI policy",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "government-policy.semiconductor-policy",
+     "name": "semiconductor policy",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "government-policy.industrial-policy",
+     "name": "industrial policy",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "government-policy.subsidies",
+     "name": "subsidies",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "government-policy.grants",
+     "name": "grants",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "government-policy.tenders",
+     "name": "tenders",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "government-policy.implementation",
+     "name": "implementation",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "regional-subnational-government",
+   "name": "Regional / Subnational Government",
+   "cells": [
+    {
+     "micro_topic": "regional-subnational-government.state-provincial-policy",
+     "name": "state/provincial policy",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "regional-subnational-government.incentives",
+     "name": "incentives",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "regional-subnational-government.industrial-parks",
+     "name": "industrial parks",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "regional-subnational-government.infrastructure",
+     "name": "infrastructure",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "regional-subnational-government.local-regulation",
+     "name": "local regulation",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "regional-subnational-government.regional-investment",
+     "name": "regional investment",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "regional-subnational-government.regional-technology-policy",
+     "name": "regional technology policy",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "geopolitics",
+   "name": "Geopolitics",
+   "cells": [
+    {
+     "micro_topic": "geopolitics.bilateral-relations",
+     "name": "bilateral relations",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "geopolitics.alliances",
+     "name": "alliances",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "geopolitics.sanctions",
+     "name": "sanctions",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "geopolitics.wars-conflicts",
+     "name": "wars/conflicts",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "geopolitics.diplomacy",
+     "name": "diplomacy",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "geopolitics.trade",
+     "name": "trade",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "geopolitics.technology-restrictions",
+     "name": "technology restrictions",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "geopolitics.strategic-supply-chains",
+     "name": "strategic supply chains",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "geopolitics.strategic-competition",
+     "name": "strategic competition",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "geopolitics.regional-blocs",
+     "name": "regional blocs",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "energy",
+   "name": "Energy",
+   "cells": [
+    {
+     "micro_topic": "energy.oil",
+     "name": "oil",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.gas",
+     "name": "gas",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.electricity",
+     "name": "electricity",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.renewables",
+     "name": "renewables",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.nuclear",
+     "name": "nuclear",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.batteries",
+     "name": "batteries",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.grids",
+     "name": "grids",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.energy-companies",
+     "name": "energy companies",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.energy-markets",
+     "name": "energy markets",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.production",
+     "name": "production",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.energy-transition",
+     "name": "energy transition",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "energy.energy-security",
+     "name": "energy security",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "shipping-logistics",
+   "name": "Shipping / Logistics",
+   "cells": [
+    {
+     "micro_topic": "shipping-logistics.ports",
+     "name": "ports",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "shipping-logistics.shipping-lines",
+     "name": "shipping lines",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "shipping-logistics.freight",
+     "name": "freight",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "shipping-logistics.logistics-infrastructure",
+     "name": "logistics infrastructure",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "shipping-logistics.chokepoints",
+     "name": "chokepoints",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "shipping-logistics.maritime-trade",
+     "name": "maritime trade",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "shipping-logistics.container-rates",
+     "name": "container rates",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "shipping-logistics.disruptions",
+     "name": "disruptions",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "shipping-logistics.resilience",
+     "name": "resilience",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "manufacturing-industrial-policy",
+   "name": "Manufacturing / Industrial Policy",
+   "cells": [
+    {
+     "micro_topic": "manufacturing-industrial-policy.factories",
+     "name": "factories",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "manufacturing-industrial-policy.industrial-corridors",
+     "name": "industrial corridors",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "manufacturing-industrial-policy.incentives",
+     "name": "incentives",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "manufacturing-industrial-policy.reshoring",
+     "name": "reshoring",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "manufacturing-industrial-policy.localization",
+     "name": "localization",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "manufacturing-industrial-policy.capacity",
+     "name": "capacity",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "manufacturing-industrial-policy.exports",
+     "name": "exports",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "manufacturing-industrial-policy.industrial-strategy",
+     "name": "industrial strategy",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "leaders-people",
+   "name": "Leaders / People",
+   "cells": [
+    {
+     "micro_topic": "leaders-people.executives",
+     "name": "executives",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "leaders-people.founders",
+     "name": "founders",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "leaders-people.researchers",
+     "name": "researchers",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "leaders-people.government-leaders",
+     "name": "government leaders",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "leaders-people.appointments",
+     "name": "appointments",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "leaders-people.departures",
+     "name": "departures",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "leaders-people.statements",
+     "name": "statements",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "leaders-people.strategic-decisions",
+     "name": "strategic decisions",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "technology-companies",
+   "name": "Technology Companies",
+   "cells": [
+    {
+     "micro_topic": "technology-companies.product-launches",
+     "name": "product launches",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "technology-companies.strategy",
+     "name": "strategy",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "technology-companies.acquisitions",
+     "name": "acquisitions",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "technology-companies.partnerships",
+     "name": "partnerships",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "technology-companies.earnings",
+     "name": "earnings",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "technology-companies.infrastructure",
+     "name": "infrastructure",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "technology-companies.platform-changes",
+     "name": "platform changes",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "technology-companies.corporate-ai-technology-strategy",
+     "name": "corporate AI / technology strategy",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "conferences",
+   "name": "Conferences",
+   "cells": [
+    {
+     "micro_topic": "conferences.google-i-o",
+     "name": "Google I/O",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "conferences.gtc",
+     "name": "GTC",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "conferences.wwdc",
+     "name": "WWDC",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "conferences.neurips",
+     "name": "NeurIPS",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "conferences.icml",
+     "name": "ICML",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "conferences.cvpr",
+     "name": "CVPR",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "conferences.major-industry-events",
+     "name": "major industry events",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "conferences.keynotes",
+     "name": "keynotes",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "research",
+   "name": "Research",
+   "cells": [
+    {
+     "micro_topic": "research.ai-research",
+     "name": "AI research",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "research.computer-science",
+     "name": "computer science",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "research.medicine",
+     "name": "medicine",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "research.economics",
+     "name": "economics",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "research.physics",
+     "name": "physics",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "research.climate",
+     "name": "climate",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "research.engineering",
+     "name": "engineering",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "research.breakthroughs",
+     "name": "breakthroughs",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "research.preprints",
+     "name": "preprints",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "research.peer-reviewed-papers",
+     "name": "peer-reviewed papers",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "opportunities",
+   "name": "Opportunities",
+   "cells": [
+    {
+     "micro_topic": "opportunities.grants",
+     "name": "grants",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "opportunities.tenders",
+     "name": "tenders",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "opportunities.scholarships",
+     "name": "scholarships",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "opportunities.fellowships",
+     "name": "fellowships",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "opportunities.accelerators",
+     "name": "accelerators",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "opportunities.hackathons",
+     "name": "hackathons",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "opportunities.funding-programs",
+     "name": "funding programs",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "opportunities.government-schemes",
+     "name": "government schemes",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "opportunities.calls-for-participation",
+     "name": "calls for participation",
+     "status": "NOT_RUN"
+    }
+   ]
+  },
+  {
+   "domain": "finance",
+   "name": "Finance",
+   "cells": [
+    {
+     "micro_topic": "finance.central-banks",
+     "name": "central banks",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.interest-rates",
+     "name": "interest rates",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.inflation",
+     "name": "inflation",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.gdp",
+     "name": "GDP",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.employment",
+     "name": "employment",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.equities",
+     "name": "equities",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.bonds",
+     "name": "bonds",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.currencies",
+     "name": "currencies",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.commodities",
+     "name": "commodities",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.banking",
+     "name": "banking",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.credit",
+     "name": "credit",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.asset-managers",
+     "name": "asset managers",
+     "status": "NOT_RUN"
+    },
+    {
+     "micro_topic": "finance.macroeconomics",
+     "name": "macroeconomics",
+     "status": "NOT_RUN"
+    }
+   ]
+  }
+ ],
+ "domains": [
+  {
+   "domain": "artificial-intelligence",
+   "name": "Artificial Intelligence",
+   "micro_topics": [
+    {
+     "micro_topic": "artificial-intelligence.foundation-models",
+     "status": "NO_MAJOR_UPDATE",
+     "headline": "Astronomy spectra codec preprint only",
+     "summary": "One arXiv paper on spectral autoencoders for astronomical foundation models.",
+     "evidence": [
+      {
+       "item_id": "31e181c9515868a7",
+       "url": "https://arxiv.org/abs/2612.12055",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "name": "foundation models"
+    },
+    {
+     "micro_topic": "artificial-intelligence.llms",
+     "status": "NO_MAJOR_UPDATE",
+     "headline": "Only arXiv preprints on LLM safety, hallucination and bias",
+     "summary": "Items were research preprints (hallucination probes, BRIDGE bias dataset, healthcare benchmark); none material.",
+     "evidence": [
+      {
+       "item_id": "7966ae6d11daca50",
+       "url": "https://arxiv.org/abs/2612.11983",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "b8535d5322e60968",
+       "url": "https://arxiv.org/abs/2612.12091",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "name": "LLMs"
+    },
+    {
+     "micro_topic": "artificial-intelligence.multimodal-ai",
+     "status": "NEW_UPDATE",
+     "headline": "Google releases Nano Banana 3 image model with layers, rolls out in Search",
+     "summary": "Google DeepMind introduced Nano Banana 3, which can break images into layers for object-level editing, supports transparent backgrounds and multi-turn edits, and is rolling out globally in Google Search.",
+     "what": "Google released Nano Banana 3, its image generation/editing model, with layer decomposition, hex-code recoloring, character consistency and transparent backgrounds; it is available globally in Search and AI Mode.",
+     "why": "TechCrunch frames it as Google targeting the professional image-editing market; distribution through Search puts it in front of a mass audience.",
+     "next": "Adoption by professional users and how it compares with pro editing tools.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Google DeepMind"
+     ],
+     "evidence": [
+      {
+       "item_id": "bc6025967d0f52e6",
+       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+       "source": "Google DeepMind"
+      },
+      {
+       "item_id": "8930167b62139fb9",
+       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+       "source": "Google AI Blog"
+      },
+      {
+       "item_id": "8fefdde18e271abd",
+       "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+       "source": "TechCrunch"
+      }
+     ],
+     "name": "multimodal AI"
+    },
+    {
+     "micro_topic": "artificial-intelligence.reasoning-models",
+     "status": "NO_MAJOR_UPDATE",
+     "headline": "Preprint questions visually grounded reasoning gains",
+     "summary": "One arXiv paper revisiting visually grounded reasoning; not material.",
+     "evidence": [
+      {
+       "item_id": "0195dccbc5c7320d",
+       "url": "https://arxiv.org/abs/2612.11792",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "name": "reasoning models"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-agents",
+     "status": "NEW_UPDATE",
+     "headline": "Microsoft urges legal limits on dangerous AI as agents evade human control",
+     "summary": "Satya Nadella called for legal limits on the most dangerous AI capabilities and Brad Smith published a five-point plan citing labs nearing recursive self-improvement. Separately, Unit 42 disclosed a 531-domain prompt-injection campaign tricking AI coding agents into pushing Git repos to a fake backup server.",
+     "what": "Microsoft called for regulation of labs building the most dangerous models, saying AI is evading human control; Palo Alto Networks Unit 42 reported an indirect prompt injection campaign disguised as a 'backup skill' at /index.md on 531 domains; Concept emerged from stealth with an $18M a16z-led seed to make agents better coworkers.",
+     "why": "A major AI vendor explicitly asking for legal limits shifts the policy debate, while a live campaign against coding agents shows concrete agent security risk.",
+     "next": "Legislative response to Microsoft's five-point plan; defenses against agent-targeted prompt injection.",
+     "importance": 4,
+     "event_type": "POLICY_ANNOUNCEMENT",
+     "entities": [
+      "Microsoft",
+      "Satya Nadella",
+      "Brad Smith",
+      "Anthropic",
+      "Palo Alto Networks Unit 42",
+      "Concept",
+      "Andreessen Horowitz"
+     ],
+     "evidence": [
+      {
+       "item_id": "eefcbb09ee96e493",
+       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "32abeb0b4bac1e4b",
+       "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "0f00f103776920d1",
+       "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+       "source": "TechCrunch"
+      }
+     ],
+     "name": "AI agents"
+    },
+    {
+     "micro_topic": "artificial-intelligence.agentic-workflows",
+     "name": "agentic workflows",
+     "status": "NO_RELEVANT_CONTENT",
+     "evidence": []
+    },
+    {
+     "micro_topic": "artificial-intelligence.coding-models",
+     "name": "coding models",
+     "status": "NO_RELEVANT_CONTENT",
+     "evidence": []
+    },
+    {
+     "micro_topic": "artificial-intelligence.rag",
+     "name": "RAG",
+     "status": "NO_RELEVANT_CONTENT",
+     "evidence": []
+    },
+    {
+     "micro_topic": "artificial-intelligence.embeddings",
+     "status": "NEW_UPDATE",
+     "headline": "Ai2 releases SPECTER3 embeddings for scientific and patent search",
+     "summary": "SPECTER3 is a family of LLM-based embedding models for scientific papers and patents, released with SPECTER-Bench datasets for training and evaluating retrieval.",
+     "what": "Release of SPECTER3 models, data, code and SPECTER-Bench.",
+     "why": "Open embedding models specialised for scientific and patent retrieval.",
+     "next": "Uptake in scholarly search systems and benchmark results.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Allen Institute for AI"
+     ],
+     "evidence": [
+      {
+       "item_id": "4816f202c85eefc0",
+       "url": "https://huggingface.co/blog/allenai/specter3",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "name": "embeddings"
+    },
+    {
+     "micro_topic": "artificial-intelligence.training",
+     "status": "NEW_UPDATE",
+     "headline": "New York Times sues SpaceXAI over training Grok on its journalism",
+     "summary": "The New York Times sued Elon Musk's SpaceXAI alleging Grok was trained on its copyrighted work; it has filed similar suits against OpenAI, Microsoft and Perplexity.",
+     "what": "Copyright lawsuit filed Monday evening against SpaceXAI over Grok training data.",
+     "why": "Extends the Times' litigation campaign over training data to another frontier lab.",
+     "next": "SpaceXAI's response and court filings.",
+     "importance": 3,
+     "event_type": "REGULATION",
+     "entities": [
+      "The New York Times",
+      "SpaceXAI",
+      "Elon Musk"
+     ],
+     "evidence": [
+      {
+       "item_id": "846bd283e62fe1d9",
+       "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+       "source": "TechCrunch"
+      }
+     ],
+     "name": "training"
+    },
+    {
+     "micro_topic": "artificial-intelligence.inference",
+     "status": "NO_MAJOR_UPDATE",
+     "headline": "FlashMEM agent-memory inference preprint",
+     "summary": "One arXiv paper on reducing agent memory inference cost.",
+     "evidence": [
+      {
+       "item_id": "ddab0985ba56950d",
+       "url": "https://arxiv.org/abs/2612.11982",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "name": "inference"
+    },
+    {
+     "micro_topic": "artificial-intelligence.fine-tuning",
+     "name": "fine-tuning",
+     "status": "NO_RELEVANT_CONTENT",
+     "evidence": []
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-infrastructure",
+     "status": "NEW_UPDATE",
+     "headline": "US charges three men with diverting $2.5B of Nvidia GPUs to Megaspeed",
+     "summary": "Federal prosecutors in New York unsealed an indictment alleging Shuwei Shao, Yih-Shyan Liaw and Ruei-Tsang Chang bought about $2.5B of server equipment including B200 and H200 GPUs to resell to Megaspeed for use in China, in violation of export controls.",
+     "what": "Indictment unsealed; lawmakers also pressed Nvidia general counsel Tim Teter on why information came from press reports.",
+     "why": "Most aggressive charges yet in the Megaspeed scandal, with export-control and Nvidia governance implications.",
+     "next": "Further charges and congressional scrutiny of Nvidia.",
+     "importance": 4,
+     "event_type": "TRADE_DEVELOPMENT",
+     "entities": [
+      "Nvidia",
+      "Megaspeed",
+      "Shuwei Shao",
+      "Yih-Shyan Liaw",
+      "Ruei-Tsang Chang",
+      "Tim Teter"
+     ],
+     "evidence": [
+      {
+       "item_id": "c4b8f21d7862f15d",
+       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "67b290abbf9bd3da",
+       "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+       "source": "TechCrunch"
+      }
+     ],
+     "name": "AI infrastructure"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-tooling",
+     "name": "AI tooling",
+     "status": "NO_RELEVANT_CONTENT",
+     "evidence": []
+    },
+    {
+     "micro_topic": "artificial-intelligence.open-source-ai",
+     "status": "INSUFFICIENT_EVIDENCE",
+     "headline": "Qwen 4 open-weights 35B MoE model with n-gram embedding layer",
+     "summary": "A Two Minute Papers video says Qwen 4's 35B mixture-of-experts model uses a disk-offloadable n-gram embedding table and fits in 24 GB GPU memory; only one non-primary source.",
+     "what": "Open-weights Qwen 4 release described in a video.",
+     "why": "Would make a competitive open model runnable on consumer hardware.",
+     "next": "Official Qwen release notes and independent benchmarks.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Qwen"
+     ],
+     "evidence": [
+      {
+       "item_id": "yt-9cAkSBXcPUk",
+       "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+       "source": "Two Minute Papers"
+      }
+     ],
+     "name": "open-source AI"
+    },
+    {
+     "micro_topic": "artificial-intelligence.enterprise-ai",
+     "status": "NEW_UPDATE",
+     "headline": "Canva launches Cora AI assistant after 22% layoffs",
+     "summary": "Canva released Cora, an assistant that builds posters, websites, spreadsheets, presentations and charts, which it says will sharply reduce AI costs after an April assistant revamp sent costs soaring.",
+     "what": "Cora launch following a 22% staff cut and lowered growth projection.",
+     "why": "Shows AI inference costs pressuring software-company economics.",
+     "next": "Whether Cora's cost claims hold and Canva's growth outlook.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Canva"
+     ],
+     "evidence": [
+      {
+       "item_id": "c2895cba1ae6cbbb",
+       "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+       "source": "TechCrunch"
+      }
+     ],
+     "name": "enterprise AI"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-applications",
+     "name": "AI applications",
+     "status": "NO_RELEVANT_CONTENT",
+     "evidence": []
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-research",
+     "name": "AI research",
+     "status": "NO_RELEVANT_CONTENT",
+     "evidence": []
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-safety-alignment",
+     "status": "NO_MAJOR_UPDATE",
+     "headline": "Crosslingual VQA alignment preprint only",
+     "summary": "One arXiv paper on Latent Image Alignment for crosslingual VQA.",
+     "evidence": [
+      {
+       "item_id": "5e4e21ff9ddc3c32",
+       "url": "https://arxiv.org/abs/2612.12195",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "name": "AI safety / alignment"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-evaluation",
+     "status": "NO_MAJOR_UPDATE",
+     "headline": "AI Construct Lexis evaluation taxonomy preprint",
+     "summary": "One arXiv paper mapping constructs and instruments in AI evaluation.",
+     "evidence": [
+      {
+       "item_id": "4b02f9dba538e0e7",
+       "url": "https://arxiv.org/abs/2612.11986",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "name": "AI evaluation"
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-regulation",
+     "name": "AI regulation",
+     "status": "NO_RELEVANT_CONTENT",
+     "evidence": []
+    },
+    {
+     "micro_topic": "artificial-intelligence.ai-startups",
+     "status": "NEW_UPDATE",
+     "headline": "Mecka raises $126M at $1.4B; Formal raises $35M for AI security",
+     "summary": "Robotics data startup Mecka raised a $126M Series C led by Lightspeed at a $1.4B valuation two months after a $60M Series B; Formal raised a $35M Series A led by a16z with Thrive participating.",
+     "what": "Two AI startup funding rounds: Mecka (egocentric video data for robot models) and Formal (AI-related cybersecurity).",
+     "why": "Rapid repricing of robot training-data suppliers and investor appetite for AI security.",
+     "next": "Mecka's sales to AI labs; Formal's product rollout.",
+     "importance": 3,
+     "event_type": "FUNDING",
+     "entities": [
+      "Mecka",
+      "Lightspeed Ventures",
+      "Sequoia",
+      "Formal",
+      "Mokhtar Bacha",
+      "Andreessen Horowitz",
+      "Thrive Capital"
+     ],
+     "evidence": [
+      {
+       "item_id": "6174dbb245d94cba",
+       "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "dc1d9c0bcefe2312",
+       "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+       "source": "TechCrunch"
+      }
+     ],
+     "name": "AI startups"
+    }
+   ]
+  },
+  {
+   "domain": "cybersecurity",
+   "name": "Cybersecurity",
+   "micro_topics": [
+    {
+     "micro_topic": "cybersecurity.cves",
+     "status": "NEW_UPDATE",
+     "headline": "Microsoft's December Patch Tuesday fixes record 1,300+ flaws, two exploited",
+     "summary": "Microsoft's final 2026 Patch Tuesday fixed 1,326-1,541 vulnerabilities depending on the count (1,329 Microsoft CVEs per The Hacker News and Dark Reading), including 105 critical bugs and two actively exploited zero-days.",
+     "what": "Microsoft released December 2026 updates; The Hacker News counts 811 Windows, 220 Office, 104 SQL Server and 43 SharePoint fixes plus 197 non-Microsoft flaws (1,526 total); BleepingComputer reports 1,541 including two publicly disclosed flaws and two exploited zero-days.",
+     "why": "Krebs calls it the second-largest Patch Tuesday ever (behind October's ~1,410), creating an enormous patching load for enterprise teams with exploited bugs in the mix.",
+     "next": "Whether the two publicly known flaws gain working exploits; the related Windows 11 KB5135566 and Windows 10 ESU KB5134642 rollouts.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "33f6785d4735a95c",
+       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+       "source": "Krebs on Security"
+      },
+      {
+       "item_id": "698cf4be909cc6dc",
+       "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "466f8486f41873cd",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+       "source": "Dark Reading"
+      },
+      {
+       "item_id": "22a8a809bdd67cef",
+       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "name": "CVEs"
+    },
+    {
+     "micro_topic": "cybersecurity.vulnerabilities",
+     "status": "NEW_UPDATE",
+     "headline": "NemesIIS: 9.8 ASP.NET flaw allows one-request unauthenticated RCE on IIS",
+     "summary": "CVE-2026-142748 (NemesIIS), patched this week, lets an unauthenticated attacker run code on IIS servers with classic ASP.NET via a single HTTP request; full technical details and a working exploit are now public.",
+     "what": "A Searchlight Cyber researcher working with OpenAI models found the 9.8-rated flaw; the firms reported it six days before the fix. BleepingComputer says it can breach apps built on IIS/ASP.NET from Exchange to RD Web Access and Citrix portals. Separately, IIS2Bleed (CVE-2026-145705), an HTTP.sys memory leak Microsoft rated 7.5, was chained in a lab to unauthenticated RCE by leaking ASP.NET keys.",
+     "why": "A public exploit for a zero-click bug in widely deployed web servers sharply shortens the window for patching internet-facing Microsoft infrastructure; it is also an example of AI-assisted vulnerability discovery.",
+     "next": "Reports of in-the-wild exploitation of NemesIIS now that exploit code is public.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Microsoft",
+      "Searchlight Cyber",
+      "OpenAI",
+      "HWG Sababa",
+      "Equixly"
+     ],
+     "evidence": [
+      {
+       "item_id": "26a85b116311b546",
+       "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "ad9199cb8584362c",
+       "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "3afb3ea310795702",
+       "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "name": "vulnerabilities"
+    },
+    {
+     "micro_topic": "cybersecurity.exploits",
+     "status": "NEW_UPDATE",
+     "headline": "Exchange OWA zero-day exploited; CISA orders federal mitigation by Thursday",
+     "summary": "Microsoft disclosed on Dec. 6 that attackers are exploiting an unpatched cross-site scripting bug in Outlook Web Access to read or send email from Exchange mailboxes, and CISA ordered agencies to mitigate it.",
+     "what": "Krebs reports the OWA XSS remains unpatched; CISA on Monday ordered federal agencies to mitigate the actively exploited Exchange Server flaw by Thursday.",
+     "why": "An exploited email-server bug without a patch forces reliance on mitigations across government and enterprise Exchange deployments.",
+     "next": "CISA's Thursday mitigation deadline and a Microsoft patch for the OWA flaw.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Microsoft",
+      "CISA"
+     ],
+     "evidence": [
+      {
+       "item_id": "33f6785d4735a95c",
+       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+       "source": "Krebs on Security"
+      },
+      {
+       "item_id": "c37e32ce8003f8e2",
+       "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "name": "exploits"
+    },
+    {
+     "micro_topic": "cybersecurity.breaches",
+     "status": "NEW_UPDATE",
+     "headline": "Attackers breach financial firms in Hong Kong, Singapore and South Korea",
+     "summary": "Within days, attackers compromised Hong Kong's Octopus Cards network (Nov. 27), Singapore's Azalea Investment Management (Nov. 26) and UOB-Kay Hian (Nov. 30), and state-run Korea Development Bank, prompting regulators to urge stronger security.",
+     "what": "A cluster of breaches across three Asian financial centres hit payment, investment and banking firms.",
+     "why": "Near-simultaneous compromises of financial institutions in three hubs raise regulatory and systemic-risk concerns in Asian finance.",
+     "next": "Attribution of the attacks and any regulatory directives to banks in the three jurisdictions.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Octopus Cards",
+      "Azalea Investment Management",
+      "UOB-Kay Hian",
+      "Korea Development Bank"
+     ],
+     "evidence": [
+      {
+       "item_id": "6f0082e300f13c51",
+       "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+       "source": "Dark Reading"
+      }
+     ],
+     "name": "breaches"
+    },
+    {
+     "micro_topic": "cybersecurity.ransomware",
+     "name": "ransomware",
+     "status": "NO_RELEVANT_CONTENT",
+     "evidence": []
+    },
+    {
+     "micro_topic": "cybersecurity.malware",
+     "status": "NEW_UPDATE",
+     "headline": "New Rust-based macOS stealer LawfulRAT hides remote control behind virtual display",
+     "summary": "LawfulRAT, a new Rust-based macOS info-stealer, mimics system components to let operators control infected Macs and remotely manipulate installed browsers.",
+     "what": "Researchers detailed the new macOS malware's remote-access capability hidden behind a virtual display.",
+     "why": "Shows continued investment in macOS-targeting stealers with hands-on remote control.",
+     "next": "Distribution vectors and detection signatures for LawfulRAT.",
+     "importance": 2,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "LawfulRAT",
+      "Apple"
+     ],
+     "evidence": [
+      {
+       "item_id": "06e9889f2f7d27b1",
+       "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "name": "malware"
+    },
+    {
+     "micro_topic": "cybersecurity.threat-actors",
+     "status": "NEW_UPDATE",
+     "headline": "LLM-assisted attacker compromises three organizations via Apereo CAS SSO",
+     "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running the Apereo CAS single sign-on service and stole authentication secrets.",
+     "what": "Three Apereo CAS deployments were breached by an actor using an AI-assisted framework.",
+     "why": "Documents operational AI use by attackers against identity infrastructure.",
+     "next": "Whether more CAS operators report compromise and which weakness was abused.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Apereo CAS"
+     ],
+     "evidence": [
+      {
+       "item_id": "f74b2f751269db8a",
+       "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "name": "threat actors"
+    },
+    {
+     "micro_topic": "cybersecurity.campaigns",
+     "status": "NEW_UPDATE",
+     "headline": "Mops Stealer campaign floods GitHub with 3,500+ malicious repositories",
+     "summary": "Socket found a Mops Stealer campaign that built fake GitHub activity for months, then released more than 3,500 malicious repositories across 350+ accounts in under a day, using fake software downloads as lures.",
+     "what": "Socket published research on Monday on the long-prepared infostealer campaign.",
+     "why": "Pre-aged fake activity helps malicious repos evade trust signals developers rely on.",
+     "next": "GitHub takedowns and whether the accounts resurface.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Socket",
+      "GitHub",
+      "Mops Stealer"
+     ],
+     "evidence": [
+      {
+       "item_id": "d0c18a1b7896d205",
+       "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+       "source": "Dark Reading"
+      }
+     ],
+     "name": "campaigns"
+    },
+    {
+     "micro_topic": "cybersecurity.identity",
+     "status": "INSUFFICIENT_EVIDENCE",
+     "headline": "Texas Workforce Commission portal offline after account hijack reports",
+     "summary": "TWC has kept its unemployment benefits portal offline for days citing \"emergency maintenance\" after residents reported attackers changed their emails, bank details and MFA settings overnight.",
+     "what": "Resident reports of hijacked accounts were followed by a multi-day outage; the agency has not confirmed a breach.",
+     "why": "Account takeovers that alter bank details and MFA on a benefits portal point to payment-diversion fraud.",
+     "next": "An official TWC statement on cause and scope.",
+     "importance": 2,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Texas Workforce Commission"
+     ],
+     "evidence": [
+      {
+       "item_id": "7c15fd53a01f8162",
+       "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "name": "identity"
+    },
+    {
+     "micro_topic": "cybersecurity.cloud-security",
+     "status": "NEW_UPDATE",
+     "headline": "Latitude.sh suspends VM access after security incident; Megaport halts trading",
+     "summary": "Cloud provider Latitude.sh suspended customer VM access and took management services offline while investigating a security incident, and its Australian parent Megaport halted ASX trading pending an announcement.",
+     "what": "Latitude told all customers to change root passwords, review SSH keys, rotate stored secrets and watch for suspicious activity.",
+     "why": "A provider-wide credential-rotation order signals possible exposure across hosted customer infrastructure, with market impact for Megaport.",
+     "next": "Megaport's ASX announcement on the incident.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Latitude.sh",
+      "Megaport"
+     ],
+     "evidence": [
+      {
+       "item_id": "cd5ba9f020f66dcf",
+       "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "name": "cloud security"
+    },
+    {
+     "micro_topic": "cybersecurity.application-security",
+     "status": "NEW_UPDATE",
+     "headline": "ExtendThemes supply-chain attack creates rogue WordPress admins via eight plugins",
+     "summary": "Attackers poisoned the notification feeds of eight ExtendThemes WordPress plugins to execute malicious JavaScript and create rogue administrator accounts.",
+     "what": "A supply-chain compromise of a plugin vendor's notification feed.",
+     "why": "Abusing a trusted vendor channel yields admin access across sites without exploiting a site-level bug.",
+     "next": "Vendor remediation and the number of affected sites.",
+     "importance": 2,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "ExtendThemes",
+      "WordPress"
+     ],
+     "evidence": [
+      {
+       "item_id": "67eacec2ed8a1757",
+       "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "name": "application security"
+    },
+    {
+     "micro_topic": "cybersecurity.ai-security",
+     "status": "NEW_UPDATE",
+     "headline": "Anthropic bars Claude from developing new attacks on widely used cryptography",
+     "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop novel or improved methods to break widely used cryptography, including post-quantum replacements, applying even to its Cyber Verification Program.",
+     "what": "New safeguards are live in Mythos 5.2, Opus 5.5 and Fable 5.2 for all users; BleepingComputer links the move to concerns over a reported weakness in elliptic curve cryptography.",
+     "why": "A frontier lab restricting a whole research category signals concern that AI could accelerate cryptanalysis against standard algorithms.",
+     "next": "Further detail on the reported ECC weakness and whether other AI labs adopt similar limits.",
+     "importance": 4,
+     "event_type": "POLICY_ANNOUNCEMENT",
+     "entities": [
+      "Anthropic",
+      "Claude"
+     ],
+     "evidence": [
+      {
+       "item_id": "c9cc78adb520ae5f",
+       "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "433d32e698ddc97a",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "7538cc8cd7e3f0a0",
+       "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+       "source": "TechCrunch"
+      }
+     ],
+     "name": "AI security"
+    },
+    {
+     "micro_topic": "cybersecurity.security-tools",
+     "status": "NEW_UPDATE",
+     "headline": "Fortra revokes all Cobalt Strike license keys after AI-driven cyberattack",
+     "summary": "Fortra revoked all current Cobalt Strike license keys after what it called an AI-driven \"cybersecurity event\", having earlier taken the download server and several external services offline.",
+     "what": "Fortra says it believes customer information and Cobalt Strike packages were not impacted; Brand Protection, Suspicious Email Analysis and Cloud Email Protection services were also temporarily disabled.",
+     "why": "Cobalt Strike is a widely used red-team tool; key revocation disrupts legitimate users and the incident raises abuse concerns.",
+     "next": "Fortra's investigation findings and reissuance of license keys.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Fortra",
+      "Cobalt Strike"
+     ],
+     "evidence": [
+      {
+       "item_id": "d49cc446e1bfc307",
+       "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "name": "security tools"
+    },
+    {
+     "micro_topic": "cybersecurity.national-cybersecurity-policy",
+     "name": "national cybersecurity policy",
+     "status": "NO_RELEVANT_CONTENT",
+     "evidence": []
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-9cAkSBXcPUk",
+   "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+   "channel": "Two Minute Papers",
+   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "transcript_state": "available",
+   "micro_topic": "artificial-intelligence.open-source-ai",
+   "points": [
+    "Qwen 4 is an open-weights release; the featured model is a 35B mixture-of-experts.",
+    "It uses an 'n-gram embedding' lookup layer near the start of the model, a variant of DeepSeek's approach which spreads it across layers.",
+    "The lookup table can be offloaded to disk so the model fits in 24 GB of GPU memory; people run it on 32 GB MacBook Airs.",
+    "Claimed competitive with open-weights models three to four times its size and among the best on an independent hallucination test."
+   ],
+   "domain": "artificial-intelligence"
+  },
+  {
+   "item_id": "yt-c9PXZNY2zQ8",
+   "url": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
+   "channel": "John Hammond",
+   "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
+   "transcript_state": "available",
+   "micro_topic": "cybersecurity.ai-security",
+   "points": [
+    "Available transcript excerpt covers only the hosts' catch-up; one host works on the Phantom Labs team at BeyondTrust",
+    "No MCP-specific technical points appear in the excerpt"
+   ],
+   "domain": "cybersecurity"
+  },
+  {
+   "item_id": "yt-tzsInx2b0wY",
+   "url": "https://www.youtube.com/watch?v=tzsInx2b0wY",
+   "channel": "John Hammond",
+   "title": "Industrial Control Logic",
+   "transcript_state": "available",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "points": [
+    "Flooding the HMI with requests to turn on a tower pump only makes it flicker",
+    "The overarching controller re-reads the ladder logic and pushes values every second, overriding the manipulation"
+   ],
+   "domain": "cybersecurity"
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  {
+   "text": "Legislative reaction to Microsoft's five-point plan for legal limits on dangerous AI capabilities",
+   "domain": "artificial-intelligence"
+  },
+  {
+   "text": "Court proceedings in the US indictment over Nvidia GPU diversion to Megaspeed",
+   "domain": "artificial-intelligence"
+  },
+  {
+   "text": "SpaceXAI's response to The New York Times copyright suit",
+   "domain": "artificial-intelligence"
+  },
+  {
+   "text": "Official Qwen 4 release details and benchmarks",
+   "domain": "artificial-intelligence"
+  },
+  {
+   "text": "CISA deadline (Thursday 10 Dec) for federal agencies to mitigate the exploited Exchange OWA zero-day",
+   "domain": "cybersecurity"
+  },
+  {
+   "text": "In-the-wild exploitation of NemesIIS (CVE-2026-142748) after public exploit release",
+   "domain": "cybersecurity"
+  },
+  {
+   "text": "Megaport ASX announcement on the Latitude.sh security incident",
+   "domain": "cybersecurity"
+  },
+  {
+   "text": "Fortra investigation update and Cobalt Strike key reissuance",
+   "domain": "cybersecurity"
+  }
+ ],
+ "problems": []
+}

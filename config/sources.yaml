@@ -1,0 +1,516 @@
+max_items_per_source_per_run: 25
+sources:
+- id: bbc-world
+  name: BBC World
+  url: https://feeds.bbci.co.uk/news/world/rss.xml
+  tier: 2
+  domains:
+  - geopolitics
+  - government-policy
+  enabled: true
+- id: bbc-tech
+  name: BBC Technology
+  url: https://feeds.bbci.co.uk/news/technology/rss.xml
+  tier: 2
+  domains:
+  - technology-companies
+  enabled: true
+- id: bbc-business
+  name: BBC Business
+  url: https://feeds.bbci.co.uk/news/business/rss.xml
+  tier: 2
+  domains:
+  - finance
+  - energy
+  enabled: true
+- id: guardian-world
+  name: The Guardian World
+  url: https://www.theguardian.com/world/rss
+  tier: 2
+  domains:
+  - geopolitics
+  enabled: true
+- id: guardian-tech
+  name: The Guardian Technology
+  url: https://www.theguardian.com/uk/technology/rss
+  tier: 2
+  domains:
+  - technology-companies
+  enabled: true
+- id: aljazeera
+  name: Al Jazeera
+  url: https://www.aljazeera.com/xml/rss/all.xml
+  tier: 2
+  domains:
+  - geopolitics
+  enabled: true
+- id: dw
+  name: Deutsche Welle
+  url: https://rss.dw.com/rdf/rss-en-all
+  tier: 2
+  domains:
+  - geopolitics
+  enabled: true
+- id: npr
+  name: NPR News
+  url: https://feeds.npr.org/1001/rss.xml
+  tier: 2
+  domains:
+  - government-policy
+  enabled: true
+- id: cnbc-top
+  name: CNBC Top News
+  url: https://www.cnbc.com/id/100003114/device/rss/rss.html
+  tier: 2
+  domains:
+  - finance
+  - technology-companies
+  enabled: true
+- id: techcrunch
+  name: TechCrunch
+  url: https://techcrunch.com/feed/
+  tier: 2
+  domains:
+  - startups-venture-capital
+  - technology-companies
+  - artificial-intelligence
+  enabled: true
+- id: the-verge
+  name: The Verge
+  url: https://www.theverge.com/rss/index.xml
+  tier: 2
+  domains:
+  - technology-companies
+  enabled: true
+- id: ars
+  name: Ars Technica
+  url: https://feeds.arstechnica.com/arstechnica/index
+  tier: 2
+  domains:
+  - technology-companies
+  - space
+  - cybersecurity
+  enabled: true
+- id: wired
+  name: Wired
+  url: https://www.wired.com/feed/rss
+  tier: 2
+  domains:
+  - technology-companies
+  enabled: true
+- id: mit-tr
+  name: MIT Technology Review
+  url: https://www.technologyreview.com/feed/
+  tier: 2
+  domains:
+  - artificial-intelligence
+  - research
+  enabled: true
+- id: venturebeat-ai
+  name: VentureBeat AI
+  url: https://venturebeat.com/category/ai/feed/
+  tier: 3
+  domains:
+  - artificial-intelligence
+  enabled: true
+- id: openai
+  name: OpenAI News
+  url: https://openai.com/news/rss.xml
+  tier: 1
+  domains:
+  - artificial-intelligence
+  enabled: true
+- id: google-ai
+  name: Google AI Blog
+  url: https://blog.google/technology/ai/rss/
+  tier: 1
+  domains:
+  - artificial-intelligence
+  enabled: true
+- id: deepmind
+  name: Google DeepMind
+  url: https://deepmind.google/blog/rss.xml
+  tier: 1
+  domains:
+  - artificial-intelligence
+  - research
+  enabled: true
+- id: hf-blog
+  name: Hugging Face Blog
+  url: https://huggingface.co/blog/feed.xml
+  tier: 1
+  domains:
+  - artificial-intelligence
+  - github-open-source
+  enabled: true
+- id: arxiv-ai
+  name: arXiv cs.AI
+  url: https://rss.arxiv.org/rss/cs.AI
+  tier: 1
+  domains:
+  - research
+  - artificial-intelligence
+  enabled: true
+- id: arxiv-cl
+  name: arXiv cs.CL
+  url: https://rss.arxiv.org/rss/cs.CL
+  tier: 1
+  domains:
+  - research
+  - artificial-intelligence
+  enabled: true
+- id: arxiv-quant
+  name: arXiv quant-ph
+  url: https://rss.arxiv.org/rss/quant-ph
+  tier: 1
+  domains:
+  - quantum-computing
+  - research
+  enabled: true
+- id: github-blog
+  name: GitHub Blog
+  url: https://github.blog/feed/
+  tier: 1
+  domains:
+  - github-open-source
+  - software-engineering
+  enabled: true
+- id: infoq
+  name: InfoQ
+  url: https://feed.infoq.com/
+  tier: 3
+  domains:
+  - software-engineering
+  enabled: true
+- id: hn-front
+  name: Hacker News front page
+  url: https://hnrss.org/frontpage
+  tier: 3
+  domains:
+  - software-engineering
+  - github-open-source
+  enabled: true
+- id: lwn
+  name: LWN.net
+  url: https://lwn.net/headlines/rss
+  tier: 2
+  domains:
+  - github-open-source
+  enabled: true
+- id: aws-news
+  name: AWS What's New
+  url: https://aws.amazon.com/about-aws/whats-new/recent/feed/
+  tier: 1
+  domains:
+  - software-engineering
+  enabled: true
+- id: cisa-adv
+  name: CISA Advisories
+  url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+  tier: 1
+  domains:
+  - cybersecurity
+  enabled: false
+- id: krebs
+  name: Krebs on Security
+  url: https://krebsonsecurity.com/feed/
+  tier: 2
+  domains:
+  - cybersecurity
+  enabled: true
+- id: bleeping
+  name: BleepingComputer
+  url: https://www.bleepingcomputer.com/feed/
+  tier: 2
+  domains:
+  - cybersecurity
+  enabled: true
+- id: hackernews-sec
+  name: The Hacker News
+  url: https://feeds.feedburner.com/TheHackersNews
+  tier: 3
+  domains:
+  - cybersecurity
+  enabled: true
+- id: dark-reading
+  name: Dark Reading
+  url: https://www.darkreading.com/rss.xml
+  tier: 3
+  domains:
+  - cybersecurity
+  enabled: true
+- id: semi-eng
+  name: Semiconductor Engineering
+  url: https://semiengineering.com/feed/
+  tier: 2
+  domains:
+  - semiconductor-industry
+  enabled: true
+- id: tomshw
+  name: Tom's Hardware
+  url: https://www.tomshardware.com/feeds/all
+  tier: 3
+  domains:
+  - semiconductor-industry
+  enabled: true
+- id: quantum-insider
+  name: The Quantum Insider
+  url: https://thequantuminsider.com/feed/
+  tier: 3
+  domains:
+  - quantum-computing
+  enabled: true
+- id: nasa
+  name: NASA News
+  url: https://www.nasa.gov/news-release/feed/
+  tier: 1
+  domains:
+  - space
+  enabled: true
+- id: spacenews
+  name: SpaceNews
+  url: https://spacenews.com/feed/
+  tier: 2
+  domains:
+  - space
+  enabled: true
+- id: esa
+  name: ESA Top News
+  url: https://www.esa.int/rssfeed/TopNews
+  tier: 1
+  domains:
+  - space
+  enabled: true
+- id: defense-news
+  name: Defense News
+  url: https://www.defensenews.com/arc/outboundfeeds/rss/
+  tier: 2
+  domains:
+  - defence
+  enabled: true
+- id: breaking-defense
+  name: Breaking Defense
+  url: https://breakingdefense.com/feed/
+  tier: 2
+  domains:
+  - defence
+  enabled: true
+- id: war-on-rocks
+  name: War on the Rocks
+  url: https://warontherocks.com/feed/
+  tier: 3
+  domains:
+  - defence
+  - geopolitics
+  enabled: true
+- id: iea
+  name: IEA News
+  url: https://www.iea.org/api/rss/news
+  tier: 1
+  domains:
+  - energy
+  enabled: false
+- id: electrek
+  name: Electrek
+  url: https://electrek.co/feed/
+  tier: 3
+  domains:
+  - energy
+  enabled: true
+- id: oilprice
+  name: OilPrice.com
+  url: https://oilprice.com/rss/main
+  tier: 3
+  domains:
+  - energy
+  enabled: true
+- id: gcaptain
+  name: gCaptain
+  url: https://gcaptain.com/feed/
+  tier: 2
+  domains:
+  - shipping-logistics
+  enabled: true
+- id: freightwaves
+  name: FreightWaves
+  url: https://www.freightwaves.com/news/feed
+  tier: 2
+  domains:
+  - shipping-logistics
+  enabled: true
+- id: splash247
+  name: Splash247
+  url: https://splash247.com/feed/
+  tier: 3
+  domains:
+  - shipping-logistics
+  enabled: true
+- id: industryweek
+  name: IndustryWeek
+  url: https://www.industryweek.com/rss
+  tier: 3
+  domains:
+  - manufacturing-industrial-policy
+  enabled: false
+- id: fed
+  name: US Federal Reserve press releases
+  url: https://www.federalreserve.gov/feeds/press_all.xml
+  tier: 1
+  domains:
+  - finance
+  enabled: true
+- id: ecb
+  name: ECB press releases
+  url: https://www.ecb.europa.eu/rss/press.html
+  tier: 1
+  domains:
+  - finance
+  enabled: true
+- id: rbi
+  name: RBI press releases
+  url: https://www.rbi.org.in/pressreleases_rss.xml
+  tier: 1
+  domains:
+  - finance
+  enabled: true
+- id: mint-markets
+  name: Mint Markets
+  url: https://www.livemint.com/rss/markets
+  tier: 2
+  domains:
+  - finance
+  enabled: true
+- id: et-markets
+  name: Economic Times Markets
+  url: https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+  tier: 2
+  domains:
+  - finance
+  enabled: true
+- id: pib
+  name: PIB India
+  url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3
+  tier: 1
+  domains:
+  - government-policy
+  - opportunities
+  enabled: true
+- id: the-hindu-national
+  name: The Hindu National
+  url: https://www.thehindu.com/news/national/feeder/default.rss
+  tier: 2
+  domains:
+  - government-policy
+  - regional-subnational-government
+  enabled: true
+- id: the-hindu-states
+  name: The Hindu States
+  url: https://www.thehindu.com/news/national/states/feeder/default.rss
+  tier: 2
+  domains:
+  - regional-subnational-government
+  enabled: false
+- id: indian-express
+  name: Indian Express India
+  url: https://indianexpress.com/section/india/feed/
+  tier: 2
+  domains:
+  - government-policy
+  - regional-subnational-government
+  enabled: true
+- id: theprint
+  name: ThePrint
+  url: https://theprint.in/feed/
+  tier: 2
+  domains:
+  - government-policy
+  - geopolitics
+  enabled: false
+- id: inc42
+  name: Inc42
+  url: https://inc42.com/feed/
+  tier: 3
+  domains:
+  - startups-venture-capital
+  enabled: true
+- id: et-tech
+  name: ET Tech
+  url: https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
+  tier: 2
+  domains:
+  - technology-companies
+  - startups-venture-capital
+  enabled: true
+- id: eu-commission
+  name: European Commission press
+  url: https://ec.europa.eu/commission/presscorner/api/rss?language=en
+  tier: 1
+  domains:
+  - government-policy
+  enabled: true
+- id: politico-eu
+  name: Politico Europe
+  url: https://www.politico.eu/feed/
+  tier: 2
+  domains:
+  - government-policy
+  - geopolitics
+  enabled: true
+- id: yc-blog
+  name: Y Combinator Blog
+  url: https://www.ycombinator.com/blog/rss/
+  tier: 1
+  domains:
+  - startups-venture-capital
+  enabled: true
+- id: crunchbase-news
+  name: Crunchbase News
+  url: https://news.crunchbase.com/feed/
+  tier: 2
+  domains:
+  - startups-venture-capital
+  enabled: true
+- id: devpost
+  name: Devpost hackathons
+  url: https://devpost.com/hackathons.rss
+  tier: 3
+  domains:
+  - opportunities
+  enabled: false
+- id: grants-gov
+  name: Grants.gov new opportunities
+  url: https://www.grants.gov/rss/GG_NewOppByAgency.xml
+  tier: 1
+  domains:
+  - opportunities
+  enabled: false
+- id: nikkei-asia
+  name: Nikkei Asia
+  url: https://asia.nikkei.com/rss/feed/nar
+  tier: 2
+  domains:
+  - geopolitics
+  - semiconductor-industry
+  enabled: true
+- id: scmp
+  name: SCMP China
+  url: https://www.scmp.com/rss/4/feed
+  tier: 2
+  domains:
+  - geopolitics
+  enabled: true
+- id: kyiv-independent
+  name: Kyiv Independent
+  url: https://kyivindependent.com/rss/
+  tier: 2
+  domains:
+  - geopolitics
+  - defence
+  enabled: false
+- id: abc-au
+  name: ABC News Australia
+  url: https://www.abc.net.au/news/feed/51120/rss.xml
+  tier: 2
+  domains:
+  - geopolitics
+  enabled: true

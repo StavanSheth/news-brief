@@ -1,0 +1,29 @@
+{
+ "id": "d0c18a1b7896d205",
+ "kind": "news",
+ "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+ "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+ "source_id": "dark-reading",
+ "source": "Dark Reading",
+ "tier": 3,
+ "published_at": "2026-12-08T21:19:05+00:00",
+ "fetched_at": "2026-12-09T10:44:52+00:00",
+ "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+ "text": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months\nA sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.\nThreat actors played the long game on a new infostealer campaign, using legitimate-looking activity to cover up a monthslong plan involving thousands of malicious GitHub repositories.\nSocket published new research on Monday covering a threat campaign involving Mops Stealer, a broad malware capable of seizing a wide range of credentials and data. The campaign spans over 3,500 GitHub repositories across more than 350 accounts and uses fake software downloads as a lure to get the infostealer onto victim systems.\nA user downloads a zip file from a lure repository and enters a password to access a 5MB archive. The user runs the included EXE file, a stub that unpacks the payload and downloads the Mops Stealer from an attacker command-and-control (C2) server.\nMops is a newer malware family capable of seizing browser login data, cryptocurrency wallets, browser extension data, game accounts (such as Steam, Epic Games, and Rockstar Social Club), social media accounts, and developer and administrative accounts. The malware also includes functionality to make analysis more difficult and disable itself when it detects a virtual machine.\nInterestingly, many of the repos referenced video games, such as one fake game mod advertising a customizable heads-up display for the video game Forza Horizon 6. \"Each repo referenced a popular game or application: Roblox scripts, game cheats, cracked software, local AI tools, emulators and crypto trading bots,\" Socket's Brian Baskin wrote in the research blog post. \"Many also targeted specific languages, such as Turkish, Polish, German and Brazilian Portuguese.\"\nOscar Sanchez, security researcher at Aikido, tells Dark Reading that gamers have long been a target for infostealers, typically reached through fake cheats, mods, and advertisements looking for \"beta testers\" on Discord and YouTube. \"They’re attractive because Steam and Discord accounts resell easily, gaming PCs often hold crypto wallets and saved browser sessions, and cheat users are routinely told to disable their antivirus, which makes the attacker’s job a lot easier.\"\nManufacturing Legitimacy Through Forks and Stars\nAnother noteworthy component is how the campaign aimed to skate under the radar. The GitHub accounts were registered in batches between June and September of this year, with most malicious repositories created between Nov. 24 and 25. The accounts forked each other's repositories more than 3,400 times, while the original gained up to 206 stars within a day.\nSuspected compromised accounts were also observed hosting the malicious repositories. Meanwhile, automated commits ran every hour to make them appear properly maintained.\nBecause the accounts appeared to be in good standing and conducted all the tasks a normal account might, it seemingly made it harder for basic scans to pick up on the infostealer campaign. The stars and forks also make the repos appear legitimate to potential victims.\nAs of Socket's publishing, GitHub has responded to the campaign accounts. In the blog post, Baskin concluded that the main lesson of the campaign is that forks and recent commits should not be taken as evidence that a project is legitimate.\n\"The campaign relied upon scale and patience over any new exploit. The accounts were registered months in advance and left unused. Then, in under a day, they produced thousands of repositories that forked one another, starred one another's lures and ran hourly commits to look actively maintained,\" he wrote. The research also includes indicators of compromise.\nBaskin tells Dark Reading that from a platform like GitHub's perspective, looking for threats based on fake stars and forks is incredibly difficult, as detection on the provider side \"largely depends on clustering large amounts of activity in a short time frame, and that is harder than it sounds: a famous streamer showcasing a new tool can send thousands of viewers to create accounts and star a repo within minutes.\"\nThat said, he has observed a \"noticeable improvement\" in how providers like GitHub recognize and react to malicious use, noting that platform took down many of malicious repos while Socket was cloning and investigating them. To reduce this kind of campaign in the future, he says GitHub must \"take additional safeguards: making accounts harder to mass-create, and making legitimacy signals like stars and forks harder to fake.\"",
+ "text_kind": "full",
+ "content_hash": "7b02aa5f0f2b1a4c",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.campaigns",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.malware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ]
+}
