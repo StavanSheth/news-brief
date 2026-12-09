@@ -1,0 +1,26 @@
+# Google News RSS search queries (free, no key). after:/before: date limits are added per day.
+# Each domain: 2 queries. Country sweep: "<country name>" + country_theme.
+max_per_query: 25
+country_theme: (government OR policy OR economy OR minister OR technology OR defence)
+domains:
+  artificial-intelligence: ["artificial intelligence model launch", "AI regulation OR AI policy OR AI safety"]
+  software-engineering: ["software developers release", "cloud computing outage OR launch"]
+  github-open-source: ["open source project release", "GitHub"]
+  quantum-computing: ["quantum computing", "quantum computer qubit"]
+  space: ["rocket launch OR satellite launch", "NASA OR ISRO OR ESA mission"]
+  defence: ["defence ministry contract OR procurement", "military drones OR missile test"]
+  cybersecurity: ["cyberattack OR data breach", "vulnerability patch exploited"]
+  semiconductor-industry: ["semiconductor chip", "chip export controls OR fab"]
+  startups-venture-capital: ["startup raises funding round", "IPO OR acquisition startup"]
+  government-policy: ["cabinet approves OR parliament passes bill", "government new policy scheme"]
+  regional-subnational-government: ["state government chief minister investment", "state cabinet approves policy"]
+  geopolitics: ["G20 OR G7 OR BRICS summit", "sanctions OR ceasefire OR peace talks"]
+  energy: ["oil prices OPEC", "renewable energy OR nuclear power plant"]
+  shipping-logistics: ["shipping freight rates", "port OR Red Sea shipping disruption"]
+  manufacturing-industrial-policy: ["manufacturing plant investment", "industrial policy incentive"]
+  leaders-people: ["appointed CEO OR chief executive", "resigns OR steps down minister"]
+  technology-companies: ["Apple OR Microsoft OR Google OR Amazon OR Meta announces", "tech company earnings"]
+  conferences: ["conference keynote announces", "summit tech conference"]
+  research: ["researchers study published", "scientists breakthrough"]
+  opportunities: ["grant OR fellowship applications open", "hackathon OR call for proposals"]
+  finance: ["central bank interest rate", "inflation OR GDP data"]

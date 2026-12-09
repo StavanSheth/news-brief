@@ -1,0 +1,32 @@
+{
+ "id": "567fbe5420c1ba92",
+ "kind": "news",
+ "url": "https://semiengineering.com/efficient-computer-a-data-flow-approach-to-edge-ais-energy-problem/",
+ "title": "Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-09T08:01:37+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "A Carnegie Mellon spinout wants to power the next wave of robots, drones, and physical AI. The post Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem appeared first on Semiconductor Engineering .",
+ "text": "A Carnegie Mellon spinout wants to power the next wave of robots, drones, and physical AI.\nEfficient Computer has a different approach to chip design — one that can deliver up to 100× the power efficiency of standard GPUs with its general-purpose data flow chips, according to the company.\nThe startup’s approach is a significant departure from the von Neumann model.\n“Traditionally speaking, when you compile a program, it gets translated into instructions that you then fetch and decode one after the other in a traditional von Neumann core, and that has basically been unchanged for 75 or 80 years. It’s great because it’s super general-purpose. However, it’s extremely inefficient,” said Graham Gobieski, Efficient’s co-founder and CTO. “Instead of doing that, our compiler analyzes your program. You can think about it like extracting circuits. It takes your C program and extracts a circuit of that program, and then it lays that circuit out onto a spatial array of processing elements. It lays it out spatially, and the idea is that it leaves that program configured for millions of cycles. This is a data flow processor, and so that means that all the operations can fire as soon as they have inputs that are ready.”\nFounded in 2022 out of Carnegie Mellon, Efficient has taped out four chips in four years. It shipped its first volume product this fall, with ambitions to keep on that rapidly scaling trajectory.\n“We taped out our first chip in nine or eight months with a team of seven or six people,” Gobieski said. “We’re working on scaling the technology up, too. [We’re starting with] edge and physical AI applications, and then the sky’s the limit. The architecture itself is fundamentally scalable, so you can scale it up and down. There’s nothing really limiting it, and so we are looking to leverage that in the future.”\nThe company says its performance and power-saving improvements are comparable to specialized processors across a variety of applications.\n“We do better across the board in terms of energy and performance when compared to the type of processor specialized for that particular workload,” Gobieski said. “We have parallelism that we get for free that’s not accessible to a GPU, because all the operations are not necessarily dependent on each other, and they can fire in parallel. That’s the fundamental way we’ve rethought the compute substrate so that we can enable this efficiency and performance that we’re putting out there.”\nFig. 1: Schematic of data flow chip. Source: Efficient Computer\nThis is particularly important in physical AI applications. The less power required, the longer a battery lasts — and the longer a chip will last.\n“The first wave of smart edge devices weren’t very smart, but as soon as you hook a camera or a microphone up to these sorts of devices, suddenly the volume of data that’s coming in is a lot higher. It’s what I call squishy data,” he said. “You need to do something with images that you’re taking in, and you need to process that, or provide some intelligence to figure out what’s in those images. That requires a lot more compute, which is where edge intelligence comes from — and where the promise is. It’s from this volume of data that we’re getting with all these sorts of new sensor modalities, and that’s where we come in. We want people to connect cameras to our chip, wake up maybe once a second, take a picture, figure out if something is interesting in that picture by running some neural network inference or doing some sort of robotic control solver and then make a decision.”\nThe company believes its chips’ energy-efficiency gains will be essential to helping AI-enabled electronic infrastructure last long enough to be viable.\n“It’s the next wave of intelligent applications, and applications that require significant lifetimes,” he said. “You need the lifetime of your devices to be in the years or decades even, and those are the sorts of applications that we are enabling. Or, you have something in space that you can’t physically touch. Those are the sorts of things that this first device is going after. Then as we scale and look up to the power and performance envelopes, we’re thinking about applying this in drones, robotics and other sorts of domains.”\nWith so much invested globally in developing next-gen robotics, Efficient Computer is looking to the potential role its technology can play in eliminating energy as the limiting factor for innovation. “We want to establish ourselves in the embedded space with our next-generation volume product, and the one after that as well, but we’re also looking towards the higher performance domains. We are actively working on designs for that higher performance domain to enable next-generation robotics and next-generation drones,” Gobieski added.\nEfficient has raised $173 million, and is currently valued at $650 million.",
+ "text_kind": "full",
+ "content_hash": "e300fae2f9b91677",
+ "classification": [
+  {
+   "domain": "defence",
+   "micro_topic": "defence.drones",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.processors",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

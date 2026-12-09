@@ -1,0 +1,32 @@
+{
+ "id": "0f0e9f4ab63e39ad",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+ "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-07T22:21:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "Amazon Managed Streaming for Apache Kafka ( Amazon MSK ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications. MSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers running Apache Kafka. With this launch, customers can now use Kafka Streams applications on Express to purge processed data from repartition topics. These applications can clean up that data as required, preventing unnecessary data accumulation and storage charges. DeleteRecords API support is available for new and existing clusters in all AWS Regions where Express brokers are available, at no additional cost. You can use the API through existing Kafka tools, including kafka-delete-records.sh. To le",
+ "text": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API\nAmazon Managed Streaming for Apache Kafka (Amazon MSK) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications.\nMSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers running Apache Kafka. With this launch, customers can now use Kafka Streams applications on Express to purge processed data from repartition topics. These applications can clean up that data as required, preventing unnecessary data accumulation and storage charges.\nDeleteRecords API support is available for new and existing clusters in all AWS Regions where Express brokers are available, at no additional cost. You can use the API through existing Kafka tools, including kafka-delete-records.sh. To learn more, see the Amazon MSK Developer Guide.",
+ "text_kind": "full",
+ "content_hash": "dfd74e4c8869bf6c",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.apis",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.applications",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

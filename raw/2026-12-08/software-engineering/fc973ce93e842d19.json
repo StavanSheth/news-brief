@@ -1,0 +1,26 @@
+{
+ "id": "fc973ce93e842d19",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+ "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-08T08:00:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session. Your IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role session uses the name and maximum duration your IdP specifies. These claims are optional, and existing integrations continue to work without changes. This capability is available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region. To learn more, see AssumeRoleWithWebIdentity API Reference and Available keys for AWS STS i",
+ "text": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API\nAWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session.\nYour IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role session uses the name and maximum duration your IdP specifies. These claims are optional, and existing integrations continue to work without changes.\nThis capability is available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region. To learn more, see AssumeRoleWithWebIdentity API Reference and Available keys for AWS STS in the IAM User Guide.",
+ "text_kind": "full",
+ "content_hash": "dfd47458abb8209f",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.apis",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,29 @@
+{
+ "id": "c213349587b42cac",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+ "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-07T17:00:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows. By default, HealthOmics organizes run outputs under additional prefixes, including a run identifier, within the Amazon S3 output URI you specify when you start a run. This prevents runs that share the same output URI from overwtiting one another.'s outputs. With custom output prefixes, you can choose to omit these default prefixes, so outputs land exactly where your pipelines and analysis tools expect them. Custom output prefixes is available across all three supported workflow languages: Nextflow, WDL, and CWL and in all AWS Regions where AWS HealthOmics is available: U",
+ "text": "AWS HealthOmics introduces custom S3 prefixes for run outputs\nToday, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.\nBy default, HealthOmics organizes run outputs under additional prefixes, including a run identifier, within the Amazon S3 output URI you specify when you start a run. This prevents runs that share the same output URI from overwtiting one another.'s outputs. With custom output prefixes, you can choose to omit these default prefixes, so outputs land exactly where your pipelines and analysis tools expect them.\nCustom output prefixes is available across all three supported workflow languages: Nextflow, WDL, and CWL and in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, visit the AWS HealthOmics run outputs documentation.",
+ "text_kind": "full",
+ "content_hash": "01fe6cb61b8b7c4c",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US",
+  "IL"
+ ]
+}

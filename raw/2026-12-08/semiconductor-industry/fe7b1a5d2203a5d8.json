@@ -1,0 +1,35 @@
+{
+ "id": "fe7b1a5d2203a5d8",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+ "title": "AWS HealthOmics now supports flexible accelerator selection",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-08T08:00:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing the speed at which your task is placed on an instance. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows. With flexible accelerator selection, you can specify multiple compatible accelerator types and instance sizes using vCPU and memory ranges, as well as any disks requirement you set. HealthOmics will search every matching instance type simultaneously and run the task on the first available match, rather than searching sequentially in the cost-based or generation-based order of the predefined accelerator bundles that HealthOmics offers. Researchers and bioinformatician",
+ "text": "AWS HealthOmics now supports flexible accelerator selection\nAWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing the speed at which your task is placed on an instance. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.\nWith flexible accelerator selection, you can specify multiple compatible accelerator types and instance sizes using vCPU and memory ranges, as well as any disks requirement you set. HealthOmics will search every matching instance type simultaneously and run the task on the first available match, rather than searching sequentially in the cost-based or generation-based order of the predefined accelerator bundles that HealthOmics offers. Researchers and bioinformaticians running accelerator-intensive pipelines, such as variant calling, protein modeling, or whole genome sequencing (WGS), can use flexible accelerator selection to reduce time spent diagnosing and resubmitting runs due to accelerator constraints and keep production workflows running.\nFlexible accelerator selection is available for WDL and Nextflow workflows in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, see flexible accelerator selection in the AWS HealthOmics User Guide.",
+ "text_kind": "full",
+ "content_hash": "f15644a0c58324e3",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.accelerators",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "startups-venture-capital",
+   "micro_topic": "startups-venture-capital.accelerators",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US",
+  "IL"
+ ]
+}

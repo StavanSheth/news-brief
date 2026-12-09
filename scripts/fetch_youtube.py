@@ -15,6 +15,7 @@ from datetime import datetime, timezone
 
 import common
 import feedparser
+from countries import detect
 
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={}"
 
@@ -91,6 +92,7 @@ def main() -> None:
             "transcript_state": "available" if text else "unavailable",
             "transcript_source": how if text else None,
             "text": (text or "")[:40000], "content_hash": common.sha(vid),
+            "countries": detect(e.get("title", ""), desc),
         }
         day = (ts or common.now_utc()).strftime("%Y-%m-%d")
         common.save_json(common.RAW / day / dom / f"yt-{vid}.json", item)

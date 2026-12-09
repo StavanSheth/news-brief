@@ -1,0 +1,32 @@
+{
+ "id": "9367afa88899d900",
+ "kind": "news",
+ "url": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+ "title": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
+ "source_id": "infoq",
+ "source": "InfoQ",
+ "tier": 3,
+ "published_at": "2026-12-08T19:00:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user's prompt, the Google AI Studio build agent generates clean, idiomatic Kotlin code and configures the necessary Google services. By Sergio De Simone",
+ "text": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user's prompt, the Google AI Studio build agent generates clean, idiomatic Kotlin code and configures the necessary Google services.\nNew Google AI Studio features specifically targeting Android development include persistent data storage through Cloud Firestore, Google sign-in integration, secure access to the Gemini API without exposing API keys in the APK, an enhanced Android emulator with audio and HD video support, the ability to take screenshots with one click and send them to the agent, and integration with custom fonts and Android CLI.\nThe main focus of the announcement is on full-stack capabilities, particularly persistent data storage and user authentication.\nPreviously, Android apps generated in AI Studio were limited to local session storage. Now, when your prompt describes an Android app that needs persistent storage, user sign-in, or generative AI features, the Google AI Studio Build agent proactively detects those requirements.\nCloud Firestore provides the foundation for persistent, cross-device data storage, so \"users can start a session on an Android tablet and pick up right where they left off on their phone\". It also supports offline data caching and automatic synchronization when connectivity is lost and restored. Additionally, the build agent generates Firebase Security Rules tailored to the app's data model.\nFirebase Authentication provides Google Sign-In support, with per-user authorization rules and access restrictions to protect data privacy. Firebase AI Logic enables secure access to the Gemini API by storing the API keys server-side and using Firebase App Check to verify that incoming requests originate from authentic applications.\nImprovements to the in-browser Android emulator include faster startup and support for HD streaming at 1200p, real-time audio output enabling to build and test voice-driven apps from within the IDE.\nCommenting on the announcement on LinkedIn, user Rosário Pereira Fernandes said that \"As a seasoned Android developer, it still blows my mind that you can now build a fully-working Android app in minutes rather than weeks/months.\"\nOn X, user AJMorales observed:\nThis really changes the game. Being able to go from a prompt to an Android app with Firestore, login, and Gemini, and then install it straight from the Play Store… Has anyone tried it with something more complex than basic CRUD yet?\nOn a different note, user ByteCrafter remarked that AI cannot really speed up the slow part:\nA public release from a new personal developer account still needs a closed test with at least 12 testers opted in for 14 days before google lets you apply for production access.\nHowever, Google AI Studio is integrated with Google Play, allowing developers to set up a Play account from the publish panel and publish their apps to their personal Google Play library.",
+ "text_kind": "full",
+ "content_hash": "b8e0de7f3a6b68c9",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.apis",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

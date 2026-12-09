@@ -1,0 +1,26 @@
+{
+ "id": "d078ac7d8aa671d6",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+ "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-07T14:35:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud. ElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose from two write options. Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss with single-digit millisecond write latency. Asynchronous writes persist data after responding to the client, keeping microsecond write latency at no additional cost. With asynchronous writes, up to 10 seconds of uncommitted data could be lost in a rare failure. Both options keep microsecond read latency. Customers can use durability for workloads ",
+ "text": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud\nDurability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud.\nElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose from two write options. Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss with single-digit millisecond write latency. Asynchronous writes persist data after responding to the client, keeping microsecond write latency at no additional cost. With asynchronous writes, up to 10 seconds of uncommitted data could be lost in a rare failure. Both options keep microsecond read latency. Customers can use durability for workloads such as long-term memory for AI agents, agent workflow state, retrieval-augmented generation (RAG) knowledge bases, payment tokenization, and real-time inventory management.\nDurability is supported for Valkey 9.0 and newer. You can enable it when you create a new cluster through the AWS Management Console, AWS SDK, or AWS CLI. To learn more, see the ElastiCache durability documentation and Amazon ElastiCache pricing .",
+ "text_kind": "full",
+ "content_hash": "b8a9d20cf7c104bf",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

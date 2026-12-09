@@ -1,0 +1,32 @@
+{
+ "id": "8100eaed71a12ca5",
+ "kind": "news",
+ "url": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+ "title": "Article Series: Engineering on Shifting Ground: Building Dependable AI Systems",
+ "source_id": "infoq",
+ "source": "InfoQ",
+ "tier": 3,
+ "published_at": "2026-12-08T10:00:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "This series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspicious activity report drafting, and Form I-9 reviews. They address reliability checks, evidence grounding, release gates, human review, and tamper-evident decision records. By Hien Luu",
+ "text": "An AI system can produce different answers to the same input, and the models it depends on can change as providers release new versions. For engineering teams, the challenge is to build systems that remain useful and dependable despite that variation and change.\nThis series brings together capstone projects from the QCon AI Engineering certification program. The authors examine tasks in healthcare, financial compliance, and employee onboarding where mistakes can have serious consequences. They ask how teams can define acceptable outcomes, test for failures, and preserve the evidence needed to review a decision.\nThe articles explore practical trade-offs: what reliability checks catch and what they miss; how evidence, testing, and human review can keep an AI-assisted workflow on track; and how release criteria and decision records can help teams manage model changes. Together, they offer approaches readers can adapt when building AI systems where an unsupported answer or an unnoticed decline in quality matters.\nSeries Contents\nLLM Reliability Layers under Test: Accuracy, Yield, and the Limits of Verification\nA common belief is that adding checks to an LLM, such as self-correction, voting, an LLM judge, and withholding uncertain answers, makes it more accurate with each layer. The authors tested these checks on a task that extracts reports of adverse drug events from patient forum posts. The checks mostly sorted and held back answers instead of fixing them. The authors show why teams should measure both the accuracy of answers they pass on and the share of all records answered correctly, why choosing from a menu can work better than generating identifiers, and why run-to-run variation matters when evaluating improvements.\nEngineering around Non-Determinism: Evals, Grounding, and Release Gates for AI-Drafted Suspicious Reports\nIn financial compliance, a fluent narrative built on missing evidence can be worse than no draft at all. The authors describe a multi-agent architecture for drafting Suspicious Activity Reports. They explain how to tie claims to case evidence, pair an LLM judge with fact checks performed by code, test changes before release, and adjust human review to the level of risk.\nDependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests\nWhat happens when a model gives a different answer when an employee's Form I-9 case is reviewed again? Using this U.S. employee onboarding process as an example, the authors describe how teams can define acceptable variation and set release criteria based on workflow outcomes. They also propose keeping a record of the evidence, system versions, and human actions behind each decision, sealed so that later changes can be detected.",
+ "text_kind": "full",
+ "content_hash": "d93b8ac5fb561a10",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": "research.engineering",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.llms",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -17,6 +17,7 @@ from pathlib import Path
 
 import common
 from classify import taxonomy
+from countries import info as country_info
 
 STATUSES = {"NEW_UPDATE", "NO_MAJOR_UPDATE", "NO_RELEVANT_CONTENT", "INSUFFICIENT_EVIDENCE",
             "ERROR", "BUDGET_SKIPPED", "NOT_RUN"}
@@ -31,14 +32,14 @@ RANK = {"NOT_RUN": 0, "NO_RELEVANT_CONTENT": 1, "BUDGET_SKIPPED": 2, "NO_MAJOR_U
         "INSUFFICIENT_EVIDENCE": 4, "ERROR": 5, "NEW_UPDATE": 6}
 
 
-def known_urls(run_date: str) -> dict[str, str]:
-    """item_id -> url for raw items near the run date (provenance check)."""
+def known_items(run_date: str) -> dict[str, dict]:
+    """item_id -> {url, countries} for raw items (provenance check + country tags)."""
     out = {}
     for f in common.RAW.glob("*/*/*.json"):
         if f.parent.parent.name >= str(int(run_date[:4]) - 1):
             try:
                 it = json.loads(f.read_text(encoding="utf-8"))
-                out[it["id"]] = it["url"]
+                out[it["id"]] = {"url": it["url"], "countries": it.get("countries", [])}
             except Exception:  # noqa: BLE001
                 pass
     return out
@@ -56,7 +57,9 @@ def main() -> None:
     tax = taxonomy()
     names = {d["id"]: d["name"] for d in tax["domains"]}
     mt_names = {m["id"]: m["name"] for d in tax["domains"] for m in d["micro_topics"]}
-    urls = known_urls(date)
+    items_by_id = known_items(date)
+    urls = {k: v["url"] for k, v in items_by_id.items()}
+    cinfo = country_info()
     problems = []
 
     domains, videos, opps, watch = {}, [], [], []
@@ -91,6 +94,12 @@ def main() -> None:
                 if s.get("reclassified_from"):
                     problems.append(f"{mid}: story moved from {s['reclassified_from']}: {s.get('headline', '')[:60]}")
                 s["evidence"] = ev
+                cs = []
+                for e in ev:
+                    for c in items_by_id.get(e.get("item_id"), {}).get("countries", []):
+                        if c not in cs:
+                            cs.append(c)
+                s["countries"] = cs[:3]
                 s["story_id"] = common.sha(run_id + mid + s.get("headline", ""))
                 kept.append(s)
             if st == "NEW_UPDATE" and not kept:
@@ -107,6 +116,7 @@ def main() -> None:
                         for mt in dom["micro_topics"]]
         for v in w.get("videos", []):
             v["domain"] = did
+            v["countries"] = items_by_id.get(v.get("item_id"), {}).get("countries", [])
             videos.append(v)
         opps += [dict(o, domain=did) for o in w.get("opportunities", []) if o.get("evidence")]
         watch += [dict(x, domain=did) if isinstance(x, dict) else {"text": x, "domain": did} for x in w.get("watch", [])]
@@ -118,7 +128,7 @@ def main() -> None:
     lead = front.get("headline") or (new[0]["headline"] if new else "No major updates in this edition")
     summary = front.get("summary") or [{"text": f"{names[m['domain']]}: {m['headline']}", "evidence": m["evidence"][:2]}
                                        for m in new[:5]]
-    threads = [dict(m["thread"], domain=m["domain"], micro_topic=m["micro_topic"], evidence=m["evidence"][:3])
+    threads = [dict(m["thread"], domain=m["domain"], micro_topic=m["micro_topic"], evidence=m["evidence"][:3], countries=m.get("countries", []))
                for m in new if m.get("thread") and m["thread"].get("before")]
 
     report = {
@@ -131,7 +141,19 @@ def main() -> None:
                   for d in tax["domains"]],
         "domains": [{"domain": d, "name": names[d], "micro_topics": ms} for d, ms in domains.items()],
         "videos": videos, "opportunities": opps, "watch": watch[:10], "problems": problems,
+        "country_info": cinfo,
     }
+    counts = {}
+    for d, ms in domains.items():
+        for m in ms:
+            for st in m["stories"]:
+                for c in st.get("countries", []):
+                    counts.setdefault(c, {"code": c, "new": 0, "stories": 0, "domains": set()})
+                    counts[c]["stories"] += 1
+                    counts[c]["new"] += m["status"] == "NEW_UPDATE"
+                    counts[c]["domains"].add(d)
+    report["countries"] = sorted(({**v, "domains": len(v["domains"]), **cinfo.get(k, {"name": k, "region": "Other"})}
+                                  for k, v in counts.items()), key=lambda x: -x["stories"])
     common.save_json(common.REPORTS / f"{run_id}.json", report)
 
     # Archive: replace this run's records (idempotent), then append.
@@ -150,10 +172,29 @@ def main() -> None:
                     "headline": s.get("headline") or m["name"], "summary": s.get("summary", ""),
                     "event_type": s.get("event_type"),
                     "sources": [{"source": e.get("source"), "url": e.get("url")} for e in s["evidence"]],
+                    "countries": s.get("countries", []),
                     "entities": s.get("entities", []), "thread_id": th.get("id"), "thread_title": th.get("title"),
                 })
     index["records"].sort(key=lambda r: (r["date"], r["edition"]), reverse=True)
     common.save_json(common.INDEX, index)
+
+    # Stats: domain x country counts for this edition.
+    import csv
+    with open(common.REPORTS / f"{run_id}-stats.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["domain", "country", "stories", "new_update_stories", "sources"])
+        cells = {}
+        for r in index["records"]:
+            if r["run_id"] != run_id:
+                continue
+            for c in r.get("countries") or ["(none)"]:
+                k = (r["domain"], c)
+                x = cells.setdefault(k, [0, 0, 0])
+                x[0] += 1
+                x[1] += r["status"] == "NEW_UPDATE"
+                x[2] += len(r["sources"])
+        for (d, c), (n, nu, src) in sorted(cells.items()):
+            w.writerow([d, c, n, nu, src])
 
     # Site: one page that loads today.json + archive.json; standalone report inlines both.
     SITE.mkdir(exist_ok=True)

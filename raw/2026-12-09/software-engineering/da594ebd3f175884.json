@@ -1,0 +1,26 @@
+{
+ "id": "da594ebd3f175884",
+ "kind": "news",
+ "url": "https://www.infoq.com/news/2026/12/laravel-rust-beta/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+ "title": "Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety",
+ "source_id": "infoq",
+ "source": "InfoQ",
+ "tier": 3,
+ "published_at": "2026-12-09T06:44:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "Laravel released Laravel for Rust in public beta. Built on Axum and Tokio, it offers compile-time checked routing, typed validation, durable workflows and a Rust-based WebSockets server. Laravel's benchmark claims 18 times the throughput of Laravel PHP, but a developer's test showed Symfony with JIT matching it. No migration path from PHP applications is described. By Daniel Curtis",
+ "text": "Laravel, the widely adopted PHP web framework created by Taylor Otwell, has released Laravel for Rust in public beta, shipping with a mix of developer experience improvements, async runtime capabilities, and significant performance claims.\nLaravel for Rust introduces several features, including typed validation structs, compile-time checked routing, durable workflows for long-running processes, and a Rust-based Reverb WebSockets server. It also announces built-in Agent Skills designed to guide AI coding agents in writing idiomatic Laravel for Rust code.\nOne of the headline aspects of the release is that Laravel for Rust is built on Axum and Tokio, two established Rust projects, and is described by the Laravel team as Laravel's philosophy and feature set reimagined in idiomatic Rust rather than a line-by-line port. The framework was published on 1 December 2026 by Taylor Otwell alongside Laravel Cloud support for other frameworks, the Laravel Cloud Model Gateway, and Laravel Converse with Agent Kit.\nA primary proposition of the framework is compile-time safety across routing, models, and validation. Routes live in src/routes/web.rs and src/routes/api.rs, and are generated from handler functions so that renamed paths break the build. Input structs must declare who may submit them (anyone, authenticated, or a custom authorize rule) or they fail to compile. Sensitive types such as Password stay redacted in logs, while Sometimes<T> distinguishes omitted fields from explicit null on PATCH requests.\nDevelopers migrating between Laravel for Rust versions will find each release ships with a bundled upgrade guide inside the crate, alongside an upgrading-laravel-rust Agent Skill that knows how to bump the crate version, migrate codebases, and verify Clippy and the test suite. Full upgrade documentation is available at laravel.com/rust/docs/upgrading, and the full framework docs at laravel.com/rust/docs. The announcement does not, however, describe a migration path from existing Laravel PHP applications, stating only that Laravel for Rust is not a blind port.\nAlongside the framework, Laravel published a benchmark claiming 18 times the throughput of Laravel PHP, with Laravel for Rust handling 1,774 requests per second on a server where Laravel PHP handled 97. Writing on X, developer Zhan compared the same workload against Symfony with JIT enabled and reported that it matched Laravel for Rust's peak throughput at around 1,990 RPS, with lower latency and memory use:\nI took Laravel's own benchmark repository and added Symfony 8.2, PHP 8.5, Swoole and Doctrine ORM. Same API, dataset, MySQL, k6 workload and resource limits. I tuned the workers and used Doctrine's built-in scalar hydration. No cached SQL results.\nWith JIT enabled, Symfony matched Laravel Rust's peak throughput at around 1,990 RPS, with lower latency and memory usage. Laravel PHP managed 137 RPS. At a steady 50 RPS, Symfony also had the lowest latency and CPU usage.\nTaylor Otwell has since clarified that Laravel Rust and the also recently announced Laravel Go are not even primarily about speed.\nA user on Hacker News has said:\nThis looks incredible. I've been wanting something like this for a very long time. I'm interested in trying this out and contributing to the ecosystem.\n…\nI \"write\" a lot of Rust now. I still review all the screenshots and UX of what I \"build\", but not too much of the code.\nLaravel for Rust is available now in public beta, with installation instructions and the full documentation at laravel.com/rust.",
+ "text_kind": "full",
+ "content_hash": "7009a3a4c542e7e1",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.frameworks",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

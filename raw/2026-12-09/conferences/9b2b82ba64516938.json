@@ -1,0 +1,26 @@
+{
+ "id": "9b2b82ba64516938",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.11822",
+ "title": "Universal Fault-Tolerant Computation on Three-Dimensional Layer Codes at Optimal Distance",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-09T05:00:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "arXiv:2612.11822v1 Announce Type: new Abstract: Layer codes built from good CSS low-density parity-check codes of length $N$ saturate the three-dimensional Bravyi-Poulin-Terhal bound $kd=O(n)$, with $n=\\Theta(N^3)$, $k=\\Theta(N)$ and $d=\\Theta(N^2)$. We prove a threshold theorem for universal fault-tolerant computation on layer codes using only nearest-neighbor operations, for local-stochastic circuit noise below a constant threshold. Logical measurements preserve the static distance $d$ of the encoded data, which retain circuit-level fault distance $\\Omega(d)$; errors that resource states acquire in transit are suppressed by distillation. Gauging-based measurements derive their distance from ancilla-graph expansion, which large nearest-neighbor graphs in three dimensions lack. We instead exploit geometry: in an explicit layer-code realization, pure-$X$ and pure-$Z$ logical classes have representatives on single flat layers at every position, so a nearest-neighbor grid of $O(n)$ ancill",
+ "text": "Quantum Physics\n  [Submitted on 4 Dec 2026]\nTitle:Universal Fault-Tolerant Computation on Three-Dimensional Layer Codes at Optimal Distance\nView PDF HTML (experimental)\n            Abstract:Layer codes built from good CSS low-density parity-check codes of length $N$ saturate the three-dimensional Bravyi-Poulin-Terhal bound $kd=O(n)$, with $n=\\Theta(N^3)$, $k=\\Theta(N)$ and $d=\\Theta(N^2)$. We prove a threshold theorem for universal fault-tolerant computation on layer codes using only nearest-neighbor operations, for local-stochastic circuit noise below a constant threshold. Logical measurements preserve the static distance $d$ of the encoded data, which retain circuit-level fault distance $\\Omega(d)$; errors that resource states acquire in transit are suppressed by distillation. Gauging-based measurements derive their distance from ancilla-graph expansion, which large nearest-neighbor graphs in three dimensions lack. We instead exploit geometry: in an explicit layer-code realization, pure-$X$ and pure-$Z$ logical classes have representatives on single flat layers at every position, so a nearest-neighbor grid of $O(n)$ ancillas filling the block has relative expansion at least one with respect to them and measures them at full distance. For blocks side by side this volume is necessary: a thin interface lowers the joint-measurement distance to $O(N)$, and every nearest-neighbor gauging grid keeping distance $\\Omega(d)$ needs $\\Omega(N^3)$ ancillas. A depth-$T$ circuit on $W$ logical sites in a bounded-aspect box uses $O(Wf+f^{3/2})$ qubits at fault distance $f=O(\\log(WT/\\varepsilon))$ for target error $\\varepsilon$, which is $\\Theta(f)$ qubits per logical qubit for $W=\\Omega(\\sqrt{f})$, compared with $\\Theta(f^2)$ for surface codes. At physical error rate $10^{-3}$, however, distillation makes the space-time cost 4.8 to 6.3 orders of magnitude larger than for surface-code layouts. Simulations of layer-code blocks and small repetition-code experiments on superconducting processors corroborate the measurement mechanisms.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "ef4518b6e8e1c409",
+ "classification": [
+  {
+   "domain": "conferences",
+   "micro_topic": "conferences.google-i-o",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

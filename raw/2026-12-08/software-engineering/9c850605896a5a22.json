@@ -1,0 +1,26 @@
+{
+ "id": "9c850605896a5a22",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+ "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-08T23:00:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts at no additional cost. The higher quota helps you scale data lakes that use many tables, such as platforms that create a table for each tenant, application, or data source, or workloads that create tables dynamically. You can keep related tables in a single table bucket and apply bucket-level settings, such as encryption, access policies, and replication, to all of them, without splitting them across buckets to stay under the quota. The higher table quota is available in all AWS Regions where S3 Tables is available. To learn more, visit the Amazon S3 Tables product page and S3 Tables AWS Regions, endpoints, and service quotas .",
+ "text": "Amazon S3 Tables now support up to 100,000 tables per table bucket\nAmazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts at no additional cost.\nThe higher quota helps you scale data lakes that use many tables, such as platforms that create a table for each tenant, application, or data source, or workloads that create tables dynamically. You can keep related tables in a single table bucket and apply bucket-level settings, such as encryption, access policies, and replication, to all of them, without splitting them across buckets to stay under the quota.\nThe higher table quota is available in all AWS Regions where S3 Tables is available. To learn more, visit the Amazon S3 Tables product page and S3 Tables AWS Regions, endpoints, and service quotas.",
+ "text_kind": "full",
+ "content_hash": "4c4ecb56a806e90c",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "d0bced030c28d156",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1108845/",
+ "title": "[$] Debian APT may obsolete some repository configurations in 2027",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-08T15:00:11+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "A critical security flaw (CVE-2026-109518) was recently discovered in Debian's Advanced Package Tool (APT) that could have allowed the installation of an attacker-controlled package, resulting in remote-code execution. While that was quickly patched , the vulnerability has prompted APT maintainer, Julian Andres Klode, to start removing some of APT's support for \" legacy repository formats \". He has sent a notice to Debian's announcement list for developers stating that, beginning in 2027, support for some legacy formats may be removed from stable versions of Debian. As a result, Debian users—and owners of Debian package repositories—may need to make some changes to ensure that updates go smoothly.",
+ "text": "A critical security flaw (CVE-2026-109518) was recently discovered in Debian's Advanced Package Tool (APT) that could have allowed the installation of an attacker-controlled package, resulting in remote-code execution. While that was quickly patched , the vulnerability has prompted APT maintainer, Julian Andres Klode, to start removing some of APT's support for \" legacy repository formats \". He has sent a notice to Debian's announcement list for developers stating that, beginning in 2027, support for some legacy formats may be removed from stable versions of Debian. As a result, Debian users—and owners of Debian package repositories—may need to make some changes to ensure that updates go smoothly.",
+ "text_kind": "summary",
+ "content_hash": "24f96fb8e24893ea",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": "github-open-source.repositories",
+   "score": 5,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

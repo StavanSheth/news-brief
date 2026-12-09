@@ -1,0 +1,26 @@
+{
+ "id": "9695e67351c1f09f",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1107815/",
+ "title": "[$] A native API for Linux configuration: varlink + systemd",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-07T17:36:05+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "At Open Source Summit Europe 2026, held in Prague, Czechia in October, Lennart Poettering gave a presentation on the varlink interprocess-communication mechanism and how systemd is using it to provide remote-access APIs for controlling Linux systems. Varlink is fairly minimal, unlike D-Bus , which is effectively being replaced in systemd; existing D-Bus functionality is being maintained, but new features are likely to be varlink-only. Overall, he believes that more projects should be considering a move to varlink.",
+ "text": "At Open Source Summit Europe 2026, held in Prague, Czechia in October, Lennart Poettering gave a presentation on the varlink interprocess-communication mechanism and how systemd is using it to provide remote-access APIs for controlling Linux systems. Varlink is fairly minimal, unlike D-Bus , which is effectively being replaced in systemd; existing D-Bus functionality is being maintained, but new features are likely to be varlink-only. Overall, he believes that more projects should be considering a move to varlink.",
+ "text_kind": "summary",
+ "content_hash": "1a6da4a299a8ff98",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.apis",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

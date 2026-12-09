@@ -12,6 +12,7 @@ import html as html_lib
 import json
 import re
 import time
+import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
@@ -19,6 +20,7 @@ import common
 import feedparser
 import trafilatura
 from classify import classify_with_fallback, domain_ids
+from countries import detect
 
 
 def entry_time(e) -> datetime | None:
@@ -28,7 +30,9 @@ def entry_time(e) -> datetime | None:
 
 def extract(url: str) -> str:
     try:
-        html = trafilatura.fetch_url(url)
+        req = urllib.request.Request(url, headers={"User-Agent": common.UA})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            html = r.read(3_000_000).decode("utf-8", "replace")
         return (trafilatura.extract(html, include_comments=False, include_tables=False) or "") if html else ""
     except Exception:  # noqa: BLE001 - extraction is best effort
         return ""
@@ -40,7 +44,9 @@ def main() -> None:
     ap.add_argument("--hours", type=float, default=24)
     ap.add_argument("--no-extract", action="store_true", help="skip full-text extraction")
     a = ap.parse_args()
-    wanted = [d for d in a.domains.split(",") if d] or domain_ids()
+    run_cfg = common.load_yaml("run.yaml") if (common.CONFIG / "run.yaml").exists() else {}
+    enabled = run_cfg.get("enabled_domains") or domain_ids()
+    wanted = [d for d in a.domains.split(",") if d] or [d for d in domain_ids() if d in enabled]
 
     cfg = common.load_yaml("sources.yaml")
     state = common.load_json(common.STATE, {})
@@ -97,7 +103,8 @@ def main() -> None:
             "published_at": common.iso(c["t"]), "fetched_at": fetched_at,
             "summary": summary[:1000], "text": body[:12000], "text_kind": "full" if text else "summary",
             "content_hash": common.sha(title + body),
-            "classification": hits,
+            "classification": hits, "collector": "rss",
+            "source_country": src.get("country"), "countries": detect(title, body, src.get("country")),
         }
         day = (c["t"] or common.now_utc()).astimezone(timezone.utc).strftime("%Y-%m-%d")
         for h in hits:

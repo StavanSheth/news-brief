@@ -1,0 +1,26 @@
+{
+ "id": "099b8f4a9ecaa240",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+ "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-08T08:00:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthorized transfers between organizations. Previously, any IAM principal in an invited account with the organizations:AcceptHandshake permission could accept an invitation on its own. With this launch, when an invitation requires an OTP verification, AWS Organizations sends an OTP to the invited account's primary (root user) email address, and the invitee must enter it in the AWS Management Console or via the AcceptHandshake API to complete the transfer. When an OTP is required, an IAM permission alone is not sufficient to accept the invitation; the account owner's email acts as an out-of-band second factor. This is especially valuable for customers securely managing large, multi-account estates ",
+ "text": "AWS Organizations introduces one-time passcode verification for accepting account invitations\nAWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthorized transfers between organizations.\nPreviously, any IAM principal in an invited account with the organizations:AcceptHandshake permission could accept an invitation on its own. With this launch, when an invitation requires an OTP verification, AWS Organizations sends an OTP to the invited account's primary (root user) email address, and the invitee must enter it in the AWS Management Console or via the AcceptHandshake API to complete the transfer. When an OTP is required, an IAM permission alone is not sufficient to accept the invitation; the account owner's email acts as an out-of-band second factor. This is especially valuable for customers securely managing large, multi-account estates and for account migrations between organizations.\nThis feature is available in the US East (N. Virginia) Region. To learn more, see Accepting or declining account invitations with AWS Organizations and AWS Organizations adds one-time passcode verification to organization invitations.",
+ "text_kind": "full",
+ "content_hash": "73378c294adc5689",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

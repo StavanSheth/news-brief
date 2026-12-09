@@ -1,0 +1,4 @@
+# Run settings. Change with: python scripts/set_domains.py --off finance,energy  (or --on ...)
+# Empty list = all. A one-off skip: /news-brief skip finance,energy
+enabled_domains: []
+enabled_countries: []

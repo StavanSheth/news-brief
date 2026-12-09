@@ -1,0 +1,26 @@
+{
+ "id": "eab6ba44a45043ec",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+ "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-08T23:30:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26ai. We recommend upgrading to the October 2026 RU as it includes 14 new security patches for Oracle database products. The SPB includes additional database patches recommended by Oracle for specific use cases, such as Oracle Spatial, Oracle Data Pump, and Oracle GoldenGate. This release also includes the updated Oracle time zone file (DST version 47), which reflects the move to permanent UTC offsets in Manitoba and the Northwest Territories in Canada (effective November 1, 2026). If you store timestamps that include time zone information for these areas, the updated time zone file keeps that data aligned with the new rules. You can apply the October 2026 RU from the Amazon RDS Management Console, or by using the AWS SDK or CLI. To a",
+ "text": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle\nAmazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26ai. We recommend upgrading to the October 2026 RU as it includes 14 new security patches for Oracle database products. The SPB includes additional database patches recommended by Oracle for specific use cases, such as Oracle Spatial, Oracle Data Pump, and Oracle GoldenGate.\nThis release also includes the updated Oracle time zone file (DST version 47), which reflects the move to permanent UTC offsets in Manitoba and the Northwest Territories in Canada (effective November 1, 2026). If you store timestamps that include time zone information for these areas, the updated time zone file keeps that data aligned with the new rules.\nYou can apply the October 2026 RU from the Amazon RDS Management Console, or by using the AWS SDK or CLI. To automatically apply updates to your database instance during your maintenance window, enable Automatic Minor Version Upgrade.\nYou can apply the SPB for new database instances, or upgrade existing instances to it by selecting the \"Supplemental Patch Bundle Engine Versions\" checkbox in the AWS Console. You can also use AWS Organizations upgrade rollout policy to stagger automatic minor version upgrades for your Amazon RDS database instances. This feature allows you to automatically apply updates to non-production environments, validate the updates, and then automatically apply the same update to production environments. For details on each engine version, see the Amazon RDS for Oracle Release Notes.",
+ "text_kind": "full",
+ "content_hash": "2816fd7e71ce8cbe",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

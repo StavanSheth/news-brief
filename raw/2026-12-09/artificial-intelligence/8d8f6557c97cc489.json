@@ -1,0 +1,26 @@
+{
+ "id": "8d8f6557c97cc489",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.11980",
+ "title": "Fast and shot-efficient Pauli-basis measurement design for Hamiltonian expectation values",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-09T05:00:00+00:00",
+ "fetched_at": "2026-12-09T12:22:33+00:00",
+ "summary": "arXiv:2612.11980v1 Announce Type: new Abstract: When estimating expectation values on quantum computers, one often trades shorter circuits for more samples. This is particularly relevant for sparse observables measured in local Pauli bases, as is common on noisy intermediate-scale quantum devices. For this task, ShadowGrouping [Nat. Commun. 16, 689 (2025)] is the most sample-efficient protocol with single-qubit bases for standard molecular benchmarks. We trace its performance back to two effects. Its adaptively generated measurement groups yield lower shot noise than static groupings, and its greedy shot allocation matches a global optimization over these groups at large shot budgets. We then reduce its classical preprocessing time by more than an order of magnitude at comparable precision, from hours to minutes for the largest standard benchmark. This enables benchmarks for molecular Hamiltonians with up to 30 qubits. Extrapolating them, we predict that about $10^9$ samples suffice to",
+ "text": "Quantum Physics\n  [Submitted on 7 Dec 2026]\nTitle:Fast and shot-efficient Pauli-basis measurement design for Hamiltonian expectation values\nView PDF HTML (experimental)\n            Abstract:When estimating expectation values on quantum computers, one often trades shorter circuits for more samples. This is particularly relevant for sparse observables measured in local Pauli bases, as is common on noisy intermediate-scale quantum devices. For this task, ShadowGrouping [Nat. Commun. 16, 689 (2025)] is the most sample-efficient protocol with single-qubit bases for standard molecular benchmarks. We trace its performance back to two effects. Its adaptively generated measurement groups yield lower shot noise than static groupings, and its greedy shot allocation matches a global optimization over these groups at large shot budgets. We then reduce its classical preprocessing time by more than an order of magnitude at comparable precision, from hours to minutes for the largest standard benchmark. This enables benchmarks for molecular Hamiltonians with up to 30 qubits. Extrapolating them, we predict that about $10^9$ samples suffice to reach chemical precision for 40-qubit molecular Hamiltonians in a minimal (STO-3G) basis. At the repetition rates of superconducting qubits, such a quantum computation would take about a day.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "777bf3817fcd2cb2",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

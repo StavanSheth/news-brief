@@ -1,0 +1,53 @@
+# 50 tracked countries. code: ISO-2. gdelt: name GDELT uses for sourcecountry (query form: no spaces).
+# region: spec 02 §7 region model. aliases: whole-word, case-sensitive mentions that tag an item.
+countries:
+  - {code: IN, name: India, gdelt: India, region: India / South Asia, aliases: [India, Indian, New Delhi, Mumbai, Bengaluru, RBI, ISRO, SEBI, Lok Sabha, Rajya Sabha, Modi]}
+  - {code: CN, name: China, gdelt: China, region: East Asia, aliases: [China, Chinese, Beijing, Shanghai, Shenzhen, PBoC, Xi Jinping, CCP]}
+  - {code: US, name: United States, gdelt: United States, region: North America, aliases: [United States, U.S., US, American, Washington, White House, Pentagon, Congress, Federal Reserve, Trump]}
+  - {code: GB, name: United Kingdom, gdelt: United Kingdom, region: UK, aliases: [United Kingdom, UK, Britain, British, London, Downing Street, Bank of England]}
+  - {code: JP, name: Japan, gdelt: Japan, region: East Asia, aliases: [Japan, Japanese, Tokyo, Bank of Japan, BOJ]}
+  - {code: KR, name: South Korea, gdelt: South Korea, region: East Asia, aliases: [South Korea, Korean, Seoul, Samsung, SK Hynix]}
+  - {code: TW, name: Taiwan, gdelt: Taiwan, region: East Asia, aliases: [Taiwan, Taiwanese, Taipei, TSMC]}
+  - {code: DE, name: Germany, gdelt: Germany, region: Europe / EU, aliases: [Germany, German, Berlin, Bundestag]}
+  - {code: FR, name: France, gdelt: France, region: Europe / EU, aliases: [France, French, Paris, Elysee, Macron]}
+  - {code: IT, name: Italy, gdelt: Italy, region: Europe / EU, aliases: [Italy, Italian, Rome, Meloni]}
+  - {code: ES, name: Spain, gdelt: Spain, region: Europe / EU, aliases: [Spain, Spanish, Madrid]}
+  - {code: NL, name: Netherlands, gdelt: Netherlands, region: Europe / EU, aliases: [Netherlands, Dutch, Amsterdam, The Hague, ASML]}
+  - {code: PL, name: Poland, gdelt: Poland, region: Europe / EU, aliases: [Poland, Polish, Warsaw]}
+  - {code: SE, name: Sweden, gdelt: Sweden, region: Europe / EU, aliases: [Sweden, Swedish, Stockholm]}
+  - {code: CH, name: Switzerland, gdelt: Switzerland, region: Europe / EU, aliases: [Switzerland, Swiss, Geneva, Zurich, Bern]}
+  - {code: NO, name: Norway, gdelt: Norway, region: Europe / EU, aliases: [Norway, Norwegian, Oslo]}
+  - {code: UA, name: Ukraine, gdelt: Ukraine, region: Ukraine, aliases: [Ukraine, Ukrainian, Kyiv, Zelensky, Zelenskyy]}
+  - {code: RU, name: Russia, gdelt: Russia, region: Russia / Eurasia, aliases: [Russia, Russian, Moscow, Kremlin, Putin]}
+  - {code: TR, name: Türkiye, gdelt: Turkey, region: Middle East, aliases: [Turkey, Türkiye, Turkish, Ankara, Istanbul, Erdogan]}
+  - {code: IL, name: Israel, gdelt: Israel, region: Middle East, aliases: [Israel, Israeli, Jerusalem, Tel Aviv, Netanyahu, IDF]}
+  - {code: IR, name: Iran, gdelt: Iran, region: Middle East, aliases: [Iran, Iranian, Tehran]}
+  - {code: SA, name: Saudi Arabia, gdelt: Saudi Arabia, region: Middle East, aliases: [Saudi Arabia, Saudi, Riyadh, Aramco]}
+  - {code: AE, name: United Arab Emirates, gdelt: United Arab Emirates, region: Middle East, aliases: [UAE, United Arab Emirates, Emirati, Dubai, Abu Dhabi]}
+  - {code: QA, name: Qatar, gdelt: Qatar, region: Middle East, aliases: [Qatar, Qatari, Doha]}
+  - {code: EG, name: Egypt, gdelt: Egypt, region: Africa, aliases: [Egypt, Egyptian, Cairo, Suez]}
+  - {code: PK, name: Pakistan, gdelt: Pakistan, region: India / South Asia, aliases: [Pakistan, Pakistani, Islamabad, Karachi, Lahore]}
+  - {code: BD, name: Bangladesh, gdelt: Bangladesh, region: India / South Asia, aliases: [Bangladesh, Bangladeshi, Dhaka]}
+  - {code: LK, name: Sri Lanka, gdelt: Sri Lanka, region: India / South Asia, aliases: [Sri Lanka, Sri Lankan, Colombo]}
+  - {code: NP, name: Nepal, gdelt: Nepal, region: India / South Asia, aliases: [Nepal, Nepali, Nepalese, Kathmandu]}
+  - {code: ID, name: Indonesia, gdelt: Indonesia, region: Southeast Asia, aliases: [Indonesia, Indonesian, Jakarta]}
+  - {code: VN, name: Vietnam, gdelt: Vietnam, region: Southeast Asia, aliases: [Vietnam, Vietnamese, Hanoi, Ho Chi Minh City]}
+  - {code: TH, name: Thailand, gdelt: Thailand, region: Southeast Asia, aliases: [Thailand, Thai, Bangkok]}
+  - {code: MY, name: Malaysia, gdelt: Malaysia, region: Southeast Asia, aliases: [Malaysia, Malaysian, Kuala Lumpur]}
+  - {code: SG, name: Singapore, gdelt: Singapore, region: Southeast Asia, aliases: [Singapore, Singaporean, MAS]}
+  - {code: PH, name: Philippines, gdelt: Philippines, region: Southeast Asia, aliases: [Philippines, Filipino, Manila]}
+  - {code: AU, name: Australia, gdelt: Australia, region: Oceania, aliases: [Australia, Australian, Canberra, Sydney, Melbourne, RBA]}
+  - {code: NZ, name: New Zealand, gdelt: New Zealand, region: Oceania, aliases: [New Zealand, Wellington, Auckland]}
+  - {code: CA, name: Canada, gdelt: Canada, region: North America, aliases: [Canada, Canadian, Ottawa, Toronto, Bank of Canada]}
+  - {code: MX, name: Mexico, gdelt: Mexico, region: Latin America, aliases: [Mexico, Mexican, Mexico City]}
+  - {code: BR, name: Brazil, gdelt: Brazil, region: Latin America, aliases: [Brazil, Brazilian, Brasilia, Sao Paulo, Lula]}
+  - {code: AR, name: Argentina, gdelt: Argentina, region: Latin America, aliases: [Argentina, Argentine, Buenos Aires, Milei]}
+  - {code: CL, name: Chile, gdelt: Chile, region: Latin America, aliases: [Chile, Chilean, Santiago]}
+  - {code: CO, name: Colombia, gdelt: Colombia, region: Latin America, aliases: [Colombia, Colombian, Bogota]}
+  - {code: ZA, name: South Africa, gdelt: South Africa, region: Africa, aliases: [South Africa, South African, Pretoria, Johannesburg, Cape Town]}
+  - {code: NG, name: Nigeria, gdelt: Nigeria, region: Africa, aliases: [Nigeria, Nigerian, Abuja, Lagos]}
+  - {code: KE, name: Kenya, gdelt: Kenya, region: Africa, aliases: [Kenya, Kenyan, Nairobi]}
+  - {code: ET, name: Ethiopia, gdelt: Ethiopia, region: Africa, aliases: [Ethiopia, Ethiopian, Addis Ababa]}
+  - {code: MA, name: Morocco, gdelt: Morocco, region: Africa, aliases: [Morocco, Moroccan, Rabat]}
+  - {code: KZ, name: Kazakhstan, gdelt: Kazakhstan, region: Russia / Eurasia, aliases: [Kazakhstan, Kazakh, Astana]}
+  - {code: JM, name: Jamaica, gdelt: Jamaica, region: Latin America, aliases: [Jamaica, Jamaican, Kingston]}

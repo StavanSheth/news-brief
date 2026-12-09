@@ -63,6 +63,16 @@ details.dom summary{cursor:pointer;padding:12px 0;font-weight:600;display:flex;j
 .vid{background:var(--card);padding:14px;border-radius:6px}
 .badge{font-size:12px;font-weight:600;border:1px solid var(--rule);border-radius:4px;padding:1px 6px;white-space:nowrap}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.fbar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;padding:16px 0 4px;border-bottom:1px solid var(--rule)}
+.pop{position:relative}
+.pop>summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px;padding:0 14px;border:1px solid var(--rule);border-radius:6px;font-weight:600}
+.pop>summary::-webkit-details-marker{display:none}
+.popbody{position:absolute;z-index:5;top:50px;left:0;width:min(320px,86vw);max-height:60vh;overflow:auto;background:var(--bg);border:1px solid var(--ink);border-radius:8px;padding:10px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.popbody label{display:flex;flex-direction:row;align-items:center;gap:8px;font-weight:500;font-size:15px;min-height:36px}
+.popbody input{min-height:auto;width:18px;height:18px}
+.popact{display:flex;gap:8px;margin-bottom:6px}
+.popact button,.chip{font:600 13px Inter,sans-serif;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
+#chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;align-items:end;padding:20px 0}
 label{font-size:13px;font-weight:600;display:grid;gap:4px}
 input,select{font:16px Inter,system-ui,sans-serif;padding:9px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
@@ -93,6 +103,13 @@ td.d{white-space:nowrap}
 </header>
 
 <main class="wrap">
+<div class="fbar">
+  <details class="pop" id="dpop"><summary>Domains <span id="dcount"></span> ▾</summary><div class="popbody"><div class="popact"><button type="button" id="d-all">All</button><button type="button" id="d-none">None</button></div><div id="dlist"></div></div></details>
+  <label for="g-c">Country<select id="g-c"><option value="">All countries</option></select></label>
+  <label for="g-r">Region<select id="g-r"><option value="">All regions</option></select></label>
+  <div id="chips"></div>
+</div>
+<p class="note">Hiding a domain here only changes this view. To stop collecting it, use <code>config/run.yaml</code> or <code>/news-brief skip &lt;domain&gt;</code>.</p>
 <div id="v-today">
   <div class="lead">
     <div>
@@ -107,6 +124,7 @@ td.d{white-space:nowrap}
     </div>
   </div>
 
+  <section class="part"><h2>Coverage by country</h2><div class="scroll"><table class="stack"><thead><tr><th>Country</th><th>Region</th><th>Stories</th><th>New updates</th><th>Domains</th></tr></thead><tbody id="cov"></tbody></table></div></section>
   <section class="part"><h2>Top events</h2><div class="events" id="events"></div></section>
   <section class="part"><h2>Story threads</h2><div id="threads"></div></section>
   <section class="part"><h2>By domain</h2><div id="domains"></div></section>
@@ -121,7 +139,6 @@ td.d{white-space:nowrap}
   <div class="filters">
     <label for="f-from">From<input type="date" id="f-from"></label>
     <label for="f-to">To<input type="date" id="f-to"></label>
-    <label for="f-dom">Domain<select id="f-dom"><option value="">All domains</option></select></label>
     <label for="f-st">Status<select id="f-st"><option value="">Any status</option><option>New update</option><option>No major update</option><option>Insufficient evidence</option></select></label>
     <label for="f-q">Keyword<input type="search" id="f-q" placeholder="Search headlines"></label>
     <button class="reset" id="f-reset" type="button">Reset filters</button>
@@ -141,7 +158,33 @@ const CLS={NEW_UPDATE:'new',INSUFFICIENT_EVIDENCE:'ins',ERROR:'err',NOT_RUN:'nr'
 const srcs=ev=>(ev||[]).map(e=>`<a href="${safe(e.url)}">${esc(e.source||'Source')}</a>`).join('');
 const list=(id,arr,f,empty)=>{$(id).innerHTML=arr.length?arr.map(f).join(''):`<li class="src">${esc(empty)}</li>`};
 const fmtDate=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long',year:'numeric'})};
-function today(R){
+const st0=(()=>{try{return localStorage}catch(e){return null}})();
+const G=(()=>{let g={off:[],c:'',r:''};try{g=Object.assign(g,JSON.parse(st0&&st0.getItem('nb-global'))||{})}catch(e){}return{off:new Set(g.off),c:g.c,r:g.r}})();
+let CI={};
+const save=()=>{try{st0&&st0.setItem('nb-global',JSON.stringify({off:[...G.off],c:G.c,r:G.r}))}catch(e){}};
+const cOK=cs=>(!G.c||(cs||[]).includes(G.c))&&(!G.r||(cs||[]).some(c=>(CI[c]||{}).region===G.r));
+const filtered=R=>{const vis=d=>!G.off.has(d);const cf=!!(G.c||G.r);
+  const doms=R.domains.filter(d=>vis(d.domain)).map(d=>({...d,micro_topics:d.micro_topics.map(m=>({...m,stories:(m.stories||[]).filter(s=>cOK(s.countries))})).filter(m=>!cf||m.stories.length)})).filter(d=>!cf||d.micro_topics.length);
+  return{...R,board:R.board.filter(b=>vis(b.domain)),top_events:R.top_events.filter(e=>vis(e.domain)&&cOK(e.countries)),threads:R.threads.filter(t=>vis(t.domain)&&cOK(t.countries)),domains:doms,videos:R.videos.filter(v=>vis(v.domain)&&cOK(v.countries)),summary:cf||G.off.size?R.top_events.filter(e=>vis(e.domain)&&cOK(e.countries)).slice(0,5).map(e=>({text:e.headline,evidence:(e.evidence||[]).slice(0,2)})):R.summary,opportunities:R.opportunities.filter(o=>vis(o.domain)),watch:R.watch.filter(w=>vis(w.domain))}};
+function drawFilters(){const R=DATA.today;
+  $('dlist').innerHTML=R.board.map(b=>`<label><input type="checkbox" data-d="${esc(b.domain)}" ${G.off.has(b.domain)?'':'checked'}>${esc(b.name)}</label>`).join('');
+  const on=R.board.length-[...G.off].filter(d=>R.board.some(b=>b.domain===d)).length;$('dcount').textContent=`(${on}/${R.board.length})`;
+  const seen=new Map();(R.countries||[]).forEach(c=>seen.set(c.code,c.stories));DATA.archive.forEach(r=>(r.countries||[]).forEach(c=>{if(!seen.has(c))seen.set(c,0)}));
+  const cs=[...seen.keys()].sort((a,b)=>(CI[a]||{name:a}).name.localeCompare((CI[b]||{name:b}).name));
+  $('g-c').innerHTML='<option value="">All countries</option>'+cs.map(c=>`<option value="${esc(c)}"${G.c===c?' selected':''}>${esc((CI[c]||{name:c}).name)}${seen.get(c)?' ('+seen.get(c)+')':''}</option>`).join('');
+  const regs=[...new Set(Object.values(CI).map(x=>x.region))].sort();
+  $('g-r').innerHTML='<option value="">All regions</option>'+regs.map(r=>`<option${G.r===r?' selected':''}>${esc(r)}</option>`).join('');
+  const chips=[...[...G.off].map(d=>['d:'+d,'Hidden: '+((R.board.find(b=>b.domain===d)||{}).name||d)]),...(G.c?[['c','Country: '+(CI[G.c]||{name:G.c}).name]]:[]),...(G.r?[['r','Region: '+G.r]]:[])];
+  $('chips').innerHTML=chips.map(([k,t])=>`<button type="button" class="chip" data-k="${esc(k)}">${esc(t)} ✕</button>`).join('');}
+$('dlist').addEventListener('change',e=>{const d=e.target.dataset.d;if(!d)return;e.target.checked?G.off.delete(d):G.off.add(d);save();renderAll()});
+$('d-all').addEventListener('click',()=>{G.off.clear();save();renderAll()});
+$('d-none').addEventListener('click',()=>{DATA.today.board.forEach(b=>G.off.add(b.domain));save();renderAll()});
+$('g-c').addEventListener('change',e=>{G.c=e.target.value;save();renderAll()});
+$('g-r').addEventListener('change',e=>{G.r=e.target.value;save();renderAll()});
+$('chips').addEventListener('click',e=>{const kb=e.target.closest('[data-k]');const k=kb&&kb.dataset.k;if(!k)return;if(k==='c')G.c='';else if(k==='r')G.r='';else G.off.delete(k.slice(2));save();renderAll()});
+document.addEventListener('click',e=>{const p=$('dpop');if(p.open&&!p.contains(e.target))p.open=false});
+function today(R0){
+  const R=filtered(R0);
   const nd=R.board.filter(b=>b.cells.some(c=>c.status!=='NOT_RUN')).length;
   $('meta').textContent=`${R.edition==='NIGHT'?'Night':'Morning'} edition · ${fmtDate(R.date)} · ${nd} of ${R.board.length} domains`;
   $('note').textContent='Every item links to its source. Updated '+new Date(R.generated_at).toLocaleString()+'.';
@@ -149,6 +192,8 @@ function today(R){
   list('sum',R.summary,x=>`<li>${esc(x.text)} <span class="src">${srcs(x.evidence)}</span></li>`,'No summary for this edition.');
   $('board').innerHTML=R.board.map((b,i)=>`<div class="drow"><span>${esc(b.name)}</span><span class="cells">${b.cells.map((c,j)=>`<button class="cell ${CLS[c.status]||''}" data-i="${i}" data-j="${j}" aria-label="${esc(b.name+': '+c.name+', '+(LABEL[c.status]||c.status))}"></button>`).join('')}</span></div>`).join('');
   $('board').onclick=e=>{const t=e.target.closest('.cell');if(!t)return;const b=R.board[t.dataset.i],c=b.cells[t.dataset.j];$('tip').textContent=`${b.name} › ${c.name}: ${LABEL[c.status]||c.status}`};
+  $('cov').innerHTML=R0.countries&&R0.countries.length?R0.countries.filter(c=>!G.r||c.region===G.r).map(c=>`<tr><td><button class="chip" data-c="${esc(c.code)}">${esc(c.name)}</button></td><td>${esc(c.region)}</td><td>${c.stories}</td><td>${c.new}</td><td>${c.domains}</td></tr>`).join(''):'<tr><td colspan="5">No country tags in this edition.</td></tr>';
+  $('cov').onclick=e=>{const b=e.target.closest('[data-c]');if(b){G.c=b.dataset.c;save();renderAll()}};
   $('events').innerHTML=R.top_events.length?R.top_events.map(e=>`<article class="ev"><span class="tag">${esc((R.board.find(b=>b.domain===e.domain)||{}).name)} · ${esc(e.name)}</span><h3>${esc(e.headline)}</h3><dl><dt>What happened</dt><dd>${esc(e.what||e.summary)}</dd>${e.why?`<dt>Why it matters</dt><dd>${esc(e.why)}</dd>`:''}${e.next?`<dt>Watch next</dt><dd>${esc(e.next)}</dd>`:''}</dl><p class="src">${srcs(e.evidence)}</p></article>`).join(''):'<p class="src">No major events passed the threshold in this edition.</p>';
   $('threads').innerHTML=R.threads.length?R.threads.map(t=>`<h3 style="font-size:20px;margin-bottom:8px">${esc(t.title)}</h3><div class="thread">${[['Before',t.before],['Today',t.today],['Next',t.next]].map(([k,v])=>`<div><b>${k}</b>${esc(v||'—')}</div>`).join('')}</div>`).join(''):'<p class="src">No story threads yet. Threads appear once the archive has earlier events on the same people, companies or events.</p>';
   $('domains').innerHTML=R.domains.map(d=>{const n=d.micro_topics.filter(m=>m.status==='NEW_UPDATE').length;const shown=d.micro_topics.filter(m=>m.status!=='NO_RELEVANT_CONTENT');const quiet=d.micro_topics.length-shown.length;return `<details class="dom"${n?' open':''}><summary><span>${esc(d.name)}</span><span class="st" style="color:${n?'var(--red)':'var(--mute)'}">${n?n+' new':'No major update'}</span></summary>${shown.map(m=>`<div class="mt ${m.status==='NEW_UPDATE'?'new':''}"><span class="st">${esc(m.name)}</span><span>${m.status==='NEW_UPDATE'?(m.stories||[]).map(s=>`<p style="margin:0 0 8px"><b>${esc(s.headline)}</b> ${esc(s.summary||'')} <span class="src">${srcs(s.evidence)}</span></p>`).join(''):`${esc(LABEL[m.status]||m.status)} <span class="src">${srcs((m.stories||[]).flatMap(s=>s.evidence||[]).slice(0,3))}</span>`}</span></div>`).join('')}${quiet?`<p class="src" style="padding-left:12px">${quiet} other micro-topics: no relevant content.</p>`:''}</details>`}).join('')||'<p class="src">No domains analysed in this edition.</p>';
@@ -157,25 +202,28 @@ function today(R){
   list('opps',R.opportunities,x=>`<li>${esc(x.text)} <span class="src">${srcs(x.evidence)}</span></li>`,'No evidence-backed opportunities this edition.');
 }
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+let archRender=()=>{};
 function archive(A){
   const doms=[...new Map(A.map(r=>[r.domain,r.domain_name])).entries()].sort((a,b)=>a[1].localeCompare(b[1]));
-  $('f-dom').innerHTML='<option value="">All domains</option>'+doms.map(([id,n])=>`<option value="${esc(id)}">${esc(n)}</option>`).join('');
-  const f={from:$('f-from'),to:$('f-to'),dom:$('f-dom'),st:$('f-st'),q:$('f-q')};
+  const f={from:$('f-from'),to:$('f-to'),st:$('f-st'),q:$('f-q')};
   const store=(()=>{try{return localStorage}catch(e){return null}})();
   const render=()=>{const q=f.q.value.trim().toLowerCase();
-    const r=A.filter(x=>(!f.from.value||x.date>=f.from.value)&&(!f.to.value||x.date<=f.to.value)&&(!f.dom.value||x.domain===f.dom.value)&&(!f.st.value||LABEL[x.status]===f.st.value)&&(!q||(x.headline+' '+x.summary+' '+x.micro_topic_name+' '+(x.entities||[]).join(' ')).toLowerCase().includes(q)));
+    const r=A.filter(x=>(!f.from.value||x.date>=f.from.value)&&(!f.to.value||x.date<=f.to.value)&&!G.off.has(x.domain)&&cOK(x.countries)&&(!f.st.value||LABEL[x.status]===f.st.value)&&(!q||(x.headline+' '+x.summary+' '+x.micro_topic_name+' '+(x.entities||[]).join(' ')).toLowerCase().includes(q)));
     $('count').textContent=`${r.length} item${r.length===1?'':'s'} match`;
     $('rows').innerHTML=r.length?r.slice(0,500).map(x=>`<tr><td class="d">${esc(x.date)}</td><td>${x.edition==='NIGHT'?'Night':'Morning'}</td><td>${esc(x.domain_name)}</td><td>${esc(x.micro_topic_name)}</td><td>${esc(x.headline)}${x.summary?`<div class="src">${esc(x.summary)}</div>`:''}</td><td style="color:${x.status==='NEW_UPDATE'?'var(--red)':'var(--mute)'}">${esc(LABEL[x.status]||x.status)}</td><td class="src">${(x.sources||[]).map(s=>`<a href="${safe(s.url)}">${esc(s.source||'link')}</a>`).join(' ')}</td></tr>`).join(''):'<tr><td colspan="7">Nothing matches these filters. Widen the date range or clear the keyword.</td></tr>';
     try{store&&store.setItem('nb-filters',JSON.stringify(Object.fromEntries(Object.entries(f).map(([k,v])=>[k,v.value]))))}catch(e){}};
-  const reset=()=>{const a=new Date();a.setDate(a.getDate()-6);f.from.value=iso(a);f.to.value=iso(new Date());f.dom.value='';f.st.value='';f.q.value='';render()};
+  const reset=()=>{const a=new Date();a.setDate(a.getDate()-6);f.from.value=iso(a);f.to.value=iso(new Date());f.st.value='';f.q.value='';render()};
   Object.values(f).forEach(el=>el.addEventListener('input',render));
   $('f-reset').addEventListener('click',reset);
   let saved=null;try{saved=JSON.parse(store&&store.getItem('nb-filters'))}catch(e){}
+  archRender=render;
   if(saved){for(const k in f)if(saved[k]!=null)f[k].value=saved[k];render()}else reset();
 }
 const route=()=>{const v=location.hash==='#archive'?'archive':'today';$('v-today').hidden=v!=='today';$('v-archive').hidden=v!=='archive';$('t-today').removeAttribute('aria-current');$('t-archive').removeAttribute('aria-current');$('t-'+v).setAttribute('aria-current','page')};
 window.addEventListener('hashchange',route);route();
-const boot=D=>{today(D.today);archive(D.archive)};
+let DATA=null;
+const renderAll=()=>{if(!DATA)return;drawFilters();today(DATA.today);archRender()};
+const boot=D=>{DATA=D;CI=D.today.country_info||{};drawFilters();today(D.today);archive(D.archive)};
 const inl=$('data');
 if(inl){boot(JSON.parse(inl.textContent))}
 else Promise.all(['today.json','archive.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.json()})))

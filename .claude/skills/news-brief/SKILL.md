@@ -1,6 +1,6 @@
 ---
 name: news-brief
-description: Run the News Brief - collect news and YouTube for the 21 configured domains, analyse one micro-topic at a time with sources, connect stories into threads, build the HTML report, save to GitHub + Google Drive, and update the live News Brief page (Today + Archive). Use when the user types /news-brief or asks to run, refresh or update the news brief. Optional args - domain ids (comma list), "morning" or "night", "news-only".
+description: Run the News Brief - collect news and YouTube for the 21 configured domains, analyse one micro-topic at a time with sources, connect stories into threads, build the HTML report, save to GitHub + Google Drive, and update the live News Brief page (Today + Archive). Use when the user types /news-brief or asks to run, refresh or update the news brief. Optional args - domain ids (comma list), "skip <ids>", "morning" or "night", "news-only", "backfill YYYY-MM-DD".
 ---
 
 # News Brief run
@@ -27,14 +27,32 @@ Rules that apply to every step:
 
 ## 1. Collect
 
-- `PY scripts/fetch_news.py --domains <ids> --hours 24` (14 hours for a night run).
+Domains = `config/run.yaml` `enabled_domains` (empty = all), minus any `skip <ids>` from the user.
+Live run (today), date D = today UTC:
+- `PY scripts/fetch_news.py --domains <ids> --hours 24` (14 for a night run): RSS feeds.
+- `PY scripts/fetch_gdelt.py --date D --domains <ids>`: GDELT topic queries + 50-country sweep.
+  It is rate limited (about 10 minutes); start it in the background and continue.
 - Unless "news-only": `PY scripts/fetch_youtube.py --domains <ids> --hours 48`.
-- Report the JSON summaries. Source errors are noted, not fatal.
+Backfill run for a past day D: only `fetch_gdelt.py --date D`, run id `D-night`.
+Report the JSON summaries. Source errors are noted, not fatal.
+
+## 1b. Sort what keywords missed (hybrid filing)
+
+`PY scripts/triage.py --date D --run-id <run_id>` writes `reports/work/<run_id>/triage_input.json`.
+If it has items, give it to ONE subagent (model `sonnet`; split into chunks of ~200 items across up
+to 3 subagents if larger): "Read triage_input.json and follow its `instructions`. Write the JSON map to
+reports/work/<run_id>/triage.json (merge chunks into one object). Valid ids only." Then
+`PY scripts/apply_triage.py --date D --run-id <run_id>`.
+
+Gap fill: for P0 domains (taxonomy priority P0) with fewer than 8 items in `raw/D/<domain>/`, the
+analysis subagent may run 1-2 web searches for that domain and date and save each useful result as a
+raw item file `raw/D/<domain>/web-<sha>.json` with `source: web-search`, the real URL, title, date and
+the snippet as `text`, `classification` with the micro-topic, and `countries`.
 
 ## 2. Analyse, one domain at a time, one micro-topic at a time
 
 Split the domains into batches of 3 and run up to 3 subagents in parallel (general-purpose). For each
-domain the subagent runs `PY scripts/digest.py --domain <id>` and writes
+domain the subagent runs `PY scripts/digest.py --domain <id> --date D` (live runs: add `--days 2`) and writes
 `reports/work/<run_id>/<domain>.json`. Give each subagent this brief, with the run id and its domains:
 
 > For each domain: read the digest. For EACH micro-topic in `micro_topics`, using the items tagged with it,
@@ -83,8 +101,8 @@ with the 5 most important developments across all domains, each with its evidenc
 ## 5. Google Drive copy
 
 If Drive works: create the `News Brief` folder if missing (save its id to `state.json` as
-`drive_folder_id`). Upload `reports/<run_id>.html` (text/html) and `reports/<run_id>.json`
-(application/json) into it with `disableConversionToGoogleType: true`, using file references
+`drive_folder_id`). Upload `reports/<run_id>.html` (text/html), `reports/<run_id>.json`
+(application/json) and `reports/<run_id>-stats.csv` (text/csv) into it with `disableConversionToGoogleType: true`, using file references
 (`sha256:<hash>:<absolute path>`). Save the ids in `state.json` under `drive_file_ids[<run_id>]`.
 
 ## 6. Update the live page

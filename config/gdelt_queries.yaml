@@ -1,0 +1,28 @@
+# GDELT DOC 2.0 queries (https://api.gdeltproject.org/api/v2/doc/doc). Free, no key, 1 request / 5 s.
+# Each domain: 1-3 queries. Phrases in quotes; OR groups in brackets. `sourcelang:english` is added.
+# Country sweep: one query per tracked country with `country_theme` + sourcecountry:<name>.
+max_records: 60
+max_extract_per_domain_per_day: 40
+country_theme: '(policy OR minister OR economy OR technology OR defence OR defense OR summit OR election OR parliament)'
+domains:
+  artificial-intelligence: ['("artificial intelligence" OR "AI model" OR OpenAI OR Anthropic OR "Google DeepMind" OR "large language model")', '("AI regulation" OR "AI act" OR "AI safety" OR "AI agents")']
+  software-engineering: ['("software developers" OR "programming language" OR "cloud computing" OR Kubernetes OR "developer tools")']
+  github-open-source: ['(GitHub OR "open source" OR "open-source project" OR Linux)']
+  quantum-computing: ['("quantum computing" OR "quantum computer" OR qubit OR "quantum processor")']
+  space: ['(NASA OR ISRO OR SpaceX OR "rocket launch" OR satellite OR "space mission" OR ESA)']
+  defence: ['("defence ministry" OR "defense department" OR "military contract" OR drones OR missile OR "air defence" OR "air defense")']
+  cybersecurity: ['(cyberattack OR ransomware OR "data breach" OR vulnerability OR hackers OR malware)']
+  semiconductor-industry: ['(semiconductor OR chipmaker OR TSMC OR Nvidia OR "chip export" OR foundry)']
+  startups-venture-capital: ['(startup OR "venture capital" OR "funding round" OR "Series A" OR IPO OR acquisition)']
+  government-policy: ['("parliament passes" OR "cabinet approves" OR "new law" OR "bill passed" OR "government scheme" OR "new policy" OR "draft rules" OR ministry)', '(subsidy OR tender OR "industrial policy" OR "digital policy" OR ordinance OR gazette)']
+  regional-subnational-government: ['("state government" OR "chief minister" OR governor OR "provincial government" OR "industrial park" OR municipal)']
+  geopolitics: ['(G20 OR G7 OR BRICS OR SCO OR Quad OR ASEAN OR summit OR "bilateral talks" OR "foreign minister")', '(sanctions OR ceasefire OR "peace talks" OR war OR tariffs OR "trade deal")']
+  energy: ['(oil OR OPEC OR "natural gas" OR renewables OR solar OR "nuclear power" OR "power grid" OR "energy security")']
+  shipping-logistics: ['(shipping OR freight OR port OR "Red Sea" OR "Suez Canal" OR "container rates" OR logistics)']
+  manufacturing-industrial-policy: ['(manufacturing OR factory OR "industrial policy" OR reshoring OR "production linked incentive" OR "Make in India")']
+  leaders-people: ['(CEO OR "chief executive" OR appointed OR resigns OR "steps down" OR founder)']
+  technology-companies: ['(Apple OR Microsoft OR Google OR Amazon OR Meta OR Samsung OR Tesla) (launch OR earnings OR acquisition OR partnership)']
+  conferences: ['(conference OR keynote OR NeurIPS OR "developer conference" OR expo)']
+  research: ['(study OR researchers OR "published in" OR breakthrough OR preprint OR journal)']
+  opportunities: ['(grant OR fellowship OR scholarship OR hackathon OR "call for proposals" OR tender)']
+  finance: ['("central bank" OR "interest rate" OR inflation OR GDP OR "Federal Reserve" OR RBI OR ECB OR "stock market")']
