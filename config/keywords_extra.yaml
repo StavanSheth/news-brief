@@ -1,0 +1,61 @@
+# Extra keywords per micro-topic, merged into taxonomy.yaml by scripts/build_taxonomy.py.
+# Key: micro-topic id. Values: keywords (and optional negative_keywords).
+# Matching is whole-word, case-insensitive (all-caps words of 4 letters or fewer match exact case),
+# and accepts singular/plural of the last word.
+artificial-intelligence.ai-regulation: {keywords: [AI law, AI act, AI bill, regulate AI, AI regulation, AI rules, AI legislation, AI governance]}
+artificial-intelligence.ai-agents: {keywords: [AI agent, agentic, autonomous agent, computer use, coding agent]}
+artificial-intelligence.foundation-models: {keywords: [frontier model, GPT, Gemini, Claude, Llama, Qwen, DeepSeek, Mistral, model release]}
+artificial-intelligence.multimodal-ai: {keywords: [image model, video model, text-to-image, text-to-video, vision model, speech model]}
+artificial-intelligence.ai-infrastructure: {keywords: [data center, datacenter, AI chip, GPU cluster, compute capacity]}
+artificial-intelligence.ai-startups: {keywords: [AI startup, raises, seed round, Series A, Series B, Series C]}
+artificial-intelligence.ai-safety-alignment: {keywords: [AI safety, alignment, jailbreak, red team, red-teaming]}
+artificial-intelligence.open-source-ai: {keywords: [open-weights, open weights, open-source model, Hugging Face]}
+artificial-intelligence.ai-evaluation: {keywords: [benchmark, evals, leaderboard]}
+cybersecurity.cves: {keywords: [CVE, CVSS, Patch Tuesday, zero-day]}
+cybersecurity.vulnerabilities: {keywords: [vulnerability, flaw, security update, patch, zero-day]}
+cybersecurity.exploits: {keywords: [exploited, actively exploited, exploitation, proof-of-concept, PoC]}
+cybersecurity.breaches: {keywords: [breach, data leak, hacked, cyberattack, stolen data]}
+cybersecurity.ransomware: {keywords: [ransomware, extortion, encryptor]}
+cybersecurity.malware: {keywords: [malware, trojan, infostealer, botnet, backdoor, spyware]}
+cybersecurity.threat-actors: {keywords: [APT, hacker group, state-sponsored, threat group]}
+cybersecurity.ai-security: {keywords: [prompt injection, AI security, model poisoning]}
+cybersecurity.national-cybersecurity-policy: {keywords: [CISA, NCSC, CERT-In, cyber strategy, KEV]}
+semiconductor-industry.gpus: {keywords: [GPU, Nvidia, graphics card]}
+semiconductor-industry.export-controls: {keywords: [export control, entity list, chip ban, chip export]}
+semiconductor-industry.fabs: {keywords: [chip fab, TSMC, Intel Foundry, Samsung Foundry, wafer]}
+semiconductor-industry.hbm: {keywords: [HBM, high-bandwidth memory]}
+startups-venture-capital.funding: {keywords: [raises, raised, funding round, seed round, Series A, Series B, Series C, Series D]}
+startups-venture-capital.acquisitions: {keywords: [acquires, acquisition, acquired, buys]}
+startups-venture-capital.ipos: {keywords: [IPO, listing, goes public, DRHP]}
+finance.central-banks: {keywords: [Federal Reserve, Fed, ECB, RBI, Bank of England, Bank of Japan, rate decision, monetary policy]}
+finance.interest-rates: {keywords: [rate cut, rate hike, repo rate, interest rate, basis points]}
+finance.inflation: {keywords: [CPI, inflation, consumer prices, WPI]}
+finance.equities: {keywords: [stocks, shares, Sensex, Nifty, S&P 500, Nasdaq, Dow]}
+finance.currencies: {keywords: [rupee, dollar, yen, euro, forex]}
+finance.commodities: {keywords: [gold, crude, copper, silver, Brent]}
+geopolitics.sanctions: {keywords: [sanction, sanctions, embargo]}
+geopolitics.wars-conflicts: {keywords: [war, ceasefire, airstrike, missile strike, offensive, troops]}
+geopolitics.trade: {keywords: [tariff, trade deal, trade war, FTA, free trade agreement]}
+geopolitics.diplomacy: {keywords: [summit, peace talks, foreign minister, bilateral meeting]}
+space.launches: {keywords: [rocket launch, liftoff, Falcon 9, Starship, ISRO, PSLV, GSLV]}
+space.satellites: {keywords: [satellite, constellation, Starlink, Kuiper]}
+space.lunar-programs: {keywords: [Moon, lunar, Artemis, Chandrayaan]}
+defence.drones: {keywords: [drone, UAV, loitering munition]}
+defence.procurement: {keywords: [defence contract, defense contract, procurement, defence deal, defense deal]}
+defence.missiles: {keywords: [missile, hypersonic, ballistic]}
+energy.oil: {keywords: [oil, OPEC, crude, Brent]}
+energy.renewables: {keywords: [solar, wind power, renewable]}
+energy.nuclear: {keywords: [nuclear reactor, SMR, nuclear plant]}
+energy.batteries: {keywords: [battery, lithium, energy storage]}
+shipping-logistics.chokepoints: {keywords: [Red Sea, Suez, Panama Canal, Strait of Hormuz, Bab el-Mandeb]}
+shipping-logistics.container-rates: {keywords: [container rate, freight rate, Drewry, spot rate]}
+shipping-logistics.ports: {keywords: [port congestion, container terminal, berth]}
+government-policy.legislation: {keywords: [parliament, Congress, Lok Sabha, Rajya Sabha]}
+government-policy.regulation: {keywords: [regulator, guideline, SEBI, FCC, FTC]}
+leaders-people.appointments: {keywords: [appointed, named CEO, joins as, new CEO]}
+leaders-people.departures: {keywords: [steps down, resigns, departs]}
+technology-companies.earnings: {keywords: [earnings, quarterly results, revenue, profit, guidance]}
+technology-companies.product-launches: {keywords: [launches, unveils, announces, rolls out]}
+opportunities.hackathons: {keywords: [hackathon]}
+opportunities.grants: {keywords: [grant, funding call, call for proposals]}
+opportunities.fellowships: {keywords: [fellowship, fellows]}

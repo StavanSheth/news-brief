@@ -42,8 +42,8 @@ def main() -> None:
         "domain": a.domain, "domain_name": dom["name"],
         "micro_topics": [{"id": m["id"], "name": m["name"]} for m in dom["micro_topics"]],
         "items": items,
-        "history": [{k: h.get(k) for k in ("date", "micro_topic", "headline", "thread_id", "thread_title", "entities")}
-                    for h in history[-60:]],
+        "history": [{k: h.get(k) for k in ("date", "edition", "micro_topic", "headline", "summary", "event_type", "thread_id", "thread_title", "entities")}
+                    for h in history[:60]],
     }, ensure_ascii=False, indent=0))
 
 

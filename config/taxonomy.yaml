@@ -8,7 +8,16 @@ domains:
   - id: artificial-intelligence.foundation-models
     name: foundation models
     keywords:
+    - GPT
+    - claude
+    - deepseek
     - foundation models
+    - frontier model
+    - gemini
+    - llama
+    - mistral
+    - model release
+    - qwen
     negative_keywords: []
   - id: artificial-intelligence.llms
     name: LLMs
@@ -18,7 +27,13 @@ domains:
   - id: artificial-intelligence.multimodal-ai
     name: multimodal AI
     keywords:
+    - image model
     - multimodal ai
+    - speech model
+    - text-to-image
+    - text-to-video
+    - video model
+    - vision model
     negative_keywords: []
   - id: artificial-intelligence.reasoning-models
     name: reasoning models
@@ -28,7 +43,12 @@ domains:
   - id: artificial-intelligence.ai-agents
     name: AI agents
     keywords:
+    - agentic
+    - ai agent
     - ai agents
+    - autonomous agent
+    - coding agent
+    - computer use
     negative_keywords: []
   - id: artificial-intelligence.agentic-workflows
     name: agentic workflows
@@ -68,7 +88,12 @@ domains:
   - id: artificial-intelligence.ai-infrastructure
     name: AI infrastructure
     keywords:
+    - ai chip
     - ai infrastructure
+    - compute capacity
+    - data center
+    - datacenter
+    - gpu cluster
     negative_keywords: []
   - id: artificial-intelligence.ai-tooling
     name: AI tooling
@@ -78,7 +103,11 @@ domains:
   - id: artificial-intelligence.open-source-ai
     name: open-source AI
     keywords:
+    - hugging face
+    - open weights
     - open-source ai
+    - open-source model
+    - open-weights
     negative_keywords: []
   - id: artificial-intelligence.enterprise-ai
     name: enterprise AI
@@ -101,21 +130,40 @@ domains:
     - ai safety
     - ai safety / alignment
     - alignment
+    - jailbreak
+    - red team
+    - red-teaming
     negative_keywords: []
   - id: artificial-intelligence.ai-evaluation
     name: AI evaluation
     keywords:
     - ai evaluation
+    - benchmark
+    - evals
+    - leaderboard
     negative_keywords: []
   - id: artificial-intelligence.ai-regulation
     name: AI regulation
     keywords:
+    - ai act
+    - ai bill
+    - ai governance
+    - ai law
+    - ai legislation
     - ai regulation
+    - ai rules
+    - regulate ai
     negative_keywords: []
   - id: artificial-intelligence.ai-startups
     name: AI startups
     keywords:
+    - ai startup
     - ai startups
+    - raises
+    - seed round
+    - series a
+    - series b
+    - series c
     negative_keywords: []
 - id: software-engineering
   name: Software Engineering
@@ -317,7 +365,14 @@ domains:
   - id: space.launches
     name: launches
     keywords:
+    - GSLV
+    - ISRO
+    - PSLV
+    - falcon 9
     - launches
+    - liftoff
+    - rocket launch
+    - starship
     negative_keywords: []
   - id: space.rockets
     name: rockets
@@ -332,7 +387,11 @@ domains:
   - id: space.satellites
     name: satellites
     keywords:
+    - constellation
+    - kuiper
+    - satellite
     - satellites
+    - starlink
     negative_keywords: []
   - id: space.missions
     name: missions
@@ -347,7 +406,11 @@ domains:
   - id: space.lunar-programs
     name: lunar programs
     keywords:
+    - artemis
+    - chandrayaan
+    - lunar
     - lunar programs
+    - moon
     negative_keywords: []
   - id: space.mars-deep-space
     name: Mars / deep space
@@ -383,6 +446,10 @@ domains:
   - id: defence.procurement
     name: procurement
     keywords:
+    - defence contract
+    - defence deal
+    - defense contract
+    - defense deal
     - procurement
     negative_keywords: []
   - id: defence.military-technology
@@ -393,11 +460,17 @@ domains:
   - id: defence.drones
     name: drones
     keywords:
+    - UAV
+    - drone
     - drones
+    - loitering munition
     negative_keywords: []
   - id: defence.missiles
     name: missiles
     keywords:
+    - ballistic
+    - hypersonic
+    - missile
     - missiles
     negative_keywords: []
   - id: defence.air-defence
@@ -442,37 +515,67 @@ domains:
   - id: cybersecurity.cves
     name: CVEs
     keywords:
+    - CVE
+    - CVSS
     - cves
+    - patch tuesday
+    - zero-day
     negative_keywords: []
   - id: cybersecurity.vulnerabilities
     name: vulnerabilities
     keywords:
+    - flaw
+    - patch
+    - security update
     - vulnerabilities
+    - vulnerability
+    - zero-day
     negative_keywords: []
   - id: cybersecurity.exploits
     name: exploits
     keywords:
+    - actively exploited
+    - exploitation
+    - exploited
     - exploits
+    - poc
+    - proof-of-concept
     negative_keywords: []
   - id: cybersecurity.breaches
     name: breaches
     keywords:
+    - breach
     - breaches
+    - cyberattack
+    - data leak
+    - hacked
+    - stolen data
     negative_keywords: []
   - id: cybersecurity.ransomware
     name: ransomware
     keywords:
+    - encryptor
+    - extortion
     - ransomware
     negative_keywords: []
   - id: cybersecurity.malware
     name: malware
     keywords:
+    - backdoor
+    - botnet
+    - infostealer
     - malware
+    - spyware
+    - trojan
     negative_keywords: []
   - id: cybersecurity.threat-actors
     name: threat actors
     keywords:
+    - APT
+    - hacker group
+    - state-sponsored
     - threat actors
+    - threat group
     negative_keywords: []
   - id: cybersecurity.campaigns
     name: campaigns
@@ -498,6 +601,8 @@ domains:
     name: AI security
     keywords:
     - ai security
+    - model poisoning
+    - prompt injection
     negative_keywords: []
   - id: cybersecurity.security-tools
     name: security tools
@@ -507,6 +612,11 @@ domains:
   - id: cybersecurity.national-cybersecurity-policy
     name: national cybersecurity policy
     keywords:
+    - CISA
+    - KEV
+    - NCSC
+    - cert-in
+    - cyber strategy
     - national cybersecurity policy
     negative_keywords: []
 - id: semiconductor-industry
@@ -521,7 +631,12 @@ domains:
   - id: semiconductor-industry.fabs
     name: fabs
     keywords:
+    - TSMC
+    - chip fab
     - fabs
+    - intel foundry
+    - samsung foundry
+    - wafer
     negative_keywords: []
   - id: semiconductor-industry.foundries
     name: foundries
@@ -531,7 +646,10 @@ domains:
   - id: semiconductor-industry.gpus
     name: GPUs
     keywords:
+    - GPU
     - gpus
+    - graphics card
+    - nvidia
     negative_keywords: []
   - id: semiconductor-industry.cpus
     name: CPUs
@@ -551,7 +669,9 @@ domains:
   - id: semiconductor-industry.hbm
     name: HBM
     keywords:
+    - HBM
     - hbm
+    - high-bandwidth memory
     negative_keywords: []
   - id: semiconductor-industry.manufacturing-equipment
     name: manufacturing equipment
@@ -571,6 +691,10 @@ domains:
   - id: semiconductor-industry.export-controls
     name: export controls
     keywords:
+    - chip ban
+    - chip export
+    - entity list
+    - export control
     - export controls
     negative_keywords: []
   - id: semiconductor-industry.supply-chains
@@ -591,6 +715,14 @@ domains:
     name: funding
     keywords:
     - funding
+    - funding round
+    - raised
+    - raises
+    - seed round
+    - series a
+    - series b
+    - series c
+    - series d
     negative_keywords: []
   - id: startups-venture-capital.seed-series-rounds
     name: seed / Series rounds
@@ -607,12 +739,20 @@ domains:
   - id: startups-venture-capital.acquisitions
     name: acquisitions
     keywords:
+    - acquired
+    - acquires
+    - acquisition
     - acquisitions
+    - buys
     negative_keywords: []
   - id: startups-venture-capital.ipos
     name: IPOs
     keywords:
+    - DRHP
+    - IPO
+    - goes public
     - ipos
+    - listing
     negative_keywords: []
   - id: startups-venture-capital.accelerators
     name: accelerators
@@ -646,12 +786,21 @@ domains:
   - id: government-policy.regulation
     name: regulation
     keywords:
+    - FCC
+    - FTC
+    - SEBI
+    - guideline
     - regulation
+    - regulator
     negative_keywords: []
   - id: government-policy.legislation
     name: legislation
     keywords:
+    - congress
     - legislation
+    - lok sabha
+    - parliament
+    - rajya sabha
     negative_keywords: []
   - id: government-policy.ministries
     name: ministries
@@ -756,24 +905,41 @@ domains:
   - id: geopolitics.sanctions
     name: sanctions
     keywords:
+    - embargo
+    - sanction
     - sanctions
     negative_keywords: []
   - id: geopolitics.wars-conflicts
     name: wars/conflicts
     keywords:
+    - airstrike
+    - ceasefire
     - conflicts
+    - missile strike
+    - offensive
+    - troops
+    - war
     - wars
     - wars/conflicts
     negative_keywords: []
   - id: geopolitics.diplomacy
     name: diplomacy
     keywords:
+    - bilateral meeting
     - diplomacy
+    - foreign minister
+    - peace talks
+    - summit
     negative_keywords: []
   - id: geopolitics.trade
     name: trade
     keywords:
+    - FTA
+    - free trade agreement
+    - tariff
     - trade
+    - trade deal
+    - trade war
     negative_keywords: []
   - id: geopolitics.technology-restrictions
     name: technology restrictions
@@ -802,6 +968,9 @@ domains:
   - id: energy.oil
     name: oil
     keywords:
+    - OPEC
+    - brent
+    - crude
     - oil
     negative_keywords: []
   - id: energy.gas
@@ -817,17 +986,26 @@ domains:
   - id: energy.renewables
     name: renewables
     keywords:
+    - renewable
     - renewables
+    - solar
+    - wind power
     negative_keywords: []
   - id: energy.nuclear
     name: nuclear
     keywords:
+    - SMR
     - nuclear
+    - nuclear plant
+    - nuclear reactor
     negative_keywords: []
   - id: energy.batteries
     name: batteries
     keywords:
     - batteries
+    - battery
+    - energy storage
+    - lithium
     negative_keywords: []
   - id: energy.grids
     name: grids
@@ -866,6 +1044,9 @@ domains:
   - id: shipping-logistics.ports
     name: ports
     keywords:
+    - berth
+    - container terminal
+    - port congestion
     - ports
     negative_keywords: []
   - id: shipping-logistics.shipping-lines
@@ -886,7 +1067,12 @@ domains:
   - id: shipping-logistics.chokepoints
     name: chokepoints
     keywords:
+    - bab el-mandeb
     - chokepoints
+    - panama canal
+    - red sea
+    - strait of hormuz
+    - suez
     negative_keywords: []
   - id: shipping-logistics.maritime-trade
     name: maritime trade
@@ -896,7 +1082,11 @@ domains:
   - id: shipping-logistics.container-rates
     name: container rates
     keywords:
+    - container rate
     - container rates
+    - drewry
+    - freight rate
+    - spot rate
     negative_keywords: []
   - id: shipping-logistics.disruptions
     name: disruptions
@@ -979,12 +1169,19 @@ domains:
   - id: leaders-people.appointments
     name: appointments
     keywords:
+    - appointed
     - appointments
+    - joins as
+    - named ceo
+    - new ceo
     negative_keywords: []
   - id: leaders-people.departures
     name: departures
     keywords:
+    - departs
     - departures
+    - resigns
+    - steps down
     negative_keywords: []
   - id: leaders-people.statements
     name: statements
@@ -1003,7 +1200,11 @@ domains:
   - id: technology-companies.product-launches
     name: product launches
     keywords:
+    - announces
+    - launches
     - product launches
+    - rolls out
+    - unveils
     negative_keywords: []
   - id: technology-companies.strategy
     name: strategy
@@ -1024,6 +1225,10 @@ domains:
     name: earnings
     keywords:
     - earnings
+    - guidance
+    - profit
+    - quarterly results
+    - revenue
     negative_keywords: []
   - id: technology-companies.infrastructure
     name: infrastructure
@@ -1149,6 +1354,9 @@ domains:
   - id: opportunities.grants
     name: grants
     keywords:
+    - call for proposals
+    - funding call
+    - grant
     - grants
     negative_keywords: []
   - id: opportunities.tenders
@@ -1164,6 +1372,8 @@ domains:
   - id: opportunities.fellowships
     name: fellowships
     keywords:
+    - fellows
+    - fellowship
     - fellowships
     negative_keywords: []
   - id: opportunities.accelerators
@@ -1174,6 +1384,7 @@ domains:
   - id: opportunities.hackathons
     name: hackathons
     keywords:
+    - hackathon
     - hackathons
     negative_keywords: []
   - id: opportunities.funding-programs
@@ -1198,16 +1409,32 @@ domains:
   - id: finance.central-banks
     name: central banks
     keywords:
+    - ECB
+    - RBI
+    - bank of england
+    - bank of japan
     - central banks
+    - fed
+    - federal reserve
+    - monetary policy
+    - rate decision
     negative_keywords: []
   - id: finance.interest-rates
     name: interest rates
     keywords:
+    - basis points
+    - interest rate
     - interest rates
+    - rate cut
+    - rate hike
+    - repo rate
     negative_keywords: []
   - id: finance.inflation
     name: inflation
     keywords:
+    - CPI
+    - WPI
+    - consumer prices
     - inflation
     negative_keywords: []
   - id: finance.gdp
@@ -1223,7 +1450,14 @@ domains:
   - id: finance.equities
     name: equities
     keywords:
+    - dow
     - equities
+    - nasdaq
+    - nifty
+    - s&p 500
+    - sensex
+    - shares
+    - stocks
     negative_keywords: []
   - id: finance.bonds
     name: bonds
@@ -1234,11 +1468,21 @@ domains:
     name: currencies
     keywords:
     - currencies
+    - dollar
+    - euro
+    - forex
+    - rupee
+    - yen
     negative_keywords: []
   - id: finance.commodities
     name: commodities
     keywords:
+    - brent
     - commodities
+    - copper
+    - crude
+    - gold
+    - silver
     negative_keywords: []
   - id: finance.banking
     name: banking

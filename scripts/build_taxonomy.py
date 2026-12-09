@@ -56,6 +56,17 @@ def main() -> None:
     domains = parse(Path(sys.argv[1]).read_text(encoding="utf-8"))
     ids = [m["id"] for d in domains for m in d["micro_topics"]]
     assert len(ids) == len(set(ids)), "duplicate micro-topic ids"
+    extra_path = ROOT / "config" / "keywords_extra.yaml"
+    extra = yaml.safe_load(extra_path.read_text(encoding="utf-8")) if extra_path.exists() else {}
+    unknown = sorted(set(extra) - set(ids))
+    if unknown:
+        sys.exit(f"keywords_extra.yaml has unknown micro-topic ids: {unknown}")
+    for d in domains:
+        for m in d["micro_topics"]:
+            add = extra.get(m["id"]) or {}
+            m["keywords"] = sorted(set(m["keywords"]) | {k if (k.isupper() and len(k) <= 4) else k.lower()
+                                                         for k in add.get("keywords", [])})
+            m["negative_keywords"] = sorted(set(m["negative_keywords"]) | set(add.get("negative_keywords", [])))
     data = {"taxonomy_version": 1, "max_micro_topics_per_content": 2, "domains": domains}
     OUT.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True), encoding="utf-8")
     print(f"{len(domains)} domains, {len(ids)} micro-topics -> {OUT}")

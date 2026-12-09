@@ -23,6 +23,12 @@ STATUSES = {"NEW_UPDATE", "NO_MAJOR_UPDATE", "NO_RELEVANT_CONTENT", "INSUFFICIEN
 SITE = common.ROOT / "site"
 DOCS = common.ROOT / "docs"
 TEMPLATE = common.ROOT / "templates" / "page.html"
+STORY_KEYS = ("headline", "summary", "what", "why", "next", "importance", "event_type", "entities",
+              "evidence", "thread", "reclassified_from")
+MAX_STORIES = 4
+# When an agent lists a micro-topic twice, the most informative status wins.
+RANK = {"NOT_RUN": 0, "NO_RELEVANT_CONTENT": 1, "BUDGET_SKIPPED": 2, "NO_MAJOR_UPDATE": 3,
+        "INSUFFICIENT_EVIDENCE": 4, "ERROR": 5, "NEW_UPDATE": 6}
 
 
 def known_urls(run_date: str) -> dict[str, str]:
@@ -61,22 +67,43 @@ def main() -> None:
         did = w["domain"]
         rows = {}
         for m in w.get("micro_topics", []):
+            mid = m.get("micro_topic")
+            if mid not in mt_names or not mid.startswith(did + "."):
+                problems.append(f"{did}: unknown micro-topic {mid}, entry skipped")
+                continue
             st = m.get("status", "ERROR")
             if st not in STATUSES:
-                problems.append(f"{m.get('micro_topic')}: bad status {st}")
+                problems.append(f"{mid}: bad status {st}")
                 st = "ERROR"
-            ev = [e for e in m.get("evidence", []) if e.get("item_id") in urls or str(e.get("url", "")).startswith("http")]
-            for e in ev:
-                e["url"] = e.get("url") or urls.get(e["item_id"])
-            if st == "NEW_UPDATE" and not ev:
-                problems.append(f"{m['micro_topic']}: NEW_UPDATE without evidence -> INSUFFICIENT_EVIDENCE")
+            # New format has `stories`; the old flat format is one story.
+            stories = m.get("stories")
+            if stories is None:
+                stories = [{k: m[k] for k in STORY_KEYS if k in m}] if (m.get("headline") or m.get("evidence")) else []
+            kept = []
+            for s in stories:
+                ev = [e for e in s.get("evidence", []) if e.get("item_id") in urls or str(e.get("url", "")).startswith("http")]
+                for e in ev:
+                    e["url"] = e.get("url") or urls.get(e["item_id"])
+                if not ev:
+                    if st == "NEW_UPDATE":
+                        problems.append(f"{mid}: story without evidence dropped: {s.get('headline', '')[:60]}")
+                    continue
+                if s.get("reclassified_from"):
+                    problems.append(f"{mid}: story moved from {s['reclassified_from']}: {s.get('headline', '')[:60]}")
+                s["evidence"] = ev
+                s["story_id"] = common.sha(run_id + mid + s.get("headline", ""))
+                kept.append(s)
+            if st == "NEW_UPDATE" and not kept:
+                problems.append(f"{mid}: NEW_UPDATE without evidence -> INSUFFICIENT_EVIDENCE")
                 st = "INSUFFICIENT_EVIDENCE"
-            m.update(status=st, evidence=ev, name=mt_names.get(m["micro_topic"], m["micro_topic"]))
-            rows[m["micro_topic"]] = m
+            row = rows.setdefault(mid, {"micro_topic": mid, "name": mt_names[mid], "status": st, "stories": []})
+            row["stories"] += kept[: MAX_STORIES - len(row["stories"])]
+            if RANK[st] > RANK[row["status"]]:
+                row["status"] = st
         # Every micro-topic of an analysed domain gets a status (spec 02 completeness).
         dom = next(d for d in tax["domains"] if d["id"] == did)
         domains[did] = [rows.get(mt["id"]) or {"micro_topic": mt["id"], "name": mt["name"],
-                                                 "status": "NO_RELEVANT_CONTENT", "evidence": []}
+                                                 "status": "NO_RELEVANT_CONTENT", "stories": []}
                         for mt in dom["micro_topics"]]
         for v in w.get("videos", []):
             v["domain"] = did
@@ -84,8 +111,9 @@ def main() -> None:
         opps += [dict(o, domain=did) for o in w.get("opportunities", []) if o.get("evidence")]
         watch += [dict(x, domain=did) if isinstance(x, dict) else {"text": x, "domain": did} for x in w.get("watch", [])]
 
-    new = [dict(m, domain=d) for d, ms in domains.items() for m in ms if m["status"] == "NEW_UPDATE"]
-    new.sort(key=lambda m: (-int(m.get("importance", 2)), -len(m["evidence"])))
+    new = [dict(s, domain=d, micro_topic=m["micro_topic"], name=m["name"])
+           for d, ms in domains.items() for m in ms if m["status"] == "NEW_UPDATE" for s in m["stories"]]
+    new.sort(key=lambda s: (-int(s.get("importance") or 2), -len(s["evidence"])))
     front = common.load_json(work / "front.json", {})
     lead = front.get("headline") or (new[0]["headline"] if new else "No major updates in this edition")
     summary = front.get("summary") or [{"text": f"{names[m['domain']]}: {m['headline']}", "evidence": m["evidence"][:2]}
@@ -111,14 +139,18 @@ def main() -> None:
     index["records"] = [r for r in index["records"] if r["run_id"] != run_id]
     for d, ms in domains.items():
         for m in ms:
-            if m["status"] in ("NEW_UPDATE", "INSUFFICIENT_EVIDENCE", "NO_MAJOR_UPDATE"):
-                th = m.get("thread") or {}
+            if m["status"] not in ("NEW_UPDATE", "INSUFFICIENT_EVIDENCE", "NO_MAJOR_UPDATE"):
+                continue
+            for s in m["stories"] or [{"story_id": common.sha(run_id + m["micro_topic"]), "evidence": []}]:
+                th = s.get("thread") or {}
                 index["records"].append({
-                    "run_id": run_id, "date": date, "edition": edition, "domain": d, "domain_name": names[d],
+                    "run_id": run_id, "story_id": s["story_id"], "date": date, "edition": edition,
+                    "domain": d, "domain_name": names[d],
                     "micro_topic": m["micro_topic"], "micro_topic_name": m["name"], "status": m["status"],
-                    "headline": m.get("headline") or m["name"], "summary": m.get("summary", ""),
-                    "sources": [{"source": e.get("source"), "url": e.get("url")} for e in m["evidence"]],
-                    "entities": m.get("entities", []), "thread_id": th.get("id"), "thread_title": th.get("title"),
+                    "headline": s.get("headline") or m["name"], "summary": s.get("summary", ""),
+                    "event_type": s.get("event_type"),
+                    "sources": [{"source": e.get("source"), "url": e.get("url")} for e in s["evidence"]],
+                    "entities": s.get("entities", []), "thread_id": th.get("id"), "thread_title": th.get("title"),
                 })
     index["records"].sort(key=lambda r: (r["date"], r["edition"]), reverse=True)
     common.save_json(common.INDEX, index)
