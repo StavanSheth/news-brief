@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News Brief</title>
+<meta name="claude:search" content="A daily news intelligence brief laid out like a newspaper front page. The Today tab shows an executive summary, top events with sources, a status board for 21 domains, story threads and video notes. The Archive tab filters past items by date range, domain, status and keyword. Also called a morning briefing, news digest or intelligence report.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm, dense morning paper for one reader
+   IDEA a broadsheet front page: masthead, lead story, section boards, wire-style sources
+   PICTURE the 21-domain status board: every micro-topic a cell, new news in red, quiet ones grey
+   COLOUR newsprint white, ink black, press red for what is new, slate for quiet
+   TYPE Source Serif 4 headlines + Inter text
+   LAYOUT masthead and tabs; lead + summary beside the board on laptop; stacked on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111316);--ink:light-dark(#121212,#ecebe8);--mute:light-dark(#5d6168,#a3a7ad);--rule:light-dark(#d9d9d6,#2c3036);--red:light-dark(#c8102e,#ff5a6e);--quiet:light-dark(#e9eaec,#23272d);--card:light-dark(#f6f6f4,#181b1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;letter-spacing:-.01em;margin:0}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.mast{border-bottom:3px double var(--ink);padding:22px 0 12px}
+.mast .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px}
+.mast h1{font-size:clamp(34px,6vw,52px)}
+.meta{color:var(--mute);font-size:14px}
+.tabs{display:flex;gap:4px}
+.tabs a{padding:10px 16px;min-height:44px;border:1px solid var(--rule);border-radius:6px;text-decoration:none;font-weight:600}
+.tabs a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.note{font-size:13px;color:var(--mute);margin:10px 0 0}
+.lead{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;padding:28px 0;border-bottom:1px solid var(--rule)}
+.lead h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:10px}
+.sum{margin:0;padding-left:18px}.sum li{margin:6px 0}
+.src{font-size:13px;color:var(--mute)}.src a{margin-right:8px}
+.board{display:grid;gap:6px}
+.drow{display:grid;grid-template-columns:11em minmax(0,1fr);gap:8px;align-items:center;font-size:13px}
+.cells{display:flex;flex-wrap:wrap;gap:3px}
+.cell{width:18px;height:18px;border-radius:3px;background:var(--quiet);border:0;padding:0;cursor:pointer}
+.cell.new{background:var(--red)}.cell.ins{background:repeating-linear-gradient(45deg,var(--quiet) 0 3px,var(--mute) 3px 5px)}.cell.err{outline:2px solid var(--ink);outline-offset:-2px}
+.cell:focus-visible{outline:3px solid var(--ink)}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute);margin-top:10px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:5px}
+#tip{font-size:14px;min-height:1.6em;margin-top:8px}
+section.part{padding:28px 0;border-bottom:1px solid var(--rule)}
+section.part>h2{font-size:28px;margin-bottom:16px}
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:20px}
+.ev{border-top:2px solid var(--ink);padding-top:10px}
+.ev h3{font-size:21px;margin:4px 0 8px}
+.tag{font-size:13px;font-weight:600;color:var(--red)}
+.ev dl{margin:0;font-size:15px}.ev dt{font-weight:600;margin-top:6px}.ev dd{margin:0}
+details.dom{border-top:1px solid var(--rule)}
+details.dom summary{cursor:pointer;padding:12px 0;font-weight:600;display:flex;justify-content:space-between;gap:12px;min-height:44px}
+.mt{display:grid;grid-template-columns:12em minmax(0,1fr);gap:12px;padding:8px 0 8px 12px;border-left:3px solid var(--quiet);margin-bottom:8px}
+.mt.new{border-left-color:var(--red)}
+.st{font-size:13px;font-weight:600;white-space:nowrap}
+.thread{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-bottom:18px}
+.thread div{padding:12px 14px;background:var(--card);border-right:2px solid var(--bg)}
+.thread b{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:16px}
+.vid{background:var(--card);padding:14px;border-radius:6px}
+.badge{font-size:12px;font-weight:600;border:1px solid var(--rule);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;align-items:end;padding:20px 0}
+label{font-size:13px;font-weight:600;display:grid;gap:4px}
+input,select{font:16px Inter,system-ui,sans-serif;padding:9px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+button.reset{font:600 15px Inter,sans-serif;min-height:44px;border:1px solid var(--ink);background:none;color:var(--ink);border-radius:6px;cursor:pointer}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);border-bottom:2px solid var(--ink);padding:8px}
+td{border-bottom:1px solid var(--rule);padding:10px 8px;vertical-align:top}
+td.d{white-space:nowrap}
+#count{font-size:14px;color:var(--mute)}
+[hidden]{display:none!important}
+@media(max-width:900px){.lead{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.drow{grid-template-columns:minmax(0,1fr)}.mt{grid-template-columns:minmax(0,1fr);gap:4px}.thread{grid-template-columns:minmax(0,1fr)}.thread div{border-right:0;border-bottom:2px solid var(--bg)}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);font-weight:600;text-align:left}}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div>
+      <h1>News Brief</h1>
+      <div class="meta" id="meta">Morning edition</div>
+    </div>
+    <nav class="tabs" aria-label="Sections"><a href="#today" id="t-today">Today</a><a href="#archive" id="t-archive">Archive</a></nav>
+  </div>
+  <div class="wrap"><p class="note">Template preview: every story, source and video here is sample content to show the layout.</p></div>
+</header>
+
+<main class="wrap">
+<div id="v-today">
+  <div class="lead">
+    <div>
+      <h2 id="leadH"></h2>
+      <ul class="sum" id="sum"></ul>
+    </div>
+    <div>
+      <h3 style="font-size:20px;margin-bottom:10px">Coverage board · 21 domains</h3>
+      <div class="board" id="board"></div>
+      <div class="key"><span><i style="background:var(--red)"></i>New update</span><span><i style="background:var(--quiet)"></i>No major update</span><span><i style="background:repeating-linear-gradient(45deg,var(--quiet) 0 3px,var(--mute) 3px 5px)"></i>Insufficient evidence</span><span><i style="outline:2px solid var(--ink);outline-offset:-2px"></i>Error</span></div>
+      <div id="tip" aria-live="polite">Select a square to see its micro-topic.</div>
+    </div>
+  </div>
+
+  <section class="part"><h2>Top events</h2><div class="events" id="events"></div></section>
+  <section class="part"><h2>Story threads</h2><div id="threads"></div></section>
+  <section class="part"><h2>By domain</h2><div id="domains"></div></section>
+  <section class="part"><h2>Video intelligence</h2><div class="vids" id="vids"></div></section>
+  <section class="part two">
+    <div><h2 style="font-size:28px;margin-bottom:12px">What to watch</h2><ul class="sum" id="watch"></ul></div>
+    <div><h2 style="font-size:28px;margin-bottom:12px">Opportunities</h2><ul class="sum" id="opps"></ul></div>
+  </section>
+</div>
+
+<div id="v-archive" hidden>
+  <div class="filters">
+    <label for="f-from">From<input type="date" id="f-from"></label>
+    <label for="f-to">To<input type="date" id="f-to"></label>
+    <label for="f-dom">Domain<select id="f-dom"><option value="">All domains</option></select></label>
+    <label for="f-st">Status<select id="f-st"><option value="">Any status</option><option>New update</option><option>No major update</option><option>Insufficient evidence</option></select></label>
+    <label for="f-q">Keyword<input type="search" id="f-q" placeholder="Search headlines"></label>
+    <button class="reset" id="f-reset" type="button">Reset filters</button>
+  </div>
+  <p id="count"></p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Edition</th><th>Domain</th><th>Micro-topic</th><th>Headline</th><th>Status</th><th>Sources</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+</main>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const D=[["Artificial Intelligence",["Foundation models","AI agents","RAG","AI infrastructure","AI safety","AI policy"]],["Software Engineering",["Languages","Dev tools","Cloud","Databases"]],["GitHub / Open Source",["Releases","Licensing","Maintainers"]],["Quantum Computing",["Hardware","Error correction","Algorithms"]],["Space",["Launches","Satellites","Exploration"]],["Defence",["Procurement","Drones","Doctrine"]],["Cybersecurity",["Vulnerabilities","Breaches","Ransomware","Policy"]],["Semiconductors",["Fabs","Chip design","Supply chain"]],["Startups / VC",["Funding","Exits","Policy"]],["Government / Policy",["Legislation","Regulation","Budget"]],["Regional Government",["States","Cities"]],["Geopolitics",["Alliances","Conflicts","Trade"]],["Energy",["Renewables","Oil & gas","Grid"]],["Shipping / Logistics",["Freight rates","Ports","Routes"]],["Manufacturing",["Industrial policy","Automation"]],["Leaders / People",["Appointments","Statements"]],["Technology Companies",["Earnings","Products","Deals"]],["Conferences",["Upcoming","Announcements"]],["Research",["Papers","Labs"]],["Opportunities",["Grants","Hackathons","Jobs"]],["Finance",["Central banks","Markets","Currencies"]]];
+let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+const ST=['New update','No major update','Insufficient evidence'];
+const today=D.map(([d,ms])=>[d,ms.map(m=>{const r=rnd();return{m,st:r<.38?0:r<.9?1:2}})]);
+today[6][1][3].st=3;
+const SRC=[["Example Wire","#"],["Sample Times","#"],["Demo Gazette","#"]];
+const leadH="Sample lead: an open-weights model release and a new agent standard lead today's AI coverage";
+const sum=["AI: a sample lab released an open-weights model with a longer context window; two other labs reported matching benchmarks.","Cybersecurity: a sample flaw in a widely used VPN appliance is being exploited; a patch is out.","Finance: a sample central bank held rates and signalled one cut next quarter.","Space: a sample launch put 22 broadband satellites into low Earth orbit.","Energy: sample grid data shows record solar output for the third week running."];
+const events=[{t:"AI · Foundation models",h:"Sample lab releases open-weights model with 1M-token context",w:"Weights, model card and evals published; licence allows commercial use.",y:"Lowers the cost of long-document RAG for teams that self-host.",n:"Independent evals over the next two weeks."},{t:"Cybersecurity · Vulnerabilities",h:"Sample VPN appliance flaw exploited before patch",w:"Vendor advisory and two incident reports confirm active exploitation.",y:"Remote access without login on unpatched devices.",n:"Whether a national cyber agency adds it to its must-patch list."},{t:"Finance · Central banks",h:"Sample central bank holds rates, signals one cut",w:"Policy statement and press conference.",y:"Loan pricing and the currency react within the day.",n:"Next inflation print in three weeks."}];
+const threads=[{h:"Sample thread: AI agent standards",a:"2 Dec · Two labs proposed competing agent-tool protocols.",b:"Today · A third lab adopted one of them; a standards body opened a working group.",c:"Watch · Whether the second protocol's backers join the group."},{h:"Sample thread: VPN appliance exposure",a:"28 Nov · Researchers flagged unusual scans on the appliance's login page.",b:"Today · Vendor confirms the flaw and ships a patch.",c:"Watch · Count of exposed devices in the next scan report."}];
+const vids=[{c:"Sample AI channel",v:"What the new open-weights model changes for RAG",k:["Longer context cuts chunking work but not retrieval.","Shows a 3-step eval on private documents."],tr:true},{c:"Sample security channel",v:"Breaking down the VPN appliance exploit",k:["Walks through the login bypass.","Lists log lines to check."],tr:true},{c:"Sample space channel",v:"Launch recap: 22 satellites to orbit",k:["Title and description only."],tr:false}];
+const watch=["Independent evals of the sample open-weights model.","Patch uptake for the sample VPN flaw.","Next inflation data before the sample rate decision."];
+const opps=["Sample grant: open-source security tooling, deadline 15 Jan.","Sample hackathon on agent tooling, online, 20–21 Dec."];
+const $=id=>document.getElementById(id);
+const now=new Date();const fmt=d=>d.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+$('meta').textContent='Morning edition · '+fmt(now)+' · 21 domains';
+$('leadH').textContent=leadH;
+$('sum').innerHTML=sum.map(x=>`<li>${esc(x)} <span class="src">${SRC.slice(0,2).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join('')}</span></li>`).join('');
+const cls=['new','','ins','err'];
+$('board').innerHTML=today.map(([d,ms],i)=>`<div class="drow"><span>${esc(d)}</span><span class="cells">${ms.map((x,j)=>`<button class="cell ${cls[x.st]}" data-i="${i}" data-j="${j}" aria-label="${esc(d+': '+x.m+', '+(ST[x.st]||'Error'))}"></button>`).join('')}</span></div>`).join('');
+$('board').addEventListener('click',e=>{const b=e.target.closest('.cell');if(!b)return;const [d,ms]=today[b.dataset.i];const x=ms[b.dataset.j];$('tip').textContent=d+' › '+x.m+': '+(ST[x.st]||'Error, collection failed');});
+$('events').innerHTML=events.map(e=>`<article class="ev"><span class="tag">${esc(e.t)}</span><h3>${esc(e.h)}</h3><dl><dt>What happened</dt><dd>${esc(e.w)}</dd><dt>Why it matters</dt><dd>${esc(e.y)}</dd><dt>Watch next</dt><dd>${esc(e.n)}</dd></dl><p class="src">${SRC.map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join('')}</p></article>`).join('');
+$('threads').innerHTML=threads.map(t=>`<h3 style="font-size:20px;margin-bottom:8px">${esc(t.h)}</h3><div class="thread">${[['Before',t.a],['Today',t.b],['Next',t.c]].map(([k,v])=>`<div><b>${k}</b>${esc(v)}</div>`).join('')}</div>`).join('');
+$('domains').innerHTML=today.map(([d,ms])=>{const n=ms.filter(x=>x.st===0).length;return `<details class="dom"${n?' open':''}><summary><span>${esc(d)}</span><span class="st" style="color:${n?'var(--red)':'var(--mute)'}">${n?n+' new':'No major update'}</span></summary>${ms.map(x=>`<div class="mt ${x.st===0?'new':''}"><span class="st">${esc(x.m)}</span><span>${x.st===0?'Sample update for '+esc(x.m.toLowerCase())+' with two sources. <span class="src"><a href="#">Example Wire</a><a href="#">Sample Times</a></span>':esc(ST[x.st]||'Error: collection failed, not treated as no news')}</span></div>`).join('')}</details>`}).join('');
+$('vids').innerHTML=vids.map(v=>`<div class="vid"><div class="src">${esc(v.c)} <span class="badge">${v.tr?'Transcript':'Metadata only'}</span></div><h3 style="font-size:18px;margin:6px 0">${esc(v.v)}</h3><ul class="sum">${v.k.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>`).join('');
+$('watch').innerHTML=watch.map(x=>`<li>${esc(x)}</li>`).join('');
+$('opps').innerHTML=opps.map(x=>`<li>${esc(x)}</li>`).join('');
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const heads=["model release","patch issued","rates held","launch completed","record output","funding round","port delay","policy draft","new paper","merger talks"];
+const A=[];for(let k=0;k<30;k++){const d=new Date(now);d.setDate(d.getDate()-k);for(const ed of['Morning','Night']){for(let n=0;n<3;n++){const [dom,ms]=D[Math.floor(rnd()*D.length)];const m=ms[Math.floor(rnd()*ms.length)];const r=rnd();A.push({d:iso(d),ed,dom,m,h:'Sample: '+m.toLowerCase()+' '+heads[Math.floor(rnd()*heads.length)],st:r<.55?0:r<.9?1:2,n:1+Math.floor(rnd()*4)})}}}
+$('f-dom').innerHTML+=D.map(([d])=>`<option>${esc(d)}</option>`).join('');
+const f={from:$('f-from'),to:$('f-to'),dom:$('f-dom'),st:$('f-st'),q:$('f-q')};
+const store=(()=>{try{return localStorage}catch(e){return null}})();
+const reset=()=>{const a=new Date(now);a.setDate(a.getDate()-6);f.from.value=iso(a);f.to.value=iso(now);f.dom.value='';f.st.value='';f.q.value='';render()};
+const render=()=>{const q=f.q.value.trim().toLowerCase();const r=A.filter(x=>(!f.from.value||x.d>=f.from.value)&&(!f.to.value||x.d<=f.to.value)&&(!f.dom.value||x.dom===f.dom.value)&&(!f.st.value||ST[x.st]===f.st.value)&&(!q||(x.h+' '+x.m).toLowerCase().includes(q)));
+$('count').textContent=r.length+' item'+(r.length===1?'':'s')+' match';
+$('rows').innerHTML=r.length?r.map(x=>`<tr><td class="d">${esc(x.d)}</td><td>${esc(x.ed)}</td><td>${esc(x.dom)}</td><td>${esc(x.m)}</td><td>${esc(x.h)}</td><td style="color:${x.st===0?'var(--red)':'var(--mute)'}">${esc(ST[x.st])}</td><td>${x.n}</td></tr>`).join(''):'<tr><td colspan="7">Nothing matches these filters. Widen the date range or clear the keyword.</td></tr>';
+try{store&&store.setItem('nb-filters',JSON.stringify(Object.fromEntries(Object.entries(f).map(([k,v])=>[k,v.value]))))}catch(e){}};
+Object.values(f).forEach(el=>el.addEventListener('input',render));
+$('f-reset').addEventListener('click',reset);
+let saved=null;try{saved=JSON.parse(store&&store.getItem('nb-filters'))}catch(e){}
+if(saved){for(const k in f)if(saved[k]!=null)f[k].value=saved[k];render()}else reset();
+const route=()=>{const v=location.hash==='#archive'?'archive':'today';$('v-today').hidden=v!=='today';$('v-archive').hidden=v!=='archive';$('t-today').toggleAttribute('aria-current',v==='today');$('t-archive').toggleAttribute('aria-current',v==='archive');if(v==='today')$('t-today').setAttribute('aria-current','page');else $('t-archive').setAttribute('aria-current','page')};
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
