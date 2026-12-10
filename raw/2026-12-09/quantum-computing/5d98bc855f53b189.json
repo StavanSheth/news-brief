@@ -1,0 +1,26 @@
+{
+ "id": "5d98bc855f53b189",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+ "title": "AWS Transform now validates modernized .NET applications (Preview)",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-09T17:00:00+00:00",
+ "fetched_at": "2026-12-10T03:28:32+00:00",
+ "summary": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and functional validation. When AWS Transform finds a difference, it updates the code to resolve it. The transformation report includes each validation result, so you can review evidence of how the transformation was verified. Code completeness validation confirms that all of the original code has an equivalent in the transformed code, with no missing code or stubs. To run UI and functional validation, select the Run and validate applications option when you start a job in Visual Studio or in the AWS Transform web experience. For jobs started in the web experience, validation runs in Visual Studio. After AWS Transform verifies the build locally, it launches the original and transformed applications and compares them. For we",
+ "text": "AWS Transform now validates modernized .NET applications (Preview)\nToday, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform. AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and functional validation. When AWS Transform finds a difference, it updates the code to resolve it. The transformation report includes each validation result, so you can review evidence of how the transformation was verified.\nCode completeness validation confirms that all of the original code has an equivalent in the transformed code, with no missing code or stubs. To run UI and functional validation, select the Run and validate applications option when you start a job in Visual Studio or in the AWS Transform web experience. For jobs started in the web experience, validation runs in Visual Studio. After AWS Transform verifies the build locally, it launches the original and transformed applications and compares them. For web front ends, UI validation opens each page, captures before-and-after screenshots, and resolves differences in appearance or layout. For Web API back ends, functional validation calls each endpoint, compares the before-and-after responses, and resolves differences. The transformation report shows the screenshots and responses side by side.\nThese capabilities are available at no additional cost in the following AWS Regions: US East (N. Virginia), Canada (Central), Asia Pacific (Mumbai), Asia Pacific (Seoul), Asia Pacific (Sydney), Asia Pacific (Tokyo), Europe (Frankfurt), and Europe (London).\nTo learn more, refer to Testing and validation in the AWS Transform User Guide.",
+ "text_kind": "full",
+ "content_hash": "5cefa8ef3cb6f2d1",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.applications",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

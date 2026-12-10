@@ -1,0 +1,32 @@
+{
+ "id": "c9e11de9164cd187",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+ "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-09T15:52:58+00:00",
+ "fetched_at": "2026-12-10T03:28:32+00:00",
+ "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+ "text": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations.\nThe flaw is in the HTTP kernel driver (http.sys), which the Microsoft Internet Information Services (IIS) web server uses to receive requests.\nIt can be exploited over the network and consists in a stale range count in the driver, and was discovered by security researcher Pietro Foroni of HWG Sababa.\nThe researcher reported the vulnerability to Microsoft on November 21, and the vendor addressed it in yesterday's Patch Tuesday security updates.\nA proof-of-concept (PoC) exploit for IIS2Bleed has been developed by HWG Sababa’s Daniele Farronato in collaboration with Equixly’s Alessio Dalla Piazza.\nHow IIS2Bleed works\nMicrosoft IIS is used for hosting ASP.NET applications, such as SharePoint and Outlook on the Web in on-premises Exchange Server.\nAn attacker exploiting IIS2Bleed could leak the IIS server's web.config file, which may contain its ASP.NET machineKey, a cryptographic key used to protect ViewState integrity and encrypt its contents when activated.\nViewState is a mechanism in ASP.NET Web Forms that preserves the state of a webpage and its controls between requests.\nIIS2Bleed allows attackers to steal these keys and use them to make malicious ViewState data appear legitimate, essentially bypassing the server’s trust mechanism.\nThe flaw stems from improper handling of HTTP range requests over HTTP/2 and HTTP/3, where http.sys retains the original range count when discarding an unsatisfiable range, resulting in an out-of-bounds memory read.\nOn IIS servers, attackers can manipulate file placement in the server's memory cache to retrieve sensitive files, including web.config.\n“A stale range count in http.sys lets an unauthenticated HTTP/2 or HTTP/3 request read past the end of a cached file,” Foroni explained.\n“On IIS that returns web.config, machineKey included. With the machineKey, an attacker runs commands on the server.”\nThe information that can be exposed via IIS2Bleed includes:\n- ASP.NET machineKey encryption and validation keys.\n- Database connection strings and passwords.\n- Files protected by authentication or URL authorization.\n- ASP.NET source code, including server-side comments.\n- Backup files that IIS normally refuses to serve.\n- Other users' dynamically generated page content.\n- Heap metadata and memory addresses.\nHTTP/1.1 is not affected because it processes range adjustments in the correct order.\nThe RCE step occurs when ASP.NET deserializes malicious ViewState data, which it trusts because the attackers cryptographically signed it using the stolen machineKey.\nIn a lab test against DNN 10.4.1, the researchers obtained the machineKey after 36 requests, in0.3 seconds. Remote code execution was achieved in 39 requests and approximately one second.\nIn another test against a standard ASP.NET website, the researchers retrieved the entire web.config file, including the SQL database password, in 45 requests.\nIn addition to retrieving information, the researchers showed that a single unauthenticated request could trigger a Windows blue screen of death on the target.\nImpact and mitigation\nCurrently, no exploitation in the wild has been reported, but it is recommended to address the risk as soon as possible.\nIIS2Bleed impact was confirmed for Windows Server 2022 (Oct. 25), Windows Server 2025 (OS build 20348.5870), Windows 11 24H2 (KB5132061), and the Windows 11 Insider Preview (Canary release channel). However, more versions are affected, and Microsoft released patches for a broader range of releases.\nAlso, the vulnerability is not exclusive to IIS, as other applications using http.sys for range processing over HTTP/2 or HTTP/3 may also expose their process memory, though other exploitation conditions may apply there.\nSystem administrators are advised to prioritize installing Microsoft's December 2026 security updates. If patching is not possible, the recommendation is to disable both HTTP/2 and HTTP/3 in http.sys.\nPatching does not invalidate previously stolen machineKeys, so rotating them is prudent if exposure occurred previously.\nPotential exploitation attempts can be identified in IIS logs by looking for HTTP 404 responses to short filenames followed by HTTP 206 (Partial Content) responses to the same client. Also, investigate for suspicious processes spawned by IIS workers or web shells.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "0d4182a4f4b90636",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 15,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 7,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

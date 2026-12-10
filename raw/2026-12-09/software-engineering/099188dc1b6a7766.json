@@ -1,0 +1,34 @@
+{
+ "id": "099188dc1b6a7766",
+ "kind": "news",
+ "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+ "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+ "source_id": "bbc-business",
+ "source": "BBC Business",
+ "tier": 2,
+ "published_at": "2026-12-09T19:05:08+00:00",
+ "fetched_at": "2026-12-10T03:28:32+00:00",
+ "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+ "text": "Businesses told to patch systems over vulnerability in Microsoft software\n- Published\nBusinesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform.\nThe National Cyber Security Centre said the weakness with Microsoft .Net Framework could allow malicious actors to remotely execute code on a computer.\nIt said it was aware of \"active exploitation\" of the vulnerability.\nThe .Net Framework is a ready-made layer of computer code, allowing developers to more quickly and easily create websites and applications that run online.\nIt has been widely used by web developers for years since its release by Microsoft in the early 2000s.\nMicrosoft has told customers to apply the latest security update to servers running affected versions of .Net \"as soon as possible\".\nIt said the vulnerability impacted .Net Framework versions 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8 and 4.8.1.\nThe central fear over the .Net vulnerability is websites and applications being attacked through what's referred to as \"code injection\".\nThat process includes a hacker or another unauthorized entity breaching a web platform or tool and essentially rewriting the code to take control.\nCyber security firm Huntress said it had seen more than 500 servers across 465 businesses, external impacted by efforts to exploit the flaw.\nAnd the Internet Storm Center, which monitors cyber threats, raised the threat level to \"yellow\" - warning it was \"extremely dangerous\".\n\"It is a reminder, not that we need one, of the volume of activity that we are currently experiencing with regard to cyber criminality,\" security minister Dan Jarvis told Radio 4's PM.\n\"The prime minister is particularly keen to use the chairship of the G20 to make sure that collectively with our international allies we are best-placed to guard against the nature of the threat that undoubtedly we are facing and will continue to face in the future.\"\nMicrosoft credited vulnerability researcher Adam Kues with finding the flaw.\nHe wrote in a blog post, external that he used OpenAI's frontier AI model Daybreak to identify the issue.\nKues did not publish a detailed technical explanation of how the vulnerability works due to how \"easy-to-exploit\" it is, as well as the widespread use of the Microsoft software it targets.\nIt comes the day after Microsoft President Brad Smith told the BBC the world was on \"borrowed time\" with AI safety.\n\"When we talk to people who work in the labs, they worry that what they're creating for 2027 is even more powerful than what they created for 2026 and it will be even more difficult to control,\" he told BBC Radio 4's World at One.\n\"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?\"\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.",
+ "text_kind": "full",
+ "content_hash": "cc51a89e47dca2ec",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 19,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.frameworks",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "GB"
+ ]
+}

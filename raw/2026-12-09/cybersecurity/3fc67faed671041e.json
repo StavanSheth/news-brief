@@ -1,0 +1,32 @@
+{
+ "id": "3fc67faed671041e",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+ "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-09T23:05:10+00:00",
+ "fetched_at": "2026-12-10T03:28:32+00:00",
+ "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+ "text": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week.\nHashiCorp develops software for automating and securing IT infrastructure, including Terraform, which is used by organizations to provision and manage cloud infrastructure using code. HCP Terraform is the company's cloud-hosted version of Terraform.\nIn an update to its security bulletin today, HashiCorp warned about unauthorized access to the cloud environment and said it suspended HCP Terraform services to contain the incident.\nHashiCorp has not disclosed when the attackers gained access to the cloud environment, whether customer data was accessed, or how many customers are potentially impacted.\nThe company says it will notify customers if its investigation determines that they or their data were impacted.\nHashiCorp says self-managed and on-premises deployments of its products are not affected by the breach of its HCP Terraform.\nThe warning comes two days after BleepingComputer reported that hackers compromised two HashiCorp GitHub bot accounts to execute credential-stealing attacks across 12 repositories.\nResearchers at application security company Aikido discovered that the attackers had successfully stolen credentials from at least six repositories, including those for Vault, Packer, and Terraform providers for Amazon Web Services, Google Cloud, and Microsoft Azure.\nThe stolen credentials reportedly included production and staging release keys, signing service credentials, and GitHub tokens, with the malicious workflows also designed to steal cloud identity tokens.\nWhile HashiCorp disclosed the HCP Terraform breach in an update to the same security bulletin covering the compromise of its continuous integration (CI) systems, the company has not confirmed whether the two breaches are related or whether any of the stolen credentials were used to access its cloud environment.\nHashiCorp says it first detected malicious activity involving its CI systems on December 5.\nOn Tuesday, HashiCorp said its forensic investigation found no evidence that its Signore1 signing key had been compromised or stolen. A review of release-signing activity between December 4 and December 8 also found no successful unauthorized signing activity.\nThe company has since verified the authenticity of releases for Vault, Terraform, Packer, Boundary, Consul, and Nomad distributed through its official release website and IBM Passport Advantage, as well as the integrity of HashiCorp-maintained and published Terraform providers and Vault plugins.\nOn Tuesday, the company reiterated its recommendations that customers review logs for suspicious activity, pin Terraform dependencies using lock files, obtain Terraform providers through official distribution channels, and temporarily avoid automated software upgrades while its investigation continues.\nBleepingComputer previously contacted HashiCorp and its parent company, IBM, regarding the GitHub breach but did not receive a response.\nWe have contacted HashiCorp again with questions about the HCP Terraform breach and its potential impact on customers and will update this article if we receive a response.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "0d834ef9349dd211",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 12,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "score": 8,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

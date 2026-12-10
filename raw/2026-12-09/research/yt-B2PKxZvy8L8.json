@@ -1,0 +1,18 @@
+{
+ "id": "yt-B2PKxZvy8L8",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=B2PKxZvy8L8",
+ "title": "Reinforcement Learning: Q-Learning, RLHF & GRPO | Stanford CS230 Lecture 7 with Kian Katanforoosh",
+ "source_id": "yt-UCBa5G_ESCn8Yd4vw5U-gIcg",
+ "source": "Stanford Online",
+ "tier": 3,
+ "domain": "research",
+ "published_at": "2026-12-09T21:00:24+00:00",
+ "fetched_at": "2026-12-10T03:29:40+00:00",
+ "description": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG\n\nHow does an AI system learn to make good decisions when no one can label the right answer in advance? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh introduces reinforcement learning and its role in modern AI. He builds up from agents, rewards, the Bellman equation, and Q-learning to deep Q networks that play Atari games, then shows how language models can be treated as policies and trained with RLHF and reinforcement learning with verifiable rewards (RLVR). He closes with policy gradients, REINFORCE, baselines and advantage, and GRPO, and how these methods were used to improve LLM reasoning.\n\nKey questions answered in this lecture:\nQ: Why use reinforcement learning instead of supervised learning for a problem like the game of Go?\nA: Katanforoosh says supervised learning is capped by the best human players, cannot cover every board state, and learns immediate moves rather than strategy. Reinforcement learning teaches by experience from delayed rewards, which is why systems like AlphaGo can find moves that humans do not understand.\n\nQ: What is the Bellman equation and how does Q-learning use it?\nA: The Bellman equation says the optimal Q value of an action equals its immediate reward plus the discounted value of the best next action. When a Q table becomes too large, a neural network replaces it, and the Bellman equation supplies the training target in place of a missing label.\n\nQ: What are experience replay and epsilon-greedy exploration?\nA: Experience replay stores past transitions in a memory and trains on random mini-batches, so each costly experience can be reused and training examples are less correlated. Epsilon-greedy exploration takes a random action a small fraction of the time, such as 5%, so the agent does not get stuck repeating a mediocre action.\n\nQ: How can a language model be a policy, and how do supervised fine-tuning and RLHF align it?\nA: The state is the prompt plus the tokens generated so far, the action is the next token, and the policy is the model's probability distribution over tokens. Supervised fine-tuning imitates curated human responses, while RLHF trains a reward model on human preference comparisons and then lets the model practice against it.\n\nQ: What is RLVR and how does it differ from RLHF?\nA: RLVR replaces the learned reward model with a verifier, such as test cases for code or checkable math answers. Katanforoosh notes the risks of incomplete tests and reward hacking, and describes how DeepSeek applied reinforcement learning to verifiable tasks on top of a pre-trained model to improve reasoning.\n\nQ: How do REINFORCE, baselines, and GRPO turn rewards into gradient updates?\nA: REINFORCE samples responses from the current policy and weights each log-probability gradient by its reward. A baseline centers rewards so the model learns from answers that are better or worse than average, and GRPO computes that baseline by no",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "aef668e3f29f5658",
+ "countries": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "37779d73574dc181",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+ "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-09T18:06:00+00:00",
+ "fetched_at": "2026-12-10T03:28:32+00:00",
+ "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds. To get started, register your Amazon Redshift Serverless namespaces or provisioned clusters with Amazon Redshift multi-warehouse using the Amazon Redshift console or AWS CLI. You can then query all registered namespaces and clusters from any Amazon Redshift warehouse in your account using the Redshift query editor or any supported SQL client. Amazon Redshift federated permissions is available at no additional cost in supported AWS Regions . To learn more, visit the Amazon Redsh",
+ "text": "Amazon Redshift simplifies federated permissions setup across multiple warehouses\nAmazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds.\nTo get started, register your Amazon Redshift Serverless namespaces or provisioned clusters with Amazon Redshift multi-warehouse using the Amazon Redshift console or AWS CLI. You can then query all registered namespaces and clusters from any Amazon Redshift warehouse in your account using the Redshift query editor or any supported SQL client.\nAmazon Redshift federated permissions is available at no additional cost in supported AWS Regions. To learn more, visit the Amazon Redshift documentation.",
+ "text_kind": "full",
+ "content_hash": "e88b98318814a06d",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
