@@ -1440,7 +1440,14 @@ domains:
   - id: finance.gdp
     name: GDP
     keywords:
+    - OECD
+    - economic outlook
     - gdp
+    - global growth
+    - growth forecast
+    - growth projection
+    - imf forecast
+    - world bank forecast
     negative_keywords: []
   - id: finance.employment
     name: employment
@@ -1487,7 +1494,14 @@ domains:
   - id: finance.banking
     name: banking
     keywords:
+    - bank rules
     - banking
+    - banking regulator
+    - digital payments rules
+    - rbi circular
+    - rbi norms
+    - sms alerts
+    - transaction alerts
     negative_keywords: []
   - id: finance.credit
     name: credit
@@ -1503,4 +1517,174 @@ domains:
     name: macroeconomics
     keywords:
     - macroeconomics
+    negative_keywords: []
+- id: sports
+  name: Sports
+  priority: P2
+  micro_topics:
+  - id: sports.cricket
+    name: cricket
+    keywords:
+    - Ashes
+    - BCCI
+    - IPL
+    - ODI
+    - T20
+    - Test match
+    - cricket
+    negative_keywords: []
+  - id: sports.football
+    name: football
+    keywords:
+    - Bundesliga
+    - Champions League
+    - FIFA
+    - La Liga
+    - Premier League
+    - World Cup
+    - football
+    - soccer
+    negative_keywords: []
+  - id: sports.chess
+    name: chess
+    keywords:
+    - Carlsen
+    - FIDE
+    - Gukesh
+    - World Chess Championship
+    - chess
+    - grandmaster
+    negative_keywords: []
+  - id: sports.tennis-golf
+    name: tennis and golf
+    keywords:
+    - ATP
+    - Grand Slam
+    - Masters tournament
+    - WTA
+    - Wimbledon
+    - golf
+    - tennis
+    negative_keywords: []
+  - id: sports.olympics-athletics
+    name: Olympics and athletics
+    keywords:
+    - Diamond League
+    - Olympic
+    - Olympics
+    - Paralympics
+    - athletics
+    - marathon
+    negative_keywords: []
+  - id: sports.motorsport
+    name: motorsport
+    keywords:
+    - F1 race
+    - Formula 1
+    - Grand Prix
+    - MotoGP
+    - NASCAR
+    negative_keywords: []
+- id: disasters-public-safety
+  name: Disasters and public safety
+  priority: P2
+  micro_topics:
+  - id: disasters-public-safety.accidents-disasters
+    name: accidents and disasters
+    keywords:
+    - boat accident
+    - capsize
+    - capsized
+    - collapse
+    - cyclone
+    - died
+    - earthquake
+    - explosion
+    - flood
+    - floods
+    - killed
+    - landslide
+    - stampede
+    - wildfire
+    negative_keywords:
+    - game
+    - match
+  - id: disasters-public-safety.crime-justice
+    name: crime and justice
+    keywords:
+    - arrested
+    - convicted
+    - court verdict
+    - drug seizure
+    - murder
+    - police arrest
+    - robbery
+    - sentenced
+    - shooting
+    - trafficking
+    negative_keywords: []
+  - id: disasters-public-safety.public-health
+    name: public health
+    keywords:
+    - Ebola
+    - cholera
+    - dengue
+    - health ministry
+    - measles
+    - outbreak
+    - pandemic
+    - vaccine campaign
+    negative_keywords: []
+  - id: disasters-public-safety.weather-climate-events
+    name: weather and climate events
+    keywords:
+    - IMD
+    - cold wave
+    - cyclone warning
+    - drought
+    - heatwave
+    - monsoon
+    - rainfall
+    - storm warning
+    negative_keywords: []
+- id: national-politics
+  name: National politics
+  priority: P2
+  micro_topics:
+  - id: national-politics.elections-campaigns
+    name: elections and campaigns
+    keywords:
+    - Lok Sabha
+    - ballot
+    - by-election
+    - campaign rally
+    - election
+    - polls
+    - vote count
+    - voters
+    negative_keywords: []
+  - id: national-politics.opposition-parties
+    name: opposition and party politics
+    keywords:
+    - AfD
+    - BJP
+    - Congress party
+    - Conservative party
+    - Labour party
+    - coalition
+    - no-confidence
+    - opposition leader
+    - party chief
+    negative_keywords: []
+  - id: national-politics.prime-ministers-cabinet
+    name: prime ministers and cabinet
+    keywords:
+    - Merz
+    - Modi
+    - addressed the nation
+    - cabinet reshuffle
+    - chancellor
+    - prime minister
+    - prime minister said
+    - rally
     negative_keywords: []

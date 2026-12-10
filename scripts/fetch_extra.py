@@ -29,9 +29,9 @@ WIKI_UA = "news-brief/1.0 (personal daily news digest; https://github.com/Stavan
 # Wikipedia current-events headings -> domain hints.
 WIKI_HEADINGS = {
     "armed conflicts": "geopolitics", "attacks": "geopolitics", "international relations": "geopolitics",
-    "politics and elections": "government-policy", "law and crime": "government-policy",
-    "business and economy": "finance", "science and technology": "research", "health and environment": "research",
-    "disasters and accidents": None, "arts and culture": None, "sports": None,
+    "politics and elections": "national-politics", "law and crime": "disasters-public-safety",
+    "business and economy": "finance", "science and technology": "research", "health and environment": "disasters-public-safety",
+    "disasters and accidents": "disasters-public-safety", "arts and culture": None, "sports": "sports",
 }
 
 

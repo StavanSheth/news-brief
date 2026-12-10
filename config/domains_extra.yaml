@@ -1,0 +1,30 @@
+# Extra domains merged into config/taxonomy.yaml by scripts/build_taxonomy.py.
+# Added after the 9 Dec test: the pasted 9 Dec digest had sports, disaster / public-safety and
+# domestic national politics items that none of the original 21 domains covered.
+# Priority P2 = analysed after P0/P1 and skipped first when the budget is tight.
+domains:
+- id: sports
+  name: Sports
+  priority: P2
+  micro_topics:
+  - {id: sports.cricket, name: cricket, keywords: [cricket, IPL, Test match, ODI, T20, BCCI, Ashes], negative_keywords: []}
+  - {id: sports.football, name: football, keywords: [football, soccer, Premier League, La Liga, Champions League, FIFA, World Cup, Bundesliga], negative_keywords: []}
+  - {id: sports.chess, name: chess, keywords: [chess, World Chess Championship, grandmaster, Gukesh, Carlsen, FIDE], negative_keywords: []}
+  - {id: sports.tennis-golf, name: tennis and golf, keywords: [tennis, Grand Slam, Wimbledon, ATP, WTA, golf, Masters tournament], negative_keywords: []}
+  - {id: sports.olympics-athletics, name: Olympics and athletics, keywords: [Olympics, Olympic, athletics, marathon, Diamond League, Paralympics], negative_keywords: []}
+  - {id: sports.motorsport, name: motorsport, keywords: [Formula 1, F1 race, MotoGP, Grand Prix, NASCAR], negative_keywords: []}
+- id: disasters-public-safety
+  name: Disasters and public safety
+  priority: P2
+  micro_topics:
+  - {id: disasters-public-safety.accidents-disasters, name: accidents and disasters, keywords: [capsized, capsize, boat accident, stampede, collapse, landslide, flood, floods, earthquake, cyclone, wildfire, explosion, killed, died], negative_keywords: [game, match]}
+  - {id: disasters-public-safety.crime-justice, name: crime and justice, keywords: [arrested, murder, shooting, robbery, trafficking, drug seizure, police arrest, convicted, sentenced, court verdict], negative_keywords: []}
+  - {id: disasters-public-safety.public-health, name: public health, keywords: [outbreak, Ebola, cholera, dengue, measles, pandemic, vaccine campaign, health ministry], negative_keywords: []}
+  - {id: disasters-public-safety.weather-climate-events, name: weather and climate events, keywords: [heatwave, cold wave, monsoon, cyclone warning, IMD, rainfall, storm warning, drought], negative_keywords: []}
+- id: national-politics
+  name: National politics
+  priority: P2
+  micro_topics:
+  - {id: national-politics.elections-campaigns, name: elections and campaigns, keywords: [election, polls, by-election, campaign rally, voters, Lok Sabha, vote count, ballot], negative_keywords: []}
+  - {id: national-politics.opposition-parties, name: opposition and party politics, keywords: [opposition leader, party chief, coalition, no-confidence, Congress party, BJP, AfD, Labour party, Conservative party], negative_keywords: []}
+  - {id: national-politics.prime-ministers-cabinet, name: prime ministers and cabinet, keywords: [prime minister, Modi, chancellor, Merz, prime minister said, cabinet reshuffle, addressed the nation, rally], negative_keywords: []}

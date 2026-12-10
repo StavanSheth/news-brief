@@ -54,6 +54,11 @@ def main() -> None:
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     domains = parse(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    extra_domains_path = ROOT / "config" / "domains_extra.yaml"
+    if extra_domains_path.exists():  # domains added after the spec (see the file's header)
+        for d in yaml.safe_load(extra_domains_path.read_text(encoding="utf-8"))["domains"]:
+            assert d["id"] not in {x["id"] for x in domains}, f"duplicate domain {d['id']}"
+            domains.append(d)
     ids = [m["id"] for d in domains for m in d["micro_topics"]]
     assert len(ids) == len(set(ids)), "duplicate micro-topic ids"
     extra_path = ROOT / "config" / "keywords_extra.yaml"

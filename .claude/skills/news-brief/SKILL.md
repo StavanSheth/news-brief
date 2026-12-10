@@ -1,6 +1,6 @@
 ---
 name: news-brief
-description: Run the News Brief - collect news and YouTube for the 21 configured domains, analyse one micro-topic at a time with sources, connect stories into threads, build the HTML report, save to GitHub + Google Drive, and update the live News Brief page (Today + Archive). Use when the user types /news-brief or asks to run, refresh or update the news brief. Optional args - domain ids (comma list), "skip <ids>", "morning" or "night", "news-only", "backfill YYYY-MM-DD".
+description: Run the News Brief - collect news and YouTube for the 24 configured domains, analyse one micro-topic at a time with sources, connect stories into threads, build the HTML report, save to GitHub + Google Drive, and update the live News Brief page (Today + Archive). Use when the user types /news-brief or asks to run, refresh or update the news brief. Optional args - domain ids (comma list), "skip <ids>", "morning" or "night", "news-only", "backfill YYYY-MM-DD".
 ---
 
 # News Brief run
@@ -107,6 +107,16 @@ with the 5 most important developments across all domains, each with its evidenc
 
 `PY scripts/build_report.py --run-id <run_id>`. Report `problems` if any. Then:
 `git add -A && git commit -m "News brief <run_id>" && git push` (skip push if offline and say so).
+
+### 4b. Coverage check (required)
+Taxonomy has 24 domains (the 21 spec domains plus sports, disasters-public-safety and national-politics
+from `config/domains_extra.yaml`). Any headline list the user pastes, or a known-important event, is checked:
+save the list as `reports/work/<run_id>/expected.txt` (one "Title - description" per line) and run
+`PY scripts/coverage_audit.py --date <D> --run-id <run_id> --file reports/work/<run_id>/expected.txt`.
+MISSING means not collected: add a query to `config/gnews_queries.yaml` / `gdelt_queries.yaml` or a
+keyword to `config/keywords_extra.yaml`, rebuild the taxonomy, and re-run the day. FOUND-RAW means
+collected but not reported: check the sort and analysis for that domain. The matcher is approximate:
+confirm borderline hits by hand before reporting them as covered. Report the result in step 7.
 
 ## 5. Google Drive copy
 
