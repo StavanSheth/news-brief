@@ -38,3 +38,13 @@ result to `evidence` as `{"item_id": "web-<first 12 chars of sha256(url)>", "url
 If nothing confirms it, keep the story but cap `importance` at 3 and say "single source" in `summary`.
 Limit: 6 web searches per domain per run.
 
+
+## Rules learned in the 6-9 Dec test
+- Ignore items published more than 2 days before the run date (stale leaks). Skip mis-tagged noise
+  (sport, gadgets, celebrity) instead of forcing it into a micro-topic.
+- regional-subnational-government: only state/provincial/city items, spread over all its micro-topics
+  (max 4 stories per micro-topic, so one micro-topic cannot hold them all).
+- `importance` is an integer 1-5; keep the JSON field order exactly as in the schema above.
+- Scratch files: unique prefix (`_g<N>_`) in the work folder; delete only your own files by exact name,
+  never with wildcards.
+- A story that appears in two domains carries the same `importance`.

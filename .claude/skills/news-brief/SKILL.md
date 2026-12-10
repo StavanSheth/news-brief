@@ -6,8 +6,10 @@ description: Run the News Brief - collect news and YouTube for the 24 configured
 # News Brief run
 
 Repo root: the `news-brief` repository (locally `C:\Users\Stavan Sheth\Downloads\news-brief`; in a cloud
-session, the checked-out repo). Run every command from the repo root. Python: `.venv/Scripts/python` on
-Windows if it exists, else `python`. Below, `PY` means that interpreter.
+session, the checked-out repo). Run every command from the repo root. Python: `.venv/Scripts/python -X utf8`
+on Windows if it exists, `.venv/bin/python` on Linux (create it with `python3 -m venv .venv` and
+`pip install -r requirements.txt`), else `python`. Below, `PY` means that interpreter.
+Cloud / scheduled runs: the claude.ai artifact tool is not available there, so skip step 6 and say so.
 
 Rules that apply to every step:
 - Every factual claim cites an item from the raw data by `item_id` and `url`. No source, no claim.
@@ -29,11 +31,17 @@ Rules that apply to every step:
 
 Domains = `config/run.yaml` `enabled_domains` (empty = all), minus any `skip <ids>` from the user.
 Live run (today), date D = today UTC:
-- `PY scripts/fetch_news.py --domains <ids> --hours 24` (14 for a night run): RSS feeds.
+- `PY scripts/fetch_news.py --domains <ids> --hours 24` (14 for a night run): 70 RSS feeds. It skips
+  undated articles older than the window (reports `stale_skipped`).
+- `PY scripts/fetch_extra.py --date D --domains <ids> --only gnews,wiki,hn`: Google News search per
+  domain and country (the largest source), Wikipedia Current events, Hacker News. Queries live in
+  `config/gnews_queries.yaml`. Works for any past date D too.
 - `PY scripts/fetch_gdelt.py --date D --domains <ids>`: GDELT topic queries + 50-country sweep.
-  It is rate limited (about 10 minutes); start it in the background and continue.
+  It is very slow and often stalls: optional, start it in the background and never wait on it.
 - Unless "news-only": `PY scripts/fetch_youtube.py --domains <ids> --hours 48`.
-Backfill run for a past day D: only `fetch_gdelt.py --date D`, run id `D-night`.
+Backfill run for a past day D: `fetch_extra.py --date D` (and `fetch_gdelt.py --date D` if time allows),
+run id `D-night`. Taxonomy = 24 domains: the 21 spec domains plus sports, disasters-public-safety and
+national-politics (`config/domains_extra.yaml`, merged by `scripts/build_taxonomy.py <spec 02 file>`).
 Report the JSON summaries. Source errors are noted, not fatal.
 
 ## 1b. Sort what keywords missed (hybrid filing)
@@ -51,7 +59,18 @@ the snippet as `text`, `classification` with the micro-topic, and `countries`.
 
 ## 2. Analyse, one domain at a time, one micro-topic at a time
 
-Split the domains into batches of 3 and run up to 3 subagents in parallel (general-purpose). For each
+Lessons from the 6-9 Dec test, add to every subagent brief:
+- The canonical brief is `templates/analysis_brief.md`; the copy below is a summary of it.
+- Ignore items whose published date is older than 2 days before D (stale leaks); mis-tagged noise
+  (sport, gadgets, celebrity) in other domains is skipped, not forced into a micro-topic.
+- regional-subnational-government: only state/provincial/city items; spread stories over ALL its
+  micro-topics (the cap is 4 per micro-topic, so do not put every story in one).
+- `importance` is an integer 1-5; keep the JSON field order exactly as in the schema.
+- Scratch files: use your own unique prefix (`_g<N>_`) in the work folder and delete ONLY files you
+  created, by exact name, never with wildcards (an agent once deleted the other agents' digests).
+- A story that appears in two domains must carry the same `importance`; after the batch, align any
+  differences (use the higher value when 2+ outlets carry it).
+Split the domains into batches of 3 and run up to 7 subagents in parallel (general-purpose). For each
 domain the subagent runs `PY scripts/digest.py --domain <id> --date D` (live runs: add `--days 2`; it keeps the 40 most relevant items, ranked by how many outlets carry the story, source tier and confidence) and writes
 `reports/work/<run_id>/<domain>.json`. Give each subagent this brief, with the run id and its domains:
 
@@ -100,13 +119,15 @@ Limit: 6 web searches per domain per run.
 
 ## 3. Front page
 
-Write `reports/work/<run_id>/front.json`: `{"headline": "...", "summary": [{"text": "...", "evidence": [...]}]}`
-with the 5 most important developments across all domains, each with its evidence.
+`PY scripts/make_front.py --run-id <run_id>` drafts `reports/work/<run_id>/front.json`
+(`{"headline": "...", "summary": [{"text": "...", "evidence": [...]}]}`) from the highest-importance stories,
+one per domain first, each with its evidence. Edit it by hand only if the lead looks wrong.
 
 ## 4. Build and archive
 
 `PY scripts/build_report.py --run-id <run_id>`. Report `problems` if any. Then:
-`git add -A && git commit -m "News brief <run_id>" && git push` (skip push if offline and say so).
+`git add -A && git commit -m "News brief <run_id>"`, then `git pull --rebase origin main` (the GitHub Actions
+collector pushes raw data to main twice a day) and `git push`. Skip the push if offline and say so.
 
 ### 4b. Coverage check (required)
 Taxonomy has 24 domains (the 21 spec domains plus sports, disasters-public-safety and national-politics
@@ -123,7 +144,8 @@ confirm borderline hits by hand before reporting them as covered. Report the res
 If Drive works: create the `News Brief` folder if missing (save its id to `state.json` as
 `drive_folder_id`). Upload `reports/<run_id>.html` (text/html), `reports/<run_id>.json`
 (application/json) and `reports/<run_id>-stats.csv` (text/csv) into it with `disableConversionToGoogleType: true`, using file references
-(`sha256:<hash>:<absolute path>`). Save the ids in `state.json` under `drive_file_ids[<run_id>]`.
+(`sha256:<hash>:<absolute path>`). Save the ids in `state.json` under `drive_file_ids[<run_id>]`. If `drive_file_ids[<run_id>]` already exists (a re-run), trash those old files
+after the new upload succeeds, so the folder never holds two copies of one edition.
 
 ## 6. Update the live page
 
