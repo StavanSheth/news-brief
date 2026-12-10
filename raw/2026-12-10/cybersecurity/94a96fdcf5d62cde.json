@@ -1,0 +1,32 @@
+{
+ "id": "94a96fdcf5d62cde",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+ "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-10T09:44:22+00:00",
+ "fetched_at": "2026-12-10T14:47:33+00:00",
+ "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+ "text": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.\nTracked as CVE-2026-131530, the vulnerability stems from insufficient protections in the email header parsing logic and can be exploited by sending a maliciously crafted email that hides arbitrary code in SMTP headers through an unpatched device.\nUnauthenticated threat actors can exploit it in low-complexity attacks to inject arbitrary code to execute arbitrary commands with root privileges.\n\"A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. [..] In December 2026, the Cisco PSIRT became aware of active exploitation of this vulnerability,\" Cisco warned.\n\"The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined, could result in an attacker elevating privileges to root.\"\nCVE-2026-131530 affects SEG deployments running Anti-Spam engine versions earlier than 3.13.3-118. While the company didn't share further details about ongoing attacks exploiting CVE-2026-131530, it shared the indicators of compromise (IOCs) in the table embedded below.\nCisco also warned customers to cross-check firewall and network logs for signs of suspicious activity since attackers may remove evidence of exploitation after gaining root-level command execution on unpatched systems.\nIt also noted that it has already deployed mitigations on cloud instances and reached out to Cisco Secure Email Cloud device owners if it found evidence of a potential compromise.\n\"Cisco strongly recommends that customers who have been contacted restore a device to a secure configuration by renewing credentials and any cryptographic materials that are installed on the appliance, when possible,\" it warned. \"In addition, Cisco strongly recommends restricting access to the appliance and implementing robust access control mechanisms.\"\nInternet security watchdog Shadowserver now tracks more than 270 Cisco Secure Email Gateway instances exposed online, but it provides no information on how many have already been secured or are honeypots.\nThe US Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-131530 to its list of actively exploited flaws on Wednesday, ordering government agencies to secure their systems against attacks by Saturday as mandated by Binding Operational Directive (BOD) 26-04.\nThis is the latest in a series of other AsyncOS flaws exploited in zero-day attacks targeting Secure Email Gateways in recent years.\nIn January, Cisco fixed a maximum-severity Cisco AsyncOS flaw (CVE-2025-20393) that attackers have exploited since November 2025 in zero-day attacks targeting SEG and Secure Email and Web Manager (SEWM) appliances.\nMore recently, in September, it warned customers to patch a new, actively exploited SEG zero-day (CVE-2026-76461) in the email parsing of Cisco AsyncOS Software that lets unauthenticated, remote attackers execute arbitrary commands with root privileges on the underlying OS.\nOne month later, Cisco addressed another actively exploited Secure Email Gateway zero-day (CVE-2026-76519) that allows threat actors to gain root command execution.\nOver the last five years, CISA flagged 106 Cisco vulnerabilities as actively exploited, seven of which have been abused by ransomware gangs.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "043ba8b63cf73e92",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 17,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 13,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

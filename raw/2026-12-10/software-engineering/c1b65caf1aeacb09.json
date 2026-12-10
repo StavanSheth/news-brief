@@ -1,0 +1,34 @@
+{
+ "id": "c1b65caf1aeacb09",
+ "kind": "news",
+ "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+ "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+ "source_id": "techcrunch",
+ "source": "TechCrunch",
+ "tier": 2,
+ "published_at": "2026-12-10T13:00:08+00:00",
+ "fetched_at": "2026-12-10T14:47:33+00:00",
+ "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
+ "text": "For the past year, security researcher Eaton Zveare has spent much of his time alerting several countries to major weaknesses at their borders. He’s been pointing out security flaws in their internet-facing government immigration portals that have been granting anyone the ability to approve and deny visas for travelers, access vetting systems for reviewing applications, read watchlists, and view the passport details of travelers from around the world.\nZveare said that he found the bugs in the web code on some countries’ immigration system login pages, and not on the servers, meaning anyone could exploit the bugs to gain access to the backends without needing a valid account.\nHe said the bugs granted him “control over the borders of multiple countries.”\nNow that the bugs have been resolved after several months of disclosures, Zveare on Thursday disclosed his findings at the Black Hat Europe 2026 conference in London.\nThe research, seen by TechCrunch ahead of Zveare’s scheduled talk, reveals how government border control and immigration systems are vulnerable to simple security flaws that can be easily exploited. These systems hold a wealth of sensitive traveler data, and have controls that can significantly affect someone’s ability to enter a country, or their onward travel.\nWhile all of these flaws were discovered by a human researcher, Zveare said that the advent of AI makes it far easier for attackers to exploit such easy-to-abuse flaws, especially bugs that can be taken advantage of to bypass the ostensible protections of login screens.\nIn his now-published findings, Zveare explained how he initially found the backend system for Nigeria’s immigration portal exposed to the web by perusing web search results. He later found that several other governments’ immigration portals and border websites were exposing data on their systems, including Ethiopia, Fiji, Ghana, Sri Lanka, Zambia, and Nigeria (again), following the deployment of a newly vibe-coded website.\nThese systems exposed the personal information, passports, and visa applications of millions of people who traveled to these countries, including celebrities, business leaders, diplomats, U.K. and Danish royals, heads of state, prime ministers, and their national security advisors.\nOne of the people affected is OpenAI’s CEO, Sam Altman, who visited Nigeria in 2023. His redacted passport is featured in Zveare’s blog.\nOpenAI did not respond to a request for comment, but told Wired, which first reported Zveare’s findings, that Altman has since changed his passport.\nSome of these countries’ systems also contained visa applications made to their embassies around the world, and as such contained large amounts of data about people across the globe. Zveare said Nigeria’s embassies processed visa applications from tens of thousands of people who applied in the U.S. and Canada. Much of the data also relates to Europeans, whose data is subject to strict privacy rules.\nIn the case of one immigration system, Zveare found that hackers had already broken in and defaced part of the backend.\nZveare said some of the exposed data included information about North Koreans, whose human rights are heavily curtailed and are broadly prohibited from traveling outside the country. North Korea’s activities are shrouded in secrecy, but its government-backed hackers have been blamed for some of the biggest crypto heists in history.\nZambia’s immigration system processed 1,200 people from North Korea, according to Zveare, offering a rare glimpse into the activities and travel plans of a people whose movement is strictly controlled by their government.\nTechCrunch has seen some of the visa applications of North Koreans, including business heads, and diplomats and their spouses. Some of these people purport to represent companies in Zambia.\nZveare told TechCrunch that while all of the vulnerabilities are now fixed, and he is not aware of any system vulnerable to the same flaws, he is still concerned that vulnerable systems will continue to surface, given countries’ apparent eagerness to put these backend systems online, he said.\n“All it takes is one new vibe-coded system to cause a new disaster,” said Zveare.",
+ "text_kind": "full",
+ "content_hash": "c538523e51c8c5d8",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 5,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.backend",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "NG"
+ ]
+}

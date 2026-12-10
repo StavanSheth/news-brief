@@ -1,0 +1,32 @@
+{
+ "id": "57f21fa4cdc91e03",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.13924",
+ "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-10T05:00:00+00:00",
+ "fetched_at": "2026-12-10T14:47:33+00:00",
+ "summary": "arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open, and most of their commit titles give no hint that the change is a security fix. PatchlessBench measures whether coding agents can find such fixes inside the window: each task gives an agent five repositories and 200 recent commits and asks it to raise the high-severity fixes among them, 89 in all. We evaluate eight agent configurations over three attempts each and report recall with precision beside it. Even the best agent misses 59% of the fixes, and 31 of the 89 are raised by no agent in any attempt. Reading the cod",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 8 Dec 2026]\nTitle:PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?\nView PDF HTML (experimental)\n            Abstract:When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open, and most of their commit titles give no hint that the change is a security fix. PatchlessBench measures whether coding agents can find such fixes inside the window: each task gives an agent five repositories and 200 recent commits and asks it to raise the high-severity fixes among them, 89 in all. We evaluate eight agent configurations over three attempts each and report recall with precision beside it. Even the best agent misses 59% of the fixes, and 31 of the 89 are raised by no agent in any attempt. Reading the code is not what stops them: 22 of those 31 had at least 90% of their changed code displayed to an agent at least once.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "7abb41d1f1f3de78",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 5,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "e80294dc7390a7d5",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.14209",
+ "title": "Budget-Conditioned Operator Scheduling for Language Model Program Search",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-10T05:00:00+00:00",
+ "fetched_at": "2026-12-10T14:47:33+00:00",
+ "summary": "arXiv:2612.14209v1 Announce Type: new Abstract: A test-time program search policy must choose an operator while preserving enough budget to use any feedback it obtains. We present Budget-Conditioned Operator Scheduling (BCOS), a receding-horizon policy that fits paired operator transitions on development problems and applies the same terminal public-score objective at each node of a token- and request-constrained tree. Repair and mutation required larger prompt reservations than fresh sampling in a controlled development probe. A preliminary experiment confirmed that these reservations can terminate search even when candidate slots remain. We compare the planner with a one-step policy sharing its transition model and with LinUCB from identical valid, unlocked prefixes. In the original DeepSeek pooled comparison (75 complete paired problems), three-step BCOS passed 28, matched one-step passed 31, and LinUCB passed 29. The difference against matched one-step was -4.0 percentage points (9",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 9 Dec 2026]\nTitle:Budget-Conditioned Operator Scheduling for Language Model Program Search\nView PDF HTML (experimental)\n            Abstract:A test-time program search policy must choose an operator while preserving enough budget to use any feedback it obtains. We present Budget-Conditioned Operator Scheduling (BCOS), a receding-horizon policy that fits paired operator transitions on development problems and applies the same terminal public-score objective at each node of a token- and request-constrained tree. Repair and mutation required larger prompt reservations than fresh sampling in a controlled development probe. A preliminary experiment confirmed that these reservations can terminate search even when candidate slots remain. We compare the planner with a one-step policy sharing its transition model and with LinUCB from identical valid, unlocked prefixes. In the original DeepSeek pooled comparison (75 complete paired problems), three-step BCOS passed 28, matched one-step passed 31, and LinUCB passed 29. The difference against matched one-step was -4.0 percentage points (95% CI [-13.3, +4.0]). Replacing 42 transport-affected blocks with their 75-second repeats changed that difference to -10.7 points in a fault-selected sensitivity analysis. In a separate Qwen4-35B-A3B pilot, two tight-budget draws from the same prefixes gave a task-clustered difference of -3.3 percentage points against the matched one-step policy (95% CI [-9.9, +3.3]). Neither generator study establishes a reliable hidden-test gain from three-step planning. A historical audit covered 76 public-score locks, of which 51 passed the official tests. Stopping at lock would save 43.4% of accounted tokens. An independent suffix oracle recovered four of the 25 locked failures, raising passes from 51 to 55 of 76.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "22bb4fb275a1094e",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

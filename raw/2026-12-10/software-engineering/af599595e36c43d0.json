@@ -1,0 +1,26 @@
+{
+ "id": "af599595e36c43d0",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.14410",
+ "title": "Depiction Is Not Understanding: Diagnostic Evaluation of Idiom Image Generation with the IRIS Framework",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-10T05:00:00+00:00",
+ "fetched_at": "2026-12-10T14:47:33+00:00",
+ "summary": "arXiv:2612.14410v1 Announce Type: new Abstract: Images generated for unfamiliar idioms may depict their literal content while providing little evidence for recovering the intended figurative meaning. This creates a measurement-target mismatch: generic image--text metrics may reward literal correspondence without evaluating intended-meaning recovery. We introduce IRIS (Idiom Recovery through Interpretable Semantic Evaluation), an interpretable framework that separates figurative evidence from literal depiction, gates literal evidence by text-only decomposability, and incorporates evaluative-polarity compatibility. Its primary scalar, $D_{\\mathrm{fig}}$, summarizes performance when one score is needed. We also construct MIRAGE, a multilingual resource of English, Japanese, and Chinese idioms and images from six text-to-image generators. Using a frozen Qwen3.5-4B evaluator, we assess IRIS in two score-blind English studies. In a definition-provided rating study, $D_{\\mathrm{fig}}$ achieve",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 9 Dec 2026]\nTitle:Depiction Is Not Understanding: Diagnostic Evaluation of Idiom Image Generation with the IRIS Framework\nView PDF HTML (experimental)\n            Abstract:Images generated for unfamiliar idioms may depict their literal content while providing little evidence for recovering the intended figurative meaning. This creates a measurement-target mismatch: generic image--text metrics may reward literal correspondence without evaluating intended-meaning recovery. We introduce IRIS (Idiom Recovery through Interpretable Semantic Evaluation), an interpretable framework that separates figurative evidence from literal depiction, gates literal evidence by text-only decomposability, and incorporates evaluative-polarity compatibility. Its primary scalar, $D_{\\mathrm{fig}}$, summarizes performance when one score is needed. We also construct MIRAGE, a multilingual resource of English, Japanese, and Chinese idioms and images from six text-to-image generators. Using a frozen Qwen3.5-4B evaluator, we assess IRIS in two score-blind English studies. In a definition-provided rating study, $D_{\\mathrm{fig}}$ achieves Kendall's $\\tau_b=.493$ with human ratings of figurative evidence, versus $.383$ for the best-performing generic metric. In a definition-withheld five-choice study, IRIS attains the highest agreement with signed confidence-weighted meaning recovery among all automatic comparators. Applying the same frozen evaluator to MIRAGE yields diagnostic profiles across generators and prompting conditions. IRIS grounds automatic idiom-image evaluation in explicit human measurement targets, supporting transparent assessment of systems that communicate figurative meaning in applications such as language learning and cross-cultural communication.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "fe6a67c32fea4054",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.frameworks",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

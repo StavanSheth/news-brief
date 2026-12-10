@@ -1,0 +1,32 @@
+{
+ "id": "83589ef1f6e7f7bf",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.14171",
+ "title": "A Runtime Multiprogramming Approach for Neutral Atom Quantum Computers",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-10T05:00:00+00:00",
+ "fetched_at": "2026-12-10T14:47:33+00:00",
+ "summary": "arXiv:2612.14171v1 Announce Type: new Abstract: Neutral Atom Quantum Processing Units (QPUs) offer a promising path to reliable quantum advantage by dynamically transporting qubits to share information. Because computation relies on this physical movement, qubit placement and routing schedules heavily dictate a program's latency. Existing offline toolchains attempt to optimize these configurations at compile time. However, these static approaches require incoming cloud programs to wait until the current batch finishes and force programs to be static. To bridge this gap, we introduce an operating system that performs placement and routing at run time. As programs arrive, it dynamically parallelizes their computations and optimizes placement with a fast dynamic programming powered heuristic. When measurement results become available, it resolves conditional branches to execute the correct logic. On a continuous stream of workloads, our system reduces makespan by 1.5-2.1 times, and turnar",
+ "text": "Quantum Physics\n  [Submitted on 9 Dec 2026]\nTitle:A Runtime Multiprogramming Approach for Neutral Atom Quantum Computers\nView PDF HTML (experimental)\n            Abstract:Neutral Atom Quantum Processing Units (QPUs) offer a promising path to reliable quantum advantage by dynamically transporting qubits to share information. Because computation relies on this physical movement, qubit placement and routing schedules heavily dictate a program's latency. Existing offline toolchains attempt to optimize these configurations at compile time. However, these static approaches require incoming cloud programs to wait until the current batch finishes and force programs to be static. To bridge this gap, we introduce an operating system that performs placement and routing at run time. As programs arrive, it dynamically parallelizes their computations and optimizes placement with a fast dynamic programming powered heuristic. When measurement results become available, it resolves conditional branches to execute the correct logic. On a continuous stream of workloads, our system reduces makespan by 1.5-2.1 times, and turnaround by 1.6-1.9 times relative to previous work. It also reduces total classical processing time by 3.6-9.2 times compared to existing offline compilation frameworks.\n    \nCurrent browse context:\nquant-ph\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "7fb27b8e70cae8d0",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "38e7ff5f8c931987",
+ "kind": "news",
+ "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
+ "title": "The Future Of Memory: Where HBM Goes Next",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-10T08:08:02+00:00",
+ "fetched_at": "2026-12-10T14:47:33+00:00",
+ "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
+ "text": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system.\nFor a decade, high bandwidth memory has followed a reliable script: stack more DRAM dies, widen the interface, raise the data rate, and ship a new generation every couple of years. That script is now being rewritten. As agentic AI workloads lean harder on bandwidth and capacity for long contexts and KV caches, the question is no longer just how fast the next HBM generation will be, but instead where the memory sits, who designs the logic beneath it, and how it is packaged. Four emerging directions, known as cHBM, SPHBM, zHBM and ZAM, answer those questions differently, and together they sketch the memory architecture of the next decade.\nToday’s HBM sits beside the processor on a silicon interposer. It delivers enormous bandwidth, but every bit still crosses a die-to-die interface, a PHY and an interposer trace before it is used. This architecture increases energy consumption and latency, and the interposer limits how many stacks a package can host. At the same time, reticle limits cap compute die size, so adding bandwidth and capacity means adding more memory around the edge of the package. Moving the data can consume more energy than computing on it.\nCustom HBM, or cHBM, treats the logic base die as something to be designed rather than a fixed interface. Hyperscalers and GPU vendors want memory controller functions, specialized IP or protocol adaptation placed on the base die. The benefits are tangible: lower power, lower latency, better thermals and more compute-die area left for compute.\nThe tension is commercial as much as technical. Compute vendors want to commoditize the DRAM, while DRAM suppliers want to own the base die and the logic on it. Expect that business negotiation to shape custom HBM as much as engineering factors do.\nStandard Package HBM (SPHBM) takes the opposite approach. Instead of changing what is inside the stack, it changes where the stack can be mounted. JEDEC published JESD330-4 (SPHBM4) in July 2026. It reuses HBM4 DRAM dies and core layers but adds a new interface base die that mounts on standard organic substrates rather than silicon. The interface drops from 2048 data signals to 512, using 4:1 serialization at a higher frequency to deliver the same aggregate bandwidth as HBM4.\nThe relaxed bump pitch and longer supported channel length on organic substrates may allow designers to attach more stacks, and therefore more capacity, with a lower-cost package. The trade-off is signal integrity: fewer, faster lines put more pressure on the PHY and controller.\nzHBM was introduced by Samsung as a complete 3D memory architecture. It moves beyond placing HBM beside the processor toward true 3D integration, with memory stacked directly on top of the compute die. The argument is that traditional 2D layouts struggle to meet the real-time responsiveness agentic AI demands, with zHBM targeting up to eight times the performance of previous GPUs paired with HBM4E partially through removing the die-to-die interconnect and PHYs, lowering power consumption.\nHow is the stack partitioned? Does it reuse existing HBM dies? How does heat escape from DRAM sitting on a hot processor? Those are all open questions and challenges that require addressing before becoming a viable option.\nThe fourth option comes from outside the HBM family. Z-Angle Memory (ZAM) builds on Intel’s Next Generation DRAM Bonding (NGDB) work, completed under the U.S. Department of Energy’s Advanced Memory Technology program with Sandia, Lawrence Livermore and Los Alamos national laboratories.\nWhere cHBM, SPHBM and zHBM all start from HBM, ZAM rethinks the stack itself. Nine wafers fusion-bonded with a via-in-one architecture, eight DRAM layers plus a control layer, with silicon thinned to 3 microns per layer and about 9 GB per stack. The goals are two to three times the capacity of HBM at substantially lower power and comparable or lower cost.\nEach of these technologies has both merits and challenges. New options that combine the strengths of several technologies could emerge. Customization moves value into the base die. Standard-package HBM stretches capacity and lowers integration barriers. 3D stacking attacks energy per bit and latency at the top of the hierarchy. A new stack architecture such as ZAM targets capacity and cost. For SoC and ASIC teams, three implications stand out:\n- Flexibility in memory interface IP. Controllers will need to work across standard and custom base dies, PHYs from multiple vendors, and different data rates.\n- Earlier co-design. Package, thermal, power and memory architecture decisions must be made together and early in the design architecture.\n- Standards still anchor the ecosystem. Even as customization grows, JEDEC specifications such as HBM4E and SPHBM4 provide the interoperability that lets teams mix vendors and reduce risk.\nMemory is shifting from a commodity purchased at the end of the design process to a co-designed element at its start. Successful design teams will treat the memory stack, base die, package and controller as one system, and in the future, may choose among cHBM, SPHBM, zHBM and ZAM based on the workload rather than on headline bandwidth alone. The next generation of AI accelerators will be defined as much by how memory is integrated as by how fast they run.",
+ "text_kind": "full",
+ "content_hash": "fce563cc57d57a38",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.memory",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.hbm",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

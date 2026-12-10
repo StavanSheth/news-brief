@@ -1,0 +1,26 @@
+{
+ "id": "e5778afaf4b2940b",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+ "title": "Microsoft fixes printing issues triggered by security updates",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-10T10:52:26+00:00",
+ "fetched_at": "2026-12-10T14:47:33+00:00",
+ "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+ "text": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates.\nAs Microsoft told customers in a service alert seen by BleepingComputer last month, this affects users trying to print documents with images that have zero height or width on client (Windows 10 or later) and server (Windows Server 2016 or later) devices.\nThis issue mainly affects those printing Microsoft Word documents via the Windows Graphics Device Interface (GDI), but it may also cause problems when printing from other apps.\n\"After installing the November 2026 Windows security update [..], or later updates, printing might fail for documents containing images rendered with a height or width value of zero at the selected printing resolution,\" Microsoft said.\n\"These images can be used as part of certain complex document formatting, such as adding \"invisible\" images intended to serve as a document watermark, layout anchoring, or generation tools that may inserting images objects even when no graphic present.\"\nOn Tuesday, Microsoft confirmed that the known issue is fixed for users who install the December 2026 cumulative updates (KB5135566 for Windows 11, KB5134635 for Windows Server 2025, KB5133464 for Windows Server 2022, and KB5134642 for Windows 10).\n\"This update addresses an issue where printing might fail for documents containing images with a height or width of zero,\" Microsoft said. \"The issue was observed when printing Microsoft Word documents using Windows Graphics Device Interface (GDI), but other applications might also be affected.\"\nMicrosoft has resolved other printing issues triggered by Windows updates in March and July 2025, with the first causing USB printers to print random text and the second breaking the 'Print to PDF' feature.\nMore recently, it notified customers that the August 2026 .NET Framework cumulative updates were breaking printing and PDF export in apps that use the Windows Presentation Foundation (WPF) UI framework.\nThis week, Microsoft also addressed SQL Server performance issues and boot loops and failures triggered by Windows 11 updates released since the October 2026 Patch Tuesday.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "883bb89c244f969b",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

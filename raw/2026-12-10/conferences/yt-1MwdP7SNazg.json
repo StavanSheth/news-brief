@@ -1,0 +1,18 @@
+{
+ "id": "yt-1MwdP7SNazg",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=1MwdP7SNazg",
+ "title": "Ep 01 Defining The Decision Boundary v06",
+ "source_id": "yt-UCsMica-v34Irf9KVTh6xx-g",
+ "source": "Microsoft Developer",
+ "tier": 3,
+ "domain": "conferences",
+ "published_at": "2026-12-10T08:00:21+00:00",
+ "fetched_at": "2026-12-10T14:48:37+00:00",
+ "description": "Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer tougher questions from compliance teams, auditors, and regulators. Each standalone episode starts with a real stakeholder question from a regulated organization, weighs the trade-offs, clarifies what Microsoft provides and what the customer owns, and ends with a reusable artifact that proves a production gate has been passed. \n\nIn this episode, Akriti Mehta, Senior AI Cloud Solutions Architect at Microsoft, takes on the first stakeholder question from the bank introduced in the overview episode. The head of financial crime operations wants to know: if confidence is high and an alert looks low risk, can the agent just close it? Akriti breaks “closing an alert” into separate levels of authority, sets what full automation gains against the risk it transfers, and works through five tests for a defensible boundary. The episode ends with a decision boundary record and a set of acceptance tests that define what the system may do, what it must never do on its own, and who owns the final decision. Every later production gate in the series builds on that record. \n\nWhat You’ll Learn in this Episode \n- Why “Can the agent just close the alert?” is a business, legal, and operating model decision, and why neither “always keep a human in the loop” nor “the model is accurate enough” gives you a production boundary. \n- The four levels of authority (assist, recommend, decide, and execute) and how breaking a workflow like closing an alert into separate steps lets you place controls exactly where the consequential decisions happen. \n- How to weigh the throughput, consistency, and cost gains of full automation against the accountability, harm, and reversibility risks it transfers, and why the design principle is to automate preparation aggressively while keeping human authority at the consequential boundary. \n- Five tests for a defensible boundary (consequence, reversibility, obligation, evidence, and ownership) and three anti-patterns that quietly weaken it, including treating a confidence threshold as permission. \n- How to build a decision boundary record, turn it into six acceptance tests, and carry it forward as the policy contract for ownership, identity, deployment, incident, and approval controls in later episodes. \n\nResources \n- Microsoft Copilot Studio overview: The low-code tool the bank used to build the prototype referenced in this episode. https://learn.microsoft.com/microsoft-copilot-studio/overview \n\nRelated Episodes \n- Path to production for agents: a Microsoft Azure AI Tech Accelerator: The Tech Accelerator sessions this series builds on. https://aka.ms/AccelerateThePathToProduction \n- Watch the entire Path to Production series https://aka.ms/PathToProductionForAgents \n\nContact \n- Akriti Mehta https://www.linkedin.com/in/akritimehta1  \n\nChapters \n00:00  Introduction \n01:06  Recap: the bank and today’s question ",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "c7f3883b35b5adeb",
+ "countries": []
+}
