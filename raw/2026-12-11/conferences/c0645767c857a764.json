@@ -1,0 +1,32 @@
+{
+ "id": "c0645767c857a764",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.16272",
+ "title": "Quantum Algorithms for Matrix Multiplication Verification under Sparsity Assumptions",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-11T05:00:00+00:00",
+ "fetched_at": "2026-12-11T06:03:04+00:00",
+ "summary": "arXiv:2612.16272v1 Announce Type: new Abstract: We study quantum algorithms for matrix multiplication verification in two input models. In the first model, $A,B,C$ are $n\\times n$ integer matrices with binary-string entries, and each query reads one bit of an entry. We verify $AB=C$ when every row of $A$ or every column of $B$ has at most a constant number of nonzero entries. The nonzero positions are not supplied. Let $d$ be the maximum magnitude bit length in $A,B$, with $\\log n=O(d)$. For $AB\\ne C$, our quantum walk algorithm has expected running time and bit query complexity $\\widetilde O(n\\sqrt d+nd/\\sqrt{h(W)})$, where $|W|$ counts incorrect entries of $C$ and $h(W)=\\min\\{|W|,n\\}$. Worst-case bounds are $\\widetilde O(nd)$. The algorithm has one-sided error. Every reported mismatch identifies an erroneous bit and the correct product entry. For $1\\le t_C\\le n^2d$ erroneous output bits, a sparse family requires $\\Omega(n\\sqrt{d/\\lceil t_C/(nd)\\rceil})$ bit queries. For every $d\\le w",
+ "text": "Quantum Physics\n  [Submitted on 10 Dec 2026]\nTitle:Quantum Algorithms for Matrix Multiplication Verification under Sparsity Assumptions\nView PDF HTML (experimental)\n            Abstract:We study quantum algorithms for matrix multiplication verification in two input models.\nIn the first model, $A,B,C$ are $n\\times n$ integer matrices with binary-string entries, and each query reads one bit of an entry. We verify $AB=C$ when every row of $A$ or every column of $B$ has at most a constant number of nonzero entries. The nonzero positions are not supplied. Let $d$ be the maximum magnitude bit length in $A,B$, with $\\log n=O(d)$. For $AB\\ne C$, our quantum walk algorithm has expected running time and bit query complexity $\\widetilde O(n\\sqrt d+nd/\\sqrt{h(W)})$, where $|W|$ counts incorrect entries of $C$ and $h(W)=\\min\\{|W|,n\\}$. Worst-case bounds are $\\widetilde O(nd)$. The algorithm has one-sided error. Every reported mismatch identifies an erroneous bit and the correct product entry. For $1\\le t_C\\le n^2d$ erroneous output bits, a sparse family requires $\\Omega(n\\sqrt{d/\\lceil t_C/(nd)\\rceil})$ bit queries. For every $d\\le w\\le n$, the worst expected cost at $|W|=w$ is $\\widetilde\\Theta(n\\sqrt d)$.\nIn the second model, we verify the unitary matrix product $U_1(t)U_2(t)=U(t)$ for all $t\\ge0$ using forward time evolution queries. The unknown traceless Hamiltonians $H_1,H_2,H$ each have at most $M$ nonzero coefficients in the Pauli basis, all bounded in absolute value by a known $\\Lambda$. When $H_1$ and $H_2$ commute, verification reduces to checking $H_1+H_2=H$. We assume either this equality holds or the maximum coefficient magnitude of $H_1+H_2-H$ is at least $\\Delta>0$. Learning the coefficients takes expected total evolution time $\\widetilde O(M/\\Delta)$. After storage preparation, Grover search verifies the coefficient relation in $\\widetilde O(\\sqrt M)$ time.\nCurrent browse context:\nquant-ph\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "252503cfa4d5565f",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "conferences",
+   "micro_topic": "conferences.google-i-o",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

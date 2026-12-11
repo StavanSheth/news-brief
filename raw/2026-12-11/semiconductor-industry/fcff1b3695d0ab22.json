@@ -1,0 +1,26 @@
+{
+ "id": "fcff1b3695d0ab22",
+ "kind": "news",
+ "url": "https://seg6.space/underlay/",
+ "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-11T04:39:47+00:00",
+ "fetched_at": "2026-12-11T06:03:04+00:00",
+ "summary": "Article URL: https://seg6.space/underlay/ Comments URL: https://news.ycombinator.com/item?id=50848651 Points: 14 # Comments: 3",
+ "text": "One app. No setup. Drag Underlay to Applications and open it. It downloads Arch Linux, installs it, and boots into your desktop.\n- Open UnderlayChoose a username, a desktop, and which Mac folders to share.\n- It installs LinuxUnderlay downloads Arch Linux and sets it up. A few minutes, one time.\n- You're inAfter that, Linux starts in under a second. ⌃⌥⌘H switches back to macOS.\nbrew install qemu\n-device virtio-gpu-gl-pci\nan ISO, a partitioner, a bootloader\na guest-tools installer\na config file\nWhat a Linux virtual machine normally asks of you. Underlay asks for none of it.\nNot a window with Linux in it. Linux gets the whole screen, the keyboard and the trackpad, and runs on the Mac's GPU.\nMeasured, not promised. Benchmarked on an M4 Pro MacBook Pro.\nHow it is measured\n- 0.75s\n  Cold boot. From clicking the app to a Linux login screen.\n- 120fps\n  Every frame, on time. Linux animates at the display's full 120 Hz without skipping one.\n- <1ms\n  Input lag added. A touch on the trackpad reaches Linux in under a millisecond.\n- 2%\n  Idle CPU. A Linux desktop sitting open costs 2% of one core.\n- 78×\n  Faster shared folders. git status on a project in a Mac folder takes 1 ms from Linux, down from 78.\n- 32\n  Patches. Fixes and speed-ups to the Linux kernel, the GPU driver and the virtual machine library. Read them.\nFrames arrive exactly on time.\nMost virtual machines draw on their own clock, so frames show up late or get skipped. Underlay syncs Linux to the Mac's display. Each frame is shown once, on schedule.\nHow frames are paced →\nNothing is redrawn without reason.\nWhen only a cursor blinks, only those pixels are updated. A still screen costs the GPU almost nothing.\nHow frames reach the screen →\nStutter is fixed ahead of time.\nA GPU pauses the first time it meets a new visual effect. Underlay records each one and prepares them all at startup, so apps you have used before run without pauses.\nThe GPU driver changes →\nTwo systems, one machine. Linux gets the screen, the keyboard and the trackpad. macOS and your Mac apps stay one shortcut away.\n- /mnt/macYour Mac folders, available in Linux. Fast enough for builds and git.\n- localhostRun a web server in Linux and open it in a browser on the Mac.\n- ⌘C ⌘VCopy in one system, paste in the other.\n- underlay makeRun Linux commands from the Mac's Terminal.\n- mac-openOpen links, files and Mac apps from the Linux shell.\n- sudoUse Touch ID instead of typing your password.\n- EncryptionEncrypt the Linux disk and unlock it with Touch ID.\n- Media keysControl Spotify and Music on the Mac from Linux.\n- pacman -SyuStandard Arch Linux. Install and update packages as usual.\n- ⌃⌥⌘HSwitch between Linux and macOS instantly. Linux keeps running.\nWhat is inside the app. Five layers. You install one.\n- Your desktopyoursHyprland, Plasma, GNOME or anything else, configured your way.\n- Arch Linux ARMunmodified packagesThe official distribution, straight from its own servers.\n- underlaydRust, libkrun, virtioThe virtual machine: GPU, disk, network, sound and input.\n- The appSwift, MetalPuts Linux on the display and sends it your keys and touches.\n- macOSdrivers, GPU, powerRuns underneath and manages the hardware.\nFree and open source. Yours to run, read and change.",
+ "text_kind": "full",
+ "content_hash": "e287d024800ab201",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.gpus",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "cc3998a67dfb2148",
+ "kind": "news",
+ "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+ "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+ "source_id": "quantum-insider",
+ "source": "The Quantum Insider",
+ "tier": 3,
+ "published_at": "2026-12-10T17:04:17+00:00",
+ "fetched_at": "2026-12-11T06:03:04+00:00",
+ "summary": "Insider Brief Infleqtion and JPMorganChase used Infleqtion‘s Sqale quantum computer to test whether 30 logical qubits could help group simulated home loans into mortgage pools that meet specified requirements. The experiment used nine simulated loans and three pools, with the best valid result reaching 89.7% of the highest possible total value in the model. Applying […]",
+ "text": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem\nInsider Brief\n- Infleqtion and JPMorganChase used Infleqtion‘s Sqale quantum computer to test whether 30 logical qubits could help group simulated home loans into mortgage pools that meet specified requirements.\n- The experiment used nine simulated loans and three pools, with the best valid result reaching 89.7% of the highest possible total value in the model.\n- Applying an error-detection and measurement-reconstruction method increased the number of results meeting every pooling requirement from 13 to 22 across 9,105 runs, a reported increase of approximately 69%.\nPRESS RELEASE — Infleqtion (NYSE: INFQ), a global leader in quantum computing, and JPMorganChase used Infleqtion’s Sqale™ quantum computer to group simulated home loans into mortgage pools. In the paper, published today, the researchers used all 30 of Sqale’s logical qubits to assess different mixes of simulated home loans. Sqale identified a mix that met every pooling requirement.\nThe collaboration paired JPMorganChase’s Quantitative Trading & Research and Global Technology Applied Research groups with Infleqtion’s quantum hardware and software teams. Together, they modeled how to group loans to get the greatest total value while meeting each pool’s balance requirements. The researchers tuned the quantum circuit through GPU-accelerated simulation with NVIDIA CUDA-Q, then ran it on Sqale to generate loan groupings. By keeping the portfolio small, they could also calculate the best possible mix and measure how close Sqale came.\n“What drew us to this problem was its potential to better inform mortgage finance decisions,” said Rob Otter, Head of Global Technology Applied Research at JPMorganChase. “Our work with Infleqtion explored how quantum computing could help find loan groupings that meet pooling requirements and capture strong value.”\nSqale used groups of atoms to encode its logical qubits and detect errors. When one atom was missing from a group, the researchers could use readings from the other atoms to reconstruct the missing measurement. Applying this method to the same 9,105 runs increased the number of results that met every pooling rule from 13 to 22, about 69% more.\n“This is what we built Sqale for. Together with JPMorganChase, we put logical qubits to work on a decision that matters every time a lender brings mortgage bonds to market,” said Pranav Gokhale, Chief Technology Officer and General Manager of Quantum Computing at Infleqtion. “As a portfolio grows, the choices multiply. Our goal is to help a trading team find a more valuable mix of loans in the time it has to price a deal.”\nThe joint paper, “Logical IQP circuits with in-place entangling gates on a neutral atom quantum processor,” describes the mortgage finance experiment. The best valid pooling sample reached 89.7% of the highest total value possible in the model. While quantum advantage is not expected at the scale of a test with nine simulated loans and three pools, the experimental results measure the potential for quantum computers to encode datasets of financial relevance.\nThe JPMorganChase collaboration extends Infleqtion’s work with industry partners into mortgage finance. With NVIDIA and university researchers, Infleqtion used logical qubits to calculate the lowest energy of a model of interacting electrons, reducing the relative error from 13% to 2.3% on the same quantum computer. With Eaton, Infleqtion is studying how utilities could anticipate cascading outages when several parts of the power grid fail at once.\nInfleqtion’s next target is 100 logical qubits by 2028. Gokhale will present “What It Takes to Run a Real Workload on 30 Logical Qubits” at Q2B in Chicago on December 10, 2026.\nYou're in. Check your inbox for a welcome email.\nKeep track of everything going on in the Quantum Technology Market. In one place.\nMohib Ur Rehman\nGet the latest research, company news, and market intelligence every week.",
+ "text_kind": "full",
+ "content_hash": "51dccb6d83f8e1fd",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.research",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "leaders-people",
+   "micro_topic": "leaders-people.researchers",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

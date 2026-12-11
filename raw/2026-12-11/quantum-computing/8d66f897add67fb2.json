@@ -1,0 +1,32 @@
+{
+ "id": "8d66f897add67fb2",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.15807",
+ "title": "Performant Generative AI with Quantum Priors",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-11T05:00:00+00:00",
+ "fetched_at": "2026-12-11T06:03:04+00:00",
+ "summary": "arXiv:2612.15807v1 Announce Type: new Abstract: Quantum systems can represent complex, multimodal probability distributions, making them promising candidates for use as priors in generative models. Among current quantum computing platforms, quantum annealing processors are particularly attractive for their large scale and demonstrated access to spin-glass distributions that are hard to reproduce classically. Here we use these distributions as a generative resource within an image autoencoder and demonstrate competitive performance. The priors are prepared over a wide range of annealing times on a 4096-qubit subgraph of an Advantage2 quantum annealer. Incorporating such a large-scale, non-Boltzmann prior into an advanced generative framework required several technical innovations, including Hamiltonian-informed bridges, distribution matching across mixed continuous and discrete spaces, and a projected discriminator. Our model achieves considerably lower Fr\\'echet Inception Distance (FID",
+ "text": "Quantum Physics\n  [Submitted on 9 Dec 2026]\nTitle:Performant Generative AI with Quantum Priors\nView PDF HTML (experimental)\n            Abstract:Quantum systems can represent complex, multimodal probability distributions, making them promising candidates for use as priors in generative models. Among current quantum computing platforms, quantum annealing processors are particularly attractive for their large scale and demonstrated access to spin-glass distributions that are hard to reproduce classically. Here we use these distributions as a generative resource within an image autoencoder and demonstrate competitive performance. The priors are prepared over a wide range of annealing times on a 4096-qubit subgraph of an Advantage2 quantum annealer. Incorporating such a large-scale, non-Boltzmann prior into an advanced generative framework required several technical innovations, including Hamiltonian-informed bridges, distribution matching across mixed continuous and discrete spaces, and a projected discriminator. Our model achieves considerably lower Fréchet Inception Distance (FID) than a Bernoulli-prior baseline and is competitive with the state-of-the-art across multiple image datasets. For the studied priors, performance is best at annealing times where coherent evolution dominates the generation of critical correlations, so the quantum prior behaves more like a Born machine than a Boltzmann machine. To explain this, we introduce the correlation capacity, a spectral measure of the structure and effective dimensionality of the correlations available for encoding information, and show that it captures the observed behavior of FID vs annealing time.\n    \nCurrent browse context:\nquant-ph\n    Change to browse by:\n    \n  \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "67c478681281a1f0",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

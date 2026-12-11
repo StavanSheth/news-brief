@@ -1,0 +1,32 @@
+{
+ "id": "c07bbdf992278a79",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.15906",
+ "title": "Phantom-Vertex QAOA",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-11T05:00:00+00:00",
+ "fetched_at": "2026-12-11T06:03:04+00:00",
+ "summary": "arXiv:2612.15906v1 Announce Type: new Abstract: We introduce Phantom-Vertex QAOA (PV-QAOA), a QAOA variant that augments the phase separator with one auxiliary vertex and weighted couplings to an original problem instance while evaluating solutions using only the original objective. This separation preserves the optimization problem while expanding the state-preparation ansatz. At QAOA depth 1 for MaxCut, we derive a closed-form edge expectation and establish a constant approximation ratio separation on star graphs. After finding no empirical evidence of an improvement for general families of graphs from real, uniform phantom-edge weights, we optimize layer-independent, nonuniform phantom-edge weights in noiseless statevector simulations of 20 connected 12-node Erd\\H{o}s--R\\'enyi graphs. At depth 1, learned-weight PV-QAOA numerically attains an approximation ratio of 1 on all tested instances. Rather than a quantum advantage, we attribute these results to the effective encoding of opti",
+ "text": "Quantum Physics\n  [Submitted on 9 Dec 2026]\nTitle:Phantom-Vertex QAOA\nView PDF HTML (experimental)\n            Abstract:We introduce Phantom-Vertex QAOA (PV-QAOA), a QAOA variant that augments the phase separator with one auxiliary vertex and weighted couplings to an original problem instance while evaluating solutions using only the original objective. This separation preserves the optimization problem while expanding the state-preparation ansatz. At QAOA depth 1 for MaxCut, we derive a closed-form edge expectation and establish a constant approximation ratio separation on star graphs. After finding no empirical evidence of an improvement for general families of graphs from real, uniform phantom-edge weights, we optimize layer-independent, nonuniform phantom-edge weights in noiseless statevector simulations of 20 connected 12-node Erdős--Rényi graphs. At depth 1, learned-weight PV-QAOA numerically attains an approximation ratio of 1 on all tested instances. Rather than a quantum advantage, we attribute these results to the effective encoding of optimal solutions in the learned couplings between the phantom vertex and the original graph vertices.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "0c58fbfbc27211ef",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

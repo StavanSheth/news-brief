@@ -1,0 +1,26 @@
+{
+ "id": "b38a8fad6aedf507",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+ "title": "AWS Advanced Rust Driver Wrapper is generally available",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-10T19:00:00+00:00",
+ "fetched_at": "2026-12-11T06:03:04+00:00",
+ "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS Identity and Access Management (IAM). The AWS Advanced Rust Driver Wrapper builds on top of the community tokio-postgres (PostgreSQL) and SQLx (PostgreSQL and MySQL) drivers to provide enhanced functionality beyond standard database connectivity. The wrapper is natively integrated with Aurora and RDS databases, enabling it to monitor database cluster status and quickly connect to newly promoted writers during unexpected failures that trigger database failovers. Furthermore, the wrapper preserve",
+ "text": "AWS Advanced Rust Driver Wrapper is generally available\nThe Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS Identity and Access Management (IAM).\nThe AWS Advanced Rust Driver Wrapper builds on top of the community tokio-postgres (PostgreSQL) and SQLx (PostgreSQL and MySQL) drivers to provide enhanced functionality beyond standard database connectivity. The wrapper is natively integrated with Aurora and RDS databases, enabling it to monitor database cluster status and quickly connect to newly promoted writers during unexpected failures that trigger database failovers. Furthermore, the wrapper preserves the API of the underlying community driver, so you can adopt it with minimal changes to your application code. It also includes optional connection pooling through deadpool.\nThe driver is available as an open-source project under the Apache 2.0 license. Refer to the instructions on the GitHub repository to get started.",
+ "text_kind": "full",
+ "content_hash": "d027d4d25f9b7e6e",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

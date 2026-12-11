@@ -1,0 +1,18 @@
+{
+ "id": "yt-4nqAwz7TXtE",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=4nqAwz7TXtE",
+ "title": "Modern AI Engineering: Prompting, RAG & Agents | Stanford CS230 Lecture 8 with Kian Katanforoosh",
+ "source_id": "yt-UCBa5G_ESCn8Yd4vw5U-gIcg",
+ "source": "Stanford Online",
+ "tier": 3,
+ "domain": "research",
+ "published_at": "2026-12-10T21:00:24+00:00",
+ "fetched_at": "2026-12-11T06:04:18+00:00",
+ "description": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG\n\nWhy does a powerful language model still need so much engineering around it before it can power a real product? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh covers modern AI engineering, the methods that augment an off-the-shelf LLM. He walks through the limits of standalone models and context windows, prompt engineering (few-shot prompts, chain of thought, prompt chains, and LLM-as-judge), the trade-offs of fine-tuning, and retrieval-augmented generation (RAG). He then shows how AI agents are built from tools, execution loops, and a harness, how personal agents add proactivity, long-horizon work, memory, and autonomy, and how to evaluate agents before deployment.\n\nKey questions answered in this lecture:\nQ: Why do LLMs need to be augmented for real-world products?\nA: Katanforoosh points to gaps in domain knowledge, inconsistent style and format, ambiguity in task-specific judgments, and difficulty controlling outputs. Larger context windows do not fully solve this, because in needle-in-a-haystack tests models tend to find facts at the beginning or end of a long input more reliably than in the middle.\n\nQ: How do zero-shot, few-shot, chain-of-thought, and prompt-chain techniques differ?\nA: A few-shot prompt gives labeled examples that calibrate the model to your standard, and chain of thought asks it to reason step by step. A prompt chain splits a complex task into stages so each prompt can be tested and improved separately, using evals that can include an LLM acting as judge.\n\nQ: Why is Katanforoosh cautious about fine-tuning, and how does RAG help?\nA: Fine-tuning needs labeled data, risks catastrophic forgetting, and may have to be repeated when a better foundation model arrives, while few-shot prompts carry over to new models. RAG embeds a curated knowledge base, retrieves the closest documents to a query, and adds them to the prompt, which keeps answers grounded, current, and traceable to sources.\n\nQ: How do tools, execution loops, and a harness turn an LLM into an agent?\nA: Using a flight-booking example, he shows an LLM calling tools such as flight search and calendar access in a reason-and-act loop, adjusting when a search fails. The harness is the infrastructure around the model that supplies memory, permissions, spending limits, execution state, and human approval, which can be deterministic rules or confidence-based.\n\nQ: How do personal agents handle proactivity, memory, and autonomy?\nA: Agents can act on schedules or event triggers, run long tasks by preserving state and resuming after human approval, and keep separate short-term and long-term memory because loaded context costs tokens. Katanforoosh describes autonomy as a mix of tool-level permissions, policy enforcement, and knowing when to escalate to a human.\n\nQ: How do you evaluate an AI agent before deploying it to many users?\nA: He frames evaluation around three questions: did the ",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "2ac56fe3b77a6c22",
+ "countries": []
+}

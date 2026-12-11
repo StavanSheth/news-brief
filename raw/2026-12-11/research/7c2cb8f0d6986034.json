@@ -1,0 +1,32 @@
+{
+ "id": "7c2cb8f0d6986034",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.15922",
+ "title": "Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-11T05:00:00+00:00",
+ "fetched_at": "2026-12-11T06:03:04+00:00",
+ "summary": "arXiv:2612.15922v1 Announce Type: new Abstract: Open quantum systems govern dissipation, relaxation, and nonequilibrium transport, making their simulations a key computational primitive in quantum computing. Although quantum processors avoid exponential classical density-matrix scaling by realizing dissipation via ancilla coupling and reset, practical steady-state preparation is limited by entangling-gate overhead, circuit depth, ancilla control routing, and statistical sampling costs. Here, we benchmark and optimize digital quantum circuits for preparing stationary populations and transport currents in boundary-driven open spin chains. Comparing coherent shared-label dilations, dynamic feed-forward circuits, and rate-weighted randomized dissipation, we show that sampling one compensated boundary jump per step yields an endpoint-local, N+2-qubit Lie-Trotter circuit with markedly lower two-qubit gate and reset overhead.To further compress circuit depth, we introduce an offline warped-co",
+ "text": "Quantum Physics\n  [Submitted on 10 Dec 2026]\nTitle:Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps\nView PDF HTML (experimental)\n            Abstract:Open quantum systems govern dissipation, relaxation, and nonequilibrium transport, making their simulations a key computational primitive in quantum computing. Although quantum processors avoid exponential classical density-matrix scaling by realizing dissipation via ancilla coupling and reset, practical steady-state preparation is limited by entangling-gate overhead, circuit depth, ancilla control routing, and statistical sampling costs. Here, we benchmark and optimize digital quantum circuits for preparing stationary populations and transport currents in boundary-driven open spin chains. Comparing coherent shared-label dilations, dynamic feed-forward circuits, and rate-weighted randomized dissipation, we show that sampling one compensated boundary jump per step yields an endpoint-local, N+2-qubit Lie-Trotter circuit with markedly lower two-qubit gate and reset this http URL further compress circuit depth, we introduce an offline warped-cosine time-step schedule validated by exact covariance propagation, which pairs coarse initial steps for fast relaxation with fine final steps to suppress stationary bias-cutting step counts by over 80% (up to 85.6% at N=100) for non-equilibrium steady states and transferring effectively to interacting XXZ chains. Combining resource scaling through N=100 with ten-site IBM-Phoenix experiments, we demonstrate the trade-offs between per circuit compression, sampling overhead, and observable-dependent error mitigation.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "6854aac3b1a03b72",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

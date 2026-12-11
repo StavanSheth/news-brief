@@ -1,0 +1,26 @@
+{
+ "id": "0955ead070f34ded",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.15947",
+ "title": "Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-11T05:00:00+00:00",
+ "fetched_at": "2026-12-11T06:03:04+00:00",
+ "summary": "arXiv:2612.15947v1 Announce Type: new Abstract: Calibration-based noisy simulators are a common way to predict how a circuit will run on quantum hardware. We test that prediction on two IBM Heron processors and IQM Garnet, running twelve circuits from four families (GHZ, Bernstein-Vazirani, Grover, QFT round trip) in seven sessions over five weeks and simulating every job with the calibration captured at submission. The simulator over-predicts fidelity on all three devices, by 0.085 to 0.114 on average (95% confidence intervals exclude zero), and the gap grows with two-qubit gate count, reaching 0.30 on QFT circuits. The device ranking was the same in every session, while session-to-session variation was significant on both IBM devices and only weakly related to calibration values. The estimated success probability, computed from calibration alone, predicts held-out fidelity nearly as well as the simulator (mean absolute error 0.085 vs. 0.079), and rescaling two error rates per device,",
+ "text": "Quantum Physics\n  [Submitted on 10 Dec 2026]\nTitle:Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions\nView PDF HTML (experimental)\n            Abstract:Calibration-based noisy simulators are a common way to predict how a circuit will run on quantum hardware. We test that prediction on two IBM Heron processors and IQM Garnet, running twelve circuits from four families (GHZ, Bernstein-Vazirani, Grover, QFT round trip) in seven sessions over five weeks and simulating every job with the calibration captured at submission. The simulator over-predicts fidelity on all three devices, by 0.085 to 0.114 on average (95% confidence intervals exclude zero), and the gap grows with two-qubit gate count, reaching 0.30 on QFT circuits. The device ranking was the same in every session, while session-to-session variation was significant on both IBM devices and only weakly related to calibration values. The estimated success probability, computed from calibration alone, predicts held-out fidelity nearly as well as the simulator (mean absolute error 0.085 vs. 0.079), and rescaling two error rates per device, fitted on the first three sessions, roughly halves the simulator's error on the four later ones. Raw data and code are openly available.\n    \nSubmission history\nFrom: Asif Mohammed Saad [view email]\n[v1] Thu, 10 Dec 2026 00:51:37 UTC (622 KB)\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "c46d0973ea1a4aa9",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "45f4a2f375f02dd3",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.15508",
+ "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-11T05:00:00+00:00",
+ "fetched_at": "2026-12-11T06:03:04+00:00",
+ "summary": "arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry. Putting the complete registry in the context window, together with an explicit statement that it is exhaustive, removes false denial of real tools (71% -> 0% for the base model, 76% -> 5% for its domain fine-tune, p 54%, p = 0.14; 3% -> 5%, p = 0.72). The information is present, legible and declared complete, and the model does not use it for the one operation that requires it. A list a model may read is not a lookup. We establish this against the alternative of training. Across four rounds of contrastive SFT and one DPO round, abstention on plausible fakes plateaus at 4-14% against 43% [33,52] for the un-specialized base model (n=109, LLM-judge-labeled and validated against human labels at kappa = 0.73), and the effect r",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 22 Aug 2026]\nTitle:A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication\nView PDF HTML (experimental)\n            Abstract:Every production tool-calling stack validates tool names against a registry, so \"check\nthe list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery\nagent over an authoritative 41-tool registry. Putting the complete registry in the\ncontext window, together with an explicit statement that it is exhaustive, removes false\ndenial of real tools (71% -> 0% for the base model, 76% -> 5% for its domain fine-tune,\np <= 2e-11) -- and leaves fabrication of non-existent tools statistically unchanged\n(43% -> 54%, p = 0.14; 3% -> 5%, p = 0.72). The information is present, legible and\ndeclared complete, and the model does not use it for the one operation that requires it.\nA list a model may read is not a lookup. We establish this against the alternative of\ntraining. Across four rounds of contrastive SFT and one DPO round, abstention on\nplausible fakes plateaus at 4-14% against 43% [33,52] for the un-specialized base model\n(n=109, LLM-judge-labeled and validated against human labels at kappa = 0.73), and the\neffect reproduces on a second, independently built agent at 14B (46% against 0/109).\nEach repair closes one surface cue -- phrasing, then morphology, then fake-name texture\n-- only for the model to re-anchor on the next: shortcut learning, in staged form. A\nzero-training retrieval gate that resolves the referenced entity against the registry\nbefore the model answers abstains on every probe, with no false refusals on the held-out\nreal entities we measured. We report what the aggregate hides -- the erosion is\nnear-total on obvious nonsense, large but partial on plausible invented tool names, and\nstatistically absent on non-existent parameters of real tools -- and that deterministic\nstring-match scorers misjudge abstention in both directions, so faithful evaluation\nrequires human or LLM judgment.\nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "42413a2ac22d3d22",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
