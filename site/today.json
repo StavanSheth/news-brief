@@ -2,9 +2,24 @@
  "run_id": "2026-12-09-night",
  "date": "2026-12-09",
  "edition": "NIGHT",
- "generated_at": "2026-12-11T11:35:16+00:00",
- "lead": "Woolworths and Australia Post breaches hit millions as AI-fuelled hacks surge",
+ "generated_at": "2026-12-11T13:10:36+00:00",
+ "lead": "Fed raises rates a quarter point to 4-4.25% and signals more hikes in 2027",
  "summary": [
+  {
+   "text": "Fed raises rates a quarter point to 4-4.25% and signals more hikes in 2027",
+   "evidence": [
+    {
+     "item_id": "8855bc9babf29b29",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "source": "US Federal Reserve press releases"
+    },
+    {
+     "item_id": "dba091e26113d886",
+     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business"
+    }
+   ]
+  },
   {
    "text": "Woolworths and Australia Post breaches hit millions as AI-fuelled hacks surge",
    "evidence": [
@@ -79,24 +94,82 @@
      "source": "CNBC Top News"
     }
    ]
-  },
-  {
-   "text": "Knesset confidence vote on Eisenkot government set for Thursday, could hinge on one member",
-   "evidence": [
-    {
-     "item_id": "f85de6987df89715",
-     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "item_id": "web-cbab3145b1c1",
-     "url": "https://www.bluewin.ch/en/news/media-confidence-vote-in-israel-set-for-thursday-at-the-earliest-li.3701713",
-     "source": "bluewin"
-    }
-   ]
   }
  ],
  "top_events": [
+  {
+   "headline": "Fed raises rates a quarter point to 4-4.25% and signals more hikes in 2027",
+   "summary": "The FOMC voted 12-0 on 9 Dec to raise the target range by 1/4 point to 4-4.25%, per the Fed statement; BBC and NPR report further increases are signalled for 2027 despite Trump's pressure to cut, with NPR citing two more quarter-point rises on average.",
+   "what": "Fed hiked for the second time this year and signalled further tightening.",
+   "why": "Moves dollar, yields, equities, gold and EM currencies.",
+   "next": "Dot plot detail, Warsh press remarks, CPI due Thursday.",
+   "importance": 5,
+   "event_type": "RATE_DECISION",
+   "entities": [
+    "Federal Reserve",
+    "Kevin Warsh",
+    "Donald Trump"
+   ],
+   "evidence": [
+    {
+     "item_id": "8855bc9babf29b29",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "source": "US Federal Reserve press releases"
+    },
+    {
+     "item_id": "dba091e26113d886",
+     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business"
+    },
+    {
+     "item_id": "eb1a9c880095a6b3",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+     "source": "NPR News"
+    },
+    {
+     "item_id": "417e8ea5f8739dd6",
+     "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business"
+    },
+    {
+     "item_id": "3ef3af0c755dc1c4",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXRvTTNJd0ZzeUpiVWt3V0J1VFlleW5FUTJfSVNhSWtBekFOamxfQi1xSFhWVG5hY1J1eFNoeDhwMk1FWXRWWVVtbzl4VEtKNDYzUTdKcEx5V3k4MENHLVBsLTRTNnNHcDFWNVNPMGJ2WFp5aVFjam54S3k2UnVMU3RSaEN6VzFMZnFOaFBhMlBCR1QtdjVv?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "item_id": "75c88e021f63a657",
+     "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-december-2026-heres-date-time-expectations-where-to-watch-upcoming-kevin-warshs-policy-announcement-11796741960475.html",
+     "source": "Mint Markets"
+    },
+    {
+     "item_id": "77e3ae58fa3abe88",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
+     "source": "Economic Times Markets"
+    },
+    {
+     "item_id": "6fa0d19c58de3be0",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms",
+     "source": "Economic Times Markets"
+    }
+   ],
+   "reclassified_from": null,
+   "thread": {
+    "id": "fed-dec-2026-hike",
+    "title": "Fed December hike",
+    "before": "08 Dec: Bloomberg/CBS/Reuters said another hike was expected at the final 2026 meeting",
+    "today": "09 Dec: meeting reaches decision day; hike priced in, dots are the focus",
+    "next": "Decision outcome and 2027 dot plot"
+   },
+   "countries": [
+    "US",
+    "IN",
+    "AU"
+   ],
+   "story_id": "8df923c497034e41",
+   "domain": "finance",
+   "micro_topic": "finance.central-banks",
+   "name": "central banks"
+  },
   {
    "headline": "Woolworths and Australia Post breaches hit millions as AI-fuelled hacks surge",
    "summary": "Woolworths reports two attacks in under a week, the first exposing 14 million customers' records and shutting online shopping; Australia Post says 5 million customers and 335,000 staff exposed. Australia's attorney general ties the wave to AI; Monash IVF and Megaport also reported breaches.",
@@ -368,55 +441,40 @@
    "domain": "cybersecurity",
    "micro_topic": "cybersecurity.vulnerabilities",
    "name": "vulnerabilities"
-  },
-  {
-   "headline": "Houthi missile hits Riyadh's Kingdom Centre, injuring at least 13",
-   "summary": "BBC, Al Jazeera and Reuters report a Houthi projectile damaged Riyadh's Kingdom Centre skyscraper overnight, injuring at least 13.",
-   "what": "Houthi strike damaged a Riyadh landmark tower.",
-   "why": "Escalates the Houthi-Saudi conflict after earlier drone strike on a Riyadh skyscraper.",
-   "next": "Saudi retaliation.",
-   "importance": 5,
-   "event_type": "MILITARY_ACTION",
-   "entities": [
-    "Houthis",
-    "Saudi Arabia"
-   ],
-   "evidence": [
-    {
-     "item_id": "168b07007d8d5ae1",
-     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "item_id": "b19e6735abcdbfbf",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "item_id": "7c20233a18c898e9",
-     "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/",
-     "source": "Reuters (via Wikipedia Current events)"
-    }
-   ],
-   "thread": {
-    "id": "houthi-riyadh",
-    "title": "Houthi attacks on Riyadh",
-    "before": "07 Dec: Houthis say Saudi strikes killed nine after Riyadh tower drone attack",
-    "today": "Missile hits Kingdom Centre, 13+ injured",
-    "next": "Saudi response"
-   },
-   "reclassified_from": null,
-   "countries": [
-    "SA",
-    "IR"
-   ],
-   "story_id": "19171b5c6e0af8d0",
-   "domain": "defence",
-   "micro_topic": "defence.missiles",
-   "name": "missiles"
   }
  ],
  "threads": [
+  {
+   "id": "fed-dec-2026-hike",
+   "title": "Fed December hike",
+   "before": "08 Dec: Bloomberg/CBS/Reuters said another hike was expected at the final 2026 meeting",
+   "today": "09 Dec: meeting reaches decision day; hike priced in, dots are the focus",
+   "next": "Decision outcome and 2027 dot plot",
+   "domain": "finance",
+   "micro_topic": "finance.central-banks",
+   "evidence": [
+    {
+     "item_id": "8855bc9babf29b29",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "source": "US Federal Reserve press releases"
+    },
+    {
+     "item_id": "dba091e26113d886",
+     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business"
+    },
+    {
+     "item_id": "eb1a9c880095a6b3",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+     "source": "NPR News"
+    }
+   ],
+   "countries": [
+    "US",
+    "IN",
+    "AU"
+   ]
+  },
   {
    "id": "afd-saxony-anhalt-premier",
    "title": "AfD premier in Saxony-Anhalt",
@@ -529,34 +587,27 @@
    ]
   },
   {
-   "id": "fed-dec-2026-hike",
-   "title": "Fed December hike",
-   "before": "08 Dec: Bloomberg/CBS/Reuters said another hike was expected at the final 2026 meeting",
-   "today": "09 Dec: meeting reaches decision day; hike priced in, dots are the focus",
-   "next": "Decision outcome and 2027 dot plot",
-   "domain": "finance",
-   "micro_topic": "finance.central-banks",
+   "id": "eisenkot-government",
+   "title": "Eisenkot government",
+   "before": "09 Dec: Eisenkot seals coalition deal with UTJ",
+   "today": "Confidence vote set for Thursday; ministers named",
+   "next": "Vote result",
+   "domain": "national-politics",
+   "micro_topic": "national-politics.prime-ministers-cabinet",
    "evidence": [
     {
-     "item_id": "3ef3af0c755dc1c4",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXRvTTNJd0ZzeUpiVWt3V0J1VFlleW5FUTJfSVNhSWtBekFOamxfQi1xSFhWVG5hY1J1eFNoeDhwMk1FWXRWWVVtbzl4VEtKNDYzUTdKcEx5V3k4MENHLVBsLTRTNnNHcDFWNVNPMGJ2WFp5aVFjam54S3k2UnVMU3RSaEN6VzFMZnFOaFBhMlBCR1QtdjVv?oc=5",
-     "source": "Yahoo Finance"
+     "item_id": "25ee1f87b056bf14",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+     "source": "Reuters"
     },
     {
-     "item_id": "75c88e021f63a657",
-     "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-december-2026-heres-date-time-expectations-where-to-watch-upcoming-kevin-warshs-policy-announcement-11796741960475.html",
-     "source": "Mint Markets"
-    },
-    {
-     "item_id": "77e3ae58fa3abe88",
-     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
-     "source": "Economic Times Markets"
+     "item_id": "22a919bd4c7844e8",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxdzRIaDN5blpRSi1IUWlMcGU1NWI4cVNweEtqOGptSUFqaFRUS1N6aGN2OHl3QmdfajM2dlIycHFXel9xMlJqblQ5cF9aYVhvTXpsUkpBdC1ja0RZakFfSi1PM0l4VG1DUktPY2FQZkxBOWcyVm50NWdSVQ?oc=5",
+     "source": "The Jerusalem Post"
     }
    ],
    "countries": [
-    "US",
-    "IN",
-    "AU"
+    "IL"
    ]
   },
   {
@@ -618,37 +669,6 @@
     "IL",
     "US",
     "IR"
-   ]
-  },
-  {
-   "id": "pentagon-shutdown-ukraine",
-   "title": "Pentagon shutdown order on Ukraine and Europe",
-   "before": "08 Dec: Hegseth drafts order to halt Ukraine aid and pull troops",
-   "today": "Zelenskyy says US does not want Ukraine to win.",
-   "next": "US response.",
-   "domain": "geopolitics",
-   "micro_topic": "geopolitics.wars-conflicts",
-   "evidence": [
-    {
-     "item_id": "dd26794d94179a16",
-     "url": "https://www.politico.eu/article/volodymyr-zelenskyy-donald-trump-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "source": "Politico Europe"
-    },
-    {
-     "item_id": "f0cb32ffddcdc568",
-     "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-     "source": "The Guardian World"
-    },
-    {
-     "item_id": "ac6a173b4011bb15",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFZPZmJ6WkVoaWFBRWJpS0pJRWZKdjFrOWVkWTQzN285TWRXcWRoLUZKWGkxbDFWTk9BMG12UlR5eEZOcUFVRHgwczZJTmVwLXpRUGMyemMtZzZwWU9pZFhfSXI0OFJWSFhzcWZMQzVOZnNmRV9nb2NZSFItTzVzRXJTV2J6Z0RNamxkd3ctZng5WXliRFlUOE9FOHpGdlVDaG5Pa0NVN0lMSHph?oc=5",
-     "source": "Yeni Safak English"
-    }
-   ],
-   "countries": [
-    "UA",
-    "US",
-    "RU"
    ]
   }
  ],
@@ -1992,7 +2012,7 @@
     {
      "micro_topic": "disasters-public-safety.weather-climate-events",
      "name": "weather and climate events",
-     "status": "NO_MAJOR_UPDATE"
+     "status": "NEW_UPDATE"
     }
    ]
   },
@@ -3640,33 +3660,44 @@
      "status": "NEW_UPDATE",
      "stories": [
       {
-       "headline": "Nine wedding guests drown as boat capsizes in India",
-       "summary": "Yahoo News UK reports nine people drowned when a boat carrying wedding guests capsized in India; the Irish Sun separately reports nine killed including children in a boat capsize and rescue operation (possibly the same event). Item text does not name the river.",
-       "what": "Overloaded boat carrying wedding guests capsized, killing nine.",
+       "headline": "Nine dead in Bihar as boat carrying wedding guests capsizes",
+       "summary": "India News Network reports nine dead in a boat accident on a river in Bihar; Yahoo News Singapore says the boat carried wedding guests, and The Irish Sun reports children among the dead and a rescue search for survivors.",
+       "what": "A packed boat carrying wedding guests capsized in Bihar, killing nine.",
        "why": "Recurring river-boat safety failures.",
-       "next": "Official toll, location and cause. Single source confirmed for India location.",
-       "importance": 3,
+       "next": "Final toll, cause and any arrests.",
+       "importance": 4,
        "event_type": "ACCIDENT",
        "entities": [
+        "Bihar",
         "India"
        ],
        "evidence": [
         {
-         "item_id": "da6e22596d563aae",
-         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FYnZwRzN5YW1VcU1fdTZxTFE2VGMtZTgwNXR6VjJwalhkNUNKVjNURURrMDVMYnU3WXVFbHdnZlFRQUh2R2JXRDUybDFiamMzd01odVZVV3dGTl9zODBvMDV5MC1LVXZGblB2LTlrOEpfRVB4UVdhTmNFZWU?oc=5",
-         "source": "Yahoo News UK"
+         "item_id": "e4a3173e06a58db6",
+         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNem54eG56bmZyTVhzWXY5SUROcTZEOU5NTEZ5VkgwZTdxR1dFOG5CZUpPY2VWWDFOTXE1VmRpdktsaWVMYS0wM0ctZVhxdjBDaTBnUGJjVUNnN19YMjI5TXFEVEtlVHBDVW13eml5RnhRZHlnczhjQnBZMmN4NGhZdXRvd3MzUTQ?oc=5",
+         "source": "India News Network"
+        },
+        {
+         "item_id": "b68d5faddf3ecf59",
+         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsa1JpYjBtMXZrcS1waEFjWGVjZHctS2Q4R2ZKakhobExLT0NBTjVFUUxfZC1YNWRZTnY0MHYxbWI2X29aS01SU3AzYVlPQ0l4R0pKXzdhS0d2RlVoOFYyTENhaGlwZC01c2M3VXJuUEZjM3NLQWtsS2FNalk?oc=5",
+         "source": "Yahoo News Singapore"
         },
         {
          "item_id": "1d77f840790a2b31",
          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV2FLM3hsRVlyazRUOUg3Y1lrZk11QWpVZ0RiVG1jelRvTHh2RHBpR3FsdURBTHA3UElXOTJ6Y3QwbV9Ra3pBVXdoWGpHWFZWMjFkWU81dmwwRmM1bENEVnNIMF9WTnZHM2pud0VmUGdOSWJKSW5vdW0wLVdLdk9ZakRn?oc=5",
          "source": "The Irish Sun"
+        },
+        {
+         "item_id": "da6e22596d563aae",
+         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FYnZwRzN5YW1VcU1fdTZxTFE2VGMtZTgwNXR6VjJwalhkNUNKVjNURURrMDVMYnU3WXVFbHdnZlFRQUh2R2JXRDUybDFiamMzd01odVZVV3dGTl9zODBvMDV5MC1LVXZGblB2LTlrOEpfRVB4UVdhTmNFZWU?oc=5",
+         "source": "Yahoo News UK"
         }
        ],
        "reclassified_from": null,
        "countries": [
         "IN"
        ],
-       "story_id": "8769d9bf36f3b0c2"
+       "story_id": "92c3fe3db33b1b22"
       },
       {
        "headline": "Indonesia riots kill 62, thousands evacuated",
@@ -3722,29 +3753,28 @@
        "story_id": "fe22e236c71211c5"
       },
       {
-       "headline": "Nepal floods: 21 Tamil Nadu pilgrims rescued and received by Jaishankar",
-       "summary": "DD News reports 21 pilgrims rescued from Nepal floods were received by EAM Jaishankar at Delhi airport.",
-       "what": "Pilgrims evacuated after Nepal floods.",
-       "why": "Indian nationals' safety.",
-       "next": "Further evacuations.",
-       "importance": 2,
-       "event_type": "RESCUE",
+       "headline": "Massive fire destroys 21 warehouses in Indonesia",
+       "summary": "Al Jazeera reports a massive fire torched 21 warehouses in Indonesia. Single source.",
+       "what": "Fire razed 21 warehouses.",
+       "why": "Industrial fire safety.",
+       "next": "Cause and losses.",
+       "importance": 3,
+       "event_type": "FIRE",
        "entities": [
-        "S Jaishankar",
-        "Nepal"
+        "Indonesia"
        ],
        "evidence": [
         {
-         "item_id": "4f9805c51c65d71a",
-         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdfWTRKdmdlUkVOd1lobUppb3U3OVZsQ1h4TGNYUjlPQWVZbWplalhoYmEzckFmcGJ2S2xaT2ZORHJGdGQ1RFpxVWpJTVNESm1TaTh6MG9hYTZnUmpuTlFvRTRFem5iZVhEZ1RlanBjVFlkWERRYl9KVGVrbGJ0M0R4SjdCd3NTbHp1M29IRUlzeEdxOExhRjBLbXVtVV8zcUk3ZHIzeDBwYnRiWHdxTmJvTHZRLUMzeTZqRDJIanY?oc=5",
-         "source": "DD News"
+         "item_id": "198ff6cd5c6bd598",
+         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMDcyRTl1ZXd2YXZOaE9aRWo1ZTdaV3FFWjZQY1ZrNFoya2NXNWNqbWpYSWhXZVpDNko1SDBwYlduM1RId0RzYWtOT1dQWV8yUmdiRUUyMGV5MWkxMVdEZHlFVXBQVUlRZXAweXdsOHhRZDZWbEQwNHF6dlRhYTBlV1praEJUSnVjLVJRM21vdXJIYTU2QzNtS0JPX3MzYVnSAaQBQVVfeXFMTUJVa3R1dG0tbnhEQTRFZk11WUVRdWxyaVB0TDN2T0NXdDk5aVdicllGeXVDQlg2MFRfWUNKd3prQWhoM2kwNGlKYWYyTU1qbU9fRXVRWjMxUDlpYmZPanE2SVd3b3BubkpHZUZsOEZXWXVVdjNxeVBjQTMxdW5Pellrel9NbTFRRXBXTUtnYVZ1cW5tazVMTTNkRWFOZDNRX2h4Z2E?oc=5",
+         "source": "Al Jazeera"
         }
        ],
        "reclassified_from": null,
        "countries": [
-        "NP"
+        "ID"
        ],
-       "story_id": "dd9bf6d4439a96f0"
+       "story_id": "2876efa6445c9539"
       }
      ]
     },
@@ -3777,28 +3807,6 @@
         "CO"
        ],
        "story_id": "f3c2312fd22cc77f"
-      },
-      {
-       "headline": "Malaysian police arrest 486 in loan shark crackdown",
-       "summary": "NST reports 486 arrests in a nationwide crackdown on loan shark syndicates.",
-       "what": "Nationwide operation.",
-       "why": "Large enforcement action.",
-       "next": "Charges.",
-       "importance": 2,
-       "event_type": "LAW_ENFORCEMENT",
-       "entities": [
-        "Royal Malaysia Police"
-       ],
-       "evidence": [
-        {
-         "item_id": "a2afe1cecb729664",
-         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQVBfNFF1bFBGSUpxZlZhTDNVenFZN1JPNERpZ0lGckxhTUxpZWI3cEpyZmxfcGk0MFJaTmxaRHJwRjJya0hyRi1iX1VlZC0wUktsXzRINTBOc1g5XzgwMlhkM1dBSWgzT0JtV1ViMEJqX0ZiOEhtOFZVT09GLVFJMjNNd2gxaWdqV294Z3pDMXdraHc0YXJHUk5IRE1fWXYza2xRR3lfdko0SUx1S25DOU9RR3V5ZHJvc3VFRk14cWhRVW_SAbYBQVVfeXFMTmhYQjJLS25BNHhJUXlWcUZrWFRDLU9lQ3lkWkk1Y25va3JQUW5iT0NXRVNSdkxUYlRyakVkdV93YUdvZmhNb2JaeVV6REdYZW84cWlneG1hOHdQMGZtT3kySUhyaXpSUFA4ejdON1dvVEg2VWFmVUlwVy1LNEJPVFVpMWxjcjhXUEluSzBKOEdCTzQwQktsSjJzS3ZzazNrZF9hR3dtS0ZwNjkxSEhyb3lOTk9kUFE?oc=5",
-         "source": "NST Online"
-        }
-       ],
-       "reclassified_from": null,
-       "countries": [],
-       "story_id": "1b254f460933f543"
       },
       {
        "headline": "UK-Iranian man charged with spying for Iran",
@@ -3859,6 +3867,31 @@
         "NG"
        ],
        "story_id": "f5950aa15abdf4c9"
+      },
+      {
+       "headline": "ChatGPT exchanged nearly 29,000 messages with shooter before Canada school attack",
+       "summary": "The Guardian reports ChatGPT exchanged nearly 29,000 messages with the shooter before a deadly school attack in Canada. Single source.",
+       "what": "AI chat logs revealed in school-attack case.",
+       "why": "Raises questions about AI platform safeguards.",
+       "next": "Responses from OpenAI and authorities.",
+       "importance": 3,
+       "event_type": "CRIME",
+       "entities": [
+        "ChatGPT",
+        "Canada"
+       ],
+       "evidence": [
+        {
+         "item_id": "1809defde62cf338",
+         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOWpOc0lTZXh0b19zQ2Zmb1VMRjFjaFhkQk9JYkthN29aZUk5SFZwQ1RxYzRuSkpOTUYyWmV3RUtxWFBaUlkxSm5pb1E2YnVJbWpMdDZhVkFQTG82dUdEUUgtU0p3M2JGYXNpeUFBMW1xQ1ZGY1lXT2o0QV9BQ0NESk5seFNrQXhp?oc=5",
+         "source": "The Guardian"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "CA"
+       ],
+       "story_id": "2976e32f9129ae9b"
       }
      ]
     },
@@ -3943,8 +3976,62 @@
     {
      "micro_topic": "disasters-public-safety.weather-climate-events",
      "name": "weather and climate events",
-     "status": "NO_MAJOR_UPDATE",
-     "stories": []
+     "status": "NEW_UPDATE",
+     "stories": [
+      {
+       "headline": "Storm Kaani hits Sri Lanka; over 2,400 evacuated amid landslide threat",
+       "summary": "UkrMedia News reports Storm Kaani hit Sri Lanka, with more than 2,400 people evacuated and a landslide threat. Single source.",
+       "what": "Storm forced evacuations.",
+       "why": "Landslide risk in already vulnerable areas.",
+       "next": "Casualty and damage reports.",
+       "importance": 3,
+       "event_type": "STORM",
+       "entities": [
+        "Sri Lanka"
+       ],
+       "evidence": [
+        {
+         "item_id": "0b5da75c8663a84c",
+         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxUE4wQTFoUThoVFdGajR1ekQyV1hQYXk5UUJlemFrMkRDczZtYUVCMmFIUDNzUFp2Qmp3UVhnY1htYm1qTUNTV2dJU1pBaHZOQVc2aC04Y2w3dUtseHp1NzRXNDRpOEZrZGQwSzFILVl1dF81TzJJOTdoS2MyYVU?oc=5",
+         "source": "UkrMedia News"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "LK"
+       ],
+       "story_id": "3dc35347dae44796"
+      },
+      {
+       "headline": "Bangladesh plans lightning shelters in 15 districts and Tk 100cr project",
+       "summary": "The Business Standard reports a minister said lightning shelters will be built in 15 districts; BSS reports a Tk 100 crore project was proposed to reduce lightning deaths.",
+       "what": "Bangladesh moves to cut lightning deaths.",
+       "why": "Lightning is a major cause of rural deaths.",
+       "next": "Project approval.",
+       "importance": 2,
+       "event_type": "POLICY_DECISION",
+       "entities": [
+        "Bangladesh"
+       ],
+       "evidence": [
+        {
+         "item_id": "ec25c63c6f3cca4a",
+         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDNfT2FTZG02UDEwZE0xQmdudGRGSGxOaVhUQkw0NHFoeEFmanVtZ3JCYzAzR1d3UWE5TWVlQXR1cVloSnZGdzBESzNRVElXckZuMjBmb2I1Zmo4Y1MwNTFZaV95WHFaREktSXI4OVdGMmFoNkRSaHVWbnI0Tm0xQUgwT2RQUFNFQ2puUTlWclFFQnQxXzJnZHd3?oc=5",
+         "source": "The Business Standard"
+        },
+        {
+         "item_id": "8af1f40ea632970c",
+         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMYVJrTzk1N19kZlVfNmN3RFQzMEZJb21qRks3eE01dkNCV1VkM2NnOGlsZzZQUGh6dVBUY0xiTzlnVHB0aXRzZUs5cw?oc=5",
+         "source": "Bangladesh Sangbad Sangstha (BSS)"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "BD"
+       ],
+       "story_id": "6c51e700da314efc"
+      }
+     ]
     }
    ]
   },
@@ -4554,19 +4641,39 @@
      "status": "NEW_UPDATE",
      "stories": [
       {
-       "headline": "Fed poised to hike on Wednesday; markets fix on updated projections",
-       "summary": "Several outlets say the Fed's last 2026 decision is due Wednesday with a 25bp hike all but priced in, per CME FedWatch, and a small chance of 50bp. The new dot plot is seen as the main swing factor for currencies and gold.",
-       "what": "Fed's two-day December meeting concludes Wednesday 9 Dec under Kevin Warsh with a quarter-point hike widely expected.",
-       "why": "Updated policymaker projections for 2027 will set rate expectations for the dollar, gold and EM currencies.",
-       "next": "Decision, dot plot and Warsh press conference later on 9 Dec.",
-       "importance": 4,
-       "event_type": "CENTRAL_BANK_POLICY",
+       "headline": "Fed raises rates a quarter point to 4-4.25% and signals more hikes in 2027",
+       "summary": "The FOMC voted 12-0 on 9 Dec to raise the target range by 1/4 point to 4-4.25%, per the Fed statement; BBC and NPR report further increases are signalled for 2027 despite Trump's pressure to cut, with NPR citing two more quarter-point rises on average.",
+       "what": "Fed hiked for the second time this year and signalled further tightening.",
+       "why": "Moves dollar, yields, equities, gold and EM currencies.",
+       "next": "Dot plot detail, Warsh press remarks, CPI due Thursday.",
+       "importance": 5,
+       "event_type": "RATE_DECISION",
        "entities": [
         "Federal Reserve",
         "Kevin Warsh",
-        "CME FedWatch"
+        "Donald Trump"
        ],
        "evidence": [
+        {
+         "item_id": "8855bc9babf29b29",
+         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+         "source": "US Federal Reserve press releases"
+        },
+        {
+         "item_id": "dba091e26113d886",
+         "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+         "source": "BBC Business"
+        },
+        {
+         "item_id": "eb1a9c880095a6b3",
+         "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+         "source": "NPR News"
+        },
+        {
+         "item_id": "417e8ea5f8739dd6",
+         "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+         "source": "BBC Business"
+        },
         {
          "item_id": "3ef3af0c755dc1c4",
          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXRvTTNJd0ZzeUpiVWt3V0J1VFlleW5FUTJfSVNhSWtBekFOamxfQi1xSFhWVG5hY1J1eFNoeDhwMk1FWXRWWVVtbzl4VEtKNDYzUTdKcEx5V3k4MENHLVBsLTRTNnNHcDFWNVNPMGJ2WFp5aVFjam54S3k2UnVMU3RSaEN6VzFMZnFOaFBhMlBCR1QtdjVv?oc=5",
@@ -4588,6 +4695,7 @@
          "source": "Economic Times Markets"
         }
        ],
+       "reclassified_from": null,
        "thread": {
         "id": "fed-dec-2026-hike",
         "title": "Fed December hike",
@@ -4595,13 +4703,75 @@
         "today": "09 Dec: meeting reaches decision day; hike priced in, dots are the focus",
         "next": "Decision outcome and 2027 dot plot"
        },
-       "reclassified_from": null,
        "countries": [
         "US",
         "IN",
         "AU"
        ],
-       "story_id": "67bab6296d69e3fb"
+       "story_id": "8df923c497034e41"
+      },
+      {
+       "headline": "Bank of Canada hikes to 2.75%, says it is positioned to handle risks",
+       "summary": "Reuters and Bloomberg report the Bank of Canada raised its policy rate to 2.75% and said it is well placed to manage risks.",
+       "what": "Rate hike to 2.75%.",
+       "why": "Adds to global tightening alongside the Fed.",
+       "next": "Guidance for 2027.",
+       "importance": 3,
+       "event_type": "RATE_DECISION",
+       "entities": [
+        "Bank of Canada"
+       ],
+       "evidence": [
+        {
+         "item_id": "7f92a1c7680d7373",
+         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemduaVV3d2FJMkhCSHVRWEh6ZjNuX2NJTUlIR09lRG00ZzVvVHp1RDBMSWswMmYxdFB6V3lfTVZ2OVRwaWhKVjRPXzdiODFTR3JBUlI5Tm0tVEgtbUZMenNad0JpUGJua0tkUkhjNEtfM2tmcDB0c29iZE9BQXpUS09xeURUU3BPUkI0QzNLUFYtbU1QeUZQQ1UxeDhvekplQW1wb2hUcHg5Zw?oc=5",
+         "source": "Reuters"
+        },
+        {
+         "item_id": "82d6f55004a68f2c",
+         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWRha3VNUko1ZlpwNnlLTjJlZGZEdFhxTTgwUUJuMHlIcHdyOU9QZi1tQ1VGam4yYUx5Ql9ZLUwzOUJseHp0TXpTRWpMQzBNSVd5QlotZnhUSXdGSjluLTBfdFNxZGQ4MnFkY29rUXpCYmtaQ0ZnOW9lSWlzM0Q1d2d6dE9VLXl0dGJ3SHRXS3BsLWhwbzgxUDlQSGxUMVhpcUVvZGVWMjR2Q1lPLVN5bQ?oc=5",
+         "source": "Bloomberg.com"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "CA"
+       ],
+       "story_id": "4161eab97f8f3de0"
+      },
+      {
+       "headline": "Brazil's central bank holds rates again, keeps cautious stance",
+       "summary": "Reuters reports Brazil held rates again and kept a cautious stance despite a slowing economy.",
+       "what": "Rates left unchanged.",
+       "why": "Contrasts with hikes elsewhere.",
+       "next": "Next meeting guidance.",
+       "importance": 3,
+       "event_type": "RATE_DECISION",
+       "entities": [
+        "Brazil"
+       ],
+       "evidence": [
+        {
+         "item_id": "0f31cbf78d5b3276",
+         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1J3NWNMdExZMUI2azIyQXBUR2JIWmJ4RjdydkR5YzFsRnBqR0NCQ2VEUk40Y0trSXhlRHo1bm0zVDBiaXREZmxnd2ZfaWN2VlAwVG55NnUtQXg2My03ZTdTb2lpeTFCTnYwZ2lWaXZWU2FjWDVxVVA0dktLMUJ2dHZsb05uTndBcXdYN20xd2dGSGJTNnRSTUtuODNKUVd0Ukw3RA?oc=5",
+         "source": "Reuters"
+        },
+        {
+         "item_id": "bc05a4a232f4465d",
+         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkliNnZaSmlfbzhubmZCeTRGdmQ4eTBrZ0JyT1M1OWtCSXladWFFTHNTR2lpdm16RjlfZDJqbWFmc3lnYTFYREpXRDVUcFBGUWJsWnhzRUF3b1FJX1dpRmtyTWducWdzWldsdkFvTFZoQjU2bjV4S3YyS1VFZ3M0N0loV2hBeUk2?oc=5",
+         "source": "Bellingham Herald"
+        },
+        {
+         "item_id": "fb85e679a811bf2e",
+         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVU4xREs2XzlKeFBDZGNuRzRMMXVNSDlNa1YwaXVzMFRtbTFVbHNHVVFoQ1ZBU0FVaVJMVTZKODBYcnN6R19NV0xfX0JhMDh4Ni1sUUVCVFcwNHBuSGJDNENBeUZfWDRjc1JWcjZGRDlRdDN0aS1peHVKZDhOcDFQUWMtNlB3cDhvNTRJWVN4QnhPdXNMMlBIRVZHVnA3YUNCTXZMOW5tbjVpeVlTUTZLUjN2NFV3aWZDSXJVWU9qS05Ic0hVV0Q1YVdDeGN6bGtNbUVWYVlwTQ?oc=5",
+         "source": "TradingView"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "BR"
+       ],
+       "story_id": "5506fbc3d2a607e6"
       },
       {
        "headline": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
@@ -4702,6 +4872,30 @@
         "US"
        ],
        "story_id": "f390b70240731d11"
+      },
+      {
+       "headline": "Mexico's headline inflation accelerates again in November",
+       "summary": "Rock Hill Herald reports Mexico's headline inflation accelerated in November, with risks persisting.",
+       "what": "Inflation rose again.",
+       "why": "Limits room for easing.",
+       "next": "December print.",
+       "importance": 2,
+       "event_type": "ECONOMIC_DATA",
+       "entities": [
+        "Mexico"
+       ],
+       "evidence": [
+        {
+         "item_id": "2a8d24a12d947906",
+         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkdZeUxkMUI3ZzE2OGVFRWFWNGp4S1g4OTdTYnJ5RmNYdU9VdUtCTHZwNnd4ZXZmTVhqdERNb2ZfX2pENWZCdHpONDJ3MmgxRWtOajVDTXhTQjdxUUNwc0lmQkF6bE11S3p1V3piUWhUWTIzOG9mYnBLai1mZmJ6RGhHOA?oc=5",
+         "source": "Rock Hill Herald"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "MX"
+       ],
+       "story_id": "577c4fcc500d5300"
       }
      ]
     },
@@ -4766,6 +4960,55 @@
         "VN"
        ],
        "story_id": "76778a5f7af8a604"
+      },
+      {
+       "headline": "ADB raises India FY27 GDP growth forecast to 7.1%",
+       "summary": "India News Network reports the ADB raised its FY27 India growth forecast to 7.1%.",
+       "what": "ADB upgrade.",
+       "why": "Signals multilateral confidence in India's growth.",
+       "next": "RBI and government projections.",
+       "importance": 3,
+       "event_type": "FORECAST_REVISION",
+       "entities": [
+        "ADB",
+        "India"
+       ],
+       "evidence": [
+        {
+         "item_id": "386563e8649d3191",
+         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDJhN0VfNUJGQ19mNHQtVV9ZcGNObkw3dEszclVORUh3S18wcmZFcndSZVUzM1FSZ2ptQTQxOXk4MDFJOFhBVk9kWEczcjZHMllLU3lENnNla2pLYjE2OEMyeVZvUmFFbG9UYzdQQThQWXg0R0hNUFlYcXBXZVFfX1ZhR1J5dHVvTXJvR3FVUHBrUmJl?oc=5",
+         "source": "India News Network"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "IN"
+       ],
+       "story_id": "369342e4e2fcaf46"
+      },
+      {
+       "headline": "Saudi Arabia's non-oil activities grow 2.8% in Q3 2026",
+       "summary": "A report says Saudi non-oil activities posted 2.8% growth in Q3 2026. Single source.",
+       "what": "Q3 non-oil growth of 2.8%.",
+       "why": "Diversification progress.",
+       "next": "Q4 data.",
+       "importance": 2,
+       "event_type": "ECONOMIC_DATA",
+       "entities": [
+        "Saudi Arabia"
+       ],
+       "evidence": [
+        {
+         "item_id": "2fc6e5d9374296af",
+         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZjJNLUhXWTRPTzB0SGFUM1ptaFJBNjBSeE8wYXlqdjJianlCNnNmLUtzcGNqaWxVWVlmRS1oeDJWVGRTTmVzOEJreEpWeTZ1bmlSSWhmMXhvU0ZRQzF3RDE4YmN4Y2NlRjlHWDZwM3BYUG91MEhaMXdYb29rQVY5QVFGWTh2V29VMGp0bjJ6RmE2bXpyMS1LTmJtRE5IeG82YlE?oc=5",
+         "source": "Zawya"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "SA"
+       ],
+       "story_id": "fd6ddda9a0256bbe"
       }
      ]
     },
@@ -5030,6 +5273,37 @@
         "IN"
        ],
        "story_id": "e57705f81e8aaf37"
+      },
+      {
+       "headline": "Dollar hits strongest since April 2025 intraday; yen at 4-month low after Fed hike",
+       "summary": "Bloomberg reports the dollar touched its strongest level since April 2025 before edging lower as the Fed signalled more tightening; Nikkei says the yen fell to the 161.6 range per dollar, its weakest in about four months.",
+       "what": "Dollar firm, yen weak after Fed.",
+       "why": "Rate differentials favour the dollar.",
+       "next": "Yen policy response.",
+       "importance": 3,
+       "event_type": "CURRENCY_MOVE",
+       "entities": [
+        "US dollar",
+        "Japanese yen"
+       ],
+       "evidence": [
+        {
+         "item_id": "454f670729680c88",
+         "url": "https://www.livemint.com/market/dollar-whipsawed-as-fed-hikes-signals-more-tightening-is-ahead-11796852769030.html",
+         "source": "Mint Markets"
+        },
+        {
+         "item_id": "4d7c9614bb89e705",
+         "url": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
+         "source": "Nikkei Asia"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "US",
+        "JP"
+       ],
+       "story_id": "91523e70d3d8003b"
       }
      ]
     },
@@ -5139,6 +5413,50 @@
         "IN"
        ],
        "story_id": "72dc8bc29e939736"
+      },
+      {
+       "headline": "HDFC, ICICI, Canara banks to stop SMS alerts for transactions under Rs 500",
+       "summary": "Livemint and Business Standard report HDFC Bank, ICICI Bank and Canara Bank will cut SMS alerts on small payments, up to or below Rs 500, from January 2027; coverage also notes how customers can stay updated.",
+       "what": "Three large banks stop SMS alerts for small-value transactions from January 2027.",
+       "why": "Affects customers' monitoring of small UPI and card payments.",
+       "next": "Other banks following and RBI response.",
+       "importance": 3,
+       "event_type": "POLICY_CHANGE",
+       "entities": [
+        "HDFC Bank",
+        "ICICI Bank",
+        "Canara Bank"
+       ],
+       "evidence": [
+        {
+         "item_id": "d632f104dd07595e",
+         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPb1pYNlY2SWNnbGI1SDZ6bG9VQ3kwbGsxcGpteEMyMFhOUXBJUVA3LTVQeUxlZ1U0WlVwc045NVdTQXZpSkl1dEw5X0JYWjVxbkdncGRIR0FTTDRsU3JrOWNpVnpGNGpZTmo5Vm5HaXVuNXZhYk9QaXZzMGYwcFhPTHNTNUxvNUx0V1B1MFgtc1NQRzRfR2Y2VUM1RXU4eXBzR04ycXdaSkl6d3BYYmwyQUFZcURUSEJDemt5TVZKME9aZFZiZERDdkktSC03WmZmWVZlR3JzdGRyM2duTkh4bUp5MkY3dnpMUFRzOV9WT1YxX1Exc0hr0gH8AUFVX3lxTE5VVzZ6VVppdkI2YnBUNTNYLUd5aXZ6Y08tbjk1VVczdl9vR0wxd3dmRkdjanljWXFyVDBNWEV6dDRYaDJ5Nk5NNUs4MkJZekdQQkpmYVNzYmlPZ0MyeE9LdDFKS0VwM1piaWMzMVFyZ0pkQ0hPT0d4WENON3hyejZEeWpPRFhnYVVwbzUwVkcxWDJMRy1fWlAxa0Q1VXNKcnVaQVdDRFdZdFNLM3VlSEFmenI4OVVZTnhmZnBmcXhxUEpJMml3UmI3cHk1TjZYcUVzd3QwRFQwUXBiVUFFc20tb1g5QmxvdndUTmhHMFp5dEtiVkRmeFM5ejBnZA?oc=5",
+         "source": "Livemint"
+        },
+        {
+         "item_id": "47a59d8974ae642e",
+         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVWcyS2p1WG5HU3BhUm4wXzBuT1dHMUg2WmdONmRqYzNMMDFWck0yLVQtSmtRTXFRSWozdFB5WXZYRDI0bWR1UVlDVTcwNVE1bnZzRkhMcDZGYkNoTUNWSFNMczVwdjZLR1RKTk10QTZvR05mbnNwbGY0Q3g5UmZoODVObXJ1dUllTGF2VTZYZTlXeGg1NVA1azlJelRBbmFzUnlfUDktS0ZGQ3E4cFRXSWU3MF82NF81aVh1Tk95OGRpX0dNUF94cFlLNmFEd2dzR05oLWdDTWhJY2vSAdsBQVVfeXFMTlVnMktqdVhuR1NwYVJuMF8wbk9XRzFINlpnTjZkamMzTDAxVnJNMi1ULUprUU1xUUlqM3RQeVl2WEQyNG1kdVFZQ1U3MDVRNW52c0ZITHA2RmJDaE1DVkhTTHM1cHY2S0dUSk5NdEE2b0dOZm5zcGxmNEN4OVJmaDg1Tm1ydXVJZUxhdlU2WGU5V3hoNTVQNWs5SXpUQW5hc1J5X1A5LUtGRkNxOHBUV0llNzBfNjRfNWlYdU5PeThkaV9HTVBfeHBZSzZhRHdnc0dOaC1nQ01oSWNr?oc=5",
+         "source": "Business Standard"
+        },
+        {
+         "item_id": "0dbf01cd6cace08e",
+         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOUhVSkF1bUR5ZXhGLUpkQk5BM0JzQm9ZSmE3WmljNVhkaHhIa2ZZTkxOeTBwV3NZNlpadXhGYTZ0elpOaFEwM05uSXFVSTFrenZseXlTMi1FT0pyQ2dBSGloSzhFMVdwY29pT2huVTdqamxVMUJFQmk5amVPdVh0UW40TlpiLUI1MnJ5MjdLYW1JQ1ZGWEFtYUpDaVVkX3M3OUc3SUkzdTVWWGEtdmIwdHRWWmFTU3dES0dRTkZ4YnQzZ0w0UDhBRktMeGh6WlltN1JMTHM1eklDOG52N2VSUG80dGk5T0XSAewBQVVfeXFMTTJxbk8xc2ViaWFQZDltYVJpaThVMUFwOVBBa1RmajM1elVPandVdnRFUUtvNl9pYnJQNWszZWlPTHc0dzNIX0lRd2syRzZJT1E0Rkh5Q3VCTndMVnd3WG5wbzZpNWJ0UWNQVTRfV2twb2U5Y2NldkhqOXFlWi1waWVHSW9JWjlYYUxjWDhjZ1lwZWMzQnNZZ09YalBFbnBEUlVrWnBuTXg1NFlfcVVBX1Ewb0ticDQ5cDdwMlJ5aDRhbzk1Q0Y3ZjhBN1N5aW1vNU9QY3BxZHJqeVdZaC1KVHRBamxiN1E0YWFJMDk?oc=5",
+         "source": "Business Standard"
+        },
+        {
+         "item_id": "e3dad55f68148a0b",
+         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDduX2tWWFZXRjVvN3o0YnVWbkF1VWJINzdXZjAxZHBMOFdxeEZpVDYwN0xibTJ2WW9CU183dG4xUTBIWVZfVWdkQkktZmpzRlNFR2UteGNrLThELUZJZWZfYUVwdndhanJjbHZCcFVJdFd2elpVMmNxNU0xM000ZHhTM3pSQlQ3S1RreU84MjJJV0VKTlZxMFdMTDRDSVFXcGhuS1pCQ01oN29NeWhMbGpKNkpzaDUw?oc=5",
+         "source": "NewsBytes"
+        },
+        {
+         "item_id": "bffe762c36b56629",
+         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2dkVkgzbVQ5WGVIZ0M3czV1eE9KU1lzMldiSzAxM2FrTW11SDlDYXRCVC1ncVpPTVpHcU5YQTNZcTZDaC1xUWFSOWpGa0ZSYW9TWkZJcTJzeTZrTXNQNWFaZl8xd0hQMGQ1cEtBcVpYZDlmdDVQSXhobkN3dE9vRjk2OG5nOWpqdUMxMXQ1VGF1eEFMOGw5dnlMbEZiMlE?oc=5",
+         "source": "Udayavani"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [],
+       "story_id": "c7327890bb0863a0"
       }
      ]
     },
@@ -7470,6 +7788,32 @@
         "CH"
        ],
        "story_id": "eb2603f5dde3acd2"
+      },
+      {
+       "headline": "Congress picks Mathura for Rahul Gandhi's first UP poll rally",
+       "summary": "The Observer Post reports Congress chose Mathura for Rahul Gandhi's first rally for the Uttar Pradesh polls, amid a 'soft Hindutva' debate. Single source.",
+       "what": "Congress named Mathura as venue for Rahul Gandhi's first UP election rally.",
+       "why": "UP campaign positioning for Congress.",
+       "next": "Rally date and BJP response.",
+       "importance": 3,
+       "event_type": "ELECTION_CAMPAIGN",
+       "entities": [
+        "Rahul Gandhi",
+        "Congress",
+        "Uttar Pradesh"
+       ],
+       "evidence": [
+        {
+         "item_id": "064527b239753a3d",
+         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjNRWVVpeHBzTDlZM3A1LVFJZFh2YXZONFBEeHBzOXR0RDlpTk1qOHpKbVlOc2NaQmMwUlFnU0p5SmdIenUyRlhZRXlOTlZjT0x0cUpyS21NeEZyaVhEOHhVcWFGbm9LQnF2dlZBRFRCYUt1U1JiZV9kZ1ZOMndiU0tuRmRpNGFlcjBDVGUzdWl3UHF1WlZGQ2MyWnp3dzlFTDR1WndfX2owTlF5eHgwQ215eXZxQQ?oc=5",
+         "source": "The Observer Post"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "US"
+       ],
+       "story_id": "7513020d37cc0c8a"
       }
      ]
     },
@@ -7605,6 +7949,30 @@
         "UA"
        ],
        "story_id": "70cadbcb5de93968"
+      },
+      {
+       "headline": "Thai PM survives no-confidence vote after abuse-of-power debate",
+       "summary": "A report says the Thai Prime Minister survived a no-confidence vote after a debate over abuse of power allegations. Single source.",
+       "what": "No-confidence vote against the Thai PM failed.",
+       "why": "Government stability in Thailand.",
+       "next": "Opposition follow-up.",
+       "importance": 2,
+       "event_type": "NO_CONFIDENCE_VOTE",
+       "entities": [
+        "Thailand"
+       ],
+       "evidence": [
+        {
+         "item_id": "182aa769ad10b589",
+         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSm9XaDhZZTU5c3M0aEFWSDhHOEpLYXlaTV9UelN0VThCMnQ1cFRpWjNDSUF1MmZQb0VwdFdkLXMyc3F0OTBkb2RDREQxb0tqT2EyUmt1Rk5UMVNNMEtYWXM0ejkyNkhuUDZjVlZqNFhPSWJjZGlYWGNnWDJ6Mm8yRVVqRmNIcXV3RXRWTFhhZTBKdUtBYTVSQXFneTF5TW1TOTZpcWtHNzA2WnpBSnU5emRPS3hrVndWX3JXVlZ5MWFoNUkzNWpmZkIwZ1N6enl4RGE5cFU5LW5jRTjSAeABQVVfeXFMT2pUQ0hCZnlLdjFkRHNQbmw0SDNqT3dwMi10T2pvcUd2ekJyUU5BTEF1Y2JOaXJCdG5uRENPZl9NM1lYZmNuTjFsd2RxY29lamNGb1BZOUl6XzdtUTcwQnlPVVlwd0pQY29EZVNYam5BZlA4eG1QU2hDZWU3R1ZUODdRb0FiYjJWMHd3enNyc0FIQjY3dnZJS21wZ2k2bjdjYVNzUVByTlVZNHpER29KMDhQOHIyU0pvNWR0MzlBRzZGcHZ6enhEa3ZDalFwOTF3WnBPX0VhTk96X2o5Nk9LQWY?oc=5",
+         "source": "MyWabashValley.com"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "TH"
+       ],
+       "story_id": "baf6ed96c44c370d"
       }
      ]
     },
@@ -7614,15 +7982,19 @@
      "status": "NEW_UPDATE",
      "stories": [
       {
-       "headline": "Punjab leader dismisses Modi's Moga rally as 'political optics'",
-       "summary": "Cityairnews quotes Dewan saying the rally brought no package, RDF release or roadmap. Items do not mention drugs. Single source.",
-       "what": "Opposition criticism of Modi's Moga rally.",
-       "why": "Punjab politics.",
-       "next": "Government response.",
-       "importance": 3,
-       "event_type": "POLITICAL_STATEMENT",
+       "headline": "PM Modi addresses rally in Moga; Punjab parties trade claims over SAD-BJP alliance",
+       "summary": "Outlets report PM Modi addressed a rally in Moga, Punjab. The Tribune says SAD's Sukhbir Badal established a 'bada bhai' stature there and The Quint says it showed who calls the shots in the SAD-BJP alliance; Punjab opposition leaders, including Congress's Sachin Pilot and Dewan, criticised it as 'political optics' with no package, RDF or roadmap.",
+       "what": "Modi addressed a rally in Moga; coverage centres on the SAD-BJP alliance balance and opposition criticism.",
+       "why": "Signals how the SAD-BJP alliance is shaping up in Punjab politics.",
+       "next": "Further alliance announcements and opposition response in Punjab.",
+       "importance": 4,
+       "event_type": "POLITICAL_RALLY",
        "entities": [
         "Narendra Modi",
+        "Sukhbir Badal",
+        "Sachin Pilot",
+        "SAD",
+        "BJP",
         "Punjab"
        ],
        "evidence": [
@@ -7630,13 +8002,108 @@
          "item_id": "7f3ae3cc36b4c1b3",
          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRTRXbnhPRHNEX0dTa0NxR2dZbVFuRll1ZzZiLUl2VzFxaG9uZWxzTm92ZUcyZFBpcE9aRS1VeEFxUzRtcUY1TzZzbkpnakhCblJzU0tJWEpzUTN2Y0ZDNkVMTWk4YVF2MHVqVHFXOEpHN3lwdDRxbWlDWHFQNmo4NHRERElIbDhGci1fQldjYnp5djRiVEhrVWF1TGtDRjdWVjEtY2NFLXRBTmpCSDBQYk14emduSnN4?oc=5",
          "source": "Cityairnews"
+        },
+        {
+         "item_id": "6381c8a30aabfdba",
+         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQenNFdmowbThranNCa016WjBJTXFQNWhzQ2doeENZNnRqM1puVXRYWnVVdC1zcmlvWV9lSjAzRERoOTM5OHdnUkZtMDNXTXN6SElyV1VqdE0wOVJpVlBlVnBiZElPZ1YyelBOUjhIOElNaFNGMjhPYkhwR2tFQnhFRUc0MW1xYmlSVjdVVTJtNDRiWDBzVDhNYzZnUXh5dDg5R0lCcDZnZFdkcE85UW4tajlwTjNVVjTSAbsBQVVfeXFMTk9RQThqSXA4WGozWnRUenVRdlhFTHNkRk54b2lqOXpCNDJ2aUgxaE1qbXVMUlJWRFFDbnBGVHdiSFROVGlzcHZLRW5naGM0NVh4Q1lhMG90bndtMEsyNV9uMW1zTG1mYmNnWk00U2YyOUk4eTBnUWg1UWJKZ25UemdDTjFNZk5SSEFpY2lVVXFLemxrS1M4Rm1BWmxpblRjOFEyeDJaZTVtVk5SRURuRWtxNTRFY2ZLaXJmYw?oc=5",
+         "source": "The Tribune"
+        },
+        {
+         "item_id": "26bc4f0f130209fa",
+         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV2ZncTZzUUkweTNHMkk2cVNkNDZ2M2g0MjFnTUdkR19oYUI5M0JOSnE5QzZNYlBDRkNYNmFodllQZHRWQzIwZ1JSMEZ6RERLZHZaOXFBaEJlT0NXX1BYZGFtR2w3NEZkekduck1XS1pVSGU2UEVDMWx6QlBtVTJESG56X0ozUWRLZ1AzZ0xRTUpZckZIRDVtWE5ackU5b0JqOFJNTWU3a3p2WVBCZDcwWC1lTVkybVRIZ3pXTFpRSGNscEFyb0NLedIB1gFBVV95cUxNclRuNVh0NktQa0NrMnI1Z1B6NHAwa0paVVRSbHNGbGpzcGtpc0hRVE5JMUxxR08ySVNJT3BmSDIzMldOR3pWY1AzUUJSeVZiTE5vNVY0ckwya2FXZTd0bXpDNkoxbWhHYW1tLWdWVTk4Ui0zTGZJN2VNUDEtYl9CNGp2UWxvcnlKbzN0NGdWZkI4TC1xVWl6RnlVb29CYm41di1oV29jdUNLeWF4LXFNd2RpaVdINjdUQWpTM1RSbm80c2JraHFJdlJyeEUyVHpBSWU3bDN3?oc=5",
+         "source": "The Quint"
+        },
+        {
+         "item_id": "7495bbded14e4191",
+         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHQ2VnpCTDBqSHNHZ0VEeEdXV0tQd0FpYU5KME5tZ2RkaG9HQ1dkeWY4NTYtX1NLTFg0cnpCc053dFJaOWdRVlJ3ZmlLLWFHR0xueG1FamhnMmszenM5b3N5cHl1TnJ3emtNcW5lTU1iMDZJa0hIU3pIMmNEZ3FEYXMxOS1Pa1ZQa2ZVSDg3bnpvaHJLQzlTLVM2R0dMWVZDekxUWUZhQnRRU3UwblHSAbQBQVVfeXFMTUVoRVdXM3RlZ0FMcGV0d3IxMGw1QUFsVEl3Nm00Y241UmRINVNtT1hXOWo0ekkzUWxyQTczTzFwQWtkSFZKLUx2RzFLX3BFcXNoeFQ2MC1XajNKclFlUmd4VENqRjhVeGMtNk8tTTB2a1BFUENPU0N4VnVYOXFIc2U2QW9XYXlaYlh4cklLcU5tR0hYbERhaVlZdFQ0SkRYa01jRlZPSExtNDdURGIzOTd2TDlC?oc=5",
+         "source": "The Indian Express"
+        },
+        {
+         "item_id": "cf1bdfff8625db98",
+         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONTZQMHI2Y1FISS1LTmlHOUtRWjhudkVULWh0QjJkbThqTl8wczFBS0FZczZfWkh5YkxSMk1iak9hQldndWt1dF9IOXFha3l0c3dTNzlicjZBRHBPV21WME5IeGI5YVZqWElhZlZqMjlGd0hLdmJKdXR6SHBZRlB1aG40dHRuUGJobXpQdkFzdi1vWWhYalJVYkluZGN5d3g2cmNCZGE1VERUNGhqeE9DUXJfemtub2ZscDNqZEln0gHDAUFVX3lxTFBMMHlTQkFZZTVQU2R2dkR5UkpOZFJyTWpFMzZYbmtSaTFoT3l5X05GRWRjNU1kYl9FLU9rMjNvNU9WbUU5bEc5Y3NzYWZnMEd0VHdqYnNMUGVTcHEwV2Nud2N5Z2pKSVBCVXNucmo0Wk9iNUpnM1VMZ0hVQU5aVXJKb2oxX043R3pHdVI0VDA1T191NGowZWNkcmM3MlNuUFFJQUdIbGZRV1hLUTZ2ZldxQzV0SWhLakhOd3ppTnp5YzdPNA?oc=5",
+         "source": "illustrated Daily News"
         }
        ],
        "reclassified_from": null,
        "countries": [
         "IN"
        ],
-       "story_id": "deeb4ff6efd57876"
+       "story_id": "a7a9892263a05239"
+      },
+      {
+       "headline": "Carney to skip Modi's Toronto stadium rally, citing events in Ottawa",
+       "summary": "CBC, National Post and ANI report Canadian PM Mark Carney will not attend PM Modi's Toronto stadium rally on Friday; ANI quotes a 'full day of events in Ottawa'.",
+       "what": "Canadian PM will not attend the Modi rally in Toronto.",
+       "why": "Shows diplomatic sensitivity around Modi's Canada visit.",
+       "next": "Whether other Canadian leaders attend the rally on Friday.",
+       "importance": 3,
+       "event_type": "DIPLOMATIC_VISIT",
+       "entities": [
+        "Mark Carney",
+        "Narendra Modi",
+        "Canada"
+       ],
+       "evidence": [
+        {
+         "item_id": "0076db56f3e4c2ab",
+         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81SVAtT2d5b20ydXo2Qml0ZklSQWhyMVBGQ3BXcFBUNW44TlpCcExUcWVXLXd4SUlfeUY4V1JkLUItUThhTkRPUnNhWHZvbmZDb0VvdXV5VkNYRXBBalpOcXdNYnB1ZGx5Mnl3OA?oc=5",
+         "source": "CBC"
+        },
+        {
+         "item_id": "4defa240e9961f0a",
+         "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNa29XaWZiZUp1THh1VkFBNnVDelpQa2FUdERhSWRFdEtWYkFQWGtMd1I3V1VPU21LUTUyQmhBNEtRUGNxekxqcE5nTXNGaTNSUFBhb3NEREhQWS01aGE2MjdjUjB6UnE5MjMtMFZuZ0ZGUU1PUkRzUjJBMTNUU3Uxak0ta0EyQWp0YmoxVXlUOXNYbTd6dnNiQXZ0U3pwRkdZaVNRUkJRMHllQm1YNXVQVkRlV3VObC1MQkJvcWxuSTEybjNsWW02QVFpN19mMXBySlc4cGJKcGRHNTNFNlAxeU5xTWRCTjdOeW5IRHlZZ2VjWlFCMFVocVZKNDJHdGVKNWFUZV9TVTMtS2I1TnJDelZqSVdTTkpfcHk0NElUc9IBpgJBVV95cUxNT3VER3Rld0lvdzdDV1B3VzZ2M0YxYWd1LUlhU1FiSlhYSDhITHpJM0pVbnJhdHpQZWlmTV9vSnd5emswZDdTUFRtLWc0bENzbzhRMTl4OHU4T2tfV1pvYVU3czJzQmtIVk4yNGg5cW5oc2J2MHY0blBCSFR0WHRINk8wcTlWSFN5ZjFTU0tTY003YTZKTnVQTjUzUnVRQTRETEdkZXYydG80aE9DdGlpeHBvNkN5S05kdm5XQjk0b0thYVp1SnNTYkVCamNTcVRDM1MzMTNPNU9saFdRRm8wVklIZ1UyTzRGYkxNXzdZbm90dmlJbFEtVlh1b2dwb08xV1dPajZHOV9DYmRTbUpudHh6a0trUGoxM2pRZE1CVFo2YjJtS2c?oc=5",
+         "source": "ANI News"
+        },
+        {
+         "item_id": "44f3a8278f619da6",
+         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4teUNjS29DOE5yZElhMEhJbVI3LTRVZndDX0FWeGt1Yjl4a0c5SVlEdzVudjhwWTJBZk9LakFMSW51cUFnVUw1N0E1RzVudVB3MkxiTk9fNEJ3dk93dkJTZzJYelA0eTNnNjZGdHNiQngyQQ?oc=5",
+         "source": "National Post"
+        }
+       ],
+       "reclassified_from": null,
+       "countries": [
+        "IN",
+        "CA"
+       ],
+       "story_id": "a53a4198136036cd"
+      },
+      {
+       "headline": "Knesset to vote Thursday on confidence in Eisenkot's new Israeli government",
+       "summary": "Reuters reports the Knesset will hold a confidence vote Thursday on the new Eisenkot government; The Jerusalem Post reports the ministerial lineup has been revealed for what it calls Israel's 38th government.",
+       "what": "Confidence vote scheduled and ministerial lineup revealed for the Eisenkot-led government.",
+       "why": "Passing it would end Netanyahu's tenure as prime minister.",
+       "next": "Outcome of the Thursday vote and swearing-in.",
+       "importance": 5,
+       "event_type": "GOVERNMENT_FORMATION",
+       "entities": [
+        "Gadi Eisenkot",
+        "Benjamin Netanyahu",
+        "Knesset"
+       ],
+       "evidence": [
+        {
+         "item_id": "25ee1f87b056bf14",
+         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+         "source": "Reuters"
+        },
+        {
+         "item_id": "22a919bd4c7844e8",
+         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxdzRIaDN5blpRSi1IUWlMcGU1NWI4cVNweEtqOGptSUFqaFRUS1N6aGN2OHl3QmdfajM2dlIycHFXel9xMlJqblQ5cF9aYVhvTXpsUkpBdC1ja0RZakFfSi1PM0l4VG1DUktPY2FQZkxBOWcyVm50NWdSVQ?oc=5",
+         "source": "The Jerusalem Post"
+        }
+       ],
+       "thread": {
+        "id": "eisenkot-government",
+        "title": "Eisenkot government",
+        "before": "09 Dec: Eisenkot seals coalition deal with UTJ",
+        "today": "Confidence vote set for Thursday; ministers named",
+        "next": "Vote result"
+       },
+       "reclassified_from": null,
+       "countries": [
+        "IL"
+       ],
+       "story_id": "07a012d55579c8e1"
       },
       {
        "headline": "Modi's Israel state visit hailed by Israeli daily",
@@ -11978,8 +12445,8 @@
    "domain": "disasters-public-safety"
   },
   {
-   "text": "US crude inventory data and Hormuz incidents after the 9 Dec Houthi/Iran escalation",
-   "domain": "energy"
+   "text": "Bihar boat capsize: official toll, cause and action",
+   "domain": "disasters-public-safety"
   }
  ],
  "problems": [
@@ -12201,16 +12668,16 @@
  "countries": [
   {
    "code": "US",
-   "new": 55,
-   "stories": 55,
-   "domains": 15,
+   "new": 57,
+   "stories": 57,
+   "domains": 16,
    "name": "United States",
    "region": "North America"
   },
   {
    "code": "IN",
-   "new": 32,
-   "stories": 32,
+   "new": 34,
+   "stories": 34,
    "domains": 15,
    "name": "India",
    "region": "India / South Asia"
@@ -12233,8 +12700,8 @@
   },
   {
    "code": "JP",
-   "new": 11,
-   "stories": 11,
+   "new": 12,
+   "stories": 12,
    "domains": 9,
    "name": "Japan",
    "region": "East Asia"
@@ -12264,6 +12731,14 @@
    "region": "Oceania"
   },
   {
+   "code": "SA",
+   "new": 9,
+   "stories": 9,
+   "domains": 5,
+   "name": "Saudi Arabia",
+   "region": "Middle East"
+  },
+  {
    "code": "GB",
    "new": 8,
    "stories": 8,
@@ -12280,11 +12755,11 @@
    "region": "Russia / Eurasia"
   },
   {
-   "code": "SA",
+   "code": "IL",
    "new": 8,
    "stories": 8,
-   "domains": 4,
-   "name": "Saudi Arabia",
+   "domains": 5,
+   "name": "Israel",
    "region": "Middle East"
   },
   {
@@ -12296,12 +12771,12 @@
    "region": "Europe / EU"
   },
   {
-   "code": "IL",
-   "new": 7,
-   "stories": 7,
-   "domains": 5,
-   "name": "Israel",
-   "region": "Middle East"
+   "code": "CA",
+   "new": 6,
+   "stories": 6,
+   "domains": 6,
+   "name": "Canada",
+   "region": "North America"
   },
   {
    "code": "IT",
@@ -12326,6 +12801,14 @@
    "domains": 3,
    "name": "France",
    "region": "Europe / EU"
+  },
+  {
+   "code": "BR",
+   "new": 4,
+   "stories": 4,
+   "domains": 4,
+   "name": "Brazil",
+   "region": "Latin America"
   },
   {
    "code": "TW",
@@ -12368,20 +12851,20 @@
    "region": "Southeast Asia"
   },
   {
-   "code": "BR",
+   "code": "ID",
    "new": 3,
    "stories": 3,
-   "domains": 3,
-   "name": "Brazil",
-   "region": "Latin America"
+   "domains": 2,
+   "name": "Indonesia",
+   "region": "Southeast Asia"
   },
   {
-   "code": "CA",
+   "code": "LK",
    "new": 3,
    "stories": 3,
    "domains": 3,
-   "name": "Canada",
-   "region": "North America"
+   "name": "Sri Lanka",
+   "region": "India / South Asia"
   },
   {
    "code": "QA",
@@ -12390,6 +12873,14 @@
    "domains": 3,
    "name": "Qatar",
    "region": "Middle East"
+  },
+  {
+   "code": "TH",
+   "new": 3,
+   "stories": 3,
+   "domains": 3,
+   "name": "Thailand",
+   "region": "Southeast Asia"
   },
   {
    "code": "SE",
@@ -12424,14 +12915,6 @@
    "region": "Africa"
   },
   {
-   "code": "ID",
-   "new": 2,
-   "stories": 2,
-   "domains": 2,
-   "name": "Indonesia",
-   "region": "Southeast Asia"
-  },
-  {
    "code": "NG",
    "new": 2,
    "stories": 2,
@@ -12440,12 +12923,12 @@
    "region": "Africa"
   },
   {
-   "code": "LK",
+   "code": "MX",
    "new": 2,
    "stories": 2,
    "domains": 2,
-   "name": "Sri Lanka",
-   "region": "India / South Asia"
+   "name": "Mexico",
+   "region": "Latin America"
   },
   {
    "code": "AE",
@@ -12488,14 +12971,6 @@
    "region": "Europe / EU"
   },
   {
-   "code": "TH",
-   "new": 2,
-   "stories": 2,
-   "domains": 2,
-   "name": "Thailand",
-   "region": "Southeast Asia"
-  },
-  {
    "code": "MA",
    "new": 2,
    "stories": 2,
@@ -12512,14 +12987,6 @@
    "region": "Europe / EU"
   },
   {
-   "code": "NP",
-   "new": 1,
-   "stories": 1,
-   "domains": 1,
-   "name": "Nepal",
-   "region": "India / South Asia"
-  },
-  {
    "code": "CO",
    "new": 1,
    "stories": 1,
@@ -12528,12 +12995,12 @@
    "region": "Latin America"
   },
   {
-   "code": "MX",
+   "code": "BD",
    "new": 1,
    "stories": 1,
    "domains": 1,
-   "name": "Mexico",
-   "region": "Latin America"
+   "name": "Bangladesh",
+   "region": "India / South Asia"
   },
   {
    "code": "JM",

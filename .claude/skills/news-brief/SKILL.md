@@ -73,8 +73,8 @@ Lessons from the 6-9 Dec test, add to every subagent brief:
 - `importance` is an integer 1-5; keep the JSON field order exactly as in the schema.
 - Scratch files: use your own unique prefix (`_g<N>_`) in the work folder and delete ONLY files you
   created, by exact name, never with wildcards (an agent once deleted the other agents' digests).
-- A story that appears in two domains must carry the same `importance`; after the batch, align any
-  differences (use the higher value when 2+ outlets carry it).
+- A story that appears in two domains must carry the same `importance`: after all agents finish, run
+  `PY scripts/align_importance.py --run-id <run_id>` (max of the group; capped at 3 if only one outlet).
 Split the domains into batches of 3 and run up to 7 subagents in parallel (general-purpose). For each
 domain the subagent runs `PY scripts/digest.py --domain <id> --date D` (live runs: add `--days 2`; it keeps the 40 most relevant items, ranked by how many outlets carry the story, source tier and confidence) and writes
 `reports/work/<run_id>/<domain>.json`. Give each subagent this brief, with the run id and its domains:
