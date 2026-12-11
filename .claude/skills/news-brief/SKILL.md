@@ -5,11 +5,16 @@ description: Run the News Brief - collect news and YouTube for the 24 configured
 
 # News Brief run
 
-Repo root: the `news-brief` repository (locally `C:\Users\Stavan Sheth\Downloads\news-brief`; in a cloud
+Repo root: the `news-brief` repository (locally `C:\Users\Stavan Sheth\Downloads\M_Projects\news-brief`; in a cloud
 session, the checked-out repo). Run every command from the repo root. Python: `.venv/Scripts/python -X utf8`
 on Windows if it exists, `.venv/bin/python` on Linux (create it with `python3 -m venv .venv` and
 `pip install -r requirements.txt`), else `python`. Below, `PY` means that interpreter.
 Cloud / scheduled runs: the claude.ai artifact tool is not available there, so skip step 6 and say so.
+Schedule (this PC): Windows Task Scheduler tasks `NewsBrief-Morning` (06:30) and `NewsBrief-Night` (19:00)
+run `scripts\run_brief.cmd morning|night`, which calls the Claude CLI bundled with the VS Code extension
+headless (`-p "/news-brief <edition>"`, model sonnet) and logs to `logs\<stamp>-<edition>.log`. They run
+only while this user is logged on; a missed run starts when the PC wakes. Raw collection also runs on
+GitHub Actions (06:00 and 18:00 IST).
 
 Rules that apply to every step:
 - Every factual claim cites an item from the raw data by `item_id` and `url`. No source, no claim.

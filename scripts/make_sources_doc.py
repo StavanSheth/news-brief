@@ -4,7 +4,7 @@ Usage: python scripts/make_sources_doc.py
 """
 import common
 
-ROOT_WIN = r"C:\Users\Stavan Sheth\Downloads\news-brief"
+ROOT_WIN = r"C:\Users\Stavan Sheth\Downloads\M_Projects\news-brief"
 
 
 def main() -> None:

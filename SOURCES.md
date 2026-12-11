@@ -129,7 +129,7 @@ Tier: 1 = official or primary, 2 = major reporting, 3 = specialist or commentary
 
 | Item | Value |
 |---|---|
-| Repo (local) | `C:\Users\Stavan Sheth\Downloads\news-brief` |
+| Repo (local) | `C:\Users\Stavan Sheth\Downloads\M_Projects\news-brief` |
 | Repo (GitHub, private) | https://github.com/StavanSheth/news-brief |
 | Python | 3.12, virtual env `.venv` (`.venv\Scripts\python`) |
 | Packages | `requirements.txt`: feedparser, trafilatura, youtube-transcript-api, yt-dlp, jinja2, pyyaml, truststore |
