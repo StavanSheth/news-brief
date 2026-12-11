@@ -1,0 +1,26 @@
+{
+ "id": "1dc5f98b4130f3fc",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1112689/",
+ "title": "[$] Better response time on heterogeneous systems",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-11T15:04:35+00:00",
+ "fetched_at": "2026-12-11T15:38:27+00:00",
+ "summary": "The Linux CPU scheduler is the result of the work of developers over decades, always trying to ensure that the right processes receive the CPU time they need without delay. The rotating staircase deadline scheduler attempt by Con Kolivas, the completely fair scheduler , the EEVDF scheduler , and the extensible scheduler class all have focus on picking the correct task to run. But how a task runs is also important for responsiveness, especially on today's complex CPUs. This series from Qais Yousef is aimed at ensuring that latency-sensitive tasks not only run quickly, but that they run on the correct CPU, operating at at the right frequency as well.",
+ "text": "The Linux CPU scheduler is the result of the work of developers over decades, always trying to ensure that the right processes receive the CPU time they need without delay. The rotating staircase deadline scheduler attempt by Con Kolivas, the completely fair scheduler , the EEVDF scheduler , and the extensible scheduler class all have focus on picking the correct task to run. But how a task runs is also important for responsiveness, especially on today's complex CPUs. This series from Qais Yousef is aimed at ensuring that latency-sensitive tasks not only run quickly, but that they run on the correct CPU, operating at at the right frequency as well.",
+ "text_kind": "summary",
+ "content_hash": "0a6dfce27bae262a",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.cpus",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

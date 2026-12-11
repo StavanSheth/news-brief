@@ -1,0 +1,26 @@
+{
+ "id": "14d15c1e4f43913f",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1113166/",
+ "title": "A critical Home Assistant bug",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-11T14:45:49+00:00",
+ "fetched_at": "2026-12-11T15:38:27+00:00",
+ "summary": "Home Assistant 2026.12.2 has been released with a fix for a bug in the orjson module that could allow a remote attacker to bypass authentication and access a system. Remote access through Nabu Casa has been disabled for all unpatched systems, but can be re-enabled temporarily if needed. Note that an update does not appear to be available for sites that were installed with the deprecated \"core\" or \"supervised\" methods.",
+ "text": "A critical Home Assistant bug\nNote that an update does not appear to be available for sites that\nwere installed with the deprecated \"core\"\nor \"supervised\" methods.\n            \n            Copyright © 2026, Eklektix, Inc.\nComments and public postings are copyrighted by their creators.\nLinux  is a registered trademark of Linus Torvalds",
+ "text_kind": "full",
+ "content_hash": "91cac805d6399cfa",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

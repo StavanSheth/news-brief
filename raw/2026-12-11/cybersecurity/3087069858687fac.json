@@ -1,0 +1,28 @@
+{
+ "id": "3087069858687fac",
+ "kind": "news",
+ "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+ "title": "The passport data of world leaders was exposed by flaws in border systems",
+ "source_id": "ars",
+ "source": "Ars Technica",
+ "tier": 2,
+ "published_at": "2026-12-11T11:00:59+00:00",
+ "fetched_at": "2026-12-11T15:38:27+00:00",
+ "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+ "text": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws that would have allowed an attacker to access vast troves of sensitive traveler data and, in some cases, even gain the ability to accept or deny visa requests or extend visa durations. The findings will be presented today by independent researcher Eaton Zveare at the Black Hat Europe security conference in London.\nThe exposures affect millions of people from around the world, including high-profile officials from numerous governments, prominent members of royal families, celebrities, and top business, tech, and financial sector executives. The impacted systems in every country have been secured, but Zveare emphasizes that the exposures—some of which seemingly existed for years—were disturbing, because they ultimately all boiled down to basic oversights like missing authentication checks that exposed these incredibly critical, high-stakes systems to compromise from the open Internet.\nJust to name a few, the personal information and travel documents of state leaders, government officials, and royals from the United States, United Kingdom, Germany, France, the European Council, European Commission, Denmark, and Sweden were exposed, according to Zveare. He also found that data on multiple employees from OpenAI, including CEO Sam Altman, were exposed, along with an executive from MasterCard and numerous other prominent global companies.\nOpenAI confirmed Altman was impacted and says he has replaced his passport. Mastercard did not return a request for comment.\n“For this to happen in one country, yeah, that would be a big problem. But to then have five more—that’s a systemic worldwide issue. It’s just not something that should be possible,” Zveare told WIRED ahead of his talk. “On a technical level these are just classic, well-known web and API bugs. There’s no secret zero-day that was used here or anything. There’s no way that foreign intelligence services hadn’t discovered this as well.”",
+ "text_kind": "full",
+ "content_hash": "6b6117dcb40c1362",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 7,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "GB"
+ ]
+}
