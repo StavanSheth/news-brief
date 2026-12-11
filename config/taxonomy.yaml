@@ -177,7 +177,12 @@ domains:
   - id: software-engineering.frameworks
     name: frameworks
     keywords:
-    - frameworks
+    - django
+    - javascript framework
+    - next.js
+    - software framework
+    - spring boot
+    - web framework
     negative_keywords: []
   - id: software-engineering.ide-and-developer-tools
     name: IDE and developer tools
@@ -187,7 +192,12 @@ domains:
   - id: software-engineering.apis
     name: APIs
     keywords:
-    - apis
+    - API
+    - api gateway
+    - api key
+    - graphql
+    - openapi
+    - rest api
     negative_keywords: []
   - id: software-engineering.sdks
     name: SDKs
@@ -197,7 +207,9 @@ domains:
   - id: software-engineering.backend
     name: backend
     keywords:
-    - backend
+    - backend developer
+    - backend engineering
+    - backend service
     negative_keywords: []
   - id: software-engineering.frontend
     name: frontend
@@ -212,7 +224,10 @@ domains:
   - id: software-engineering.architecture
     name: architecture
     keywords:
-    - architecture
+    - event-driven architecture
+    - microservices
+    - software architecture
+    - system design
     negative_keywords: []
   - id: software-engineering.devops
     name: DevOps
@@ -229,7 +244,12 @@ domains:
   - id: software-engineering.testing
     name: testing
     keywords:
-    - testing
+    - integration test
+    - penetration testing tool
+    - qa testing
+    - software testing
+    - test automation
+    - unit test
     negative_keywords: []
   - id: software-engineering.observability
     name: observability
@@ -239,9 +259,19 @@ domains:
   - id: software-engineering.cloud-infrastructure
     name: cloud / infrastructure
     keywords:
-    - cloud
     - cloud / infrastructure
-    - infrastructure
+    - cloud computing
+    - cloud migration
+    - cloud native
+    - cloud outage
+    - cloud platform
+    - cloud provider
+    - cloud service
+    - hyperscaler
+    - infrastructure as code
+    - kubernetes
+    - multi-cloud
+    - serverless
     negative_keywords: []
   - id: software-engineering.open-source-releases
     name: open-source releases
@@ -346,7 +376,10 @@ domains:
   - id: quantum-computing.research
     name: research
     keywords:
-    - research
+    - quantum experiment
+    - quantum paper
+    - quantum research
+    - quantum study
     negative_keywords: []
   - id: quantum-computing.government-programs
     name: government programs
@@ -356,7 +389,9 @@ domains:
   - id: quantum-computing.applications
     name: applications
     keywords:
-    - applications
+    - quantum advantage
+    - quantum applications
+    - quantum use case
     negative_keywords: []
 - id: space
   name: Space
@@ -365,15 +400,24 @@ domains:
   - id: space.launches
     name: launches
     keywords:
-    - GSLV
-    - ISRO
-    - PSLV
-    - falcon 9
-    - launches
-    - liftoff
-    - rocket launch
-    - starship
-    negative_keywords: []
+    - ULA
+    - arianespace
+    - blue origin
+    - launch pad
+    - launch vehicle
+    - launch window
+    - orbital launch
+    - rocket lab
+    - rocket launches
+    - satellite launch
+    - spacex launch
+    negative_keywords:
+    - Apple Pay
+    - Ferrari
+    - GTA
+    - Meta Muse
+    - RTX
+    - smartphone
   - id: space.rockets
     name: rockets
     keywords:
@@ -396,7 +440,13 @@ domains:
   - id: space.missions
     name: missions
     keywords:
-    - missions
+    - astronaut
+    - crewed mission
+    - esa mission
+    - lunar mission
+    - mars mission
+    - nasa mission
+    - space mission
     negative_keywords: []
   - id: space.earth-observation
     name: Earth observation
@@ -772,7 +822,13 @@ domains:
   - id: startups-venture-capital.launches
     name: launches
     keywords:
-    - launches
+    - comes out of stealth
+    - emerges from stealth
+    - founders launch
+    - launches startup
+    - startup launch
+    - startup launches
+    - startup unveils
     negative_keywords: []
   - id: startups-venture-capital.failures
     name: failures
@@ -854,14 +910,24 @@ domains:
   - id: regional-subnational-government.state-provincial-policy
     name: state/provincial policy
     keywords:
+    - chief minister
+    - provincial government
     - provincial policy
-    - state
+    - state assembly
+    - state cabinet
+    - state government
+    - state govt
+    - state policy
+    - state-level policy
     - state/provincial policy
     negative_keywords: []
   - id: regional-subnational-government.incentives
     name: incentives
     keywords:
-    - incentives
+    - investment incentives
+    - regional incentives
+    - state incentives
+    - state subsidy
     negative_keywords: []
   - id: regional-subnational-government.industrial-parks
     name: industrial parks
@@ -871,7 +937,10 @@ domains:
   - id: regional-subnational-government.infrastructure
     name: infrastructure
     keywords:
-    - infrastructure
+    - civic infrastructure
+    - municipal infrastructure
+    - regional infrastructure
+    - state infrastructure
     negative_keywords: []
   - id: regional-subnational-government.local-regulation
     name: local regulation
@@ -1200,16 +1269,41 @@ domains:
   - id: technology-companies.product-launches
     name: product launches
     keywords:
-    - announces
-    - launches
+    - amazon announces
+    - amazon launches
+    - amazon unveils
+    - amd launches
+    - anthropic launches
+    - apple announces
+    - apple launches
+    - apple unveils
+    - google announces
+    - google launches
+    - google unveils
+    - intel unveils
+    - meta announces
+    - meta launches
+    - meta unveils
+    - microsoft announces
+    - microsoft launches
+    - microsoft unveils
+    - new product
+    - nvidia launches
+    - nvidia unveils
+    - openai launches
+    - openai unveils
+    - product launch
     - product launches
-    - rolls out
-    - unveils
+    - samsung launches
+    - samsung unveils
+    - tesla unveils
     negative_keywords: []
   - id: technology-companies.strategy
     name: strategy
     keywords:
-    - strategy
+    - corporate strategy
+    - platform strategy
+    - tech strategy
     negative_keywords: []
   - id: technology-companies.acquisitions
     name: acquisitions
@@ -1219,21 +1313,25 @@ domains:
   - id: technology-companies.partnerships
     name: partnerships
     keywords:
-    - partnerships
+    - partners with
+    - strategic alliance
+    - strategic partnership
+    - tech partnership
     negative_keywords: []
   - id: technology-companies.earnings
     name: earnings
     keywords:
     - earnings
-    - guidance
-    - profit
-    - quarterly results
-    - revenue
+    - earnings call
+    - quarterly revenue
+    - revenue guidance
+    - tech earnings
     negative_keywords: []
   - id: technology-companies.infrastructure
     name: infrastructure
     keywords:
-    - infrastructure
+    - cloud infrastructure investment
+    - data center infrastructure
     negative_keywords: []
   - id: technology-companies.platform-changes
     name: platform changes
@@ -1254,9 +1352,7 @@ domains:
   - id: conferences.google-i-o
     name: Google I/O
     keywords:
-    - google i
     - google i/o
-    - o
     negative_keywords: []
   - id: conferences.gtc
     name: GTC

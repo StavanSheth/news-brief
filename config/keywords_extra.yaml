@@ -62,3 +62,26 @@ opportunities.fellowships: {keywords: [fellowship, fellows]}
 # Added after the 9 Dec pasted-list check: bank rules and OECD / global outlook items were being missed.
 finance.banking: {keywords: [SMS alerts, transaction alerts, bank rules, RBI circular, RBI norms, banking regulator, digital payments rules]}
 finance.gdp: {keywords: [OECD, global growth, growth forecast, economic outlook, World Bank forecast, IMF forecast, growth projection]}
+# Added after the 6-9 Dec mis-filing audit: bare generic spec keywords (launches, state, infrastructure, testing ...)
+# filed sport/gadget/politics items into space, software-engineering, technology-companies and regional government.
+# remove_keywords drops a spec keyword (see build_taxonomy.py); the replacements below are more specific.
+space.launches: {remove_keywords: [launches], keywords: [SpaceX launch, launch window, launch pad, launch vehicle, orbital launch, satellite launch, rocket launches, Blue Origin, ULA, Arianespace, Rocket Lab], negative_keywords: [smartphone, GTA, Ferrari, Apple Pay, RTX, Meta Muse]}
+space.missions: {remove_keywords: [missions], keywords: [space mission, lunar mission, NASA mission, ESA mission, crewed mission, Mars mission, astronaut]}
+software-engineering.testing: {remove_keywords: [testing], keywords: [software testing, unit test, test automation, integration test, QA testing, penetration testing tool]}
+software-engineering.cloud-infrastructure: {remove_keywords: [cloud, infrastructure], keywords: [cloud computing, cloud service, cloud provider, cloud platform, cloud native, cloud outage, multi-cloud, cloud migration, hyperscaler, Kubernetes, serverless, infrastructure as code]}
+software-engineering.frameworks: {remove_keywords: [frameworks], keywords: [web framework, JavaScript framework, software framework, Django, Spring Boot, Next.js]}
+software-engineering.architecture: {remove_keywords: [architecture], keywords: [software architecture, system design, microservices, event-driven architecture]}
+regional-subnational-government.state-provincial-policy: {remove_keywords: [state], keywords: [state government, state govt, state cabinet, state policy, state assembly, chief minister, provincial government, provincial policy, state-level policy]}
+regional-subnational-government.infrastructure: {remove_keywords: [infrastructure], keywords: [state infrastructure, regional infrastructure, municipal infrastructure, civic infrastructure]}
+regional-subnational-government.incentives: {remove_keywords: [incentives], keywords: [state incentives, investment incentives, state subsidy, regional incentives]}
+technology-companies.product-launches: {remove_keywords: [announces, launches, unveils, rolls out], keywords: [Apple unveils, Apple launches, Apple announces, Google unveils, Google launches, Google announces, Microsoft unveils, Microsoft launches, Microsoft announces, Amazon unveils, Amazon launches, Amazon announces, Meta unveils, Meta launches, Meta announces, Samsung unveils, Samsung launches, Nvidia unveils, Nvidia launches, OpenAI launches, OpenAI unveils, Anthropic launches, Tesla unveils, Intel unveils, AMD launches, product launch, new product]}
+technology-companies.earnings: {remove_keywords: [revenue, guidance], keywords: [earnings call, quarterly revenue, revenue guidance, tech earnings]}
+technology-companies.strategy: {remove_keywords: [strategy], keywords: [corporate strategy, tech strategy, platform strategy]}
+technology-companies.partnerships: {remove_keywords: [partnerships], keywords: [strategic partnership, tech partnership, partners with, strategic alliance]}
+technology-companies.infrastructure: {remove_keywords: [infrastructure], keywords: [data center infrastructure, cloud infrastructure investment]}
+conferences.google-i-o: {remove_keywords: [o, google i]}
+startups-venture-capital.launches: {remove_keywords: [launches], keywords: [startup launches, startup launch, launches startup, emerges from stealth, comes out of stealth, startup unveils, founders launch]}
+quantum-computing.research: {remove_keywords: [research], keywords: [quantum research, quantum experiment, quantum paper, quantum study]}
+quantum-computing.applications: {remove_keywords: [applications], keywords: [quantum applications, quantum use case, quantum advantage]}
+software-engineering.apis: {remove_keywords: [apis], keywords: [API, REST API, API gateway, API key, GraphQL, OpenAPI]}
+software-engineering.backend: {remove_keywords: [backend], keywords: [backend service, backend developer, backend engineering]}

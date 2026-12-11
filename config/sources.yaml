@@ -514,3 +514,25 @@ sources:
   domains:
   - geopolitics
   enabled: true
+- id: event-industry-news
+  name: Event Industry News
+  url: https://www.eventindustrynews.com/feed
+  tier: 3
+  domains:
+  - conferences
+  enabled: true
+- id: mobile-world-live
+  name: Mobile World Live
+  url: https://www.mobileworldlive.com/feed/
+  tier: 3
+  domains:
+  - conferences
+  - technology-companies
+  enabled: true
+- id: tsnn-trade-shows
+  name: TSNN Trade Show News
+  url: https://www.tsnn.com/rss.xml
+  tier: 3
+  domains:
+  - conferences
+  enabled: true

@@ -69,6 +69,9 @@ def main() -> None:
     for d in domains:
         for m in d["micro_topics"]:
             add = extra.get(m["id"]) or {}
+            # remove_keywords drops over-generic spec keywords (e.g. bare "launches", "state") before extras are added.
+            drop = {k.lower() for k in add.get("remove_keywords", [])}
+            m["keywords"] = [k for k in m["keywords"] if k.lower() not in drop]
             m["keywords"] = sorted(set(m["keywords"]) | {k if (k.isupper() and len(k) <= 4) else k.lower()
                                                          for k in add.get("keywords", [])})
             m["negative_keywords"] = sorted(set(m["negative_keywords"]) | set(add.get("negative_keywords", [])))
