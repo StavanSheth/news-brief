@@ -212,9 +212,10 @@ def main() -> None:
     inline = json.dumps({"today": report, "archive": index["records"]}, ensure_ascii=False).replace("</", "<\\/")
     standalone = page.replace("<!--DATA-->", f'<script id="data" type="application/json">{inline}</script>')
     (common.REPORTS / f"{run_id}.html").write_text(standalone, encoding="utf-8")
-    if DOCS.exists():
-        shutil.rmtree(DOCS)
-    shutil.copytree(SITE, DOCS)
+    # Copy only the site's own files: other pages in docs/ (e.g. architecture.html) must survive a rebuild.
+    DOCS.mkdir(exist_ok=True)
+    for name in ("index.html", "today.json", "archive.json"):
+        shutil.copy2(SITE / name, DOCS / name)
 
     print(json.dumps({"run_id": run_id, "domains": len(domains), "new_updates": len(new),
                       "videos": len(videos), "archive_records": len(index["records"]), "problems": problems}))

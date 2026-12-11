@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>News Brief: Architecture</title>
+<style>
+:root{--fg:#1a1a1a;--mut:#666;--bg:#faf9f6;--card:#fff;--line:#ddd;--red:#c8102e;--ai:#6b3fa0;--code:#1f6f5c;--ext:#b06d00}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--mut:#aaa;--bg:#141414;--card:#1e1e1e;--line:#333;--red:#ff5a6e;--ai:#b38cf0;--code:#4fc3a1;--ext:#f0a640}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,Segoe UI,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:1100px;margin:auto;padding:28px 18px 60px}
+h1{font:700 30px Georgia,serif;margin:0 0 4px;border-bottom:3px solid var(--red);padding-bottom:8px}
+h2{font:700 20px Georgia,serif;margin:38px 0 10px}
+.sub{color:var(--mut);margin:0 0 14px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+figcaption{color:var(--mut);font-size:13px;margin-top:8px}
+svg{width:100%;height:auto;color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:4px solid var(--code)}
+.card.ai{border-top-color:var(--ai)}.card h3{margin:0 0 4px;font-size:15px}.card p{margin:0;font-size:13px;color:var(--mut)}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:9px;margin-top:6px}
+.t-code{background:color-mix(in srgb,var(--code) 18%,transparent);color:var(--code)}
+.t-ai{background:color-mix(in srgb,var(--ai) 18%,transparent);color:var(--ai)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:12px;text-transform:uppercase;color:var(--mut)}
+.bar{height:10px;border-radius:5px;background:var(--ai)}.bar.z{background:var(--code);width:4px}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--mut);margin:6px 0 10px}.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.total{font:700 22px Georgia,serif;color:var(--red)}
+</style>
+</head>
+<body><main>
+<h1>News Brief: system architecture</h1>
+<p class="sub">How one edition is made, from collection to the published page, which steps use AI, and roughly what each step costs.</p>
+<div class="legend"><span><i style="background:var(--code)"></i>Code (deterministic, 0 tokens)</span><span><i style="background:var(--ai)"></i>AI (Sonnet agents)</span><span><i style="background:var(--ext)"></i>Storage and outputs</span></div>
+
+<h2>1. High-level flow</h2>
+<figure>
+<svg viewBox="0 0 1060 520" role="img" aria-label="Pipeline: triggers, then preflight, collection from seven source groups, AI sorting, digest, AI analysis with web checks, build, then storage in GitHub, Drive and the artifact page">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-size="12" text-anchor="middle" fill="currentColor">
+<rect x="20" y="20" width="200" height="70" rx="8" fill="none" stroke="currentColor" stroke-dasharray="4 3"/>
+<text x="120" y="45" font-weight="700">Triggers</text><text x="120" y="63">/news-brief (Claude · Antigravity · Gemini)</text><text x="120" y="79">GitHub Actions 06:00 &amp; 18:00 IST</text>
+<line x1="220" y1="55" x2="268" y2="55" stroke="currentColor" marker-end="url(#a)"/>
+<rect x="270" y="25" width="150" height="60" rx="8" fill="none" stroke="var(--code)" stroke-width="2"/>
+<text x="345" y="50" font-weight="700">0 · Preflight</text><text x="345" y="68">deps, git, Drive, slug</text>
+<line x1="345" y1="85" x2="345" y2="128" stroke="currentColor" marker-end="url(#a)"/>
+<g font-size="11">
+<rect x="20" y="130" width="120" height="44" rx="6" fill="none" stroke="var(--code)"/><text x="80" y="149" font-weight="700">A · RSS</text><text x="80" y="164">70 feeds</text>
+<rect x="150" y="130" width="120" height="44" rx="6" fill="none" stroke="var(--code)"/><text x="210" y="149" font-weight="700">B · GDELT</text><text x="210" y="164">topic + 50 countries</text>
+<rect x="280" y="130" width="120" height="44" rx="6" fill="none" stroke="var(--code)"/><text x="340" y="149" font-weight="700">C · Google News</text><text x="340" y="164">dated search</text>
+<rect x="410" y="130" width="120" height="44" rx="6" fill="none" stroke="var(--code)"/><text x="470" y="149" font-weight="700">D · Wikipedia</text><text x="470" y="164">Current events</text>
+<rect x="540" y="130" width="120" height="44" rx="6" fill="none" stroke="var(--code)"/><text x="600" y="149" font-weight="700">E · Hacker News</text><text x="600" y="164">&gt; 60 points</text>
+<rect x="670" y="130" width="120" height="44" rx="6" fill="none" stroke="var(--code)"/><text x="730" y="149" font-weight="700">F · YouTube</text><text x="730" y="164">63 channels + transcripts</text>
+</g>
+<rect x="20" y="200" width="770" height="56" rx="8" fill="none" stroke="var(--code)" stroke-width="2"/>
+<text x="405" y="222" font-weight="700">1 · Collect</text><text x="405" y="241">dedup (seen URLs) → stale-date guard → keyword filing → country tags → raw/&lt;day&gt;/&lt;domain&gt;/*.json (source link kept)</text>
+<g stroke="currentColor"><line x1="80" y1="174" x2="80" y2="198"/><line x1="210" y1="174" x2="210" y2="198"/><line x1="340" y1="174" x2="340" y2="198"/><line x1="470" y1="174" x2="470" y2="198"/><line x1="600" y1="174" x2="600" y2="198"/><line x1="730" y1="174" x2="730" y2="198"/></g>
+<line x1="405" y1="256" x2="405" y2="288" stroke="currentColor" marker-end="url(#a)"/>
+<rect x="20" y="290" width="230" height="64" rx="8" fill="none" stroke="var(--ai)" stroke-width="2"/>
+<text x="135" y="314" font-weight="700">1b · Sort</text><text x="135" y="332">AI files what keywords missed</text><text x="135" y="347" font-size="11">or drops it (2–3 agents)</text>
+<path d="M405,288 L135,288" stroke="currentColor" fill="none"/>
+<line x1="250" y1="322" x2="288" y2="322" stroke="currentColor" marker-end="url(#a)"/>
+<rect x="290" y="290" width="230" height="64" rx="8" fill="none" stroke="var(--code)" stroke-width="2"/>
+<text x="405" y="314" font-weight="700">2 · Digest</text><text x="405" y="332">cluster same story · rank</text><text x="405" y="347" font-size="11">max 40 per domain + history</text>
+<line x1="520" y1="322" x2="558" y2="322" stroke="currentColor" marker-end="url(#a)"/>
+<rect x="560" y="290" width="230" height="64" rx="8" fill="none" stroke="var(--ai)" stroke-width="2"/>
+<text x="675" y="314" font-weight="700">2a/b · Analyse + check</text><text x="675" y="332">7 agents × 3 domains</text><text x="675" y="347" font-size="11">stories, threads, web search</text>
+<rect x="830" y="290" width="200" height="64" rx="8" fill="none" stroke="var(--ai)" stroke-dasharray="4 3"/>
+<text x="930" y="314" font-weight="700">G · Web search</text><text x="930" y="332">corroborate, fill gaps</text><text x="930" y="347" font-size="11">≤ 6 per domain</text>
+<line x1="828" y1="322" x2="792" y2="322" stroke="currentColor" marker-end="url(#a)"/><text x="810" y="314" font-size="10">evidence</text>
+<line x1="675" y1="354" x2="675" y2="388" stroke="currentColor" marker-end="url(#a)"/>
+<rect x="290" y="390" width="500" height="56" rx="8" fill="none" stroke="var(--code)" stroke-width="2"/>
+<text x="540" y="412" font-weight="700">3–4 · Front page + Build</text><text x="540" y="431">drop stories without evidence · board of 24 · archive index · stats CSV · site files</text>
+<g stroke="currentColor"><line x1="380" y1="446" x2="160" y2="468" marker-end="url(#a)"/><line x1="540" y1="446" x2="540" y2="468" marker-end="url(#a)"/><line x1="700" y1="446" x2="900" y2="468" marker-end="url(#a)"/></g>
+<rect x="40" y="470" width="240" height="42" rx="8" fill="none" stroke="var(--ext)" stroke-width="2"/><text x="160" y="487" font-weight="700">GitHub (private)</text><text x="160" y="503" font-size="11">raw, reports, index.json — everything</text>
+<rect x="420" y="470" width="240" height="42" rx="8" fill="none" stroke="var(--ext)" stroke-width="2"/><text x="540" y="487" font-weight="700">Google Drive</text><text x="540" y="503" font-size="11">html · json · stats csv per edition</text>
+<rect x="780" y="470" width="250" height="42" rx="8" fill="none" stroke="var(--ext)" stroke-width="2"/><text x="905" y="487" font-weight="700">Artifact page</text><text x="905" y="503" font-size="11">Today + Archive, with filters</text>
+</g>
+</svg>
+<figcaption>Collection and building are plain code; AI is used for exactly two steps: sorting items the keywords missed, and writing the stories, with web search used only to confirm them.</figcaption>
+</figure>
+
+<h2>2. Source groups</h2>
+<div class="grid">
+<div class="card"><h3>A · RSS feeds</h3><p>70 publisher feeds in 4 tiers: wires, trade press, government and regulators, blogs. Each feed is tagged with its domains.</p><span class="tag t-code">code · free</span></div>
+<div class="card"><h3>B · GDELT archive</h3><p>Global news index: topic queries per domain (G20, sanctions, bills, tenders) and sweeps across 50 countries. Slow: one call every 6.5 s.</p><span class="tag t-code">code · free</span></div>
+<div class="card"><h3>C · Google News search</h3><p>Date-limited search for each domain and country, from gnews_queries.yaml.</p><span class="tag t-code">code · free</span></div>
+<div class="card"><h3>D · Wikipedia Current events</h3><p>Curated world events for the day, with headings mapped to domains.</p><span class="tag t-code">code · free</span></div>
+<div class="card"><h3>E · Hacker News</h3><p>Tech and software stories with more than 60 points, from the Algolia API.</p><span class="tag t-code">code · free</span></div>
+<div class="card"><h3>F · YouTube</h3><p>63 channels, top 3 per domain. Channel RSS, then transcripts (transcript API, with yt-dlp as fallback). No key needed.</p><span class="tag t-code">code · free</span></div>
+<div class="card ai"><h3>G · Web search</h3><p>Run by the analysis agents: confirms single-source stories of importance 4+ and fills thin P0 domains (fewer than 8 items).</p><span class="tag t-ai">AI · tokens</span></div>
+</div>
+
+<h2>3. What AI does, and what it costs</h2>
+<p class="sub">Tokens per edition covering all 21 domains, measured from the agents in the 6–9 Dec backfill. Bar length is the upper end of each range.</p>
+<table>
+<tr><th>Step</th><th>Done by</th><th>Tokens per edition</th><th style="width:30%"></th><th>Time</th></tr>
+<tr><td>0 Preflight</td><td><span class="tag t-code">code</span></td><td>0</td><td><div class="bar z"></div></td><td>&lt; 10 s</td></tr>
+<tr><td>1 Collect: RSS, Google News, Wikipedia, Hacker News, YouTube</td><td><span class="tag t-code">code</span></td><td>0</td><td><div class="bar z"></div></td><td>3–8 min</td></tr>
+<tr><td>1 Collect: GDELT (optional)</td><td><span class="tag t-code">code</span></td><td>0</td><td><div class="bar z"></div></td><td>20–60+ min</td></tr>
+<tr><td>1b Sort (2–3 agents, ~385 items each)</td><td><span class="tag t-ai">AI</span></td><td>150k–280k</td><td><div class="bar" style="width:40%"></div></td><td>1.5–3 min</td></tr>
+<tr><td>2 Digest</td><td><span class="tag t-code">code</span></td><td>0</td><td><div class="bar z"></div></td><td>&lt; 5 s</td></tr>
+<tr><td>2a/b Analyse + web check (7 agents)</td><td><span class="tag t-ai">AI</span></td><td>550k–700k</td><td><div class="bar" style="width:100%"></div></td><td>3–4 min</td></tr>
+<tr><td>3–4 Front page + Build</td><td><span class="tag t-code">code</span></td><td>0</td><td><div class="bar z"></div></td><td>&lt; 30 s</td></tr>
+<tr><td>5 Store and publish (orchestrator)</td><td><span class="tag t-ai">AI</span></td><td>30k–80k</td><td><div class="bar" style="width:11%"></div></td><td>1–2 min</td></tr>
+<tr><td><b>Total per edition</b></td><td></td><td class="total">0.75M–1.1M</td><td></td><td><b>10–20 min</b> (without GDELT)</td></tr>
+</table>
+<p class="sub" style="margin-top:10px">Two editions a day comes to about 1.5M–2.2M tokens a day. To cut it: analyse only domains with new items, run the morning edition on Haiku, or switch off domains you don't need with the Domains filter.</p>
+</main></body></html>
