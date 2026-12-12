@@ -1,0 +1,26 @@
+{
+ "id": "9a5089a59134682c",
+ "kind": "news",
+ "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+ "title": "TensorFlow Enters Maintenance Mode",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-11T23:26:07+00:00",
+ "fetched_at": "2026-12-12T06:00:42+00:00",
+ "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 65 # Comments: 9",
+ "text": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and cuDNN 9.10 / 9.12 and Intel oneDNN v3.14.1 upgrades. Find a complete list of changes in the release notes on GitHub.\nFor this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies:\n- Security and bug fixes: We are increasing efforts to quickly address security vulnerabilities and critical bugs, releasing minor and patch versions as required.\n- Dependency updates: We will release minor versions as required to support dependency updates, including new Python releases.\n- Community contributions: We will continue to review and accept critical bug fixes as relevant from the open source community.\nWhile TensorFlow continues to provide stability for production, we recommend exploring our latest updates for Keras 3, JAX, and TorchTPU for new work in Generative AI. Also, we encourage all users to move from TensorFlow Lite to LiteRT as it provides upgraded capabilities for emerging on-device ML workloads.",
+ "text_kind": "full",
+ "content_hash": "13a4630294296dd0",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "6422829fecfc574a",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+ "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-11T16:56:00+00:00",
+ "fetched_at": "2026-12-12T06:00:42+00:00",
+ "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID to other resources or stack outputs. You can update a stream's tags in place, and on a multi-Region cluster, a single stream in any one Region captures the changes committed in every Region of the cluster. The Aurora DSQL User Guide includes an example template that creates the Kinesis data stream, the IAM role, and the CDC stream for an existing cluster. CloudFormation support for CDC streams is available in all AWS Regions where Aurora DSQL is available. Standard Aurora DSQL and Amazon Kinesis Data Streams charges apply. To learn more, see Configuring Au",
+ "text": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams\nAmazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target.\nA CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID to other resources or stack outputs. You can update a stream's tags in place, and on a multi-Region cluster, a single stream in any one Region captures the changes committed in every Region of the cluster. The Aurora DSQL User Guide includes an example template that creates the Kinesis data stream, the IAM role, and the CDC stream for an existing cluster.\nCloudFormation support for CDC streams is available in all AWS Regions where Aurora DSQL is available. Standard Aurora DSQL and Amazon Kinesis Data Streams charges apply. To learn more, see Configuring Aurora DSQL CDC streams using AWS CloudFormation in the Aurora DSQL User Guide and AWS::DSQL::Stream in the AWS CloudFormation Template Reference.",
+ "text_kind": "full",
+ "content_hash": "8e3431ec915638fe",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

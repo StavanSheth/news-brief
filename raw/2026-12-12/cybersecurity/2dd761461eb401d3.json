@@ -1,0 +1,35 @@
+{
+ "id": "2dd761461eb401d3",
+ "kind": "news",
+ "url": "https://www.abc.net.au/news/2026-12-12/queen-mary-world-figures-caught-passport-visa-data-breach/107492374",
+ "title": "Queen Mary's details exposed in global passport data breach",
+ "source_id": "abc-au",
+ "source": "ABC News Australia",
+ "tier": 2,
+ "published_at": "2026-12-12T02:56:12+00:00",
+ "fetched_at": "2026-12-12T06:00:42+00:00",
+ "summary": "Not even royals are safe from hackers, with Australian-born Queen Mary among dozens of high-profile figures caught up in a potential global data breach.",
+ "text": "In short:\nQueen Mary's visa details have been posted online by independent cybersecurity expert Eaton Zveare, who says it is just the tip of the iceberg.\nMr Zveare said his year-long investigation was designed to show how he obtained details without the use of AI, but with methods already available.\nThe Duke and Duchess of Sussex and OpenAI's Sam Altman are also among those affected.\nAn independent US cybersecurity researcher has revealed how he obtained passport and visa information belonging to several high-profile world leaders, celebrities and royal figures, including Australian-born Queen Mary, all without the use of AI.\nEaton Zveare, who spent a year using \"old fashioned tools and techniques\" to expose vulnerabilities that could have allowed unauthorised users to access passport details, visa and travel records, said his research had huge implications.\nIn an interview with BBC News Hour, Mr Zveare said he published the details online, redacting the most sensitive information of passport pages, to show the impact of his research, and to warn this was not just a theoretical exercise.\nHe said that while this took him almost a year to achieve, rogue agents using AI could have obtained what he did in under a day, posting passport images of those caught in his research online to prove how easily it could be done with millions of passports, fingerprints, travel plans and other sensitive information potentially exposed by the vulnerabilities.\n\"I wanted to publish because I wanted to show the impact isn't theoretical — it's very real,\" he told the BBC.\n\"This is what normal people could have been exposed to, and I think it has wider implications for world travel in general.\"\nThe disclosure was revealed in full detail at the Black Hat Europe 2026 conference in London on Friday, as well as on his blog.\nThe ABC has not independently verified Mr Zveare's documentation.\nQueen Mary exposed\nIn his blog, Mr Zveare details how he obtained Queen Mary's visa application to Nigeria, and how she was among several figures whose personal information he managed to access.\nQueen Mary's passport image, full name, gender, country of birth, marital status, as well as date of birth and address are all revealed, with passport and visa numbers redacted.\nThe ABC has contacted the Danish Royal Family for comment.\nNot only did Mr Zveare obtain the Tasmanian-born royal's details but he gained full access to 830,000 other passport applications spanning 54 countries. He also had the ability to approve and deny applications.\nOpenAI CEO Sam Altman's details were obtained following a business visit to Nigeria in 2023.\nPrince Harry's passport along with that of the Duchess of Sussex and even Prince Edward's unsigned passport have also been published.\nBuckingham Palace and a spokesperson for the Sussexes declined to comment.\nHow Eaton Zveare did it\nThe vulnerabilities affected immigration and border management systems in Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana.\nThe security researcher said he found these weaknesses in all these systems — and often without a lot of difficulty.\n\"Across six different governments in Africa and also some island nations, I found that they had exposed a lot of their national security border control infrastructure, like passport vetting portals, and also border management systems, and all these portals had very similar flaws despite being designed by entirely different groups of people — and they can be exploited to get access to the passport tools,\" Mr Zveare said.\n\"You can access all the applications people have submitted. You could approve them, you could also get access to the visas, approve those. So if you wanna let people into countries or deny them, you could have done that.\"\nHe also said the tried-and-tested techniques he used had been known for decades and he was surprised to see \"common flaws in common infrastructure\".\nThe so-called \"ethical hacker\" said authorities were mostly appreciative of bringing security flaws to their attention, but warned the impact could have been much worse.\n\"This could have been a much bigger issue if AI or threat actors found it before I did,\"\nMr Zveare said.\nIn an updated blog post, he said all vulnerabilities had been fixed and there was no \"active threat\", adding all personal information had been redacted from examples he posted.\nMr Zveare told the BBC he wasn't out to hack for financial gain, but to instead expose the vulnerability of government data, and that affected authorities were \"appreciative\" of his efforts of responsible disclosure.\nNigeria's immigration agency said the incident referenced by Mr Zveare occurred in 2025 during a period of system upgrades and maintenance, and that the vulnerabilities exposed by the incident had since been addressed.\nA government spokesperson said Britain was \"urgently investigating\" the potential breach, and British Prime Minister Andy Burnham said the review was being conducted by the interior ministry.\nReuters/ABC",
+ "text_kind": "full",
+ "content_hash": "5c59d9e73ad06286",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 9,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 8,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "NG",
+  "GB"
+ ]
+}

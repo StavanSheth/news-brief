@@ -1,0 +1,18 @@
+{
+ "id": "yt-ejv4SdhvU2o",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=ejv4SdhvU2o",
+ "title": "TypeScript, WARP & Agents: What Changed",
+ "source_id": "yt-UCsMica-v34Irf9KVTh6xx-g",
+ "source": "Microsoft Developer",
+ "tier": 3,
+ "domain": "conferences",
+ "published_at": "2026-12-11T18:19:57+00:00",
+ "fetched_at": "2026-12-12T06:01:45+00:00",
+ "description": "This episode of The Upload covers three Microsoft developer stories: TypeScript's compiler grows into a broader platform, Windows apps can now ship their own software renderer, and Microsoft Agent Framework changes how declarative workflows call external tools.\n \nTypeScript 7.1 RC. The release candidate adds a new compiler API and experimental WebAssembly support. It also adds content mappers, which let the compiler understand TypeScript embedded in formats like Vue and Svelte. Tool authors get synchronous and asynchronous compiler clients, plus snapshots for incremental analysis.\n \nWARP 1.0.23. This is the first release of Direct3D's CPU-based renderer that is licensed for redistribution with Windows apps. It's available through the Microsoft.Direct3D.WARP NuGet package, so you can ship rendering fixes on your own release schedule instead of waiting for Windows Update. We also cover what to get right when deploying it.\n \nMicrosoft Agent Framework. If your declarative workflows call HTTP APIs or MCP tools, there's an upgrade to plan for across .NET 1.28/1.29 and Python 1.25. The episode covers allowed hosts, per-call MCP sessions, keeping state explicit, and why allowing port 443 doesn't enforce HTTPS.\n \nChapters:\n0:00 Intro\n0:20 TypeScript 7.1 RC\n1:04 WARP 1.0.23 redistributable\n1:53 Microsoft Agent Framework workflow changes\n2:46 Wrap-up",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "84d7f8c9d2174ab8",
+ "countries": []
+}
