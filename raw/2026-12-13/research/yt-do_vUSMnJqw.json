@@ -8,11 +8,11 @@
  "tier": 3,
  "domain": "research",
  "published_at": "2026-12-13T13:09:16+00:00",
- "fetched_at": "2026-12-13T13:46:30+00:00",
+ "fetched_at": "2026-12-13T13:37:37+00:00",
  "description": "Train a reasoning model on complex 30x30 mazes, then test it on an empty \"NoMaze\" where start and goal sit in open space with zero obstacles. Classical A* search solves it instantly—yet the reasoning model fills up its entire context length and still gives the wrong answer. Prof. Subbarao Kambhampati (Arizona State University) explains why longer chains of thought aren't really about problem difficulty, but about trying to pull an out-of-distribution problem back toward the training distribution.\n\nFull conversation with Subbarao Kambhampati coming soon on Machine Learning Street Talk:\nhttps://www.youtube.com/@MachineLearningStreetTalk\n\n#shorts #AI #ReasoningModels #LLM #MachineLearning #NeurIPS #MLST",
- "transcript_state": "unavailable",
- "transcript_source": null,
- "text": "",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "If you were to train a model on the more complex 30 by 30 mazes and give it, test it [music] on the quote-unquote no maze mazes where there's a, you know, wall, but everything inside is free space and so [music] S and G are basically in the free space. So there is no um obstacles to go around. A star search makes minced meat out [music] of these problems because you can go from S to G directly. If you give the models trained on the harder distribution, this easier uh [music] maze problems, they die. They produce, basically they fill up the entire [music] context length and give the wrong answer. So the tokens have been increased and yet you're unable to solve the problem. [music] And so my point basically is the token length is really more about trying to get the problem that you're solving [music] closer to your distribution rather than how hard that problem is.",
  "content_hash": "15c5795ba084195b",
  "countries": []
 }

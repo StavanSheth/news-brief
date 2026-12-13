@@ -1,0 +1,199 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cloudsmith launches AI Skills registry to govern agent skills and Claude plugins",
+     "summary": "Registry hosts and caches skills as versioned packages, can block skills by name and version and logs pulls in the audit trail.",
+     "what": "Cloudsmith announced at KubeCon.",
+     "why": "Supply-chain governance for agent skills.",
+     "next": "Enterprise uptake.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Cloudsmith"
+     ],
+     "evidence": [
+      {
+       "item_id": "ea2b5ceaa707987c",
+       "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Debian 13 with GNOME runs on 2020 iPad Pro",
+     "summary": "A GitHub project boots Debian 13 on the A12Z iPad Pro with iPadOS left installed (single source).",
+     "what": "Linux port released.",
+     "why": "Hardware openness.",
+     "next": "Driver support.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Debian"
+     ],
+     "evidence": [
+      {
+       "item_id": "9e8c75e2fe62dc20",
+       "url": "https://github.com/Pauli1Go/a12z-linux",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "iDroid project aims to run iOS apps natively on Android",
+     "summary": "news.lavx.hu lists tiann/iDroid (headline-level).",
+     "what": "New repo.",
+     "why": "Cross-platform compatibility.",
+     "next": "Maturity.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "tiann"
+     ],
+     "evidence": [
+      {
+       "item_id": "271c6e6cd0f4fa10",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaW1oSFREa212Y3lmZFQ1YVBYU3JhUW4xdTJGWEZnRTlDWWV3V0oxR0FveDlIclRXaTNKZlBING54ZUVTQmJxeDNBSVVqc1hOSXJvRXlJSGxtSjdyX04wQzdtM0lsb2NCcGpWQ2pWVU95QmUyWjEzT0RmbGE2M0Q2d1ZNS1VnZWZBbjFkLXNXLVZsRFdaUmlF?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft Word 1.0 released running entirely in a GPU shader",
+     "summary": "A developer ported 1980s Word for Windows to run in a WebGPU shader in any capable browser.",
+     "what": "Novelty release.",
+     "why": "Shows WebGPU compute range.",
+     "next": "Code release.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Microsoft Word"
+     ],
+     "evidence": [
+      {
+       "item_id": "1755331d192c5a5b",
+       "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "f6bbce09b27aea3b",
+       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNNWg3NWRSY2JzWEVMTTk5REFuckszWGZ2MFd6UFRvOXBfV3lRTVpnVWxsYUV5S19ZQlk0X1N2T0xMaGM5OWtLMnpRWWxxeC1CRlU5NnY1WkNaTEU4eG1nZkR1ejFiRU5TdGhFVlREckZ2d2xlUXkxQnhEd2k4cjJOSEZ0ZlAyeU1iUnJ2a1otc0pBb2t0Mjk0dnl2REI1X1BCcUNySkRkbk1GY2NpbXUzblZldU1kYVdfTUNNY1FiLVc5MVViZ2lUVjhFVTZLa2pubHd3dWwzZjJfWUlIem5SLUFIOEljRVU2Znh5S3J1YTdmdUdjZnVzNUwtcTNMMW0xYXZVWlotZzdQeEVKSnppaWtFWjFrUDMxYjNUT2NvbHd5cy1wenNyNzNBSnVza1QwQ0R3OVU3MV81OEJ5c0xn?oc=5",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "github-open-source.releases"
+    },
+    {
+     "headline": "Google DeepMind releases AlphaFold Kinome, 154M kinase predictions",
+     "summary": "MarkTechPost reports predictions across 6 species (headline-level).",
+     "what": "Dataset release.",
+     "why": "Resource for drug discovery.",
+     "next": "Details.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google DeepMind"
+     ],
+     "evidence": [
+      {
+       "item_id": "4a42bd4e42c9d66f",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd09PRjJHdW1jcHZrbkFILUp1LXNGS0VRMWgxUll1NURIcEZWMmg3RGFQWURwTTlZc0lxTGpoZWh0MVhqVy0tbGdFN1ZlaU04UEcwRHBsUks5dnBHbk9JMWxDYVprNUJ5UjBZRUZXNDZyY1JiclRIRUZuV3hoeFBMRDcwYmZfcE4xOWlUNVJmMjRiME9LUXVNenpsSVVFd3k5ZEUwbjRBazBWcE1X0gGsAUFVX3lxTE53T09GMkd1bWNwdmtuQUgtSnUtc0ZLRVExaDFSWXU1REhwRlYyaDdEYVBZRHBNOVlzSXFMamhlaHQxWGpXLS1sZ0U3VmVpTThQRzBEcGxSSzl2cEduT0kxbENhWms1QnlSMFlFRlc0NnJjUmJyVEhFRm5XeGh4UExENzBiZl9wTjE5aVQ1UmYyNGIwT0tRdU16emxJVUV3eTlkRTBuNEFrMFZwTVc?oc=5",
+       "source": "MarkTechPost"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Guide to tracing PostgreSQL production builds with eBPF and DWARF",
+     "summary": "A blog explains tracing optimized PostgreSQL builds using eBPF.",
+     "what": "Technical write-up.",
+     "why": "Observability for databases.",
+     "next": "None.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "PostgreSQL"
+     ],
+     "evidence": [
+      {
+       "item_id": "8d113c63fd535b67",
+       "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt--YDzuOhI9BA",
+   "url": "https://www.youtube.com/watch?v=-YDzuOhI9BA",
+   "channel": "GitHub",
+   "title": "Replay: Open Source Friday: Securing JavaScript Projects with CVE Lite CLI",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "CVE Lite CLI scans JS/TS dependencies locally",
+    "Supports npm, pnpm, Yarn and Bun",
+    "Marks vulnerabilities direct or transitive and validates fixes with OSV",
+    "OWASP Lab Project"
+   ]
+  },
+  {
+   "item_id": "yt-_sif5l3ucNo",
+   "url": "https://www.youtube.com/watch?v=_sif5l3ucNo",
+   "channel": "GitHub",
+   "title": "Work with Word, Excel, and PowerPoint files in the GitHub Copilot app",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Office plugins now built into the GitHub Copilot app",
+    "Works with Word, Excel and PowerPoint files",
+    "Demo builds a PowerPoint deck using GitHub context, WorkIQ docs and Sentry telemetry",
+    "Public preview"
+   ]
+  },
+  {
+   "item_id": "yt-Rrnenw5Vd7U",
+   "url": "https://www.youtube.com/watch?v=Rrnenw5Vd7U",
+   "channel": "GitHub",
+   "title": "Teaching AI models \"taste\": Ahmad Awais on The GitHub Podcast",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.model-tooling",
+   "points": [
+    "Command Code's Ahmad Awais describes real-time model repair for open-weight models",
+    "Nudge agent before a mistake instead of handing error stacks after",
+    "Aims to match Claude coding quality without costly fine-tuning"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": []
+}

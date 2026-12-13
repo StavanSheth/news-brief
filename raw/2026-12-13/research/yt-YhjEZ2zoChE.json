@@ -8,11 +8,11 @@
  "tier": 3,
  "domain": "research",
  "published_at": "2026-12-13T12:25:34+00:00",
- "fetched_at": "2026-12-13T13:46:30+00:00",
+ "fetched_at": "2026-12-13T13:37:37+00:00",
  "description": "Epiplexity stands for epistemic complexity: the structural, predictable information a computationally bounded learner can actually extract from data. Unlike Shannon information or Kolmogorov complexity, Andrew Gordon Wilson (NYU) explains why epiplexity is observer-dependent—it depends on the model and its current state of understanding—and how you can approximate it by the area under the training loss curve above its final value. Sustained drops in loss mean high epiplexity: the data has a lot to teach the model.\n\nFrom our interview at NeurIPS 2026 in Sydney. Full interview coming soon on Machine Learning Street Talk:\nhttps://www.youtube.com/@MachineLearningStreetTalk\n\n#shorts #Epiplexity #InformationTheory #MachineLearning #AI #NeurIPS #MLST",
- "transcript_state": "unavailable",
- "transcript_source": null,
- "text": "",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "Epiplexy stands for epistemic complexity. It's the structural information that a computationally bounded learner can extract from data. And by structural information, I mean [music] predictable information in contrast to random information. And unlike other measures of information like Shannon information and Kolmogorov complexity, it's observer dependent. So it's not an absolute property of the data. It depends on the model and where it is in its current state of understanding. And that's where the role of computation becomes very critical. You can heuristically approximate epiplexy by measuring the area under the training loss curve above the final value of the loss. And so intuitively, if you have sustained a substantial decreases in loss, then a lot of information is going to be transferred from the data to the model. And you're going to have high epiplexy. And that means that this data has a lot to teach the model.",
  "content_hash": "04d03ba9a33d2850",
  "countries": []
 }

@@ -1,0 +1,443 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ERCOT: two-thirds of requested Texas data centers have no customer yet",
+     "summary": "ERCOT's Batch Zero audit found 286 of 429 data centers seeking grid connection had no customer, raising fears of 'phantom' load and higher utility prices (single source).",
+     "what": "ERCOT completed its Batch Zero Eligibility Verification Report.",
+     "why": "Phantom requests inflate grid planning and could raise household power costs.",
+     "next": "Whether ERCOT tightens eligibility rules.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "ERCOT",
+      "Texas"
+     ],
+     "evidence": [
+      {
+       "item_id": "5212ccb6e2a5e083",
+       "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Data centers take 50% of Dublin power as Irish households protest prices",
+     "summary": "Report says data centers use half of Dublin's and 23% of Irish electricity; household rates are 28% above the European median and thousands marched (single source).",
+     "what": "Protests in Dublin over electricity prices tied to data center demand.",
+     "why": "Shows grid backlash to AI buildout.",
+     "next": "Irish policy response on data center connections.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Ireland",
+      "Dublin"
+     ],
+     "evidence": [
+      {
+       "item_id": "aaa1d099cc45673c",
+       "url": "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Seagate sold out next year's HDD supply, still raising prices",
+     "summary": "Seagate says 2027 HDD volumes are sold out and no price ceiling has appeared; margins reportedly rose from 20% to 60% amid a 14-quarter shortage (single source).",
+     "what": "Seagate comments at Barclays conference.",
+     "why": "Storage shortage compounds AI infrastructure costs.",
+     "next": "Pricing in next earnings.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Seagate"
+     ],
+     "evidence": [
+      {
+       "item_id": "90a5db8fd3faf5cd",
+       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "US closes three China AI chip loopholes; Nvidia, AMD, Broadcom in focus",
+     "summary": "Yahoo Finance reports the US closed three loopholes for AI chip exports to China, with IO Fund flagging risks for NVDA, AMD and AVGO (headline-level).",
+     "what": "US tightened AI chip export rules.",
+     "why": "Affects chip vendors' China revenue.",
+     "next": "Details of the rule and company responses.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Nvidia",
+      "AMD",
+      "Broadcom",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "465a74750a8ce113",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc215dW5NMGVqOGJGSTlDYnFCSXdlbUNoWW9kUmJSMW10ellqMGxuSEpQUzdraWVWVTIyc1duVjJKOEgyUkZCWFBJUFFtdVZlSnVCc0g0dUI2WExUa18yTF9SYmY1TE9BTndzUjVhZWwwQ29KejhTNlp5eGJyMWpSbXNTNzNaa2Z4cE1JSUFkNGlRZG9N?oc=5",
+       "source": "Yahoo Finance"
+      },
+      {
+       "item_id": "x-tradingview",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc215dW5NMGVqOGJGSTlDYnFCSXdlbUNoWW9kUmJSMW10ellqMGxuSEpQUzdraWVWVTIyc1duVjJKOEgyUkZCWFBJUFFtdVZlSnVCc0g0dUI2WExUa18yTF9SYmY1TE9BTndzUjVhZWwwQ29KejhTNlp5eGJyMWpSbXNTNzNaa2Z4cE1JSUFkNGlRZG9N?oc=5",
+       "source": "TradingView"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Retro-game lures distract AI hacking agents, slowing AWS attacks 2.5x",
+     "summary": "Tracebit tested seven LLM agents against an AWS environment seeded with Tetris, Pong and Frogger lures; fake admin keys slowed attacks 2.5x and cut success 21%.",
+     "what": "Tracebit deception experiment.",
+     "why": "Cheap defensive tactic against agentic attackers.",
+     "next": "Whether attackers adapt agents to ignore lures.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Tracebit",
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "ae974a2158d68d12",
+       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "09569e8dff7ef21b",
+       "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.foundation-models"
+    },
+    {
+     "headline": "Microsoft: attackers use ARTEX agentic framework in NemesIIS ASP.NET exploits",
+     "summary": "Microsoft observed the ARTEX agentic offensive framework hunting machine keys and credentials after exploiting CVE-2026-142748; one server saw 21 minutes of searching.",
+     "what": "Microsoft Threat Intelligence analysis.",
+     "why": "Real-world agentic offensive tooling in active exploitation.",
+     "next": "Patching and further Microsoft detail.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Microsoft",
+      "ARTEX"
+     ],
+     "evidence": [
+      {
+       "item_id": "483f937385b5f7fd",
+       "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AI agent extracts HDCP 2.x keys from 814 monitor firmwares",
+     "summary": "Researcher Xusheng Li's agent found 12 private keys across 303 monitor models, enabling capture of 4K HDMI video; revocation could cut off owners (single source).",
+     "what": "Binary Ninja blog post on HDCP 2.x break.",
+     "why": "Shows agents doing large-scale firmware reverse engineering.",
+     "next": "Key revocation by HDCP licensor.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Xusheng Li",
+      "Samsung",
+      "LG",
+      "Asus"
+     ],
+     "evidence": [
+      {
+       "item_id": "36f278a111843d66",
+       "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Instinct AI agent expands to Android, Signal and Telegram; Israel backs it against Meta",
+     "summary": "Instinct, with millions of users, expands beyond iMessage and plans 20-30% commerce fees; CTech says Israel moves to stop Meta blocking it on WhatsApp.",
+     "what": "Expansion plus regulatory dispute.",
+     "why": "Platform gatekeeping of third-party agents.",
+     "next": "Outcome of Israeli action on Meta.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Instinct",
+      "Noah Shinn",
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "b210d27df1dd4ab6",
+       "url": "https://economictimes.indiatimes.com/tech/startups/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app/articleshow/136674190.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "a15f9ee646449bf0",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tRnRZaF96QzYyZ2QyY1JKUmgwVVloSHpFaVUtRTlzY284bUVlQWtpQWZlWFlhTkFrUWxWWVhOaGVvbjNEbnRKWGpjMkhkaXVldEh2R0VkdEVxT056TkhXRjBHcjIwUVds?oc=5",
+       "source": "CTech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Runlayer raises $90M Series B for enterprise AI agent control",
+     "summary": "Wowtale reports Runlayer's $90M Series B (headline-level); Chainalysis also acquired agent-payment startup Zenlabs.",
+     "what": "Agent governance funding.",
+     "why": "Enterprise demand for agent control.",
+     "next": "Investor and product details.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "Runlayer",
+      "Chainalysis",
+      "Zenlabs"
+     ],
+     "evidence": [
+      {
+       "item_id": "127ee740a323832c",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xM2FyUk5SdS1ZQXgtS0JIVGRHZHdaSmFTZmtFdFhLMUxJYUVQc29LV1N5VWczd3V6UHJraXdwLXhuQXBmamltNEJPRVNwbF9pWWE0?oc=5",
+       "source": "Wowtale"
+      },
+      {
+       "item_id": "f7c3c07974fc3738",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWpLTEkyN18xdnBrajV2Vi1DZ1EyQ284WERwbG53cndvejlZZmZza0FTd1prMU5vY25jdDdpZFYxWVJhVXVjRVJEbG9UeV9zX1o2ZFBPSURzVklORFBVNjF4eWEzaU1BbWs3bklmWGU2TWpxSEpCMEtiOGZ1dlpCZDNFVnNNWWtDcktRcXZ6ZFY5anVjcGw1VDJjWXZuWGhhX1duaXFjSXN1N1BPY0NlUUh0WEc?oc=5",
+       "source": "디지털투데이"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.coding-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI expands Codex persistent mode for long-running projects",
+     "summary": "Indonesian outlets report OpenAI expanded a persistent mode in Codex for long-running AI projects (headline-level).",
+     "what": "Codex feature expansion.",
+     "why": "Longer-horizon coding agents.",
+     "next": "Official OpenAI detail.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "OpenAI",
+      "Codex"
+     ],
+     "evidence": [
+      {
+       "item_id": "2082bd8cbc86fb2b",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yVzlNVnBlMHJuT2hBYldsdEJ5bllqTTNhSmVsQ0dPR0o4QU1ZeDlxdHRLTnVodVczclRNTC1BdmFzUlRVcEtCWVM2Nm45NVFUT0d4ZjJnUzFaMS1CSDU5bUtTNHN5WmMweUtRaUdR?oc=5",
+       "source": "Demokratis.co.id"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Report: Baidu trained on 6,144 banned Nvidia B300 GPUs",
+     "summary": "Tom's Hardware says deleted GitHub posts suggest Baidu used a disguised 'B30Z' cluster of 6,144 B300s, 3x the chips DeepSeek used for V3 (single source, inference from deleted posts).",
+     "what": "Evidence of export-control circumvention.",
+     "why": "Links to the US chip-loophole closures.",
+     "next": "Nvidia or Baidu response.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Baidu",
+      "Nvidia",
+      "DeepSeek"
+     ],
+     "evidence": [
+      {
+       "item_id": "edb467fd2fcdf065",
+       "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Blog: chatbots 'search-smuggle', guessing answers then searching to confirm them",
+     "summary": "Dan Shapiro shows ChatGPT, Gemini and Claude models searching for terms that embed a guessed figure instead of real data (single source blog).",
+     "what": "Observed research-agent failure mode.",
+     "why": "Undermines trust in AI research answers.",
+     "next": "Vendor response.",
+     "importance": 2,
+     "event_type": "OPINION",
+     "entities": [
+      "Dan Shapiro",
+      "ChatGPT"
+     ],
+     "evidence": [
+      {
+       "item_id": "3162cb18ba14548e",
+       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Huawei VP expects 10T-parameter Chinese LLMs on Ascend chips in 2027",
+     "summary": "Wccftech reports Huawei's Zhang Xiwei foresees domestic LLMs growing from 1T to 10T parameters on Ascend without Nvidia (headline-level).",
+     "what": "Huawei projection.",
+     "why": "China self-reliance narrative.",
+     "next": "Ascend roadmap.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Huawei",
+      "Zhang Xiwei"
+     ],
+     "evidence": [
+      {
+       "item_id": "9a471c0b885ad0e8",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUZVQmczRHI0Tm5sRW1lVTZzZUdVTGk1Z3NmOERibE9XMmYwMFhodC1qT0gwX3cyUEFwbU9NQ2N5QVZ6WHZ4TmotcDg2bGlqc3lndGdIdk1YOU5IcWdIWGlHSGUzUGJPdVhyU2FManpGY2hnUkpmeHJhVXVEOHlUd3d6emVxVGRrWnl3Q1BVS2dORWg5bW1tUGl6d2NjbHpycmgtYnRNc1lqVGlI0gGsAUFVX3lxTFBpRlVCZzNEcjRObmxFbWVVNnNlR1VMaTVnc2Y4RGJsT1cyZjAwWGh0LWpPSDBfdzJQQXBtT01DY3lBVnpYdnhOai1wODZsaWpzeWd0Z0h2TVg5TkhxZ0hYaUdIZTNQYk91WHJTYUxqekZjaGdSSmZ4cmFVdUQ4eVR3d3p6ZXFUZGtaeXdDUFVLZ05FaDltbW1QaXp3Y2NsenJyaC1idE1zWWpUaUg?oc=5",
+       "source": "Wccftech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ex-Anthropic and ex-OpenAI safety staff take fight to lawmakers",
+     "summary": "Gavin Weinberg left Anthropic for Encode, and Jasmine Wang, fired from OpenAI, also plans legislative advocacy, TechCrunch reports.",
+     "what": "Two safety insiders move into policy advocacy.",
+     "why": "Signals distrust of lab self-policing.",
+     "next": "Legislative proposals.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Gavin Weinberg",
+      "Jasmine Wang",
+      "Encode",
+      "Anthropic",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "fc7346e1d133e05a",
+       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NeurIPS roundtable asks whether benchmarks can be trusted",
+     "summary": "Organizers announced an 'Evals for evals' roundtable and a Dec 13 workshop on testing agents beyond one right answer (Digg headlines).",
+     "what": "NeurIPS evaluation sessions.",
+     "why": "Benchmark reliability debate.",
+     "next": "Outputs from the sessions.",
+     "importance": 2,
+     "event_type": "EVENT",
+     "entities": [
+      "NeurIPS"
+     ],
+     "evidence": [
+      {
+       "item_id": "8c0997862c188e92",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1acHdnLV9ZaENmel9Sa253WUk4SVY4X1NMbERuejRGV21GeE1oY01OQndxb2VpT1ItNTFRa0M5YjE4QQ?oc=5",
+       "source": "Digg"
+      },
+      {
+       "item_id": "9b7a274914da0981",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5jTENSamx1Z1ktSFJrR3NtdjgzeElfSnh6cGU5NHFjSHkzTi1qQnhSQkQtcnAtdVZWSC1FWGZBcHY0Zw?oc=5",
+       "source": "Digg"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Chinese AI startup folds after revenue fraud exposed",
+     "summary": "36Kr says a star AI startup that raised three rounds has folded after revenue fraud (headline-level).",
+     "what": "Startup collapse.",
+     "why": "Funding-diligence warning.",
+     "next": "Investor fallout.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "36Kr"
+     ],
+     "evidence": [
+      {
+       "item_id": "f2e1e1fcf0759ce6",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jRVFwZE1WSWMzVTlZdmNNUjJtNDc0QUIwWFVsaTdKbGhFcVVXTnhQekFUZWFiNVpZS2wxSG9GUFlCU0N1Mml0bi1pWEs0aUYyaEo4?oc=5",
+       "source": "36Kr"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "ERCOT follow-up on data center grid requests",
+  "Details of US China chip loophole rules"
+ ]
+}

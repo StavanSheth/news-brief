@@ -1,0 +1,429 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ryanair confirms third-party breach exposing 500,000 customers; other airlines hit",
+     "summary": "Al Jazeera, BBC Business, DW and Irish Post report Ryanair's breach at a third party affecting about 500,000 passengers, with no payment details exposed; Guardian lists Wizz Air, Jet2, Premier Inn and Gumtree among other victims.",
+     "what": "Wave of data breaches hit European airlines and consumer brands.",
+     "why": "Passenger data exposure raises phishing risk.",
+     "next": "Regulator notices and further victims.",
+     "importance": 4,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Ryanair",
+      "Wizz Air",
+      "Jet2",
+      "Premier Inn",
+      "Gumtree"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf8c7a588dd3204d",
+       "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "3810ee5cb2c672ee",
+       "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "2c9b9f379fe36a68",
+       "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "04eebd5d027e9ff9",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd1NGZFdmMThyQ094YVFSN25RQmdSME80Y0JBZ01namF4SGVuSE1ONjVkeGR2M2lucW9palBhUHZVUGVtNnVTcUd3WFg3VVhCU1c5VUtNSjFoazExY1h6ZW9ya1h0OUZFQlZwb0NSMUxVX3FBelA5M19XNEdaYUZyVzFFdmdQcGFGeGV2UXRYOA?oc=5",
+       "source": "ASHARQ AL-AWSAT English"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Woolworths shelves empty as cyberattack fallout continues in Australia",
+     "summary": "The Guardian and ABC report supply gaps, online services offline and pork deliveries cut after the retailer's cyber incidents.",
+     "what": "Retail operations still disrupted weeks after attacks.",
+     "why": "Shows physical supply-chain impact of cyberattacks.",
+     "next": "Restoration of online ordering and Christmas supply.",
+     "importance": 4,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Woolworths"
+     ],
+     "evidence": [
+      {
+       "item_id": "54774f70e33ff5da",
+       "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "e8078129296b8c88",
+       "url": "https://www.abc.net.au/news/2026-12-13/marks-spencer-hack-downed-services-for-weeks/107483874",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "024863b7e9c33cd9",
+       "url": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Woolworths cyberattack",
+      "before": "08 Dec: Woolworths hit by second cyber incident in a week",
+      "today": "Empty shelves and supply gaps",
+      "next": "Restoration timeline"
+     },
+     "reclassified_from": "cybersecurity.ransomware"
+    },
+    {
+     "headline": "Maryland declares state of emergency over cyberattacks on state systems",
+     "summary": "Al Jazeera reports Gov. Wes Moore's declaration; web reports confirm it followed attacks that took unemployment portals offline in several states and call it a first among states.",
+     "what": "First state emergency over the wave of cyberattacks.",
+     "why": "Escalation to whole-of-government response with National Guard support.",
+     "next": "Portal restoration and federal criminal investigation.",
+     "importance": 4,
+     "event_type": "GOVERNMENT_ACTION",
+     "entities": [
+      "Maryland",
+      "Wes Moore"
+     ],
+     "evidence": [
+      {
+       "item_id": "1bcbb014c96431a5",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "web-1e3b88103bd9",
+       "url": "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+       "source": "OPB"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Social Security Administration cuts some state computer connections amid cyberattacks",
+     "summary": "Sun Sentinel and Lewiston Tribune report SSA severed some state connections; web search found the related 17-state unemployment-system attacks but not the SSA step itself.",
+     "what": "SSA isolated state links amid attacks.",
+     "why": "Protects federal data from compromised state systems.",
+     "next": "Which states are reconnected.",
+     "importance": 3,
+     "event_type": "MITIGATION",
+     "entities": [
+      "Social Security Administration"
+     ],
+     "evidence": [
+      {
+       "item_id": "5ed2b301bd7ac6bd",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd3BCUmNMcnlYWUUtcTJHTlZaS0YxeEptN01TbzhsTlYteV9uaGNrVldIZWdfVjAzTzdCU2Vwd3gxT18zMnJBSzBTLUNjMFZSNDFvSFk4WVJWalM2X2J4TlZBeUhOeEhVQXhDUm5yeHVseVFCZ0JtM1hiaDdDXzFJVW8tY0pWYTNRVUZfRGd5MWxHVGUtS19yMHk2bDgzNjcySTFrQUhUdnV6OWoxbDluak1DRHdzQUZkTS0yaUNaVlptZFVQM1Vhc0tNMWhxLTMwN1E?oc=5",
+       "source": "Sun Sentinel"
+      },
+      {
+       "item_id": "web-33caec9e59ba",
+       "url": "https://cbsaustin.com/news/nation-world/cyberattacks-hit-at-least-17-state-unemployment-systems-forcing-portals-offline",
+       "source": "CBS Austin"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Researcher exposes passport and visa data in six countries' immigration systems",
+     "summary": "CNBC, Al Jazeera and ABC report Eaton Zveare found flaws exposing millions of records including prominent figures; DNE Africa reports 1.3 million Ethiopian e-visa applications exposed.",
+     "what": "Security flaws in border systems exposed passport scans and biometrics.",
+     "why": "Identity-document leaks enable fraud.",
+     "next": "Government fixes and notifications.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Eaton Zveare"
+     ],
+     "evidence": [
+      {
+       "item_id": "cb757d343cedfb84",
+       "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "b99ef5301fa46b36",
+       "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "2dd761461eb401d3",
+       "url": "https://www.abc.net.au/news/2026-12-12/queen-mary-world-figures-caught-passport-visa-data-breach/107492374",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "03249a4fa02e9037",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzYmNIamJrQ2RxdEc2NGlxZkZNa3NKR2NmMkFaenR2RzJyT2w2aFFBM1VaRnp0M1NCU05FMk1CVU1SaUdWTHlGZW9oeVVhdjdQU24yaThDaERQUzF5RlpOTkEwa19EaVZkMjc2MHRvWQ?oc=5",
+       "source": "DNE Africa"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ledger flaw can expose private keys across eight crypto apps; Taproot users told to move funds",
+     "summary": "The Hacker News and The Verge report a signing flaw letting an attacker derive keys after enough signatures.",
+     "what": "Ledger urges migration of funds.",
+     "why": "Direct risk to funds.",
+     "next": "Patched app releases.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Ledger"
+     ],
+     "evidence": [
+      {
+       "item_id": "33205b2c90ccf9f7",
+       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "7fd62c39afadbcc3",
+       "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+       "source": "The Verge"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Home Assistant 2026.12.2 fixes critical vulnerabilities",
+     "summary": "Project urges immediate update. Single source.",
+     "what": "Critical update released.",
+     "why": "Smart-home exposure.",
+     "next": "Apply update.",
+     "importance": 2,
+     "event_type": "PATCH",
+     "entities": [
+      "Home Assistant"
+     ],
+     "evidence": [
+      {
+       "item_id": "1c17f50e626d680d",
+       "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CISA adds Vite flaw to Known Exploited Vulnerabilities catalog",
+     "summary": "Security Affairs reports the KEV addition. Single source.",
+     "what": "Vite flaw confirmed exploited.",
+     "why": "Federal patch deadline.",
+     "next": "Remediation deadline.",
+     "importance": 3,
+     "event_type": "KEV_ADDITION",
+     "entities": [
+      "CISA",
+      "Vite"
+     ],
+     "evidence": [
+      {
+       "item_id": "13087140d3ce0331",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanFGQW9QYS1kSXFYWURvbjd0VUU4M1NaN3U0NkdqSDNVUElGUDBjbE1GeTZ6ZDg4SmFQV0VmWXdCemJmUlR0Rnp5d1ZjenhTa0xnd0tqRS1BNTVxdi1JdXhJcmpfTk9UM2t0Q1FZRlJCQmk3aFdOSlhIWVBoRHRacVUwQU5UM3ViRmhYTE5yQ3hVM2U3VU1GUGZyLTZ5VUNBV1NDZkt6WlZtSGNpSWtqeTN6NlM5ckpYbVZJ0gHAAUFVX3lxTE1jSS1QNDRHTDBCTm1IeVFYN0haTTF0UEtTcUFEcHlFbksxWmdHT21hcFFwZEpWY255dmdtOThBd0ZtU19aeWpEazBTSnlVYnBzUXpnMTZVcEQ4V1lzMDhaNFpvamI3Z0xJX3g5bWpOOVZOTS05LUpPUFRBUWxoWWJzTG4xMktRaVYwN3dTbDY4QXhoV2t5U1BSdGZhSzVTbWZVLWdQeEh1UlpJRHdJNGF5VUdBdE52NTR2MjI5dmRyWA?oc=5",
+       "source": "Security Affairs"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "NemesIIS attackers use ARTEX AI to hunt ASP.NET keys for post-patch access",
+     "summary": "The Hacker News says attackers searched compromised servers for machine keys and secrets.",
+     "what": "Persistence beyond patching.",
+     "why": "Patching alone insufficient; rotate keys.",
+     "next": "Key rotation guidance.",
+     "importance": 3,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "NemesIIS",
+      "ARTEX"
+     ],
+     "evidence": [
+      {
+       "item_id": "483f937385b5f7fd",
+       "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "ai-assisted-attacks",
+      "title": "AI-assisted attacks",
+      "before": "08 Dec: NemesIIS flaw called first impactful AI-assisted vulnerability",
+      "today": "Attackers use ARTEX AI to hunt keys",
+      "next": "Vendor guidance"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Morocco arrests ransomware suspect over New Zealand health data breach",
+     "summary": "Barlaman Today reports the arrest. Single source.",
+     "what": "Suspect detained.",
+     "why": "Law-enforcement reach.",
+     "next": "Extradition.",
+     "importance": 3,
+     "event_type": "ARREST",
+     "entities": [
+      "Morocco",
+      "New Zealand"
+     ],
+     "evidence": [
+      {
+       "item_id": "036ce5d24aff9d59",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1CbDIyWGJybUJWWUV3UTdfc0lFcWpCMjEzcklZNjVVR2JWdVJvZTFqeDhPX3lZY2VBRUxxRkpaZHdzcVRtOUxWeDJkNUloTWpiZW9fOGJEVHhRMEVXYV9CZUlqamhoSDBOUU5GazZobXFGZ0ZaRlM0UTBteUg2WmV4U1dVZkJpNVFDbWU3SjBzYlhHNURiVjI3QnhUZGNnMzVnOTl6U2x0eWNP?oc=5",
+       "source": "Barlaman Today"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft details Turla-linked ShadowWraith backdoor running C# in memory",
+     "summary": "The Hacker News says attackers suspected to be Turla use a backdoor compiling C# sent by the operator.",
+     "what": "In-memory compile evades detection.",
+     "why": "State-linked tooling.",
+     "next": "Detection updates.",
+     "importance": 3,
+     "event_type": "MALWARE_ANALYSIS",
+     "entities": [
+      "Microsoft",
+      "Turla"
+     ],
+     "evidence": [
+      {
+       "item_id": "1522aea5f2ad1804",
+       "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "China-linked actor uses Nepal-Tibet flood lures in Sliver phishing against 200+ targets",
+     "summary": "The Hacker News reports targeting of Tibetan organisations.",
+     "what": "Phishing delivers Sliver.",
+     "why": "Targets diaspora groups.",
+     "next": "Further waves.",
+     "importance": 3,
+     "event_type": "CAMPAIGN",
+     "entities": [
+      "Sliver"
+     ],
+     "evidence": [
+      {
+       "item_id": "69e168621df9b11b",
+       "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.cloud-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "HashiCorp confirms HCP Terraform breach hit customers; service stays offline",
+     "summary": "The Hacker News says a small subset of customers were affected.",
+     "what": "Breach confirmed after earlier CI attack.",
+     "why": "Supply-chain risk for infrastructure code.",
+     "next": "Service restoration.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "HashiCorp",
+      "IBM"
+     ],
+     "evidence": [
+      {
+       "item_id": "4e897eff3b0ce097",
+       "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "hashicorp-breach",
+      "title": "HashiCorp breach",
+      "before": "08 Dec: HashiCorp restricts releases after CI attack",
+      "today": "Customer impact confirmed",
+      "next": "Restoration"
+     },
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI hacking agents wasted hours on Tetris and Pong traps in AWS experiment",
+     "summary": "The Verge and Tom's Hardware report Tracebit showed games can distract AI attack agents.",
+     "what": "Decoys slow AI attackers.",
+     "why": "New defensive technique.",
+     "next": "Real-world validation.",
+     "importance": 2,
+     "event_type": "RESEARCH",
+     "entities": [
+      "Tracebit"
+     ],
+     "evidence": [
+      {
+       "item_id": "6cdfccfe5e211bc7",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+       "source": "The Verge"
+      },
+      {
+       "item_id": "09569e8dff7ef21b",
+       "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Maryland emergency (up to 30 days)",
+  "Passport-flaw government fixes"
+ ]
+}

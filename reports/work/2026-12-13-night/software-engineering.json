@@ -1,0 +1,187 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "HashiCorp confirms HCP Terraform breach hit some customers; service still offline",
+     "summary": "IBM-owned HashiCorp says a 'small subset' of customers were affected; HCP Terraform has been down since Wednesday with no return date (single source).",
+     "what": "Breach confirmed, customers notified directly.",
+     "why": "Hosted IaC pipeline outage and credential exposure risk.",
+     "next": "Restoration date and scope disclosure.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "HashiCorp",
+      "IBM",
+      "HCP Terraform"
+     ],
+     "evidence": [
+      {
+       "item_id": "4e897eff3b0ce097",
+       "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.sdks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ledger signing flaw can expose private keys in Taproot and 7 other apps",
+     "summary": "Ledger says keys can be derived after enough signatures, affecting Bitcoin app before 2.6.0 plus 7 apps; about 1 BTC in suspect transactions found; users should update and move funds (single source).",
+     "what": "Ledger disclosed a signing flaw and shipped updates.",
+     "why": "Hardware wallet key leakage.",
+     "next": "Updated exploitation totals.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Ledger"
+     ],
+     "evidence": [
+      {
+       "item_id": "33205b2c90ccf9f7",
+       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.frontend",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Edge and Chromium ship Web Install API for simpler PWA installs",
+     "summary": "Microsoft says the Web Install API is available in Edge and other Chromium browsers, letting sites trigger web app installation.",
+     "what": "New browser API for app installation.",
+     "why": "New discovery path for web apps.",
+     "next": "Adoption by sites and other browsers.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Microsoft Edge",
+      "Chromium"
+     ],
+     "evidence": [
+      {
+       "item_id": "15988a42b9f8dcfb",
+       "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CloudFront peaked at 122 Tbps, 4.1x normal, during GTA VI launch",
+     "summary": "AWS says CloudFront served much of the 200+ GB download with 98.4% edge cache hit ratio, using request consolidation and Origin Shield without pre-warming.",
+     "what": "AWS reported launch traffic figures.",
+     "why": "Reference case for large launch delivery.",
+     "next": "More AWS technical detail.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "AWS",
+      "CloudFront"
+     ],
+     "evidence": [
+      {
+       "item_id": "963e9c0b65eb0de9",
+       "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      },
+      {
+       "item_id": "ac79e43a93d0aa67",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGxXNk1PUG9RT0VRQnlhb3E1eURMRUZIYUZYMHZjeWcwcDhLRmxwcGt1V0h4MEUzY01jTUs0TjhDY3E0ZkFrUUFreWJHOExfNGtXY2o2UGNTVjN3aThRamhSclBYaTBQQXBhZlYxQS15R0tlWGVlWjJWS3hYWDdrRFZIa0U5YzNJcERQWGlxYjFMOVU?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft 365 weekend outage resolved",
+     "summary": "Mashable reports the weekend Microsoft 365 outage is resolved (headline-level).",
+     "what": "Outage ended.",
+     "why": "Service reliability.",
+     "next": "Post-incident report.",
+     "importance": 2,
+     "event_type": "OUTAGE",
+     "entities": [
+      "Microsoft 365"
+     ],
+     "evidence": [
+      {
+       "item_id": "c88c497d89a37cba",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5",
+       "source": "Mashable"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "KDE previews Plasma 6.9; X.Org input drivers get first updates in years",
+     "summary": "Plasma 6.9 preview adds sticky note colors, Bluetooth auto-reconnect and a redesigned time zone map; X.Org input drivers gained Meson build support (headline-level).",
+     "what": "Linux desktop release news.",
+     "why": "Open-source desktop progress.",
+     "next": "Plasma 6.9 release date.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "KDE",
+      "X.Org"
+     ],
+     "evidence": [
+      {
+       "item_id": "21f0b7faa0fddf75",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wMUVBQVhaSjFIY2dBMjA1MTMzS2QzVi05d1NBQ3lpZFE4MXFfREx6eXJpS0VBbkphYUFoMUxpaGtlaG52UmVySXZfa290S2NDZnI5YmZCcDdISTNnRnFHQXNPcENFZU5RWE5zTXdYbF90ZEJDR3lNY093Zw?oc=5",
+       "source": "Wisevoter"
+      },
+      {
+       "item_id": "9c23b5010a27cf51",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlBYS01YTFl4VWNpY3pDcUNtc3FsaXlSTGNJdjVEM1BFRHFodGZOUEpLSjdrazBfLVZHNVVXX2c5WTJlYjdOY2dvZmpyVDhiemFhUFhQbWF5eEpfRjU5YTJjN2YxUTAxbUFJcFZLWU90bGZsVVBhQVdlY1RTZnpLbVg4QQ?oc=5",
+       "source": "Wisevoter"
+      },
+      {
+       "item_id": "21ba6954ffaa0e6a",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RQzJDWTN2TURfaWhScnVQdGZjR09jb2lxWHBOTDR5bV9zY1gzdlNVSjhKempqbFNXVGtqV3JyaVJ3emFOc21mY2NhejRpZTk4Z21fV2JWZXFXMnNsa24yVlowSmxVOFdrTmgtV3BPbUZCYVU?oc=5",
+       "source": "9to5Linux"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "HCP Terraform restoration",
+  "Ledger exploitation totals"
+ ]
+}

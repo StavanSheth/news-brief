@@ -1,0 +1,177 @@
+{
+ "domain": "conferences",
+ "micro_topics": [
+  {
+   "micro_topic": "conferences.neurips",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NeurIPS workshops 13 Dec cover AI agent testing and evaluating benchmarks",
+     "summary": "Digg headlines say organizers announced a 13 Dec workshop on testing AI agents beyond one right answer and an 'Evals for evals' roundtable on trusting benchmarks.",
+     "what": "NeurIPS workshop day features evaluation topics.",
+     "why": "Benchmark trust is a live issue for AI labs.",
+     "next": "Workshop outputs and papers.",
+     "importance": 2,
+     "event_type": "CONFERENCE_EVENT",
+     "entities": [
+      "NeurIPS"
+     ],
+     "evidence": [
+      {
+       "item_id": "8c0997862c188e92",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1acHdnLV9ZaENmel9Sa253WUk4SVY4X1NMbERuejRGV21GeE1oY01OQndxb2VpT1ItNTFRa0M5YjE4QQ?oc=5",
+       "source": "Digg"
+      },
+      {
+       "item_id": "9b7a274914da0981",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5jTENSamx1Z1ktSFJrR3NtdjgzeElfSnh6cGU5NHFjSHkzTi1qQnhSQkQtcnAtdVZWSC1FWGZBcHY0Zw?oc=5",
+       "source": "Digg"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "conferences.major-industry-events",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India plans large delegation to WEF Davos",
+     "summary": "BusinessLine headline says chief ministers and CEOs from India will make a big presence at Davos (headline only).",
+     "what": "India delegation to WEF.",
+     "why": "Investment pitching venue for Indian states.",
+     "next": "Delegation list in January.",
+     "importance": 2,
+     "event_type": "CONFERENCE_EVENT",
+     "entities": [
+      "WEF",
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "160d0faa53beddd0",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2tPQ1o2WUJ4dUwyUHZzMGpYVEc1NmhfcHlCWG52bmhJa2R0S0RyM0tNQlRYZE44cDUtckwxR0RPMlJsZzRNX0MxLVMxWG9Ja05PNTNQcldHSlJNeGt6MFVyRloxWkJFYVk0MDNEb1lwTXNpSE55RWxRZ3RPWFI5OERLYWp5cVQ3NzY0bUtlVUQ5VGo2aVo2bzJueVY5ZWg5amJOYzAwdHdlNjdCbTl2TVJFczhZOWJNNm9TOWxienhUUnNtVmfSAcwBQVVfeXFMTUFnZ0t5U3pSN0llaHpBVDNaazJUX3FtU3BfY2VpV2tKQU1Wdms1NENVRFc0R1RKajV5YVF5bWVsQXpwU1NWM3BpdzlFUXlkUUhCdy1CSWFmVl9kTERhbzBoZHlSQ2ZUR1RreWRCWVQ3OTZ6Qm9nNVJRNVJPVFkzN2dPb0xYTklYSlBuaGw1aWV3Vi11Sk9NLUpDZ3pPVUFYSEFDalNvZkpwYk05MTZLcmRzYUVVOXB6OVZoWndCamJpOWQtTzZ1YTlndHc5?oc=5",
+       "source": "BusinessLine"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-3fLoCBW7N5Q",
+   "url": "https://www.youtube.com/watch?v=3fLoCBW7N5Q",
+   "channel": "AWS Events",
+   "title": "Security leverage at AI velocity: the operating model shift",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "AWS session says AI coding agents raise code velocity while security findings still need human verdicts",
+    "Proposes an operating model across threat modeling, vulnerability management and pen testing",
+    "Shows how to benchmark agentic security tools against historical fixed findings"
+   ]
+  },
+  {
+   "item_id": "yt-BHxlpZO3qBI",
+   "url": "https://www.youtube.com/watch?v=BHxlpZO3qBI",
+   "channel": "AWS Events",
+   "title": "From proofs to production: Neurosymbolic AI and provable security",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Session covers neurosymbolic AI at Amazon, following the Greenlight announcement in the keynote",
+    "Explains automated reasoning combined with machine learning for provable security"
+   ]
+  },
+  {
+   "item_id": "yt-epzti2y1kVA",
+   "url": "https://www.youtube.com/watch?v=epzti2y1kVA",
+   "channel": "AWS Events",
+   "title": "Architect resilient, multi-region workforce access on AWS",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Argues disaster recovery plans often omit admin sign-in",
+    "Covers multi-region workforce access design and ordering of recovery steps"
+   ]
+  },
+  {
+   "item_id": "yt-DihuAUg2xiU",
+   "url": "https://www.youtube.com/watch?v=DihuAUg2xiU",
+   "channel": "AWS Events",
+   "title": "Human+AI Collaboration: How Amazon Deploys Autonomous Operations on AWS",
+   "transcript_state": "unavailable",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Amazon runs humanoids, AMRs and humans together in fulfilment",
+    "Nova on Bedrock verification pipeline for 200K+ items became fleet orchestration"
+   ]
+  },
+  {
+   "item_id": "yt-DZfROeOb0QY",
+   "url": "https://www.youtube.com/watch?v=DZfROeOb0QY",
+   "channel": "AWS Events",
+   "title": "How Wisconsin DOR cut suspended tax returns with AWS Quick",
+   "transcript_state": "unavailable",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Wisconsin DOR cut suspended returns 80% on targeted rules using AWS Quick, Athena and S3"
+   ]
+  },
+  {
+   "item_id": "yt-VZPGkBVRnzA",
+   "url": "https://www.youtube.com/watch?v=VZPGkBVRnzA",
+   "channel": "AWS Events",
+   "title": "Scaling Multi-Account IAM at Netflix: Access, Visibility and Credentials",
+   "transcript_state": "unavailable",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Netflix IAM control plane auto-approves routine changes via Access Analyzer probes",
+    "Single pane across SCPs, policies, CloudTrail and Config"
+   ]
+  },
+  {
+   "item_id": "yt-IyZullOhuj4",
+   "url": "https://www.youtube.com/watch?v=IyZullOhuj4",
+   "channel": "AWS Events",
+   "title": "AI Assistant for Public Sector: Governance Without Compromise with AWS Quick",
+   "transcript_state": "unavailable",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Higher-ed customer displaced incumbent for AWS Quick's tenant-level isolation and role-based access"
+   ]
+  },
+  {
+   "item_id": "yt-VuVehfToelU",
+   "url": "https://www.youtube.com/watch?v=VuVehfToelU",
+   "channel": "AWS Events",
+   "title": "Empowering 155,000 people without compromising trust: AWS Quick",
+   "transcript_state": "unavailable",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Allianz deployed AWS Quick to 155,000 employees, approval in six weeks"
+   ]
+  },
+  {
+   "item_id": "yt-z8F0tZg2Pm4",
+   "url": "https://www.youtube.com/watch?v=z8F0tZg2Pm4",
+   "channel": "AWS Events",
+   "title": "From Pilot to Enterprise Scale with AWS Quick",
+   "transcript_state": "unavailable",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "EchoStar evaluated 11 AI assistants, chose AWS Quick, deployed to 8,000 employees"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "NeurIPS 2026 continuing workshops",
+  "AWS re:Invent session releases"
+ ]
+}
