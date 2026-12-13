@@ -1,0 +1,26 @@
+{
+ "id": "7fd62c39afadbcc3",
+ "kind": "news",
+ "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+ "title": "Ledger tells Taproot users to move funds",
+ "source_id": "the-verge",
+ "source": "The Verge",
+ "tier": 2,
+ "published_at": "2026-12-12T17:20:14+00:00",
+ "fetched_at": "2026-12-13T04:47:54+00:00",
+ "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+ "text": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said:\nLedger tells Taproot users to move funds\nA flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed.\nIf you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account as potentially at risk and move your funds today.\nYour secret recovery phrase is not affected.\nGalaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable. This followed users reporting online that their accounts had been drained. Galaxy said that it had identified 22 Taproot addresses that had been emptied in early December that fit the profile of the flaw.\nThis is just the latest security issue for Ledger, which saw about $86 million stolen from customers in a supply chain attack in October. In that incident, hardware wallets sold by a third-party were found to have been tampered with.",
+ "text_kind": "full",
+ "content_hash": "c1ab7af4b82f2229",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

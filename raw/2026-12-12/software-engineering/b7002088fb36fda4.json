@@ -1,0 +1,34 @@
+{
+ "id": "b7002088fb36fda4",
+ "kind": "news",
+ "url": "https://github.com/jthwho/bmds",
+ "title": "BMDS – Bare Metal Do Stuff",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-12T22:17:45+00:00",
+ "fetched_at": "2026-12-13T04:47:54+00:00",
+ "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 60 # Comments: 13",
+ "text": "▶ Watch the walkthrough video: a tour of BMDS running on the board.\nBMDS turns the Olimex ESP32-P4-PC, a small board with a 360 MHz dual-core RISC-V chip and no radio, into a self-contained personal computer. Plug in an HDMI monitor, a USB keyboard and mouse, an SD card and Ethernet, and you get a desktop with windows, a shell, a file manager, an editor for writing programs on the machine itself, sound, networking, games, and programs installed from packages. The model is DOS, not Linux: one user, an operating system that provides services and gets out of the way, and programs that get most of the machine. The long-term goal is a system that compiles its own programs.\nBMDS uses FreeRTOS (through ESP-IDF) as its kernel and provides everything above it: the drivers, filesystems, window system and GUI toolkit, shell, program loader, and a stable C interface for programs built separately from the OS.\nAnd beneath the windows:\n- A shell and Unix tools. A Bourne-style shell with pipes, redirections, job control and scripts, BusyBox's tools, and terminals on the desktop, the serial port and SSH.\n- Networking. Ethernet with DHCP, DNS, mDNS (bmds0.local), NTP, an SSH server with SFTP (log\nin from a PC, or mount the card with sshfs), and HTTPS for packages and updates.\n- Packages. pkg installs, upgrades and removes signed packages with their dependencies, from\nthe project's repository over HTTPS or from a folder on the card. A new card gets a window that\noffers the standard set.\n- Updates. The firmware updates itself from a signed update package, fetched over the network or copied to the card, installed by a recovery firmware, so an interrupted update can be finished.\n- Files. The SD card (FAT32 and exFAT, read and write), a persistent partition on the flash for settings, the firmware's built-in files, a RAM disk, and remote folders over SFTP; a file manager with copy, move, the trash, drag and drop.\nThe Olimex ESP32-P4-PC: an ESP32-P4 (two RISC-V cores at 360 MHz, 768 KB of internal RAM, 32 MB of\nPSRAM), 16 MB of flash, HDMI out, four USB-A ports, 100 Mbit Ethernet, a microSD slot, an audio\ncodec with a 3.5 mm jack, and USB-C for power and the serial console. BMDS runs on the chip\nrevisions before v3.0 (ours are v1.3); boards with v3 silicon need a separate build that hasn't\nbeen tried yet. See docs/boards/olimex-esp32p4-pc.md for everything\nknown about the board; a port to the M5Stack Tab5 is under way (devplan/tab5.md).\n- Flash the board from your browser. The web installer at\nhttps://jthwho.github.io/bmds/ (Chrome or Edge, which have Web Serial) connects to the\nboard on its USB-C port, checks the chip, and writes the latest release. Without such a browser,\neach release's bmds-*-flash.zip holds the images and the esptool command.\n- Put in an SD card (FAT32 or exFAT) and plug in the monitor, keyboard, mouse and Ethernet.\n- Install the standard set from the window that greets a new card. Without a network, unzip a\nrelease's bmds-*-packages.zip onto the card first: the window finds the packages there.\nLater releases arrive through the Updater, or update fetch in a terminal. The files are on the\nReleases page.\nYou need ESP-IDF v6.1 (the commit releases are built with is in\ndocs/BUILDING.md) and the board on USB-C:\n. ~/esp/esp-idf/export.sh\nidf.py set-target esp32p4\nidf.py build\nidf.py -p /dev/ttyACM0 flash\nThe programs on the card are built by tools/bmds-dist (BusyBox, Dropbear, Doom, the games,\nthe SDK's examples), and tools/release makes a whole release. Releases are signed with the\ndevelopment key in keys/, so the signature proves a package is whole, not who made it:\nanyone can build their own packages and updates for their own boards, and a firmware can be built\nto accept only a key of its own (keys/README.md).\nBMDS is young and runs every day on the boards it was written on. What to expect:\n- Works: everything above, on the ESP32-P4-PC with pre-v3 silicon, at 1280×720.\n- Rough or missing: one board and one chip revision; keyboard layouts beyond US; display modes\nother than 720p; formatting a card from the desktop (the mkfs command does it); programs share\none address space, with no memory protection between them (the chip's MMU can't provide it),\nso a faulty program can crash the machine, as on DOS. There is no Wi-Fi or Bluetooth: the chip\nhas no radio.\n- Interfaces: the C interface for programs, the shell's commands and the file formats are kept\ncompatible from release to release (docs/ABI.md).\n- Self-hosting: a C compiler, assembler and linker on the board, so programs are written and built on it.\n- A software store on top of pkg, and a presentation app.\n- More boards, through the board definitions in components/bmds_board/.\nThe plans, and what each step taught, are in devplan/; start with\ndevplan/roadmap.md.\n- Kernel: FreeRTOS on both cores, through ESP-IDF, which also provides the low-level drivers.\n- BMDS: the board definition; drivers for the display (MIPI-DSI to the HDMI bridge), USB host (TinyUSB), Ethernet (lwIP), audio and the SD card; a VFS over FAT, exFAT, littlefs, a ROM filesystem and tmpfs; consoles and pseudo-terminals; the shell; the window system and its GUI toolkit; the program loader.\n- Programs are ELF files built with the SDK (sdk/: headers, musl, and libraries for games and\nthe GUI) and loaded from the card; they reach the OS through numbered system calls that are only\never added to.\n- Written in C++20 inside, with a plain C interface for programs.\nThe screenshots are taken on the board by tools/screenshots.\nMIT — see LICENSE. The third-party software BMDS includes or builds keeps its own\nlicence (docs/THIRD_PARTY.md); the GPL programs' sources are published\nwith each release.",
+ "text_kind": "full",
+ "content_hash": "bb9ce6c22ffe7cd4",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.sdks",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "github-open-source",
+   "micro_topic": "github-open-source.releases",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "IL"
+ ]
+}
