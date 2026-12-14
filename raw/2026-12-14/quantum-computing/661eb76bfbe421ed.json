@@ -1,0 +1,34 @@
+{
+ "id": "661eb76bfbe421ed",
+ "kind": "news",
+ "url": "https://inc42.com/buzz/meity-eases-cctv-rules-to-address-component-shortages/",
+ "title": "MeitY Eases CCTV Rules To Address Component Shortages",
+ "source_id": "inc42",
+ "source": "Inc42",
+ "tier": 3,
+ "published_at": "2026-12-14T05:51:06+00:00",
+ "fetched_at": "2026-12-14T13:30:28+00:00",
+ "summary": "The Ministry of Electronics and Information Technology (MeitY) has allowed manufacturers to replace certain memory components in already-certified CCTV cameras,…",
+ "text": "The Ministry of Electronics and Information Technology (MeitY) has allowed manufacturers to replace certain memory components in already-certified CCTV cameras, subject to security checks and supply-chain verification. The ministry issued the new circular after manufacturers flagged global shortages and component obsolescence affecting the availability of hardware used in certified cameras. According to the circular, memory components, including flash memory and RA), can be replaced if they are pin-to-pin compatible with the existing setup. The permission excludes non-volatile memory used to store or manage security configurations, private keys, certificates, the root of trust, or other security-critical data. Manufacturers must also undergo a trusted supply-chain audit and verification of the zeroisation process, which securely erases sensitive data, during camera provisioning with replacement components. The procedure does not permit replacement of the system-on-chip (SoC) or main processor, or security and cryptographic hardware. The latter includes secure elements, Trusted Platform Modules (TPMs), other security integrated circuits, and hardware cryptographic engines, whether standalone or integrated into another component. Changes to the printed circuit board (PCB) layout are also prohibited. The Limits Of Relief For already-certified products, manufacturers must first initiate a request to change their Critical Component List (CCL) with the Bureau of Indian Standards (BIS). They must assess the replacement’s impact on security requirements and any associated firmware or software changes. The assessment must be submitted to the testing laboratory with a revised Bill of Materials (BoM), details of the existing and proposed components, including their make, model, and function, and any additional documents the laboratory requires. The laboratory must examine the assessment, conduct suitable testing or verification, and record its reasons for undertaking partial or complete testing. Its report must identify the alternate components and corresponding hardware configurations before being submitted to BIS. If a replacement changes the firmware hash, the digital identifier for that firmware version, the revised hash must be recorded against the relevant hardware configuration. Software and firmware changes will follow MeitY’s last year’s circular on updates to Essential Requirements (ER)-certified internet protocol (IP) cameras. For new products, manufacturers can submit proposed alternate components during initial testing. India’s CCTV Supply Chain Shift The component replacement procedure comes amid a broader overhaul of India’s CCTV security requirements. The ER norms were notified under the compulsory registration framework in April 2024 and took effect on April 9, 2025. A separate relaxation allowing the sale of older, non-compliant stock ended on April 1, 2026, after which cameras failing to meet the requirements could no longer be sold. The transition has reshaped competition. Indian brands increased their share of IP camera revenue to 73% in FY26 from 27% in FY25, according to a joint report by the Electronic Industries Association of India (ELCINA) and Counterpoint Research. The report estimated that compliance-related changes increased manufacturers’ BoM costs by 15-20%. Domestic manufacturers have been expanding to meet demand. Inc42 previously reported that CP PLUS owner Aditya Infotech’s market share rose from 20.2% in FY25 to 45.4% by Q3 FY26, while Sparsh was investing in additional manufacturing capacity. The push for trusted components has also opened opportunities for Indian surveillance chipmakers. BigEndian Semiconductors raised $6 Mn in a round reported in May to commercialise its first surveillance SoC. Mindgrove Technologies is developing its Vision SoC for CCTV cameras and other camera-based applications, although the chip remains in the prototyping stage. L&T Semiconductor Technologies has also partnered with CP PLUS to develop chips for AI-powered surveillance cameras. Indian manufacturers still depend on imported memory, sensors, and advanced chips. The new procedure provides flexibility when eligible memory components become unavailable, while retaining restrictions on changes to processors and security hardware.",
+ "text_kind": "full",
+ "content_hash": "1a68b0745381731c",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.memory",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "IN"
+ ]
+}

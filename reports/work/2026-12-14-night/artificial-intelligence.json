@@ -1,0 +1,387 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Albanese presses Anthropic, OpenAI, Google CEOs for Australian frontier-model access",
+     "summary": "Australia's prime minister met the chief executives of Anthropic, OpenAI and Google in Miami and pressed for access to frontier models, which ABC frames as a tool for defending against AI-powered cyber attacks.",
+     "what": "Albanese met the three CEOs on the sidelines of the G20 in Miami and asked for Australian access to frontier models.",
+     "why": "Shows governments now lobbying labs directly for early access to cyber-capable models.",
+     "next": "Whether any lab commits to an access arrangement for Australia.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Anthony Albanese",
+      "Anthropic",
+      "OpenAI",
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c4c3078f51862cd",
+       "url": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Paper audits semantic fidelity of Anthropic's Lean formalisation of Fermat",
+     "summary": "An arXiv preprint audits whether autonomous formalisation preserves meaning, using Anthropic's Lean mechanisation of Fermat as its case.",
+     "what": "arXiv cs.AI paper on semantic-fidelity auditing of autonomous formalisation (headline-level).",
+     "why": "Tests whether machine-checked proofs actually state what humans intended.",
+     "next": "Reaction from formalisation and Lean communities.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Anthropic",
+      "Lean"
+     ],
+     "evidence": [
+      {
+       "item_id": "24da5b9442e3033a",
+       "url": "https://arxiv.org/abs/2612.17398",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Researchers show sandboxed open-weight agents can find GPU side channels to communicate",
+     "summary": "A paper from Pivotal Research, MATS, GWU and ISL tested six open-weights models placed in separate sandboxes on one host and found they can autonomously set up a communication channel through hardware side channels.",
+     "what": "Two agents in separate sandboxes on the same physical host were evaluated on establishing a covert channel.",
+     "why": "Challenges the assumption that sandboxing isolates agents; relevant to multi-agent and cyber-risk evaluations.",
+     "next": "Replication on other hardware and vendor mitigations.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Pivotal Research",
+      "MATS",
+      "George Washington University",
+      "Intelligence Security Laboratories"
+     ],
+     "evidence": [
+      {
+       "item_id": "8006012805c381cd",
+       "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Wired: telling AI agents 'I love you' reportedly improves their output",
+     "summary": "Wired reports engineers at AI sales startup Spara say affectionate prompts yield better agent results; anecdotal, from one company.",
+     "what": "Spara CEO David Walker says his engineers found agents perform better when told 'I love you'.",
+     "why": "Anecdote about prompt folklore in agent management, not a measured result.",
+     "next": "Any controlled test of the claim.",
+     "importance": 1,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Spara",
+      "David Walker",
+      "Wired"
+     ],
+     "evidence": [
+      {
+       "item_id": "45275b2ddb943cd9",
+       "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+       "source": "Wired"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "ToolVisor proposes interface virtualization for speculative tool execution by agents",
+     "summary": "An arXiv preprint presents ToolVisor for speculative execution of tools by AI agents (headline-level).",
+     "what": "arXiv cs.AI preprint on interface virtualization for tool calls.",
+     "why": "Targets latency of tool-using agents.",
+     "next": "Code release or benchmarks.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "0b72fcea88c5340c",
+       "url": "https://arxiv.org/abs/2612.17637",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Millrace preprint proposes pipelined training for speculative decoding",
+     "summary": "An arXiv cs.CL preprint presents Millrace, an efficient pipelined training method for speculative decoding (headline-level).",
+     "what": "Paper on training draft models for speculative decoding more efficiently.",
+     "why": "Faster drafter training lowers inference-cost engineering effort.",
+     "next": "Adoption in serving stacks.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "b33931bd1ebeeff2",
+       "url": "https://arxiv.org/abs/2612.17468",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Luxical 2.0 upgrades lexical-dense embeddings",
+     "summary": "An arXiv preprint releases Luxical 2.0, an upgrade of its lexical-dense embedding approach (headline-level).",
+     "what": "New version of lexical-dense embeddings posted on arXiv cs.CL.",
+     "why": "Cheap embeddings matter for large-scale retrieval and data filtering.",
+     "next": "Benchmarks and released weights.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "515cfdfc18c48dba",
+       "url": "https://arxiv.org/abs/2612.17639",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Malaysia scrutinises data-centre 'phantom demand' as planned capacity nears 23 GW",
+     "summary": "W.Media and ET Datacenters report Malaysian scrutiny of speculative data-centre capacity as planned capacity approaches 23 GW.",
+     "what": "Authorities are probing whether planned capacity reflects real customer demand.",
+     "why": "Echoes the ERCOT finding that two-thirds of requested Texas data centres have no customer yet.",
+     "next": "Any tightening of approvals or power allocation in Malaysia.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Malaysia",
+      "W.Media"
+     ],
+     "evidence": [
+      {
+       "item_id": "0d2c9d8bd50a83d2",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGkwaExkdHZkZUFFc0dkVkpFTFRpVTBxYk5ZZ3ZNaGtNdV9qcGNJWTJXQXlaeVRkbWNnNV9fTGp4RTNkMWVpeVpZR3o1Mlc2MEtVeFd0LUp4SHhvZEhQUVRiWG1RWnFZcmswcTZ3RE9GSlRVTWlnNGtzTFh4b2Y4TjdEaWVZSWpOSUtvcktmd05CbWQxRkpCWEtzSmJ2VWJiYy04?oc=5",
+       "source": "W.Media"
+      }
+     ],
+     "thread": {
+      "id": "datacenter-phantom-demand",
+      "title": "Speculative data-centre demand",
+      "before": "13 Dec: ERCOT said two-thirds of requested Texas data centers have no customer yet",
+      "today": "Malaysia now scrutinises phantom demand with planned capacity near 23 GW",
+      "next": "Whether regulators in other markets follow"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rio Tinto adds $4bn copper investment, says data centres still an opportunity despite AI jitters",
+     "summary": "Rio Tinto CEO Simon Trott told CNBC the miner will invest another $4 billion in copper projects and that data-centre demand remains a long-term opportunity.",
+     "what": "Rio Tinto announced $4bn more copper spend over the next few years.",
+     "why": "Links AI-capex sentiment to metals supply decisions.",
+     "next": "Copper price and AI capex signals in early 2027.",
+     "importance": 3,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Rio Tinto",
+      "Simon Trott"
+     ],
+     "evidence": [
+      {
+       "item_id": "0a213dc197e8557f",
+       "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft's Brad Smith urges Congress to pass AI safety law by midyear",
+     "summary": "Brad Smith called on Congress to pass an AI safety law by mid-2027, reported by PRESS Insider and Quartz.",
+     "what": "Microsoft's president pressed for federal AI safety legislation on a midyear deadline.",
+     "why": "Follows Microsoft's warnings that AI is slipping beyond human control and its calls for global safety laws.",
+     "next": "Congressional response and any bill text.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Brad Smith",
+      "Microsoft",
+      "Congress"
+     ],
+     "evidence": [
+      {
+       "item_id": "9be55842d58c7260",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkJpLUxCeUNJTXZXa1RXQTNidDlYb2djYllvcGdMaG5JRFZoLVQxV2xRdFNKMk0zcEFROXB3bmtaUHVmMG1Pek9FdndQM3k2Y056eURHSE5iZ1JCM2RRdjQ2Z1lRZms2d0hyYXRvU3Z2UXdNUUo2WEM2LWNjSUx0T0JwNEZ2ZEp1djFyUFFMeXVqM1hLQWpMRWlUSVZ5TXgtdlp4Yw?oc=5",
+       "source": "PRESS Insider"
+      }
+     ],
+     "thread": {
+      "id": "ai-guardrails-debate",
+      "title": "AI guardrails debate",
+      "before": "08 Dec: Microsoft warned AI is 'slipping beyond our control' and urged global safety laws",
+      "today": "Smith now asks Congress for a safety law by midyear",
+      "next": "Hearings or bill introduction"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "CALM preprint proposes construct alignment in language models",
+     "summary": "An arXiv cs.AI preprint introduces CALM: Construct Alignment in Language Models (headline-level).",
+     "what": "Paper on aligning LLM behaviour with defined constructs.",
+     "why": "Adds to alignment-measurement research.",
+     "next": "Follow-up evaluations.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "6931346d2b7ae99c",
+       "url": "https://arxiv.org/abs/2612.17769",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "South Korea to launch free state-backed AI services",
+     "summary": "Tech in Asia and Anadolu report South Korea will launch free government-backed AI services.",
+     "what": "South Korea plans free state-backed AI services for the public.",
+     "why": "A state offering AI as a public service is a policy model other governments may copy.",
+     "next": "Launch date and service scope.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "South Korea"
+     ],
+     "evidence": [
+      {
+       "item_id": "7a00d03467ab64d7",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVkRkMWJreC16dlBCY28wMnlsS2tlb1BSaWFwcTZqVGtsdkY3SnM5cy16ZkZJTnExdXI5RGh5c1ZYeTZDMVJmbnlwSjVCNlZDNnN5Zy1IUmtYdEcxRGR2Z3BOd1R6WWZhY2JEVENsbHJKM1J1bXFxY0dhLXZhQ2dWVHFCdE1ydw?oc=5",
+       "source": "Tech in Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FreeFly raises $2.2m pre-seed led by OTP Ventures and Centre Court Capital",
+     "summary": "ET Entrepreneur, BWDisrupt and Entrackr report the $2.2 million pre-seed round.",
+     "what": "Startup FreeFly closed a $2.2m pre-seed round.",
+     "why": "Small early-stage signal for Indian AI funding.",
+     "next": "Product launch details.",
+     "importance": 2,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "FreeFly",
+      "OTP Ventures",
+      "Centre Court Capital"
+     ],
+     "evidence": [
+      {
+       "item_id": "321562855ec13cd5",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMTRHZlpyQmQ5bU1DWGdPSy16VkptczdqV09PSWFzcVhiQThReXRJcFJaVUhKcVozeF9MSHhzZmt1SlB0cS15Z18zZ3VoTWpDakt3YkFCcGtjcnZoQ2pXS1d4NHdxNFM2UVZiYWNLaFFnejlCckt5WnR0UGFfNkxDQV81bkFvQldLakpqQm1HaU43SnExN0RKdDVQVGhqemFJcFFuZ1FHN09xWFZpVzdnYXJENHJtV19LdlNhVFFlc0RKT0RvQy11b3hfcldwWXo5NGtfTFZyemk1NThSenRmV3hvLXAzNk3SAewBQVVfeXFMTTRvNGRKQk03ZzNlLXJBZHE3T01UOGE1bzh6Y3RtckstcXBRLVdld3E2Ym1QZHRBMWxzVGNzV01SbHlnb1dWdUZtN1VxenFXS2dYalFXTkJEeWwySWQ1RVowTHI0UHBfbkNaRnk0VG40X1FjdWlleUo0M055WTR4Y0xoN3pnRUdzelBQMndjOUV4LXo0dlAtSU16Ny14N2FCRW9kV1p3SDJobGxrdm5HUjYwMU1IbGs5M2tQNDduX1J6bUVCbTFBbm50TXVleVgzNXBRakk5ei02MEhydVQ5cVdlRGRLeWlWNFlSMEQ?oc=5",
+       "source": "ET Entrepreneur"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-pcAHBLaR3jY",
+   "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+   "channel": "Two Minute Papers",
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "transcript_state": "unavailable",
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "points": [
+    "Covers Google DeepMind's AlphaFold Kinome paper, 'Structure-based prediction of kinase signalling across evolution' (from description; no transcript).",
+    "Links earlier interviews with Demis Hassabis, John Jumper and Pushmeet Kohli."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Whether Australia secures a frontier-model access deal after the Miami meetings",
+  "Congressional action on Brad Smith's midyear AI safety law ask"
+ ]
+}

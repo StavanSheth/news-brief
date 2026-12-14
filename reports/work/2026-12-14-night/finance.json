@@ -1,0 +1,547 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dollar holds near 21-month high ahead of ECB, BoE and BoJ decisions",
+     "summary": "The dollar index sat at 105.49 after a seventh straight weekly gain and is up over 7% this year; at least three central banks are expected to raise rates this week.",
+     "what": "Currencies were rangebound in Asia before the policy reviews.",
+     "why": "Dollar strength pressures regional currencies and Asian rates.",
+     "next": "ECB, BoE, BoJ decisions this week.",
+     "importance": 4,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "US dollar",
+      "ECB",
+      "Bank of England",
+      "Bank of Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "2fcac6b0ab291978",
+       "url": "https://www.livemint.com/market/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-11797211717386.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "08ad01064d302b1a",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-dec-2026-hike",
+      "title": "Central bank hikes",
+      "before": "13 Dec: five Asian central banks decide rates; BOJ expected to hike",
+      "today": "Dollar near 21-month high as focus shifts to ECB, BoE, BoJ",
+      "next": "Decisions this week"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Pakistan central bank holds benchmark rate at 12%",
+     "summary": "The State Bank kept its policy rate unchanged.",
+     "what": "Hold decision.",
+     "why": "Signals steady stance.",
+     "next": "Next review.",
+     "importance": 3,
+     "event_type": "RATE_DECISION",
+     "entities": [
+      "State Bank of Pakistan"
+     ],
+     "evidence": [
+      {
+       "item_id": "1a5a8ce67d1309de",
+       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZnlyVHBXSnNoS0w2N1BfeHJKQjFtSEF4Ym5jRjgyNHY1ZENtc0JYM3lqZ08wOGVOMUxnUWFRR21rcW4wMlBnVGxYbkpibFFtYjNCMWpNRVZCTHRGa053My15X1BuclRYSkMwZUdqdVRCb2dPU193dm5SU3poV21iRk1WOGx0Y2pTUGJWVG04NUx2a0F1S0VyODJOTkRRNkluZjRLYWN2M3RKU19pdmZqNFhOUHYxenNBXzAwY1U1X0pjMEhwazBjZm9PR2Fra2lCMWMteHZWNG9DcXZ4NHJjOVJtUVhobUZhMzAwcDBTREp5WnpJeXZhNFhSTW1oYjA4N2c?oc=5",
+       "source": "www.marketscreener.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India rate swaps suggest RBI hiking cycle may be over after 50bp hike",
+     "summary": "Traders see the biggest RBI hike in over four years as possibly the last; the 1-5 year swap spread has inverted while policymakers leave the door open to more.",
+     "what": "Curve flattening reflects expected easing as inflation cools.",
+     "why": "Shapes India borrowing cost outlook.",
+     "next": "Further RBI guidance.",
+     "importance": 3,
+     "event_type": "MARKET_SIGNAL",
+     "entities": [
+      "RBI",
+      "Nomura"
+     ],
+     "evidence": [
+      {
+       "item_id": "4f332d3c43724cd2",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bank of England decision this week: will it raise to 4.25%?",
+     "summary": "Morningstar previews a possible hike at the BoE meeting.",
+     "what": "Preview, outlook uncertain.",
+     "why": "Mortgage and gilt impact.",
+     "next": "BoE announcement.",
+     "importance": 3,
+     "event_type": "PREVIEW",
+     "entities": [
+      "Bank of England"
+     ],
+     "evidence": [
+      {
+       "item_id": "2a2b228fc45837f0",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQW9pVm9CdTQya010TTRCbEI5MUpRcjRyV0t2TzR1YUJOckp0X0Jqel9qM0VoZFdzUVRVaVZraTV2QTVKc0FIVFVJX3JBbmF6SnFiT3NEUmJ1S0V3Q3c3eDhxUkwwVi1IRk5uSndua0dpWlEyTVdZV2RNVVh5bkNpcENFUEp0ZEp2ZVFlWUl3M2MwbXpaeXJCZ0hsb0lldw?oc=5",
+       "source": "Morningstar"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.inflation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ifo cuts German growth forecasts as Iran war fuels inflation",
+     "summary": "The institute lowered its outlook, citing energy-driven inflation.",
+     "what": "Forecast downgrade.",
+     "why": "Pressures ECB.",
+     "next": "ECB meeting.",
+     "importance": 3,
+     "event_type": "FORECAST_CHANGE",
+     "entities": [
+      "Ifo",
+      "Germany"
+     ],
+     "evidence": [
+      {
+       "item_id": "6f46107898593d36",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTBHX2U2dXBPOWJReThuZjBpN29mS25RTXltb1FnZTNoNmFHc2FZSElKUm1zVjlndVFtOGgzMnp3MHlHbVhLRWZsV0UzZWhQZWxWYjU2dWxqTEE2U2U2amRlUEZXV1ZZVUJrQ0d2U0FXdWZRc3R1c3IwaW9FcmY3cE1lYllmaEFrRE56XzZKelB6MlhnMWpfbHJjQ09ReDlkc0x4UQ?oc=5",
+       "source": "WSJ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "India CPI and WPI inflation, crude and FII flows set to steer markets this week",
+     "summary": "Business Standard lists the week's key drivers.",
+     "what": "Data due this week.",
+     "why": "Informs RBI path.",
+     "next": "CPI/WPI prints.",
+     "importance": 3,
+     "event_type": "DATA_PREVIEW",
+     "entities": [
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "1597a71de62ba1ef",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObjZQWE5seWEyWFZQMklSYWNhajdDSnNjMnhZYW5DQWhKcVBZUjVZcy1vdzd5U19tMEZTRzk0NTVfLWMtWHlFY01rTER4cnNyNXByVG4xQ0h1eFlPWDlPQjRteXB5d1VrUko3NGxMZXpEZzdiMHk4aGY4aHpxUnJoR0JHTWR2SnF1V1NMV1RnaUdoR3VGRkcxQ3FOSjdmQ2FSTW5uSDZvMnlTeUR3MFJRWU9kQ3FmcEdmWVJUS1BsN1pHQzJYVENUOXZCQThyVDRJMnJIUmpzSDVnd9IB2gFBVV95cUxObjZQWE5seWEyWFZQMklSYWNhajdDSnNjMnhZYW5DQWhKcVBZUjVZcy1vdzd5U19tMEZTRzk0NTVfLWMtWHlFY01rTER4cnNyNXByVG4xQ0h1eFlPWDlPQjRteXB5d1VrUko3NGxMZXpEZzdiMHk4aGY4aHpxUnJoR0JHTWR2SnF1V1NMV1RnaUdoR3VGRkcxQ3FOSjdmQ2FSTW5uSDZvMnlTeUR3MFJRWU9kQ3FmcEdmWVJUS1BsN1pHQzJYVENUOXZCQThyVDRJMnJIUmpzSDVndw?oc=5",
+       "source": "Business Standard"
+      }
+     ],
+     "thread": {
+      "id": "india-cpi-wpi-week",
+      "title": "India CPI WPI week",
+      "before": "13 Dec: CPI and WPI due this week",
+      "today": "Business Standard confirms",
+      "next": "Data release"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "UK to publish seasonally adjusted monthly inflation data from Wednesday",
+     "summary": "The ONS changes its monthly CPI presentation.",
+     "what": "Methodology change.",
+     "why": "Alters how BoE data read.",
+     "next": "Wednesday release.",
+     "importance": 2,
+     "event_type": "DATA_CHANGE",
+     "entities": [
+      "UK ONS"
+     ],
+     "evidence": [
+      {
+       "item_id": "3382ee8865a9f81d",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5Z1JId0VDSkFmMk9PV3pMMW92RHZNeTJOeG5zRkt0MXl3TGEzVDJpcVZQSDJsNFNRQlByck5mbm5aVTI0d1lwdlRaOGpxNHJoQndDenVtSWFBZV91bWZOMk1KTk5NSVh4alc4X3ZBRzdzN2pQOWFMQkhFZThxUQ?oc=5",
+       "source": "Lexington Herald Leader"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Asian shares bounce on tech rebound before Oracle, Micron results",
+     "summary": "Nikkei and Kospi gained over 2% after a Wall Street bounce; Lutnick testifies on Nvidia chips Thursday.",
+     "what": "Relief after AI-driven selling.",
+     "why": "AI sentiment test.",
+     "next": "Oracle, Micron earnings.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nikkei",
+      "Oracle",
+      "Micron",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "08ad01064d302b1a",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "yt-guwGDEjP_-g",
+       "url": "https://www.youtube.com/watch?v=guwGDEjP_-g",
+       "source": "CNBC-TV18"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sebi not keen on extending Indian market trading hours",
+     "summary": "Sources say liquidity in cash markets is the priority over Nasdaq-style hours.",
+     "what": "Regulator stance.",
+     "why": "Market structure.",
+     "next": "Sebi consultation.",
+     "importance": 3,
+     "event_type": "REGULATORY_STANCE",
+     "entities": [
+      "Sebi"
+     ],
+     "evidence": [
+      {
+       "item_id": "0eff8d799a6d27fe",
+       "url": "https://www.livemint.com/market/stock-market-news/sebi-not-keen-on-extending-indian-stock-market-trading-hours-like-nasdaq-cash-liquidity-remains-priority-report-11797246800480.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "3f4d2358ec6db438",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sagar Defence readies about Rs 3,400 crore IPO; 12 IPOs this week",
+     "summary": "Sagar Defence may launch next week; seven mainboard IPOs open Dec 14-18.",
+     "what": "Busy primary market.",
+     "why": "India IPO boom.",
+     "next": "Price bands.",
+     "importance": 3,
+     "event_type": "IPO",
+     "entities": [
+      "Sagar Defence"
+     ],
+     "evidence": [
+      {
+       "item_id": "5f6fe805eac1447a",
+       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-likely-to-launch-nearly-rs-3400-crore-ipo-next-week/articleshow/136719168.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "642c3c4f2280ebcf",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FSB proposals could bring more scrutiny of hedge fund basis trades",
+     "summary": "Proposals target leverage and sovereign bond exposure.",
+     "what": "Draft proposals.",
+     "why": "Treasury market risk.",
+     "next": "Consultation.",
+     "importance": 3,
+     "event_type": "REGULATION",
+     "entities": [
+      "FSB"
+     ],
+     "evidence": [
+      {
+       "item_id": "0c643787918ed9cc",
+       "url": "https://www.livemint.com/market/hedge-funds-basis-trades-risk-more-scrutiny-under-fsb-proposals-11797231385711.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Wall Street banks see more gains for emerging-market bonds in 2027",
+     "summary": "Local-currency EM bonds beat peers for a sixth year; some forecast double-digit returns.",
+     "what": "Forecasts.",
+     "why": "Carry demand.",
+     "next": "Fed path.",
+     "importance": 2,
+     "event_type": "FORECAST",
+     "entities": [
+      "Goldman Sachs"
+     ],
+     "evidence": [
+      {
+       "item_id": "8384f51e1738e443",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Rupee closes at 92.18, a two-week high, on equity inflows",
+     "summary": "It touched 92.0025 as oil fell below $90 after a $118 October peak.",
+     "what": "Gain of 0.26%.",
+     "why": "Inflows ease pressure.",
+     "next": "FII flows.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Indian rupee"
+     ],
+     "evidence": [
+      {
+       "item_id": "22e3ee816420bef7",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rand slips on firm dollar before South African inflation data",
+     "summary": "Reuters reports the rand weakened.",
+     "what": "Data due.",
+     "why": "",
+     "next": "CPI print.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "South African rand"
+     ],
+     "evidence": [
+      {
+       "item_id": "3b2414cd6033bd47",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnUycjctcERpTmFfN3hvcmNrMzlDRkpEdWZiZUMyam9OeWlCMWhuTk9kYVJ0cXRsMmJnYTlFaWh4bm9pSHNjZXdXTGRHVHc0bk9yX25ta3o2R0RCeDFEWVo0WEdHYzBZc2JDTkNyeWctcjMxWGRUV2lvWGlOQncxRWZGbVlJdVNVWkxDUXpxUEdjV3gtZ093ZFVCaFdsTlF6RkVLag?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Rio Tinto to invest extra $4 billion in copper despite AI jitters",
+     "summary": "CEO Trott says about 70% of data-centre raw materials are commodities Rio produces.",
+     "what": "Investment announced.",
+     "why": "Copper demand bet.",
+     "next": "Project timing.",
+     "importance": 3,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "Rio Tinto",
+      "Simon Trott"
+     ],
+     "evidence": [
+      {
+       "item_id": "0a213dc197e8557f",
+       "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Crude stays below $90 despite Middle East attacks",
+     "summary": "Mint reviews impact on OMCs and paints.",
+     "what": "",
+     "why": "Lower oil helps India.",
+     "next": "Supply risks.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Crude oil"
+     ],
+     "evidence": [
+      {
+       "item_id": "627753c97ee25cd7",
+       "url": "https://www.livemint.com/market/commodities/bpcl-hpcl-ongc-to-asian-paints-crude-oil-price-below-90-impact-on-indian-stocks-sectors-outlook-what-lies-ahead-11797241013183.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gold lost about 16% through November in 2026",
+     "summary": "ET asks whether gold can recover in 2027 after higher rates and a stronger dollar.",
+     "what": "Outlook piece.",
+     "why": "",
+     "next": "2027 rebound.",
+     "importance": 2,
+     "event_type": "OUTLOOK",
+     "entities": [
+      "Gold"
+     ],
+     "evidence": [
+      {
+       "item_id": "273077ff4870fe26",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.credit",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "China's new yuan loans rebound more than expected",
+     "summary": "Reuters says policy support lifted lending.",
+     "what": "Data release.",
+     "why": "Credit demand.",
+     "next": "More stimulus.",
+     "importance": 3,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "China",
+      "PBOC"
+     ],
+     "evidence": [
+      {
+       "item_id": "1aa1eff65d253afa",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMEk3RGNzN1NDR3FMd3pTMXBmUzM5Y0hFOFhCSkF6dVRTcEdXQlBidWd3X2FQdHZFOXR5UC1VUkQzTHdrT2pjR3dpa29uS0JmTHFZQWlPaktrbkQ4NHRIVXlUZnJJbHlrWTdBN0hzdzY5ZVZQS3FENldhZjRZZTB1TU8xY3F3M2xmY0NtNHo1V0xSdTdRR1BuaThOZTd1X3VUUWNzSW05M2ZVTFhlQ0tCTG1B?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.macroeconomics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Yicai interprets China's more proactive fiscal policy for 2027",
+     "summary": "Opinion piece on the 2027 fiscal stance.",
+     "what": "",
+     "why": "Policy direction.",
+     "next": "Work conference.",
+     "importance": 2,
+     "event_type": "COMMENTARY",
+     "entities": [
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "0cbf3c4cc5e673bc",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSl85OWJHVlotUkk4OGFnQV9zVnBkQXFaWXNBNHJKWHVBcUpzUDNLYlBsOTN4UEZVd2I5dXhBeGxSX1pfTE56ZTdod2tINlFReEZIUWxWVE5kQzNyYmlMaHhZQnQ4OFN0c05iR3RYb2Z4dzZwRTJ5WGdOMy1aTXlBakdvbmJEVllJMldMVTBsTTRhenFqODhRLWtnb0VabzlrVlppR1hxRWNIY0xjTldCNl9MUC0tNkIwV2hVSnRDVGdQdw?oc=5",
+       "source": "Yicai Global"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-_-x-mLt5Pao",
+   "url": "https://www.youtube.com/watch?v=_-x-mLt5Pao",
+   "channel": "Bloomberg Television",
+   "title": "Asian Stocks Rise on Tech Rebound",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Segments cover AI trade risks fuelling 2027 volatility",
+    "Hope fading for big G20 deals",
+    "Oil near August low as glut outweighs Hormuz risk",
+    "Japan's defence plan falls short of US demands"
+   ]
+  },
+  {
+   "item_id": "yt-Fj0JEGTDBns",
+   "url": "https://www.youtube.com/watch?v=Fj0JEGTDBns",
+   "channel": "Bloomberg Television",
+   "title": "New OpenAI Model Off to Strong Start, Busy Week for Central Banks",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.central-banks",
+   "points": [
+    "OpenAI Astra model praised after rocky launch",
+    "Oracle earnings Monday, US inflation data next",
+    "Rate hikes expected in London, Frankfurt, Tokyo"
+   ]
+  },
+  {
+   "item_id": "yt-rNLp5-o37hI",
+   "url": "https://www.youtube.com/watch?v=rNLp5-o37hI",
+   "channel": "CNBC-TV18",
+   "title": "PM Modi In Miami For G20: Commerce Secy On India-US Trade Deal",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.macroeconomics",
+   "points": [
+    "Commerce Secretary discusses India-US trade talks",
+    "Priorities and road ahead for the deal"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "ECB, BoE, BoJ decisions this week",
+  "Oracle and Micron earnings",
+  "India CPI/WPI data"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "61c2d53483995818",
+ "kind": "news",
+ "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+ "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+ "source_id": "hackernews-sec",
+ "source": "The Hacker News",
+ "tier": 3,
+ "published_at": "2026-12-14T07:48:35+00:00",
+ "fetched_at": "2026-12-14T13:30:28+00:00",
+ "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+ "text": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.\n\"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should apply the available mitigations to reduce exposure to exploitation without delay and/or take appropriate actions to reduce risk to their deployments,\" Mitel said in an advisory.\nMitel said it was aware of the flaws being exploited, but did not reveal any information about the security issues, when it detected the exploitation, or the potential impact.\nThe following products are impacted by the flaws -\n- MiCollab 10.3 (10.3.0.18) and earlier\n- MiVoice Business Solution Virtual Instance R2.1.0.9 and earlier\nMitel has provided configuration hardening guidance and scripts for MiCollab v10.3 and R2.1.0.9 to reduce exposure to exploitation. On December 10, 2026, it released an updated version of the MiCollab hardening script with \"additional compatibility.\"\nThe company did not disclose any details related to the nature of the attacks weaponizing these flaws, the threat actors behind them, or the scale of these efforts. However, it acknowledged that the overall severity of the security flaws is critical.\nMitel also said it's currently developing security updates to address the issues, urging customers to apply the mitigations until they are available.\nThe development comes weeks after the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added five vulnerabilities in Mitel MiCollab to its Known Exploited Vulnerabilities (KEV) catalog, after a report from Accenture found that an unknown threat actor may have been weaponizing the flaws as zero-days as part of an artificial intelligence (AI)-assisted data theft campaign.\nThe vulnerabilities – CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, and CVE-2026-133324 – could be exploited to upload arbitrary files, execute arbitrary commands, obtain sensitive information, and bypass authentication.\nUpdate\nLupovis, in an update shared with The Hacker News, said it identified a second threat actor different from the November intrusions detailed by Accenture exploiting flaws in MiCollab with an aim to harvest domain credentials and data.\n\"They find MiCollab servers with a Shodan search for 'MiCollab,' limited to Canada and Germany, and number them as targets,\" Bellekens said, adding the attacker \"gets code execution through the AWV conference scheduling upload (/awcuser/cgi-bin/vcs_conf_schedule), with the command hidden in the uploaded file's name, then pulls a second stage script and sends results back over plain HTTP.\"\nIn the next step, the threat actor reads the MiCollab host's own secrets and then leverages them to obtain domain access. Also part of its arsenal is a kit built for domain takeover and backup theft using -\n- Scripts for Zerologon, EternalBlue, PetitPotam, DFSCoerce, ShadowCoerce, and PrinterBug\n- PwnKit for root\n- A Chisel reverse tunnel\n- Three tools for reading Veeam .vbk backup files\nLupovis said it first detected the toolkit on November 27, 2026, followed by an upload probe to \"vcs_conf_schedule\" targeting one of its sensors on December 4, 2026. Then on December 13, 2026, the same infrastructure is said to have attempted to upload plant PHP web shells on its sensors.\nThere is also evidence indicating the presence of a third operator who has been observed checking whether MiCollab-related components had unsafe parameter handling, guessing session cookie values against vcs_admin, and trying a command injection through a NuPoint call RecordingUtils.installRecordingFile .\nThe attacker's server also held a cryptocurrency miner, a remote access agent, and Windows privilege escalation tools, suggesting the work of an opportunistic crew.\nIn light of the ongoing activity, organizations are advised to apply Mitel's patch for the aforementioned five vulnerabilities from November and the revised hardening script.\nOther recommendations include -\n- Ensure the Audio, Web and Video Conferencing (AWV) component of MiCollab is unreachable from the internet on ports 80 and 443.\n- Look for new .php, .sh, .log, or .out files under /home/e-smith/awc/slides/, a Chisel process, /tmp/r2.sh, or\n- /tmp/h/tmpimp/, and any psql or ldapsearch run on the MiCollab host.\n- On the domain controllers, look for Kerberos AS requests without pre-authentication and bursts of LDAP binds coming\n- from the MiCollab server's address.\n- Reset the domain passwords of every user listed in MiCollab if passcodes could match domain passwords.\n\"The November actor and the second crew use different infrastructure and drop files in different folders (a pictures folder in the public incident research, the slides folder here), but both go from AWV to root to Kerberos roasting and data theft,\" Lupovis said.",
+ "text_kind": "full",
+ "content_hash": "d3b15b7c26cfab15",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 17,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 13,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

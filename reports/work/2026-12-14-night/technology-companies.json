@@ -1,0 +1,274 @@
+{
+ "domain": "technology-companies",
+ "micro_topics": [
+  {
+   "micro_topic": "technology-companies.infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Meta apps suffer global outage; Muse AI agent still affected",
+     "summary": "Meta confirmed global outages hitting Facebook, Instagram, WhatsApp and Messenger from about 3pm AEDT on 14 Dec; most apps recovered by evening, with lingering issues for its Muse AI agent.",
+     "what": "Global Meta outage confirmed by the company; Down Detector showed spikes across platforms.",
+     "why": "Billions of users and businesses rely on these apps; shows fragility of consumer infrastructure.",
+     "next": "Meta root-cause explanation.",
+     "importance": 4,
+     "event_type": "OUTAGE",
+     "entities": [
+      "Meta",
+      "Facebook",
+      "Instagram",
+      "WhatsApp"
+     ],
+     "evidence": [
+      {
+       "item_id": "ff3c5750469467b6",
+       "url": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "0d5b000194e64658",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeTRDaVRLZE9ac0JZZGZEaXRjcXR6Smg4NW9GM1kyYzN1WF9XVmdQWjQ4VENQbXV6ckg4RmFDZm1aY1NLYVlKelhWZFgxTHVjdHMyTllMcVlEUS1NOHItaWNsUjBYaHA5M0lmbVpGMW9YNWlZaGFaQ1hnekpnRzdKM1ZtQVQtVXVqVzdhbk9qbkFKVDhRMDJuYmcxam7SAZ8BQVVfeXFMTzVQM1RuYk1mRll3VzdpMXFJa21FeFpVaU5Ca25BY3BIekRsdW1jbk44VWNLdVpKdkMyajFPeVFLM3lBYVRUVTNHTDVjQmdmWHFraTB4Q1Jab2p6bWdYQUVtaWpTQ3JmWUtMNVlaZnRCWVZCMTZGMUx1ZGdhZ2VSZ1lOWFk2UDZITWpfd3Q2bFNOTTZzcWtpSUJGZ0YwM0Vr?oc=5",
+       "source": "Rediff.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft Azure outage delays IndiGo flights in India",
+     "summary": "The Hindu says an Azure service outage cancelled one IndiGo Thiruvananthapuram-Chennai flight and delayed three on 14 Dec; single source, web search found no independent confirmation.",
+     "what": "Azure disruption cascaded to airline operations in India.",
+     "why": "Cloud outages propagate into aviation operations.",
+     "next": "Microsoft cause and duration; further airline disruptions.",
+     "importance": 3,
+     "event_type": "OUTAGE",
+     "entities": [
+      "Microsoft",
+      "Azure",
+      "IndiGo"
+     ],
+     "evidence": [
+      {
+       "item_id": "f86754c50c84e76f",
+       "url": "https://www.thehindu.com/news/national/kerala/microsoft-azure-outage-indigo-flight-from-thiruvananthapuram-to-chennai-cancelled-three-delayed/article71812758.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.earnings",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Analyst says Nvidia should cut guidance as chip index sits 37% below peak",
+     "summary": "Klay Group's Aadil Ebrahim told CNBC the SOX closed Friday about 37% below its 22 June peak and floated Nvidia cutting 2027 growth guidance from 75% to 55-60%. Single analyst view.",
+     "what": "Analyst commentary ahead of tech earnings week (Oracle, Micron).",
+     "why": "Signals chip-sector sentiment amid AI-spending sustainability doubts.",
+     "next": "Oracle and Micron results this week.",
+     "importance": 3,
+     "event_type": "FINANCIAL_PERFORMANCE",
+     "entities": [
+      "Nvidia",
+      "Klay Group",
+      "Oracle",
+      "Micron"
+     ],
+     "evidence": [
+      {
+       "item_id": "33555a23fa0305cd",
+       "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "973e01ecbbca17c5",
+       "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-this-week-oracle-micron-earnings-retail-sales-producer-inflation-manufacturing-data-in-focus-11797178728150.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "oracle-micron-earnings-week",
+      "title": "Oracle and Micron earnings week",
+      "before": "13 Dec: previews listed Oracle, Micron, Nike, Accenture earnings this week",
+      "today": "Mint preview frames Oracle cloud growth and Micron margins as AI-spend tests; CNBC analyst urges Nvidia guidance cut",
+      "next": "Oracle and Micron reports this week"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.acquisitions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Terma buys space startup; ZNEXT enters Spain via STEMDO; NALA buys MonRemit",
+     "summary": "Headline-only reports: Terma acquired a space startup, Italy's ZNEXT bought Andalusian startup STEMDO, and Tanzanian-founded NALA acquired UK payments firm MonRemit in its first acquisition.",
+     "what": "Three small acquisitions reported on 14 Dec.",
+     "why": "Shows continued tech and fintech consolidation.",
+     "next": "Deal terms.",
+     "importance": 2,
+     "event_type": "ACQUISITION",
+     "entities": [
+      "Terma",
+      "ZNEXT",
+      "STEMDO",
+      "NALA",
+      "MonRemit"
+     ],
+     "evidence": [
+      {
+       "item_id": "38e48df83126cdae",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaTZ2S3pXWmo0UHNJTG5wcnRIbEpJdGl0TUFldnphclJXTlV6TzdlcFlkbFpiTlFsV196QTZtV0hNY0FucHMzUmRUc1pGcTBNZDk3MjhDTTJlTjNPR2N1aXQxODhBaWd0VFJNcFV5R01QLW80YXRXRXUyNjN2ZGVhVjgwaTd5a2ZNeTBBbjh0Qlk1QzZyLVlIaQ?oc=5",
+       "source": "Aviation Week"
+      },
+      {
+       "item_id": "807125ca6d0c086b",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUJmU1FqV09SQ0dCbDhIZ2xjT0tnZzhJQy10TGQ5ZUxkWXdRNUZXUVlUODBtd21EQmpPam5uZ2xJSVNXWGtGRjVQNFViSmt4VFI1UllWVHhJNlVpYnBwRXJMYzlwWFJGbFZWYkJkclB5MGxwWkM1VEt2UTRqbmhzOE5qVl9QbjJOdHFFY2RWRUdfSWZ4emc2LVRGTWM2dlJKMWtIc0ZmMTE2ZzNnY1JEYWQ0aHk5QQ?oc=5",
+       "source": "Capital-Riesgo.es"
+      },
+      {
+       "item_id": "19b974507e890fc1",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYXBybm5udFdKaHd1eDZ2Q2U0MFRkT3BoTTNSbkozd2M3MnNwTWE4ZG1lWXRJX1RBZEtLcGlhTjR5YXdGc0ZMaFZjSjZoZWYyTDJJNk9oOHN2ZVplN3VaXzRCQVB4UmNSYnR4S1otY2ZRQkpiUHlsQlVmM3lXYVE?oc=5",
+       "source": "WeeTracker"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Samsung reported in $14.5B Modexus cooling deal",
+     "summary": "A shattered.io headline reports a Samsung acquisition of Modexus valued at $14.5B; headline only, single source.",
+     "what": "Reported Samsung cooling-technology acquisition.",
+     "why": "Would be a large AI-datacentre cooling bet if accurate.",
+     "next": "Confirmation from Samsung or major outlets.",
+     "importance": 2,
+     "event_type": "ACQUISITION",
+     "entities": [
+      "Samsung",
+      "Modexus"
+     ],
+     "evidence": [
+      {
+       "item_id": "ae81f3e82debea9b",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORExVMW9XbFl1NFM2WW9xZVhCdWtxR3kyTS1maWlKZDduRWlGUlRIOWxtelZNbm5wNmtMSUx3RjBzeTlwMlFhenNIQmtsYzdYSjVmTjdYd3lqSEpQRVd0STdWanBLNHdhUzlZcFhxeUFtQWdrTTU4S2d4enBNWVF3cWVZOVNnNWlNbjZkcXBCNTYtdkdBSnYwNER4ZkNTSEZX?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.partnerships",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UAE Cyber Security Council partners QuantumGate and CPX on post-quantum migration",
+     "summary": "QuantumGate will provide cryptographic discovery and migration governance tools and CPX advisory and managed services for UAE government and critical sectors.",
+     "what": "Strategic collaboration announced 14 Dec.",
+     "why": "Sets a national post-quantum cryptography migration path.",
+     "next": "Pilot sectors and timelines.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "UAE Cyber Security Council",
+      "QuantumGate",
+      "CPX"
+     ],
+     "evidence": [
+      {
+       "item_id": "b98d8f4a164e5387",
+       "url": "https://thequantuminsider.com/2026/12/14/uae-cyber-security-council-quantumgate-cpx-pqc-migration/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.strategy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Amodei warns tech leaders AI is unpredictable ahead of 60 Minutes",
+     "summary": "Anthropic's CEO said in a CBS preview that chip and software executives, naming Jensen Huang and Mark Zuckerberg, underestimate how unpredictable AI is and need an ethos of deep concern for safety.",
+     "what": "Amodei interview preview aired by CNBC.",
+     "why": "Public rift on safety posture among AI leaders.",
+     "next": "Full 60 Minutes broadcast and responses.",
+     "importance": 3,
+     "event_type": "STRATEGY_SHIFT",
+     "entities": [
+      "Anthropic",
+      "Dario Amodei",
+      "Nvidia",
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "1ff2d24641ae4da6",
+       "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.corporate-ai-technology-strategy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gurman: Apple plans heavy 2027 lineup including first smart glasses",
+     "summary": "Bloomberg's Mark Gurman, via TechCrunch, reports Apple will mark the iPhone's 20th anniversary with its biggest product run, including iPhone 18/18e, Air 2, and possibly first smart glasses at WWDC 2027.",
+     "what": "Rumour report on Apple's 2027 roadmap.",
+     "why": "Indicates Apple's hardware and wearable AI plans.",
+     "next": "WWDC 2027.",
+     "importance": 3,
+     "event_type": "STRATEGY_SHIFT",
+     "entities": [
+      "Apple",
+      "Mark Gurman"
+     ],
+     "evidence": [
+      {
+       "item_id": "7d9bd49f7a3238b9",
+       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-skKZYBAvVPw",
+   "url": "https://www.youtube.com/watch?v=skKZYBAvVPw",
+   "channel": "The Verge",
+   "title": "We fight over the weirdest gadgets of 2026 | The Vergecast",
+   "transcript_state": "unavailable",
+   "micro_topic": "technology-companies.product-launches",
+   "points": [
+    "Holiday white-elephant gift game with Verge staff",
+    "Gifts include Dyson toothbrush and a battery pack",
+    "Live Vergecast taping at CES on 7 Jan"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Oracle and Micron earnings this week",
+  "Meta and Microsoft outage post-mortems"
+ ]
+}

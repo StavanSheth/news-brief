@@ -1,0 +1,455 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UK blames Russia's FSB for energy-sector cyberattack and sanctions it",
+     "summary": "The UK says Russia's FSB 'almost certainly' ran a major attack on British energy systems this summer, the first known strike of its kind, and sanctioned an FSB unit; the EU and UK also sanctioned Russia over hybrid attacks.",
+     "what": "UK attribution and sanctions over an energy-sector cyberattack.",
+     "why": "First public UK attribution of an attack on its energy systems to the FSB.",
+     "next": "Russian response and further sanctions.",
+     "importance": 5,
+     "event_type": "ATTRIBUTION_AND_SANCTIONS",
+     "entities": [
+      "UK government",
+      "FSB",
+      "Russia"
+     ],
+     "evidence": [
+      {
+       "item_id": "d1a0bc969f23d851",
+       "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "dfa679a794808bb0",
+       "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "758949de3a42620c",
+       "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "5324b773adbfe4b5",
+       "url": "https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      },
+      {
+       "item_id": "be228f765fc1af1c",
+       "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ryanair, Jet2 and five European airlines disclose breach at payment processor",
+     "summary": "Ryanair says 500,000 people and Jet2 75,000 were hit through a payment-processor breach; SecurityWeek lists five European airlines.",
+     "what": "Third-party breach exposed airline customer data.",
+     "why": "Supply-chain exposure across several carriers.",
+     "next": "Regulator notices and further airlines.",
+     "importance": 4,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Ryanair",
+      "Jet2"
+     ],
+     "evidence": [
+      {
+       "item_id": "75029a5b24e5f83c",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6Yk11dUtpM21SaHdYdElLMnJvOVVydXBiWFhDRVJ5NWNwYkJvMldCMFY1amgwVS1RZS16NWtmckJXSVBoSmNicHp4dXNQdmFNcl9lSzdpMFlTaExMdUxJbkpqdFE3QTVYSXk4eHEwb3Bva3c?oc=5",
+       "source": "Quartz"
+      },
+      {
+       "item_id": "c55f4da93e736465",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDFELXV1UzQwVXNiQXhpa2d1Z0Y4ZTVWZ3JpblJ3cG9XOEhXbEVmaWNkVDlUNDkzTVB0V19vNW5rVmhoQVo5dGduLTVZYlc4N2tTekVWLWpLRENLcFJqRUw1N0lQRGlnSjRuVk5OQjMzTjg1d0RkUHVDdDVCdzJ2WUpjSUlPRGR5N3BVWdIBkgFBVV95cUxQYUVvWDd6djZmcThlbjJiZ0hGRTgtanctamdzaW9OVmhhQ1I1eEVFTGpOSVRyeTJCRFd0NTItbW0ycTNoRVY5RkphcFZ0eDR2NjlFdFhnM1NXN3FZZFRlaTluVlotZ19DVnJWZWl0SndFTFYzVlE2UlN0OEhNQVRZdnozSTV0SWRLUjZ6X0w0Qzk5QQ?oc=5",
+       "source": "SecurityWeek"
+      }
+     ],
+     "thread": {
+      "id": "airline-processor-breach",
+      "title": "Airline payment-processor breach",
+      "before": "13 Dec: Ryanair confirms third-party breach exposing 500,000 customers",
+      "today": "Jet2 and others disclose; five airlines now named",
+      "next": "Regulator action"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Deloitte discloses breach of employee payroll data",
+     "summary": "BleepingComputer: Deloitte is notifying employees that attackers accessed payroll records. Single source.",
+     "what": "Payroll breach at Deloitte.",
+     "why": "Employee financial data exposure.",
+     "next": "Scale and attacker identity.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Deloitte"
+     ],
+     "evidence": [
+      {
+       "item_id": "1c675b23fd6db7a7",
+       "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Woolworths cyberattack costs an estimated $180m; Bunnings flags more breach, AJ Bell hit",
+     "summary": "The Guardian says Woolworths took a $180m hit in under a week; Wesfarmers flagged a further Bunnings customer-data breach; BBC says AJ Bell was hit by a suspected cyberattack.",
+     "what": "Several large firms report cyber losses.",
+     "why": "Shows rolling impact on retail and finance.",
+     "next": "Further losses and disclosures.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Woolworths",
+      "Wesfarmers",
+      "AJ Bell"
+     ],
+     "evidence": [
+      {
+       "item_id": "ea85ad9be19635bd",
+       "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "2d63b1d4f913e496",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2c2RDlLOHg3YzlCMXQtNVh0dW5UNWhGOG1pUkFFcjZqZS1aal80X1oxWnhyYmkwMWxEZXJxTmxaVjBuWHhfR0t5MHlBS3k3bUNEbjVmWl8ydmkyTUNicWd2VFJkYXdtNkRHNkpmT1NjYWMyS1hKblhPYktnMGI2WEoyNE1XYUpHWkczMk1xdS1fS2dQTVdXcVBvOE9tUQ?oc=5",
+       "source": "WHBL News"
+      },
+      {
+       "item_id": "2bb322f8e9f635c7",
+       "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Woolworths cyberattack",
+      "before": "13 Dec: Woolworths shelves empty as fallout continues",
+      "today": "$180m hit estimated",
+      "next": "More losses"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Mitel issues revised MiCollab hardening script for actively exploited flaws before patches",
+     "summary": "The Hacker News: Mitel revised its mitigation script while the exploited MiCollab flaws await patches. Single source.",
+     "what": "Interim mitigation for exploited flaws.",
+     "why": "Unpatched exploited communications software.",
+     "next": "Patch release.",
+     "importance": 3,
+     "event_type": "MITIGATION",
+     "entities": [
+      "Mitel"
+     ],
+     "evidence": [
+      {
+       "item_id": "61c2d53483995818",
+       "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft investigates December update install failures and ships emergency Bluetooth fix",
+     "summary": "BleepingComputer reports December 2026 security updates may fail on some PCs, and a separate emergency fix for hands-free calling.",
+     "what": "Patch-quality issues.",
+     "why": "May delay security patching.",
+     "next": "Fix for install failures.",
+     "importance": 3,
+     "event_type": "PATCH_ISSUE",
+     "entities": [
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "9715289c95729577",
+       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "884bf4bb48cdc6ff",
+       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Attackers exploit critical Vite bug to plant backdoor targeting Claude Code and Codex",
+     "summary": "The Hacker News reports exploitation of the Vite flaw to backdoor AI coding tools. Single source.",
+     "what": "Vite flaw used against developer AI tooling.",
+     "why": "Targets developer machines.",
+     "next": "Patching and attribution.",
+     "importance": 3,
+     "event_type": "EXPLOIT",
+     "entities": [
+      "Vite"
+     ],
+     "evidence": [
+      {
+       "item_id": "7bb9572f2d6a1cc7",
+       "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "vite-exploit",
+      "title": "Vite exploitation",
+      "before": "13 Dec: CISA adds Vite flaw to KEV",
+      "today": "Backdoor campaign against AI coding tools reported",
+      "next": "More victims"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Etherscan says attackers exploited ASP.NET and IIS flaws to breach servers",
+     "summary": "The Hacker News reports Etherscan's disclosure. Single source.",
+     "what": "Server breach via ASP.NET/IIS flaws.",
+     "why": "Fits ongoing ASP.NET key-hunting activity.",
+     "next": "Etherscan post-mortem.",
+     "importance": 3,
+     "event_type": "EXPLOIT",
+     "entities": [
+      "Etherscan"
+     ],
+     "evidence": [
+      {
+       "item_id": "891a414a100159e5",
+       "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS ASP.NET attacks",
+      "before": "13 Dec: NemesIIS attackers use ARTEX AI to hunt ASP.NET keys",
+      "today": "Etherscan breach disclosed",
+      "next": "Further victims"
+     },
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Malware found in official Mailbird installers and in-app updates",
+     "summary": "The Hacker News reports malware in Mailbird's official Windows installers and updates. Single source.",
+     "what": "Supply-chain compromise of an email client.",
+     "why": "Official channels delivered malware.",
+     "next": "Vendor advisory.",
+     "importance": 3,
+     "event_type": "SUPPLY_CHAIN",
+     "entities": [
+      "Mailbird"
+     ],
+     "evidence": [
+      {
+       "item_id": "d9c9bfbd9f1d3bdd",
+       "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Zotero MCP server compromised to deliver malware to Windows and macOS users",
+     "summary": "GBHackers reports the compromise. Single source.",
+     "what": "Malicious MCP server package.",
+     "why": "AI tool supply-chain risk.",
+     "next": "Clean-up guidance.",
+     "importance": 3,
+     "event_type": "SUPPLY_CHAIN",
+     "entities": [
+      "Zotero"
+     ],
+     "evidence": [
+      {
+       "item_id": "38c5e2277616f2d2",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hRWxFRm1WMnpnYVlHTlA4aDRZUTFkLUU1OERGWFJteExvOXlNZmd6X0ZydHRwbVRRdXJJZm96a1dhX2RFMnNyME9yb0MzYXd2OWfSAVdBVV95cUxOTjVoaUt2TzVpX0dVQl9jUzkyNUtubGU2UTdwWDFpaXRkTFZ1MlVITlYzYUd0VGdnQXpWQnZnWFF1YV9xeldNWWV4TGdmdTdZWEp3U0tlYXM?oc=5",
+       "source": "GBHackers News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Huntress warns fake GTA 6 PC ports spread crypto-stealing malware",
+     "summary": "Crypto Briefing carries Huntress's warning.",
+     "what": "Fake game builds steal crypto.",
+     "why": "Lure-based infostealer campaign.",
+     "next": "More lures.",
+     "importance": 2,
+     "event_type": "MALWARE_CAMPAIGN",
+     "entities": [
+      "Huntress"
+     ],
+     "evidence": [
+      {
+       "item_id": "542d334c41b67e3a",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2OW9wVjJlLWZZUTRlOTNVSnItYmtpZWpoTU5XSXl0a2w5LV9nQ2VrWFE5a2xqVE9GdTdUejBLSlFtU2ptYzNTMFk2bnBBajFSbmN2dk54S0JHSDZ2eFpCSzhCV1dMQVp4U0VTcmxlQQ?oc=5",
+       "source": "Crypto Briefing"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.threat-actors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "How FSB Centre 16 has escalated Russian cyberattacks against the UK",
+     "summary": "The Guardian profiles the FSB unit behind attacks on UK targets.",
+     "what": "Background on the sanctioned actor.",
+     "why": "Explains the UK attribution.",
+     "next": "Further disclosures.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "FSB Centre 16"
+     ],
+     "evidence": [
+      {
+       "item_id": "71c29b77c60a5d66",
+       "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": {
+      "id": "uk-russia-energy",
+      "title": "UK Russia energy attack",
+      "before": "14 Dec: UK blames FSB for energy cyberattack",
+      "today": "Guardian profiles Centre 16",
+      "next": "Sanctions follow-up"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Albanese calls for human oversight as AI cyberattacks escalate",
+     "summary": "Al Jazeera: Australia's PM urges human oversight while the opposition says the country is under attack. Bill Gates warns attacks will be weekly.",
+     "what": "Political calls on AI-enabled attacks.",
+     "why": "Policy pressure on AI security.",
+     "next": "Australian measures.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Anthony Albanese",
+      "Bill Gates"
+     ],
+     "evidence": [
+      {
+       "item_id": "825bf0e02fe5d982",
+       "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "3760d29702b78e84",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXZIbEFoY0VJeFA5aWs4QzkwMEhVTGM0bFV3V2cyMnlpV1B4aTA4V0hwcDZEVEIzUnJldGZ5bHdBWnpIMGV1OUVTTjBNdk5xeWwxRVM2X05FeVMtTERiSWlUZ2RMY3hjRE0tTDl3T3RZWXFMMGN0d19Vc0lZOFQ2TmVHVUtEcEpVeHBnZ2xRSXhoUnJ5bGpkMUtlRHlObXMwQzgxT0Y3dEhmMXVycUpkdkUzYw?oc=5",
+       "source": "China Labour Bulletin"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.breaches"
+    },
+    {
+     "headline": "War on the Rocks: AI's biggest impact on cyberwarfare could go unnoticed",
+     "summary": "Analysis piece on AI in cyberwarfare. Single source.",
+     "what": "Opinion analysis.",
+     "why": "Frames AI offence/defence.",
+     "next": "None.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "War on the Rocks"
+     ],
+     "evidence": [
+      {
+       "item_id": "6c7c42f5f798151c",
+       "url": "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/",
+       "source": "War on the Rocks"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Social Security Administration cuts some state connections amid cyberattacks",
+     "summary": "Sun Sentinel reports SSA severed some state computer links; Maryland declared an emergency earlier.",
+     "what": "Federal-state link restrictions.",
+     "why": "Spillover from state-system attacks.",
+     "next": "Restoration.",
+     "importance": 3,
+     "event_type": "POLICY_RESPONSE",
+     "entities": [
+      "Social Security Administration"
+     ],
+     "evidence": [
+      {
+       "item_id": "5ed2b301bd7ac6bd",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd3BCUmNMcnlYWUUtcTJHTlZaS0YxeEptN01TbzhsTlYteV9uaGNrVldIZWdfVjAzTzdCU2Vwd3gxT18zMnJBSzBTLUNjMFZSNDFvSFk4WVJWalM2X2J4TlZBeUhOeEhVQXhDUm5yeHVseVFCZ0JtM1hiaDdDXzFJVW8tY0pWYTNRVUZfRGd5MWxHVGUtS19yMHk2bDgzNjcySTFrQUhUdnV6OWoxbDluak1DRHdzQUZkTS0yaUNaVlptZFVQM1Vhc0tNMWhxLTMwN1E?oc=5",
+       "source": "Sun Sentinel"
+      }
+     ],
+     "thread": {
+      "id": "ssa-state-cuts",
+      "title": "SSA state connection cuts",
+      "before": "13 Dec: SSA cuts some state computer connections",
+      "today": "Regional coverage repeats",
+      "next": "Restoration"
+     },
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Russian response to UK FSB sanctions",
+  "Mitel MiCollab patch release"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "7c903d944ecf4feb",
+ "kind": "news",
+ "url": "https://inc42.com/buzz/indigo-restores-systems-after-microsoft-azure-outage-around-12-of-flights-cancelled/",
+ "title": "IndiGo Restores Systems After Microsoft Azure Outage, Around 12% Of Flights Cancelled",
+ "source_id": "inc42",
+ "source": "Inc42",
+ "tier": 3,
+ "published_at": "2026-12-14T05:41:58+00:00",
+ "fetched_at": "2026-12-14T13:30:28+00:00",
+ "summary": "India’s largest airline IndiGo said it has restored its systems after a Microsoft Azure outage disrupted its operations, leading to…",
+ "text": "India’s largest airline IndiGo said it has restored its systems after a Microsoft Azure outage disrupted its operations, leading to flight cancellations and delays across the country. The Ministry of Civil Aviation (MoCA) said that around 12% of the airline’s scheduled flights today had been cancelled following the outage. The ministry added that it was monitoring the situation round the clock and coordinating with IndiGo, airports and other airlines to minimise inconvenience to passengers. It also said it would ensure that the airline issues full refunds for cancelled flights as quickly as possible. IndiGo had informed affected passengers, and its services were gradually stabilising, the ministry said. The airline first flagged intermittent technical issues at 02:03 IST, saying a global Microsoft service outage had affected some of its systems and online services. It was working with its reservation system provider to restore services and adjusting flight schedules to minimise disruption. In an update at 06:55 IST, IndiGo said its systems were back online, with teams working to address remaining issues. It advised passengers to check their flight status before heading to the airport. Hundreds Of Flights Cancelled An update on IndiGo’s website at around 08:30 IST showed at least 280 flights cancelled for the day, PTI reported. The airline operates more than 2,200 flights daily. Delhi was among the worst-affected airports, with 90 flights – 45 arrivals and 45 departures – on the airline’s cancellation list, according to The Indian Express. IndiGo has offered passengers whose flights were cancelled today a full refund or free rescheduling on the same route. The airline is notifying affected passengers through the contact details provided at booking. What Disrupted Azure Services? Microsoft’s preliminary investigation identified failures in a software component called Host Agent, or RDAgent, which manages the servers supporting its Azure Storage infrastructure. The component was unexpectedly shutting down or failing to start, leaving affected servers unable to process storage requests. Other Azure services dependent on the affected storage infrastructure could also face disruption. Microsoft identified indications of memory corruption within Host Agent, although the precise root cause remained unconfirmed in its preliminary assessment. The company said its initial analysis found no evidence of a cybersecurity incident.",
+ "text_kind": "full",
+ "content_hash": "e4b6f0598edc4134",
+ "classification": [
+  {
+   "domain": "government-policy",
+   "micro_topic": "government-policy.ministries",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "IN"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "884bf4bb48cdc6ff",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+ "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-14T08:44:29+00:00",
+ "fetched_at": "2026-12-14T13:30:28+00:00",
+ "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+ "text": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.\nAs Microsoft confirmed on Wednesday, the bug affects Bluetooth Hands-Free Profile (HFP) functionality and apps that rely on hands-free calling, such as Microsoft Phone Link.\nWhen using Phone Link with Android phones and iPhones, affected users may find the dial pad unavailable or see \"We couldn't connect to your mobile device\" error messages in the Calls tab. However, other features such as notifications and messaging are expected to function normally.\n\"After installing the December 2026 Windows security update [..], some Windows devices might experience issues with Bluetooth Hands-Free Profile (HFP) functionality, preventing users from making or receiving calls through applications that rely on Bluetooth hands-free connectivity,\" Microsoft said.\n\"Affected devices might successfully pair and connect to Bluetooth phones, but hands-free calling functionality might remain unavailable. In some cases, Bluetooth hands-free audio devices, including speaker and microphone endpoints, might be missing or fail to become available,\"\nOn Friday, Microsoft released non-security out-of-band updates (KB5143899 for Windows 11 26H2/25H2/24H2, Hotpatch KB5143900, and KB5143901 for Windows 11 26H1) to address this issue for users who installed the December 2026 cumulative updates.\nIT administrators who can't immediately deploy these emergency updates can also contact Microsoft's business support team for a temporary workaround.\n\"This issue was resolved by Windows updates released December 11, 2026 (KB5143899), and later,\" Microsoft noted. \"We recommend you install the latest security update for your device as it contains important improvements and issue resolutions, including this one.\"\nAs announced in November, Microsoft is also testing a fix for another long-standing issue that causes significant audio quality drops for Bluetooth headphone users when Windows automatically switches from the headphone (A2DP stereo) profile to the headset profile.\nLast month, Microsoft also released out-of-band updates to address Windows Server 2025 crashes and Windows activation and licensing failures.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "84e3a2eb4304d3c0",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": "github-open-source.releases",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

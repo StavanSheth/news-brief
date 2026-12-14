@@ -1,0 +1,361 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US imposes worldwide licence requirement on backside power delivery EDA tools and process recipes",
+     "summary": "Tom's Hardware reports a US rule requiring licences worldwide for backside-power-delivery chip design software and production technology; web coverage (aiweekly, fourweekmba) says the BIS interim rule excludes finished chips and takes effect 15 Dec with comments to 13 Feb 2027.",
+     "what": "BIS added worldwide controls on BSPD design software and process technology.",
+     "why": "Reaches Intel 18A and TSMC A16 design flows at EDA vendors and allies.",
+     "next": "Effective 15 Dec; EDA vendor and Taiwan/Japan/Korea reaction.",
+     "importance": 4,
+     "event_type": "EXPORT_CONTROL",
+     "entities": [
+      "BIS",
+      "Synopsys",
+      "Cadence",
+      "TSMC",
+      "Intel"
+     ],
+     "evidence": [
+      {
+       "item_id": "4d702f536edcec57",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "web-cab657b6cebd",
+       "url": "https://aiweekly.co/alerts/us-puts-worldwide-license-on-quantum-backside-power-tech",
+       "source": "aiweekly.co"
+      },
+      {
+       "item_id": "web-711dd3acdd02",
+       "url": "https://fourweekmba.com/ai-us-adds-export-licenses-for-4-chip-and-quantum-technologies/",
+       "source": "fourweekmba"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "semiconductor-industry.fabs"
+    },
+    {
+     "headline": "Lutnick says export controls drove Nvidia to forecast zero China data-centre revenue",
+     "summary": "Crypto Briefing carries Lutnick's comment; Benzinga and TradingView say the US trade chief defends the Nvidia crackdown, and Rubio/Miller signal Saudi sales can continue with conditions.",
+     "what": "Officials defend chip curbs as China threatens retaliation.",
+     "why": "Frames the Nvidia China fallout and Gulf sales.",
+     "next": "China's retaliation; Saudi conditions.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Howard Lutnick",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "10ff6904606d12e7",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54elV4UWh2dUlCZmF1bXc2ZW54VG8wc0hPTUZBUWRQbWZiY2cwXzRtRi1GUkhoUE9sU0c2NkZER0tqOWs3enZOV3ZsNTNTSjhBT0hwbDRKcG03RG5FTHlnX3JvS19DS2dlczlJZ1ZYdzVuNGJ1QVNsOGIwSFNodw?oc=5",
+       "source": "Crypto Briefing"
+      },
+      {
+       "item_id": "2d18f1d47dc3becb",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRHNkNlJLbk1oc3VENzNwd1BzRkVFQTd0aHMyY1MyUHFZVEV5OVNacGppVEN5bHJWbGNKOFdiVmkxemttY3EzRS1jUzhaNW5JcGZoRWlJU1FlNGE3VXVFZG9RLUlwenhuclVZVjFXWmhGdVdIU0RSYS00Nl9PYlFVd2RoUURCUTJrMVZoOWlVeFdBMkdrSVZRSy1WaVJuRE9KNHRZNWhCZU9reXBnbDhZRlBFc0M0MHNZNzhLSWJBSXd5VXBiYnNCbXdVdnFEbGctdC03VkJndWxiSy16WVdjUUlkLWhRZDc0VE5KY2M0SGg1eDBoUmZ3SzZkcVhPUGZhRjRJZ0JB?oc=5",
+       "source": "TradingView"
+      },
+      {
+       "item_id": "254543197b5933cc",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQTRiUmREQ0J6TmN5ZExGTTU4Q0NrYjhkYVVWSU9rUldUa3VVMXM1bFpPRkNCZWprM1gzN0R1cnIzblpzMlZQSGhubllpRk5QTGs5U2JtSmVSQjdqRW9CUk12LVpJeFp6LUpidnI0a0JRNUhTREdPTF8zSlpJMnI1YUtJVDBnN2FzMWcyOTdPQ0ZEU28zSmRnNmRiQWtzVGdKZDVlODFwdksxeVN2a0hvYUpGUEQyaTZzM1RfdzYxNHJ6MkJjbF9ZOFBhN3lmTDJYbFhIWG9UZ3hMZWd4UDBN?oc=5",
+       "source": "Benzinga"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "13 Dec: Trump and Xi prepare to meet as Nvidia fallout complicates ties",
+      "today": "Lutnick and trade chief defend curbs",
+      "next": "Retaliation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Megaspeed probe: DC outfit says it is just the tip of the iceberg",
+     "summary": "TechCrunch and Wired cover the Nvidia 'Chips for China' scandal's political fallout and the group that helped crack open Megaspeed.",
+     "what": "Smuggling investigation widens.",
+     "why": "Pressure on Nvidia and the administration.",
+     "next": "Further disclosures.",
+     "importance": 3,
+     "event_type": "INVESTIGATION",
+     "entities": [
+      "Megaspeed",
+      "Nvidia",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "b653e8db96ca948b",
+       "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "a4c72c794b880d41",
+       "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+       "source": "Wired"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia probe",
+      "before": "13 Dec: Nvidia probe widens as Alice Huang's links to 45 Chinese firms emerge",
+      "today": "TechCrunch and Wired add detail",
+      "next": "More revelations"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "OpenAI opens first mainland China subsidiary",
+     "summary": "Mobile World Live reports OpenAI set up a mainland China subsidiary. Single source.",
+     "what": "New China entity.",
+     "why": "Notable amid export tensions.",
+     "next": "Operations scope.",
+     "importance": 2,
+     "event_type": "CORPORATE",
+     "entities": [
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "0f89b550f31bf700",
+       "url": "https://www.mobileworldlive.com/greater-china/openai-opens-first-mainland-china-subsidiary/",
+       "source": "Mobile World Live"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Baidu reportedly trained AI models on 6,144 banned Nvidia B300 GPUs",
+     "summary": "Tom's Hardware says deleted GitHub bug reports suggest the training. Single source.",
+     "what": "Evidence of banned GPU use in China.",
+     "why": "Feeds the smuggling probe.",
+     "next": "Nvidia or US response.",
+     "importance": 3,
+     "event_type": "REPORT",
+     "entities": [
+      "Baidu",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "33beb23de7dbcfa1",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "baidu-b300",
+      "title": "Baidu B300 report",
+      "before": "13 Dec: deleted posts suggest Baidu used 6,144 banned B300s",
+      "today": "Same report repeated",
+      "next": "Response"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Analysts say Nvidia may need to cut guidance to help chip stocks find a bottom",
+     "summary": "CNBC and TradingView cite analyst Aadil Ebrahim's view as peers cut earnings estimates.",
+     "what": "Analyst call for lower Nvidia guidance.",
+     "why": "Chip stocks are under pressure.",
+     "next": "Nvidia's guidance.",
+     "importance": 3,
+     "event_type": "ANALYST_VIEW",
+     "entities": [
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "33555a23fa0305cd",
+       "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "77fa10036ce5fd17",
+       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNU21iZmhMZ2dTOVdCOHFfa0dxU2xyWUpGRVB2UFFLZEpfaDg2SVNIeXFWNkx4VTdUUVMzMm01T0hEeWFxOFJ4NnFxMG9JdVVmREk4aEIxZC1lRjdPcF9YSENxTTFYTEh2QkVybjZ3Rms2cXp6S1pSVlllNURGeTVKQWp5SjFoN2t1Slg0cFBHampuZS0yNzVNNi1TRzdiclFPOHAzZWcxQktWdFdrVmZQa0k2Sm1sNnNUdENsVjA0aVVBVHJVeUEzOC1uSF9OT3N2RjcxeGhrWVk3VFNmeGR4bnY0VEMwR1NmcEZoY2RGRE1JMzBVbXFCWnZPOUxRQQ?oc=5",
+       "source": "TradingView"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sapphire Japan warns of another AMD Radeon price hike",
+     "summary": "Tom's Hardware reports Sapphire Japan expects another price increase. Single source.",
+     "what": "Further GPU price rise.",
+     "why": "Consumer GPU costs rising.",
+     "next": "Timing of hike.",
+     "importance": 2,
+     "event_type": "PRICING",
+     "entities": [
+      "Sapphire",
+      "AMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "d2c7a65cc401801f",
+       "url": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Open-source tools let Nvidia and AMD GPUs share VRAM and split an RTX 3090 across four VMs",
+     "summary": "Tom's Hardware covers two open-source projects.",
+     "what": "Hobbyist GPU-sharing tools.",
+     "why": "Bypasses vendor virtualisation licensing.",
+     "next": "Vendor reaction.",
+     "importance": 3,
+     "event_type": "SOFTWARE",
+     "entities": [
+      "Nvidia",
+      "AMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "f7a7b85374b743c7",
+       "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "41b6da748ed0869b",
+       "url": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.hbm",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Huawei to detail custom 64-channel, 4,096-bit HBM at trade show",
+     "summary": "Tom's Hardware reports Huawei will present the custom HBM design.",
+     "what": "Upcoming HBM disclosure.",
+     "why": "China's HBM workaround amid curbs.",
+     "next": "Specs at the show.",
+     "importance": 3,
+     "event_type": "PRODUCT_PREVIEW",
+     "entities": [
+      "Huawei"
+     ],
+     "evidence": [
+      {
+       "item_id": "e4936b1f3787865f",
+       "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "huawei-hbm",
+      "title": "Huawei custom HBM",
+      "before": "13 Dec: Huawei to detail 64-channel 4,096-bit custom HBM",
+      "today": "Same report",
+      "next": "Show details"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.capacity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS secures 100MW data-centre capacity in Singapore",
+     "summary": "Data Centre Magazine reports the deal. Single source.",
+     "what": "New AI data-centre capacity.",
+     "why": "Drives chip demand.",
+     "next": "Further deals.",
+     "importance": 2,
+     "event_type": "CAPACITY",
+     "entities": [
+      "AWS",
+      "Singapore"
+     ],
+     "evidence": [
+      {
+       "item_id": "1f0f7b83d3fa8513",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWC0wSG5kaktNM1B2RWFRU2Yxd05RaFVVTVlhblM5ak9vamptQVQxNHZTc0JKYmtqYkU0MDhPdkNmbVp3OEZQUGt6ajJPYTU4Rlo1VG02bjJheXJ1b2NTcUE2a3lvSzBELWFqYVFuSnBYdTUyejlOMGVrS2NJZnJTRzRaRUZRUEZQd3pyeVE2cDFTZXJMUFJKY0VneHJzZkVZa3N2MnA3TQ?oc=5",
+       "source": "Data Centre Magazine"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.accelerators",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Oxford paper integrates high-bandwidth flash into GPU memory for MoE inference",
+     "summary": "Semiconductor Engineering lists the paper; separate Cerebras/Toronto work on wafer-scale RTL simulation.",
+     "what": "Research papers on memory and wafer-scale designs.",
+     "why": "Shows architecture directions.",
+     "next": "Follow-ups.",
+     "importance": 2,
+     "event_type": "RESEARCH",
+     "entities": [
+      "Oxford",
+      "Cerebras"
+     ],
+     "evidence": [
+      {
+       "item_id": "c8598b0937f60332",
+       "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
+       "source": "Semiconductor Engineering"
+      },
+      {
+       "item_id": "53c64f007149f955",
+       "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "semiconductor-industry.gpus"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-s74HmD5gonE",
+   "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
+   "channel": "Asianometry",
+   "title": "Why Airlines Don’t Make Airplanes",
+   "transcript_state": "unavailable",
+   "micro_topic": "semiconductor-industry.supply-chains",
+   "points": [
+    "Asks why airlines do not make their own airplanes",
+    "Uses the aircraft supply chain as an analogy for specialised industry structure"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "BSPD export rule effective 15 Dec; comments due 13 Feb 2027",
+  "China retaliation over Nvidia curbs"
+ ]
+}

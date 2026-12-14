@@ -1,0 +1,308 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google Antigravity CLI bug reported writing hundreds of GB to SSD from a background task",
+     "summary": "A GitHub issue says Antigravity CLI 1.5.11 rewrote a 25 MB task log about once a second, writing 287 GB in about 3.5 hours; press says up to 1 TB in 10 minutes.",
+     "what": "Issue 1641 on google-antigravity/antigravity-cli documents the runaway log rewrite; Notebookcheck and lavx.hu cover it.",
+     "why": "SSD wear risk from an agent CLI.",
+     "next": "A fix release from Google.",
+     "importance": 3,
+     "event_type": "BUG_OR_VULNERABILITY",
+     "entities": [
+      "Google",
+      "Antigravity CLI"
+     ],
+     "evidence": [
+      {
+       "item_id": "085a977f87cda9ff",
+       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "35dbbd3578d4891c",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFcwcHhaZzdBY05HV2hVanNtRlAwZnQ5MmI4MW5lWnpGa2h2OFRkdDBTZTBNQmhUd1RkcmVLZGEwZTV4TWltVTFrWWUyalhvY3BzMEU5TGdXd24weG9JWFR4bXc0T2FhMGZjeGN4RW1NV29Fa0VFRG1JODFLZE52eExZd2dudjQ5OGItX1ZLajgtclNhN2c?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Zotero MCP server compromised to deliver malware to Windows and macOS users",
+     "summary": "GBHackers and The Hacker News report the Zotero MCP server was compromised to push malware.",
+     "what": "Malicious code delivered via a compromised MCP server package.",
+     "why": "Supply-chain risk for MCP servers.",
+     "next": "Maintainer advisory and cleanup.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Zotero"
+     ],
+     "evidence": [
+      {
+       "item_id": "38c5e2277616f2d2",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hRWxFRm1WMnpnYVlHTlA4aDRZUTFkLUU1OERGWFJteExvOXlNZmd6X0ZydHRwbVRRdXJJZm96a1dhX2RFMnNyME9yb0MzYXd2OWfSAVdBVV95cUxOTjVoaUt2TzVpX0dVQl9jUzkyNUtubGU2UTdwWDFpaXRkTFZ1MlVITlYzYUd0VGdnQXpWQnZnWFF1YV9xeldNWWV4TGdmdTdZWEp3U0tlYXM?oc=5",
+       "source": "GBHackers News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Kinference reaches GA as open-source inference control plane for Kubernetes",
+     "summary": "Buoyant announced GA of Kinference, sitting above vLLM for policy-driven inference control.",
+     "what": "Open-source release by the Linkerd maker.",
+     "why": "Policy layer for LLM serving.",
+     "next": "Adoption.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Buoyant",
+      "vLLM"
+     ],
+     "evidence": [
+      {
+       "item_id": "80fd78cdf05f6e6f",
+       "url": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Magnitude tops GitHub Trending by running large AI models from an SSD",
+     "summary": "Technology Org reports the project runs large models from SSD storage; single source.",
+     "what": "Magnitude reached GitHub Trending.",
+     "why": "Continues interest in running big models on modest hardware.",
+     "next": "Independent benchmarks.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Magnitude"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf3eec9b49c39570",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeVFTTG5vZUYtVjJDTnlCQl9tYzY1Y24tUTJSYzRDOEx1QjA3Y0YtbkhkaFJVeU5rUGl2cGZ3T2ZDUk1mNUFIR0daM0hmQ0xKVXRiLW96YWptd0RyNTI3VXQweGMzM2Y3WTBNRFVrSkItRFh3T0JlbjNVRWVNRmNFTU1MdWxZc3lNb0ZLYy1RdWJMcHJma2gwdHo2LU80NVRHWGJFR1BvM18?oc=5",
+       "source": "Technology Org"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Open-IOV-RS splits one RTX 3090 across four VMs without Nvidia vGPU licence",
+     "summary": "A Rust Linux kernel module by Luke Hubbard gives each VM a 4GB slice with unmodified Nvidia drivers; Tom's Hardware reports near-passthrough CUDA speed but about a third less OpenGL performance.",
+     "what": "Open-source module imitates the GPU management chip.",
+     "why": "Avoids Nvidia licensing for GPU sharing.",
+     "next": "Legal or Nvidia response; wider hardware support.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Luke Hubbard",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "ad91b1c98fcca201",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVlpsU2t1aXFNcEZ4dmhIRUc3YU9ULW5QOXlCcTB5TURWd0tXdDRQSUxoMFlEM2JuVWx5bmJ3NUxHUDl1M1NrdzUxc0RiU08tc3o0ejZIVzVSSnB6b19OaFB3cWtsRk1GeE9WZThBZ2ozQWlBQVA3NFRmdUtIMmJtRmE4MWtwZzdaMmJZQ0M2Y2w?oc=5",
+       "source": "shattered.io"
+      },
+      {
+       "item_id": "41b6da748ed0869b",
+       "url": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cloudflare releases Clef 2, a 57B open-weight decision model on Workers AI",
+     "summary": "Technology Org reports the release; single source.",
+     "what": "Open-weight 57B model available on Workers AI.",
+     "why": "Large open-weight option on an edge platform.",
+     "next": "Independent evals.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Cloudflare"
+     ],
+     "evidence": [
+      {
+       "item_id": "e12cd6b792ff5d66",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQXzdrZUlUQjU1YWctS2RWTm56ZGQ0NnNyeUJ2ZTI1ZFFKNG80cldqX3FfMzNoRjl1d0NXcGR6a09Sel9yODVxSk9QZ2FCYUJRdkhneldhZmhlQVFFWktHRjk0eXpDdGVYMDNqQ1FsVUJ5WC1FZ0JVQzItMGNDNlJyU1dlWHRTQl84cXRhdjZQdUdYbFZVUHJBNkxRTUdDcTQ?oc=5",
+       "source": "Technology Org"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft ships emergency fix for Windows 11 Bluetooth hands-free calling bug",
+     "summary": "KB5143899 restores hands-free calling broken by the December KB5135566 update, affecting Phone Link.",
+     "what": "Out-of-band update released.",
+     "why": "Fixes calling in Phone Link.",
+     "next": "Rollout to remaining users.",
+     "importance": 3,
+     "event_type": "RELEASE",
+     "entities": [
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "884bf4bb48cdc6ff",
+       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "3aafbf27d8741db0",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDV6Z2E4VjdmbU1VcEViaEJqeWl1M3drLVkzNmVSNDFINXQ2NWFJNTh5Rk53THdPMFQ1MDhxWWExbTNjbTF6YWtFMUF5amVSOC1nS09OMm5ycHFHWU51UXJWSU9vRGxBUkViOUhRRHJIRkxpUUJEZUJOb0U5Rm96dkJBQXF4anRUSmIxeQ?oc=5",
+       "source": "Wisevoter"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Linux kernel 7.4-rc7 prepatch posted",
+     "summary": "Linus Torvalds' rc7 note asks maintainers to hold anything non-essential over the holidays.",
+     "what": "LWN reports prepatch 7.4-rc7.",
+     "why": "Signals release timing.",
+     "next": "Final 7.4.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Linux kernel"
+     ],
+     "evidence": [
+      {
+       "item_id": "009825db9fcc7d44",
+       "url": "https://lwn.net/Articles/1113256/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Epic releases Unreal Engine 5.9 with AI tools",
+     "summary": "Chosunbiz reports the release with AI developer tools; single source.",
+     "what": "UE 5.9 released.",
+     "why": "Major engine update.",
+     "next": "Plugin adoption.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Epic Games"
+     ],
+     "evidence": [
+      {
+       "item_id": "7d4bfcabeba928e7",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WU1V3a0tkWmVtUEdpVHdONVB0WnU2NVBNQUpyN1RpbTZNbm5nV195MTZsMTBVUFgxWUpxZWF1S19EMXc1NUs0Z0REcjlEVjV0UlBMOXlQdk5KakRUM2FqbEJEZ2pkb01DOWdMcFVDVXZ5M1E5dXpUalNR0gGOAUFVX3lxTFByTW9yNHpNQ0lqQk5SWE5TXzJUdkVKM0ZtN2NUR3MwRTZSZm1XWDRFc0pQZXR5MlZmUndQX2piRC0zOTRvWE42aGJmLXlhdFkzMlY0LWg3M2xyR2xnRUNKRnRWWGdpOTR2OWM4N01sUjhhYmQ0dzVHS2ZsaHpHMjY0X0hZMjBZX01PeUszRmc?oc=5",
+       "source": "Chosunbiz"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GZDoom GitHub repo archived as UZDoom takes over",
+     "summary": "GamesHub reports the GZDoom repository was archived and UZDoom is the successor.",
+     "what": "Repo archived.",
+     "why": "Fork succession in a major source port.",
+     "next": "Community migration.",
+     "importance": 2,
+     "event_type": "PROJECT_GOVERNANCE",
+     "entities": [
+      "GZDoom",
+      "UZDoom"
+     ],
+     "evidence": [
+      {
+       "item_id": "b964db942a9a32f4",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNckFMVHVTbmowVlBKdjFkZjJZaVZIYXhqay15ZVJZR19jbVpVbFBwTlhZdjZEbGFiTDJJWkxpbnY3THh1MXZiUzRJRUJRN013VmYyWElQZ2ZKbVJid0ZrQ081OXpLUVNVaUx6aE1TazRiTFcwcEd2dnF1dHdKOHZfdTJB?oc=5",
+       "source": "GamesHub"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ubuntu Studio and Edubuntu lose project lead",
+     "summary": "It's FOSS reports leadership vacancy for both Ubuntu flavours.",
+     "what": "Lead stepped away.",
+     "why": "Flavour maintenance risk.",
+     "next": "New lead named.",
+     "importance": 2,
+     "event_type": "PROJECT_GOVERNANCE",
+     "entities": [
+      "Ubuntu Studio",
+      "Edubuntu"
+     ],
+     "evidence": [
+      {
+       "item_id": "13f47ab6bd404c4e",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXbzlBbkdpTk5oNm9Xb0MtdlRFa1V5dDA4c3VMNnJQdUctcDRvNm5rSzhjYmJHSDJ3YjFnZzVXNG1LdUxIZnl0T1g4VVlSVk1HYnRJaTdTSGk4RjgxMzFnS2RIY2ZveDJ2dFo4VGFWNWRnb3J0VVR3?oc=5",
+       "source": "It's FOSS"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.agent-frameworks",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Fix for Antigravity CLI log-rewrite bug",
+  "Advisory on Zotero MCP compromise"
+ ]
+}

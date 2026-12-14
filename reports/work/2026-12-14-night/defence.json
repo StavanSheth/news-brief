@@ -1,0 +1,709 @@
+{
+ "domain": "defence",
+ "micro_topics": [
+  {
+   "micro_topic": "defence.procurement",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Canada and India conclude trade talks and sign defence deal during Modi visit",
+     "summary": "Canada's National Observer reports the two countries concluded trade talks and inked a defence deal as Modi visited Ottawa. Single source.",
+     "what": "Defence agreement signed alongside trade talks.",
+     "why": "Deepens India-Canada security ties.",
+     "next": "Terms of the defence deal.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP_OR_AGREEMENT",
+     "entities": [
+      "Canada",
+      "India",
+      "Narendra Modi"
+     ],
+     "evidence": [
+      {
+       "item_id": "2b1402111cf72c93",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMWNsd2d3Wms5emoxWVVDcWY3N3NzS1F6YXpBeUtYcFB5VGwyTXBDNUE3bDlxZ3ByQTVxT3o2dU94dllKU29maW5jWl9LSzRldWExM2poR3hKbUhlbFEwdzRTUHNCcXhNclJMSEpuN0dWVGdaZU81Xzl5QmtSX1hZemRUQzBUT01ZaUpjOTJWcHpJTzQ4Qm1nX3I4MjhDWVNzZDdXcEpQM3dEMUhTdmNyc3dDa1BfNDVzdnVtYXJwUkxHeW93NHc?oc=5",
+       "source": "Canada's National Observer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Romania's Constanta port buys four US Triton drones",
+     "summary": "gCaptain/Reuters says the Black Sea port bought four US Triton surveillance drones to guard the port.",
+     "what": "Port authority purchase of Triton surveillance drones.",
+     "why": "Adds Black Sea maritime surveillance.",
+     "next": "Delivery of the follow-on eight.",
+     "importance": 2,
+     "event_type": "PROCUREMENT",
+     "entities": [
+      "Portort",
+      "Constanta"
+     ],
+     "evidence": [
+      {
+       "item_id": "9ade5f04a86d8567",
+       "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": {
+      "id": "romania-triton",
+      "title": "Romania Triton drones",
+      "before": "13 Dec: Constanta buys four US Triton drones, eight more to follow",
+      "today": "gCaptain/Reuters coverage carried again",
+      "next": "Delivery timeline"
+     },
+     "reclassified_from": "defence.drones"
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.military-technology",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Zhuhai air show closes with 1,010-drone swarm drill and stealth jets on show",
+     "summary": "Tom's Hardware, Defense News and SCMP describe China's Airshow China 2026 displays, including a 1,010-drone swarm drill with 610 AI-driven interceptors; SCMP says buyers eye the tech while experts await combat proof.",
+     "what": "China showed a swarm drill, stealth jets and helicopters.",
+     "why": "Signals Chinese export ambitions and drone-swarm doctrine.",
+     "next": "Export orders and proof in combat.",
+     "importance": 3,
+     "event_type": "EXHIBITION",
+     "entities": [
+      "China",
+      "Airshow China 2026"
+     ],
+     "evidence": [
+      {
+       "item_id": "a2e38b4bbb445bd2",
+       "url": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
+       "source": "Defense News"
+      },
+      {
+       "item_id": "bf363511d086defe",
+       "url": "https://www.scmp.com/news/china/military/article/3377894/zhuhai-air-show-what-did-world-make-chinas-latest-military-technology",
+       "source": "SCMP China"
+      },
+      {
+       "item_id": "049f01170eaf3c61",
+       "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "zhuhai-airshow",
+      "title": "Zhuhai air show",
+      "before": "13 Dec: China shows CH-9 combat drone as buyers assess tech",
+      "today": "Closing coverage adds swarm drill and global reactions",
+      "next": "Export deals"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Vietnam's Viettel eyes global markets with homegrown missiles and UAVs",
+     "summary": "Nikkei Asia says the military-owned group is expanding missile and UAV development as Hanoi seeks self-reliance. Single source.",
+     "what": "Viettel pushes domestic weapons for export.",
+     "why": "Adds a new Southeast Asian arms supplier.",
+     "next": "First export deals.",
+     "importance": 2,
+     "event_type": "INDUSTRY_TREND",
+     "entities": [
+      "Viettel",
+      "Vietnam"
+     ],
+     "evidence": [
+      {
+       "item_id": "d53a285e130bceb5",
+       "url": "https://asia.nikkei.com/business/aerospace-defense-industries/vietnam-s-viettel-eyes-global-markets-with-new-homegrown-weapons",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "defence.missiles"
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.drones",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India opens National Military Drone Technology Hub at IIT-Kanpur with Rs 500 crore",
+     "summary": "Rajnath Singh and Yogi Adityanath inaugurated the hub; the MoD gave Rs 500 crore initial funding (PIB, Indian Express, Times of India).",
+     "what": "Launch of a military drone technology hub.",
+     "why": "Builds domestic drone R&D capacity.",
+     "next": "First projects from the hub.",
+     "importance": 3,
+     "event_type": "PROGRAM_LAUNCH",
+     "entities": [
+      "Rajnath Singh",
+      "IIT Kanpur"
+     ],
+     "evidence": [
+      {
+       "item_id": "2710206ed49e4fe1",
+       "url": "https://indianexpress.com/article/india/rajnath-singh-yogi-adityanath-inaugurate-national-military-drone-technology-hub-iit-kanpur-500-crore-11004160/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "aa693b97accd450f",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43cE5SSnBOTW5Zd0Roa3A3eV9nS1RZaUtSbDN4dkduLThPZ1NETV9vZk1CVGk4aXJPUEpWb2FyUm9tX2JMUDVVNUw0NXpLMlQ4cXowWE9oZjdON0I1U2NBVWZOUVNLT3NXcWlid1JUUk5RWEZBTl95TG93?oc=5",
+       "source": "Press Information Bureau"
+      },
+      {
+       "item_id": "42ae3ccc082c5c93",
+       "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOV0hwb3pkTk00N2IySWllOW4wLTN6Nk90V0tOTjlUSm5YZWxrbTlQVDBZTmNPZ2tlbUhmWC1IYWUtc0g3YUVQUmZlZVloUVRIQ2NZYVpZVHMxTEw1a1NBY2pqZFRlOHdGQnFCajB3SGZRcmJsaFdmdGVNRDVLOHdvTFhYMDQtRy1rRHV4dEdpSTdndldHUFBjMDViVElJYjBvS09ZY2RHTDNTUkhKbTJrR0ZtdHJUbloxcGRiVEpPUUItNkltdGJ5TUZ0TXFOZ3pfcDVUWDN4bThuWUFpNmNqNG9KV3VEX0k2UVZjMmlEbDV1UWxMdmlSeG9VRDVZUUF3YktsVVVnbzAxVE5EM3h4Qk51V1MzVVJEU1J2Z3IzcXlhVW5BMmotamZkVlNEXy1SRlpF0gG4AkFVX3lxTE5oTmcxYUdmaGJ4UTBjMzF5RmV4OEVwSUZELWljclJuMUhTb1ZKcE1QMEVwUVFPODZ6Z3hfNHBUQ2hhYk1ja3A1d0QwT3NCdWp2Nkh2S0JiZ21MNlZ3WWhBbEVIZE9rai1iVGJhRHVzTEFVazZGUUo1T2pfcUI4RGhGQXhNcjF0VUVsVTc2TEpPMkd3aGkxdUdSUWp5eFk1ZmVuR0dHQnFnZDFTOURiS1VXMG8zd0N1S3lHajdvMGVDZGtxY0xTQVg4NHlUVVVwZThZSE0yQmxIak1NXzAyN0EyaVhudzhkbXBCWUFFaWhFSVpobDh2eTk4YURmcllJNnd1R0FuVFBBak5aX001clZPZnBMU004TjBSSV9qQWpHR29WeXgzVTVZdHE5aTAtN0R5c3NJd2hwOQ?oc=5",
+       "source": "The Times of India"
+      }
+     ],
+     "thread": {
+      "id": "india-drone-hub",
+      "title": "India drone hub",
+      "before": "13 Dec: India launches national military drone hub at IIT Kanpur with Rs 500 crore",
+      "today": "Further coverage incl. Adityanath remarks on Operation Sindoor",
+      "next": "Hub projects"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Six soldiers killed, nine hurt in two drone attacks in northern Colombia",
+     "summary": "BBC reports Colombia's army said two separate drone attacks on Sunday killed six soldiers and injured nine.",
+     "what": "Explosive-drone attacks on Colombian troops.",
+     "why": "Shows spread of cheap armed drones to insurgents.",
+     "next": "Army response.",
+     "importance": 3,
+     "event_type": "ATTACK",
+     "entities": [
+      "Colombia army"
+     ],
+     "evidence": [
+      {
+       "item_id": "0d8653f3e47b8613",
+       "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      }
+     ],
+     "thread": {
+      "id": "colombia-drones",
+      "title": "Colombia drone attacks",
+      "before": "13 Dec: six soldiers killed in explosive-drone attack",
+      "today": "Army reports two attacks with six dead and nine injured",
+      "next": "Attribution"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "US F-15EX directs Fury drone to fire first missile at live target",
+     "summary": "AeroTime reports an F-15EX directed a Fury drone to shoot its first missile at a live target.",
+     "what": "Crewed-uncrewed teaming live fire.",
+     "why": "Step toward collaborative combat aircraft.",
+     "next": "Further teaming tests.",
+     "importance": 3,
+     "event_type": "TEST",
+     "entities": [
+      "US Air Force",
+      "F-15EX",
+      "Fury"
+     ],
+     "evidence": [
+      {
+       "item_id": "22c43b6fa455800a",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX05iRGFJV3UzaHJZQTlhQXVRbkNOWW52RklHeXlzLUlnSW1JbXV5V0k0dXNQMVAyR1ZjWm9kOTZBb0NIMUlyWDhFQ1JFdExaT29JWUJFSW5WanVEcEpIVlR2SnBTd1U0MkRjOE8zaXpVVTF5c0ZiTVlDSlIwdGxRMy1DZU5vNm5UenBXYl9ZV3DSAZYBQVVfeXFMTkdzeVBrRHc1QVg2VEhsei1Edzd5YkxVNzBwaXkwQ1ctZ3E3WjdqS1MxOEpRMmxwT0R4RVhQaHBBVWd5ZHBRUHNrSWUxSEk3UEp6VWljTkRKV3JGd1AxVG53RGhycU42Qml0dVZzSF9hT0tEcFFxbjFGVmpwMnJaYkZ0ekZ0ZXlqcDVYOHM2SmU0UHBGNkNB?oc=5",
+       "source": "AeroTime"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sudan army says it downed drones launched from Ethiopia at Khartoum",
+     "summary": "Sudan Tribune says the army shot down drones launched from Ethiopia. Single source.",
+     "what": "Claimed interception of drones aimed at Khartoum.",
+     "why": "Possible regional widening of the war.",
+     "next": "Independent confirmation.",
+     "importance": 2,
+     "event_type": "ATTACK",
+     "entities": [
+      "Sudan army",
+      "Ethiopia"
+     ],
+     "evidence": [
+      {
+       "item_id": "28fa7777ce0fa8fd",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XMWRkNmw1bnhUOXNoQ1c5djFVdzFCNlpha09nQnd1TDVsbmxsVm1fejN2MnhKdzM1d3FyOVJqdi00WE1sZ1pQVHZxbzZ1eWZS?oc=5",
+       "source": "Sudan Tribune"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.missiles",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Putin says Sarmat nuclear missile is on combat duty",
+     "summary": "Defense Post and others report Putin said Russia has put the Sarmat intercontinental missile on combat duty.",
+     "what": "Declared operational status of Sarmat.",
+     "why": "Strategic signal on Russia's nuclear modernisation.",
+     "next": "Western response; verification.",
+     "importance": 4,
+     "event_type": "STRATEGIC_ANNOUNCEMENT",
+     "entities": [
+      "Vladimir Putin",
+      "Sarmat"
+     ],
+     "evidence": [
+      {
+       "item_id": "b862fa4c73c94727",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oV1FUNGQtOGQ4MXdjT0lmWTM1TEhDdVUwdXV4TG5VVGZ0RWpwc2hCdlIwUjdFM3NhcFpPSTlZME5KeE1PS3p2TldYWFJqemF6c0Z3dkZRUkxYUHRGNTJkblZvQVRCbm1CeDY0ZTdsOW5WLUFSTVhz?oc=5",
+       "source": "The Defense Post"
+      }
+     ],
+     "thread": {
+      "id": "sarmat-duty",
+      "title": "Sarmat on combat duty",
+      "before": "13 Dec: Putin says Sarmat on combat duty",
+      "today": "Further outlets confirm the announcement",
+      "next": "Western reaction"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Kuwait condemns renewed Iranian drone and missile attacks on its airbase",
+     "summary": "Al Jazeera says Iran struck Kuwait's airbase again, targeting US infrastructure, and Kuwait called it a flagrant violation. Single outlet; web search found no independent December confirmation.",
+     "what": "Iranian drone and missile strike on a Kuwaiti airbase.",
+     "why": "Extends the Gulf conflict to US basing in Kuwait.",
+     "next": "US response.",
+     "importance": 3,
+     "event_type": "ATTACK",
+     "entities": [
+      "Iran",
+      "Kuwait"
+     ],
+     "evidence": [
+      {
+       "item_id": "eacd5744b0dfdd60",
+       "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "f3767d5fc9e91a1f",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "North Korea says Japanese missile base makes northern Japan a nuclear target",
+     "summary": "The Times reports Pyongyang said a missile base makes northern Japan a nuclear target. Single source.",
+     "what": "North Korean threat against Japan.",
+     "why": "Raises tension over Japan's missile deployments.",
+     "next": "Japan's reply.",
+     "importance": 3,
+     "event_type": "THREAT",
+     "entities": [
+      "North Korea",
+      "Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "5d14a2b4a44ffd98",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOekZUWExfcFU4NldiS0pmV0ZDLUgzamtQSWVRVkVvNlEtb0pNMkhyOGJxbmNaNkFCQ2RvMHg4WG11OVQ0bjZUWkFrUEJybkdRbnJ4aDNNNEdqT0RGSTF5RENkbEJtZm9LV0JfTWpyM1RPMkNoNXZBQ0stTzdMNVZwS1U3SDFKcm1PU2puTy1ocWtKU25sS3dYNWJ2Wlc?oc=5",
+       "source": "The Times"
+      }
+     ],
+     "thread": {
+      "id": "japan-hypersonic",
+      "title": "Japan missile deployments",
+      "before": "13 Dec: Japan reportedly deploys hypersonic missiles 250 km from Kurils",
+      "today": "North Korea reacts to a missile base",
+      "next": "Japan response"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Polish foreign minister urges shooting down missiles over Ukraine before anyone is killed",
+     "summary": "Ukrainska Pravda reports the call for NATO support to intercept missiles. Single source.",
+     "what": "Repeat Polish push on interceptions.",
+     "why": "Pressure on NATO air policy.",
+     "next": "NATO decision.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Poland",
+      "NATO"
+     ],
+     "evidence": [
+      {
+       "item_id": "6ca0847c00828676",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4cFlHTUpxUnhBREtySUdVa0dibWE3bzdNZFdtZVJIZnRjeFBVdHExZk5FWF9EZ0V2RzRTYXp1TmdlbFl2R1oxb1NpXzZPalRMRUYyZElCTkJxaC1Ed25VcHB5eUdRQ0tjV0ZONTQ1MDbSAXBBVV95cUxQOHBZR01KcVJ4QURLcklHVWtHYm1hN283TWRXbWVSSGZ0Y3hQVXRxMWZORVhfRGdFdkc0U2F6dU5nZWxZdkdaMW9TaV82T2pUTEVGMmRJQk5CcWgtRHduVXBweXlHUUNLY1dGTjU0NTA2?oc=5",
+       "source": "Українська правда"
+      }
+     ],
+     "thread": {
+      "id": "poland-intercept",
+      "title": "Poland intercept push",
+      "before": "13 Dec: Poland presses NATO to intercept Russian missiles",
+      "today": "Polish FM repeats the call",
+      "next": "NATO reply"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.air-defence",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Tehran says its air defences are rebuilt as fighting rages in Yemen",
+     "summary": "Al Jazeera live coverage carries Iranian claims of rebuilt air defences. Single outlet, unverified claim.",
+     "what": "Iranian claim of restored air defence.",
+     "why": "Bears on any US offensive.",
+     "next": "Independent assessment.",
+     "importance": 3,
+     "event_type": "CLAIM",
+     "entities": [
+      "Iran"
+     ],
+     "evidence": [
+      {
+       "item_id": "40efd143bd0d6c1d",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "iran-air-defence",
+      "title": "Iran air defences",
+      "before": "13 Dec: Tehran says air defences rebuilt",
+      "today": "Live coverage repeats the claim",
+      "next": "Verification"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.naval-systems",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Iran says five tankers hit mines in Hormuz; US denies any ships hit",
+     "summary": "Reuters via gCaptain: Iran says five tankers struck naval mines and caught fire; the US denies it. Single source with conflicting claims.",
+     "what": "Disputed mine strikes in the Strait of Hormuz.",
+     "why": "Shipping and escalation risk.",
+     "next": "Independent confirmation from shipowners.",
+     "importance": 4,
+     "event_type": "INCIDENT",
+     "entities": [
+      "Iran",
+      "Strait of Hormuz"
+     ],
+     "evidence": [
+      {
+       "item_id": "0839d395c5ae5acc",
+       "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "defence.drones"
+    },
+    {
+     "headline": "Saab delivers first Combat Boat 90 CX to Sweden",
+     "summary": "Naval News reports delivery of the first CB90 CX.",
+     "what": "First delivery of the upgraded boat.",
+     "why": "Sweden's littoral capability.",
+     "next": "Further deliveries.",
+     "importance": 2,
+     "event_type": "DELIVERY",
+     "entities": [
+      "Saab",
+      "Sweden"
+     ],
+     "evidence": [
+      {
+       "item_id": "63b4bc7aaa2d2aaa",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaXNuYjJNNWduYTFGcnQzUWZ4SlIyMlZEM2pvbUNISFRNLUtyV2stcVFUUGxnak1uUjg3ME9PTjVRT3RqREhUQ21Ud2laUTZmUUtlZ2NFNmNyWkVIQWQwV3RhNk8zdjVlUFZ2bHo2bzNUOGJ0cTdaVnZuZlNINDhFQ0pWRlhzdno3QzMxSFJ5dU5OdXpsOWNLUw?oc=5",
+       "source": "Naval News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Indian Navy chief and Japan's Adm. Saito discuss maritime cooperation",
+     "summary": "The Hindu reports talks between Adm. Swaminathan and JMSDF chief Saito.",
+     "what": "Bilateral naval talks.",
+     "why": "Indo-Pacific naval alignment.",
+     "next": "Joint exercises.",
+     "importance": 2,
+     "event_type": "MEETING",
+     "entities": [
+      "Indian Navy",
+      "JMSDF"
+     ],
+     "evidence": [
+      {
+       "item_id": "47a19e4f5da94213",
+       "url": "https://www.thehindu.com/news/national/navy-chief-japans-admiral-saito-explore-avenues-to-bolster-maritime-cooperation/article71814032.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "China's Sichuan: drone carrier or amphibious ship, how will it be used?",
+     "summary": "SCMP asks how the navy will balance Sichuan's roles.",
+     "what": "Analysis of Sichuan's dual role.",
+     "why": "Shows PLAN amphibious and drone ambitions.",
+     "next": "Deployment pattern.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "PLAN",
+      "Sichuan"
+     ],
+     "evidence": [
+      {
+       "item_id": "d9b60261038acbbe",
+       "url": "https://www.scmp.com/news/china/military/article/3377885/how-will-chinas-navy-balance-sichuans-role-drone-carrier-and-amphibious-landing-ship",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "defence.drones"
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.cyber-warfare",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "China intensifies cognitive warfare against Taiwan and Japan",
+     "summary": "Big News Network reports intensified Chinese information operations. Single source.",
+     "what": "Cognitive-warfare push.",
+     "why": "Influence ops accompany military pressure.",
+     "next": "Specific campaigns.",
+     "importance": 2,
+     "event_type": "INFLUENCE_OPERATION",
+     "entities": [
+      "China",
+      "Taiwan",
+      "Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "0da3a365c354ff83",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkR5U0NvWVNFQVp6TjlvZ0FjSjBZR2V0cmx6Z0V6X3V2Y25YRXlLd0ZpbGVObm9UY2pTSlp3Z25udGp5cE9MQm1waG5QaEhoRmxwTnNEVWpFNkFQOElTTFR5ME1GQVhJYkx5bmNhZXNXbFpMTDZ4X01ZMnItSU8zbXFycHp2ekJGSkxac1puRVBOODRiNHNhLU1ZT0JQejg4TV9qZXNZTXlOajA?oc=5",
+       "source": "Big News Network.com"
+      }
+     ],
+     "thread": {
+      "id": "china-cognitive",
+      "title": "China cognitive warfare",
+      "before": "13 Dec: China intensifies cognitive warfare",
+      "today": "Coverage repeats",
+      "next": "Specific campaigns"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.military-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ukraine's former defence minister says robots will rule the battlefield",
+     "summary": "Politico: Mykhailo Fedorov urges Western firms to speed up robotics development.",
+     "what": "Fedorov interview on robotic warfare.",
+     "why": "Shapes Western procurement debate.",
+     "next": "Western industry response.",
+     "importance": 3,
+     "event_type": "STATEMENT",
+     "entities": [
+      "Mykhailo Fedorov"
+     ],
+     "evidence": [
+      {
+       "item_id": "c510e3bc61ff6409",
+       "url": "https://www.politico.eu/article/robots-rule-battlefield-ukraine-former-defense-minister-mykhailo-fedorov/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": {
+      "id": "fedorov-robots",
+      "title": "Fedorov robots",
+      "before": "13 Dec: ex-minister says robots will rule the battlefield",
+      "today": "Politico interview detailed",
+      "next": "Western response"
+     },
+     "reclassified_from": "defence.drones"
+    },
+    {
+     "headline": "China's AI-driven connected vision of future warfare, with robot dogs and drones",
+     "summary": "SCMP describes Chinese developers' networked, AI-enabled warfare concepts.",
+     "what": "Analysis of Chinese AI warfare displays.",
+     "why": "Indicates PLA direction.",
+     "next": "Fielding.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "39185cf474b10639",
+       "url": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "defence.drones"
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.defence-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Taiwan quadruples US advisory budget to embed Pentagon expertise year-round",
+     "summary": "SCMP: US$2.84 million agreement to expand operational planning, training and readiness reviews.",
+     "what": "Larger US advisory contract.",
+     "why": "Deepens US-Taiwan military integration.",
+     "next": "Beijing reaction.",
+     "importance": 3,
+     "event_type": "POLICY",
+     "entities": [
+      "Taiwan",
+      "Pentagon"
+     ],
+     "evidence": [
+      {
+       "item_id": "012ef99445f3b56f",
+       "url": "https://www.scmp.com/news/china/military/article/3377892/taiwan-quadruples-us-advisory-budget-embed-pentagon-expertise-year-round",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": {
+      "id": "taiwan-advisers",
+      "title": "Taiwan US advisers",
+      "before": "13 Dec: Taiwan quadruples US advisory budget",
+      "today": "SCMP detail on scope",
+      "next": "Beijing reaction"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Trump says US could go on the offensive against Iran",
+     "summary": "CNBC: Trump said the US might go on the offensive against Iran.",
+     "what": "Presidential signal of escalation.",
+     "why": "Raises odds of expanded strikes.",
+     "next": "Any order.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Donald Trump",
+      "Iran"
+     ],
+     "evidence": [
+      {
+       "item_id": "b2774b2673cff146",
+       "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "defence.drones"
+    },
+    {
+     "headline": "Trump voices concern over Houthi attacks on Saudi Arabia in meeting with defence minister",
+     "summary": "The Diplomatic Insight reports Trump met the Saudi defence minister. Single source.",
+     "what": "US-Saudi meeting on Houthi attacks.",
+     "why": "Possible US support for Saudi defence.",
+     "next": "Arms or support announcements.",
+     "importance": 2,
+     "event_type": "MEETING",
+     "entities": [
+      "Donald Trump",
+      "Saudi Arabia",
+      "Houthis"
+     ],
+     "evidence": [
+      {
+       "item_id": "a855c2d664c60fd2",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWhOamFWY3ZVenlxR0poSm84eUhxeVRIZUtwMEVldUlQVDdmb1kzNXU5bFZVQ0tTR3B4Tm9UMGEzcWE4cm5Ram03b19tRUd3Q2hETjRzUTdHc3ExczUwbU5TMHRWQjNhbWZhcktMOWIwS19KbWNFek5MODV1T0FzNDVBakFXWWRhNk9WVXJLVDdFeklT?oc=5",
+       "source": "The Diplomatic Insight"
+      }
+     ],
+     "thread": {
+      "id": "houthi-riyadh",
+      "title": "Houthi Riyadh attacks",
+      "before": "13 Dec: Houthi missiles target Riyadh",
+      "today": "Trump voices concern",
+      "next": "US support"
+     },
+     "reclassified_from": "defence.procurement"
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.strategic-capabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "South Korean president backs nuclear talks with North, keeps denuclearisation goal",
+     "summary": "CNBC interview: Lee says he supports talks while restating the goal despite long odds.",
+     "what": "Policy restatement.",
+     "why": "Frames diplomacy around G20.",
+     "next": "Talks with Pyongyang.",
+     "importance": 2,
+     "event_type": "STATEMENT",
+     "entities": [
+      "Lee Jae-myung",
+      "North Korea"
+     ],
+     "evidence": [
+      {
+       "item_id": "f11f8eaf392cd5da",
+       "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "defence.missiles"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-yZos_m-mdzU",
+   "url": "https://www.youtube.com/watch?v=yZos_m-mdzU",
+   "channel": "Perun",
+   "title": "Frontlines And Lies - Russian Reporting vs Reality in the Ukraine War",
+   "transcript_state": "unavailable",
+   "micro_topic": "defence.defence-policy",
+   "points": [
+    "Says exaggerating battlefield outcomes eventually collides with reality",
+    "Compares Russian reporting with the actual state of the war in Ukraine"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Western response to Putin's Sarmat claim",
+  "US decision on any offensive against Iran"
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "domain": "shipping-logistics",
+ "micro_topics": [
+  {
+   "micro_topic": "shipping-logistics.chokepoints",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Iran says five tankers hit mines in Hormuz; CENTCOM denies any ship hit",
+     "summary": "The IRGC Navy said five tankers struck mines and burned since Saturday night despite US air escort; US Central Command said no ships have hit mines in recognised lanes and primary routes were cleared earlier this year.",
+     "what": "Contradictory claims on Hormuz mine strikes, reported by Reuters via gCaptain and CNBC.",
+     "why": "Unverified strikes and a US denial leave insurers and owners guessing at real risk on the key Gulf route.",
+     "next": "Independent vessel or insurer confirmation; further IRGC statements.",
+     "importance": 4,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "IRGC Navy",
+      "CENTCOM",
+      "Strait of Hormuz"
+     ],
+     "evidence": [
+      {
+       "item_id": "0839d395c5ae5acc",
+       "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+       "source": "gCaptain"
+      },
+      {
+       "item_id": "44833e65c9731391",
+       "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-blockade",
+      "title": "Hormuz blockade and Gulf shipping",
+      "before": "13 Dec: IRGC says three tankers hit mines (single source); US asks owners to send more tankers",
+      "today": "IRGC raises claim to five tankers; CENTCOM says none were hit",
+      "next": "Confirmation from shipping data"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "WTO trade barometer hits 103.2 as Suez transits near normal",
+     "summary": "WTO's goods trade barometer reached its highest since December 2021 with container shipping leading, driven by electronics and data-centre gear. Bloomberg via gCaptain says Suez transits are nearing normal.",
+     "what": "Record year-end goods trade straining freight networks.",
+     "why": "Demand is tightening capacity even as Suez recovers.",
+     "next": "Holiday-season congestion; vehicle carriers testing Red Sea return per Lloyd's List.",
+     "importance": 3,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "WTO",
+      "Suez Canal"
+     ],
+     "evidence": [
+      {
+       "item_id": "02637c3d3ed45caa",
+       "url": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": {
+      "id": "saudi-red-sea-bypass",
+      "title": "Red Sea transits and bypass routes",
+      "before": "09 Dec: Suez return reshapes empty container planning",
+      "today": "Suez transits near normal; vehicle carriers test return",
+      "next": "Cape diversion unwinding"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.disruptions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Azure outage cancels about 281 IndiGo flights, 51,000 passengers hit",
+     "summary": "A Microsoft Azure storage disruption took down IndiGo's reservation systems, cancelling about 12% of its daily flights; Microsoft said it was not a cyberattack and IndiGo said systems were restored.",
+     "what": "Cloud outage cascaded to India's largest airline, with Delhi worst affected.",
+     "why": "Shows single-vendor cloud dependence in transport operations at peak season.",
+     "next": "Refunds, DGCA review and Microsoft post-incident report.",
+     "importance": 3,
+     "event_type": "OUTAGE_OR_INCIDENT",
+     "entities": [
+      "IndiGo",
+      "Microsoft Azure",
+      "Ram Mohan Naidu"
+     ],
+     "evidence": [
+      {
+       "item_id": "9f93271e06bc05c5",
+       "url": "https://indianexpress.com/article/india/indigo-flights-cancelled-delayed-global-microsoft-azure-outage-refund-rescheduling-11004561/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "99d39995b1f8082f",
+       "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "6e4541f9f1fda5a4",
+       "url": "https://indianexpress.com/article/india/passengers-hit-287-indigo-flights-cancelled-microsoft-azure-outage-k-rammohan-naidu-11005042/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "49260df616b44027",
+       "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-says-azure-outage-contained-customer-data-not-at-risk-as-recovery-continues/articleshow/136715251.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Woolworths cyber attack costs $180m in sales, supplier deliveries stalled",
+     "summary": "Woolworths shares fell 4.7% after it reported about A$180m in lost sales; online shopping remains down with no restart date, and small suppliers like Nippy's face up to $50,000 weekly losses.",
+     "what": "Cyber attack disrupting Australian grocery fulfilment and supplier pick-ups.",
+     "why": "Supply-chain knock-on to producers while the retailer reroutes via its national network.",
+     "next": "Online service restoration date.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Woolworths",
+      "Nippy's"
+     ],
+     "evidence": [
+      {
+       "item_id": "8b54e516816f49ab",
+       "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "11602cfd1a4b4b3d",
+       "url": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.ports",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Beirut port blast judge summons 30 including ex-PM Hassan Diab",
+     "summary": "Judge Tarek Bitar summoned 30 previously questioned political, security, judicial and administrative figures over the 2020 Beirut port explosion, a judicial official told AFP.",
+     "what": "Fresh summonses in the long-stalled probe.",
+     "why": "Revives accountability push for a port disaster.",
+     "next": "Appearance dates and political pushback.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_REGULATORY",
+     "entities": [
+      "Tarek Bitar",
+      "Hassan Diab"
+     ],
+     "evidence": [
+      {
+       "item_id": "242ee057ac5f0f9f",
+       "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Houthis claim hits on Saudi oil facilities, Jeddah port; unverified",
+     "summary": "Houthis claimed attacks on Saudi oil facilities, a port and a financial district; claims not independently verified.",
+     "what": "Houthi claims reported by Business Standard and Yeni Safak.",
+     "why": "Jeddah and the East-West pipeline are the Red Sea outlet bypassing Hormuz.",
+     "next": "Verification and Saudi response.",
+     "importance": 3,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "Houthis",
+      "Saudi Arabia",
+      "Jeddah Port"
+     ],
+     "evidence": [
+      {
+       "item_id": "7cad7d03e5b6d7d9",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNl9xeFZGVWJ1M3U1NGR5ZUdBc196ZUJEbmkxYXIzZWVadmFvQ09NTThIS3RIMjdRS050dlFPT3FVU29hTEk1NjlZd3NDY2pVNXhOQ21UMHd2cE1kcW9PTVdiV3cxWV83SzFKZ2xEWWlGTkEzcWpWMDJsSGpmNG9UUXpYdFgxeGNtcjlYSUhPeXpKRmh6MU5FSWNGMEREbEFEbWZtaml4YloteXFnb25VUTRuZmNuOXM2NkdoV1dKZw?oc=5",
+       "source": "The Business Standard"
+      }
+     ],
+     "thread": {
+      "id": "saudi-red-sea-bypass",
+      "title": "Red Sea as Hormuz alternative",
+      "before": "13 Dec: Houthis claim attacks on Saudi pipeline and Jeddah port",
+      "today": "Repeat reports, still unverified",
+      "next": "Damage confirmation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Romania's Constanta port buys four US Triton drones, eight more due",
+     "summary": "Constanta's operator said it bought four US Triton surveillance drones to protect an EU grain-export hub amid Russian drone incursions and floating mines.",
+     "what": "Port security procurement, per Reuters via gCaptain.",
+     "why": "Black Sea ports are hardening against strikes.",
+     "next": "Delivery of the next eight.",
+     "importance": 2,
+     "event_type": "PROCUREMENT",
+     "entities": [
+      "Portort",
+      "Constanta"
+     ],
+     "evidence": [
+      {
+       "item_id": "9ade5f04a86d8567",
+       "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": {
+      "id": "constanta-drones",
+      "title": "Constanta port drones",
+      "before": "13 Dec: Constanta buys four US Triton drones",
+      "today": "Repeat coverage",
+      "next": "Further deliveries"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.shipping-lines",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Grimaldi books five more car carriers, spending passes $1.2bn",
+     "summary": "Grimaldi firmed five 9,800 ceu PCTCs at China Merchants Jinling Weihai for 2030-31, about $600m, after ordering five 11,500 ceu ships at Guangzhou earlier this month.",
+     "what": "Second car-carrier order in under two weeks.",
+     "why": "Signals long-range bet on vehicle shipping demand.",
+     "next": "Further newbuild orders.",
+     "importance": 2,
+     "event_type": "CORPORATE_ACTION",
+     "entities": [
+      "Grimaldi",
+      "China Merchants Jinling Shipyard"
+     ],
+     "evidence": [
+      {
+       "item_id": "2d3140c63a856f2f",
+       "url": "https://splash247.com/grimaldis-car-carrier-spending-spree-hits-1-2bn/",
+       "source": "Splash247"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Stainless Tankers sells two chemical tankers for $31.7m",
+     "summary": "The Tufton-backed owner agreed forward sales of Lavraki and City Island, priced about 1.6% above September valuations, for January and March handover.",
+     "what": "Continued exit from shipowning.",
+     "why": "Minor fleet disposal.",
+     "next": "Definitive agreements.",
+     "importance": 1,
+     "event_type": "CORPORATE_ACTION",
+     "entities": [
+      "Stainless Tankers"
+     ],
+     "evidence": [
+      {
+       "item_id": "523dff28f8e6458d",
+       "url": "https://splash247.com/stainless-tankers-lines-up-double-disposal/",
+       "source": "Splash247"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.maritime-trade",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "EU states back two Alang yards for European ship recycling list",
+     "summary": "Member states supported adding Shree Ram Vessel Scrap and YSI Recyclers to the 16th European List of Ship Recycling Facilities, overcoming European Parliament opposition; formal adoption follows.",
+     "what": "Opens EU-flag ship recycling to Indian yards.",
+     "why": "Large business shift for Alang.",
+     "next": "Commission formal adoption.",
+     "importance": 3,
+     "event_type": "REGULATORY_OR_POLICY",
+     "entities": [
+      "European Commission",
+      "Alang"
+     ],
+     "evidence": [
+      {
+       "item_id": "4fcc44b5fec4ea27",
+       "url": "https://splash247.com/indian-ship-recycling-wins-landmark-eu-backing/",
+       "source": "Splash247"
+      }
+     ],
+     "thread": {
+      "id": "alang-eu-recycling",
+      "title": "Alang yards and EU list",
+      "before": "13 Dec: EU backing for two Alang yards opens European ship recycling to India",
+      "today": "Splash247 detail on member-state vote",
+      "next": "Formal adoption"
+     },
+     "reclassified_from": "shipping-logistics.shipping-lines"
+    },
+    {
+     "headline": "Russia says it struck three cargo ships near Odesa",
+     "summary": "Moscow's claim only, reported by PUKmedia and Modern Diplomacy; no independent confirmation.",
+     "what": "Russian claim of attacks on merchant vessels near Odesa.",
+     "why": "Threat to Black Sea grain corridor.",
+     "next": "Ukrainian or shipping confirmation.",
+     "importance": 2,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "Russia",
+      "Odesa"
+     ],
+     "evidence": [
+      {
+       "item_id": "631cbfde338cc75b",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ab3k1aVByUVdIMEk2b1djN0FkbEpVd281OTladXBMLTUwWWZxT1owQnRDNzhJUmk3MmJxalpMX3dwTXU5MS0xOFRHZ3dQR3JiWlZv?oc=5",
+       "source": "PUKmedia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.freight",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Laredo World Trade Bridge keeps Saturday commercial hours another 90 days",
+     "summary": "The pilot extension continues; further expansion depends on cross-border freight growth.",
+     "what": "Extended Saturday operations at the main US-Mexico truck crossing.",
+     "why": "Affects cross-border truck throughput.",
+     "next": "Review after 90 days.",
+     "importance": 2,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "World Trade Bridge",
+      "Laredo"
+     ],
+     "evidence": [
+      {
+       "item_id": "7d120e006fd2677f",
+       "url": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": {
+      "id": "laredo-saturday-hours",
+      "title": "Laredo Saturday hours",
+      "before": "13 Dec: Laredo extends Saturday commercial hours for 90 days",
+      "today": "Repeat coverage",
+      "next": "Review"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Estes tests Optym linehaul software that finds unconventional routes",
+     "summary": "At a few terminals Estes is trialling Optym software that routed a Kentucky-Northeast load via Knoxville, a backhaul fit.",
+     "what": "LTL carrier pilot of AI linehaul optimisation.",
+     "why": "Illustrates optimisation beating human routing instincts.",
+     "next": "Broader rollout.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Estes Express Lines",
+      "Optym"
+     ],
+     "evidence": [
+      {
+       "item_id": "45dc0dc94669bb6a",
+       "url": "https://www.freightwaves.com/news/estes-tests-optym-linehaul-software",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.logistics-infrastructure",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "shipping-logistics.resilience",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "South Korea's Arctic shipping law takes effect 17 Dec",
+  "Woolworths online service restoration and Microsoft Azure post-incident report"
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Azure storage outage disrupts VMs, databases and flights; about 80% of VMs restored",
+     "summary": "Microsoft identified a failure in a subset of Azure Storage on 13 Dec ~17:30 UTC involving the RDAgent Host Agent; by Monday ~80% of impacted VMs were recovered. Fallout hit MongoDB and Snowflake and cancelled 280+ IndiGo flights.",
+     "what": "Multi-region Azure disruption affected storage, VMs and databases; IndiGo check-in systems were down about six hours, with 282 flights cancelled per the civil aviation minister.",
+     "why": "Shows redundancy gaps at customers and a second major Microsoft cloud disruption in about a month (NYT).",
+     "next": "Microsoft's root-cause report and remaining VM recovery.",
+     "importance": 5,
+     "event_type": "OUTAGE_OR_INCIDENT",
+     "entities": [
+      "Microsoft Azure",
+      "IndiGo",
+      "MongoDB",
+      "Snowflake"
+     ],
+     "evidence": [
+      {
+       "item_id": "76b034e8ae6396a0",
+       "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-azure-outage-disrupts-cloud-services-across-multiple-regions-80-of-affected-vms-restored/articleshow/136714130.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "3d00f96641a72475",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDBNX2ZuVDFvbGFNSjJGVk1TandXMHZaV01aRXRfSHV0NVZlVDVzcklsRXlHd29JRkYyMUhSeHZOQVVVRG5wUUZyTl81YTJqNXRVNTFGdV9CM09jVzRaeWhyVHNjcTNYU0I3QlV5RzBET2locDZ5bGRZRDdFUmdEV3BmQzdjWmV4RklZMm1MUXBpZ05fZ0E3VGxPNncwTUhIelJPbUkxSm44UllWV1pfTnNYUQ?oc=5",
+       "source": "Intelligent CISO"
+      },
+      {
+       "item_id": "8bc28badb1514bb8",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaElySFp4cDRwR3BFVEFEVXYtNlM1aWpsTkY2Y0FsSjdXNmFHajFQTUF2NVI2b0RMM25aWGFoZWtDLUluTjE4NG0xOHZGbEFQZ2NSX3Y4X3h3a181ZFBBaEtOR09MbzZxZTFEUGFPcGl5aEc3UFBmWFdXMnpfZ1R2LWpVYVcwVXNLemVrQ1RucG9CY0NHR1V6Mmk2enlaZlc2aDFybXE2OTd6TC01UWdkbGU0N19oNmJMVW1oUWpCR2ExRVF4Zzlj?oc=5",
+       "source": "Network World"
+      },
+      {
+       "item_id": "16f2f85ddbd76e09",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE53QU13MGJ2S25aN3JPTW9ndVdCanBOb0pTT3V3RnlxQlN1VDBOTjRNS0duN3pNaDhyS0N3?oc=5",
+       "source": "Howl.Link"
+      },
+      {
+       "item_id": "1fdf98aeb1f5a5a8",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWEdJRjFaZi1xNVdwMHRENEtBUGdGWUF1Mi1oamcwM2tLc19pR2VjT1FqRkN6ZEgxRzV6WUliVjk0ZzlRMWVlN29hMkFsc3lfM3JNQXRxYUJxbDF1OUdnLTJRczF1T0l4T1ZRM21tQzhFdkpUQXNBMVJjbWJjeHNyeHdTYVNQa0M0Yk9hNGR0eWg4VDIzUzZkNDl6MG5jVS1WaDhiZFRyZXd5R1hkMnVJSjB0bloyMnN2NF9aaFBOMWtSV0hjX2owSXE4M1VXbHo4d1lSLVBKai03dEpQd2E3Sg?oc=5",
+       "source": "Open Magazine"
+      },
+      {
+       "item_id": "5044a642199250fd",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5",
+       "source": "The New York Times"
+      },
+      {
+       "item_id": "afdbf99f8671345a",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkIzS2RJUEVKTlRveFdKcllORVBHcmY4RmtIcVM5djRiVHV3UUZneE5URTZoZTJYM0dtT3VWM1Z2RHJNT0xldzJMVTVteGRDNGpLdUNKRUpzaC1yZXRrWG41Qks5UE1NMWpZUHh6QV9HMF8xT1JoanRnbEp1eVh3Q2VIdFZyOUtEYkc2cGMxSGQwRmxkamJ1Xw?oc=5",
+       "source": "Nasdaq"
+      },
+      {
+       "item_id": "1b5652ac15374cac",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHBuYmRFVFpYcFoteWdVM21PWGI5ZENZTnNRRjY4QlJRRUtUSTlQUkU0aElrZzY4MUE3dUVSOTR0QkdyREhtdmswRzI5S1hZeU55dG5iemFkXzdlX0VfeFJYX0FBU1NYd0ZTYnhERjNvMFl6enFNMVl5MlROYzMyWlM5TmoxNS0yOUE3NmdnbzZENTZa?oc=5",
+       "source": "The Washington Post"
+      }
+     ],
+     "thread": {
+      "id": "azure-outage-dec",
+      "title": "Microsoft cloud outages",
+      "before": "13 Dec: Microsoft 365 weekend outage resolved",
+      "today": "Azure storage outage spreads to VMs, databases and airlines",
+      "next": "Post-incident review"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Instagram, WhatsApp and other Meta platforms hit by outage",
+     "summary": "Meta services suffered a global outage that recovered later; News18 asked whether it was tied to Azure, with no connection established in the items.",
+     "what": "Outages hit Instagram, WhatsApp and other Meta apps, affecting tens of thousands.",
+     "why": "Coincided with the Azure incident, but cause unconfirmed.",
+     "next": "Meta's explanation.",
+     "importance": 3,
+     "event_type": "OUTAGE_OR_INCIDENT",
+     "entities": [
+      "Meta",
+      "Instagram",
+      "WhatsApp"
+     ],
+     "evidence": [
+      {
+       "item_id": "412f872d0573e9c4",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTTAxUl8zMTJVS1hTLXFETG81bTRULTNKb01tWEdLZHM2cEkwNG1jUFl2NUUzUUFmd0pFM3lTLTFycnVLaW5PV3FTdW02N2hreTVsNjA2bnp5SUdfR0l5ZlJkcTJEREJuU0R0aWhhS1JQNFgyZkpCbVRVWWNULUVxV1NPRVRLN1BhMXM5dEZ2dWtzLUFUVFdZY3lLRzdBZ1l4czgtdlhUMA?oc=5",
+       "source": "ABS-CBN"
+      },
+      {
+       "item_id": "662313fe4f8703a3",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbFA2c2ZocGpYRzdFNU1DOGRuMDRoMDdicE1uVjIyZUtKUGM2Y3dZMEo2ZllmaVVmU1pkR2xuMGxRbHg2RnU1NVlMaDIyUUctTnpUNWRESmVkMkplYW94cjZBS29qX0FOMWUwdXhXdHo4Y0UycGtHckVGUHpPRWxLZ1kxZVZWMEo0TGJFdU9MZklRd3cwdW9hOQ?oc=5",
+       "source": "1News"
+      },
+      {
+       "item_id": "87756bef1c2c7af0",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOVpkb2xRaTNQSkw3Tk82MlZtT3g1cFdTdjd5R2sxRFdFX1R0aFJQQzZZVFhTYVhuVWxWY3J1dHJmSVFzS1oxaTdWLXZVS25qUFN4SDdFVjhYcHc0djBzSzdEVDdlMFBXRnBqOTlQdmpzZXh4TkRlOTc1VWtSbHhRdjhlNlNNS1RfNVE1aE5vQWtzanQ3YmptSFBiMVFqUjVhRGNJcHlQd3RYNm1SMWlfTA?oc=5",
+       "source": "Yeni Safak English"
+      },
+      {
+       "item_id": "562999c825d80445",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTFhUcm9HVl9CLW82RU0xb0syUG95NmFEaDV4NEtpR09WUUxlRzNQTlI0ZFhPWnpLZ0pYdnBZMHd5Z2hTSzlrU2llZkxETVZhYTJXc01XNmN1ZThib09ELWlGTU50aGhrT1dYbmFPcXpDZzFqX1lyYlZEOGd5cndPVWU4dFlqbUNSM2twY0htOHlLS2RWVks1OGQ3bzJFc1R6eGxfakw2dFBudk51YWhXOHktOGM4Y1FwYjNnUWM4aktPeVhIemVUbl8wUDJLaGdxcUtuQTJFNGY0dkExNzZya2xMc9IB6AFBVV95cUxNeW1EalBhY1V2bTZMVzdDTFhaR2h4OTVoMHFlT3lycGp1eW9xYkduRkUtWHEwTFFwY2ktWEVhb3BYcDFZeU56eVEza2xGek1qNjlWcU5wOVpDU1c3amJuQmpnUUdqR0I0aFVtZXF1dG8zSDBWT2NlRHNnTlhxYm9Xd1VCNzZ0S3RyZXRMek9PeE9pelcyYTVIcE00Y0NvTFRpVV9xSGN5Rm85bkpOV0hKc1BqN2RKeDBKWHBtalM5cW00eXJ2dzNtdml5SmNQT3N6M0x5NFBDRmZRYUZzNHRlNkthd0JQUjV4?oc=5",
+       "source": "News18"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Kinference reaches GA as open-source inference control plane for Kubernetes",
+     "summary": "Buoyant, the Linkerd company, announced general availability of Kinference, which sits above vLLM to apply policy-driven inference control on Kubernetes.",
+     "what": "Open-source Kinference 'kay-inference' released GA.",
+     "why": "Brings service-mesh-style policy to LLM serving.",
+     "next": "Adoption alongside vLLM deployments.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Buoyant",
+      "Linkerd",
+      "vLLM"
+     ],
+     "evidence": [
+      {
+       "item_id": "80fd78cdf05f6e6f",
+       "url": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft previews Windows Remote Recovery for unbootable Azure VMs",
+     "summary": "Public preview lets a Windows VM that fails to boot repair itself from the Windows Recovery Environment.",
+     "what": "Windows Remote Recovery for Azure VMs in public preview.",
+     "why": "Relevant to recovery after incidents like this week's outage.",
+     "next": "GA timing.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Microsoft Azure"
+     ],
+     "evidence": [
+      {
+       "item_id": "fc458011ebeaffae",
+       "url": "https://www.infoq.com/news/2026/12/azure-vm-remote-recovery/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Blood, a memory-safe systems language, shows benchmarks versus Rust, C and Go",
+     "summary": "The project site shows ripgrep-style tools (bgrep etc.) such as a 1.15x speedup on one literal search, with compiler and docs promised next week.",
+     "what": "Blood project page on Hacker News with benchmark claims.",
+     "why": "Early claim; unverified until the compiler ships.",
+     "next": "Compiler and docs release next week.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Blood"
+     ],
+     "evidence": [
+      {
+       "item_id": "24e438863572decb",
+       "url": "https://blood-lang.org/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RScode rebuilds VS Code 1.150 as a native Rust app on GPUI",
+     "summary": "A GitHub project reimplements the VS Code workbench and editor in Rust on GPUI.",
+     "what": "RScode appeared on Hacker News.",
+     "why": "Native-editor alternative to Electron.",
+     "next": "Extension compatibility.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "RScode",
+      "VS Code"
+     ],
+     "evidence": [
+      {
+       "item_id": "bcb9c709c69edb73",
+       "url": "https://github.com/rokartur/rscode",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "ci-cd"
+    },
+    {
+     "headline": "TortillaGit launches as a cross-platform TortoiseGit-style client",
+     "summary": "Project site claims a file-manager-integrated git client native on each platform.",
+     "what": "TortillaGit posted to Hacker News.",
+     "why": "Fills a gap for non-Windows file-manager git integration.",
+     "next": "User uptake.",
+     "importance": 1,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "TortillaGit"
+     ],
+     "evidence": [
+      {
+       "item_id": "8f2381c1c3a8dd40",
+       "url": "https://tortillagit.org",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "ci-cd"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.sdks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ONLYOFFICE ships Agent Skills to teach AI agents its SDKs",
+     "summary": "Techaeris reports ONLYOFFICE Agent Skills for building on its SDKs (headline-level, single source).",
+     "what": "Agent skills released for ONLYOFFICE SDK development.",
+     "why": "Part of vendors packaging docs for coding agents.",
+     "next": "Uptake.",
+     "importance": 1,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "ONLYOFFICE"
+     ],
+     "evidence": [
+      {
+       "item_id": "11e5adeba989ee96",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ia0VhVkVCSFRfTGFTMnNlOUlZTTFZbzZ0eFdVRTJ1OFFuaWFlZUtsZFdnSE5BcUI4UmRlZk00OGhCZ2JaT1hUc2xoX0lXc1VoRklMMEpCN0xxRnJVRUo4c2FpbGVSb3J2?oc=5",
+       "source": "Techaeris"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "software-engineering.frontend",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Kubernetes 1.38 nears as three branches get security fixes",
+     "summary": "shattered.io reports security patches across three Kubernetes branches ahead of 1.38; single source.",
+     "what": "Patch releases on three branches before v1.38.",
+     "why": "Operators on supported branches need to patch.",
+     "next": "1.38 release date.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Kubernetes"
+     ],
+     "evidence": [
+      {
+       "item_id": "8e55321244c7a204",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFkzWVdBaDZlUEM0UWdXQ0t2a1AwRFJJVEg3MVVnMERBQ2IxUEpEN2FFZFFITFd5bEhPcTJqR05ZejVNOXhFcmpRQjJIdFNHZ1hldEpMdi16dGl2UzR4LWM1ZWRQbVAwRzFLc2U2bjBsWFZaN3lPNl82MnpRUFY4YTdLZTluV3VCdFlmN1VaWExTekc1M2hxbjIxcnJ0cGxSTFE?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.cloud-infrastructure"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Microsoft's post-incident report on the Azure RDAgent failure",
+  "Blood compiler release (promised next week)"
+ ]
+}

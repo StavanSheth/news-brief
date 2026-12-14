@@ -1,0 +1,242 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.medicine",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Simplified transplant protocol reports 96.2% survival in thalassaemia children",
+     "summary": "A multi-centre study of 176 children under 14 from five countries (2022-2025) used matched sibling donor transplants with a simple protocol based on commonly available medicines.",
+     "what": "Study reports 96.2% overall survival.",
+     "why": "Cheaper regimen could widen access.",
+     "next": "Peer-review and wider adoption.",
+     "importance": 3,
+     "event_type": "RESEARCH_FINDING",
+     "entities": [
+      "thalassaemia"
+     ],
+     "evidence": [
+      {
+       "item_id": "e9576f2af0920c22",
+       "url": "https://www.thehindu.com/news/national/karnataka/simplified-bone-marrow-transplant-protocol-reports-962-survival-in-children-with-thalassaemia/article71791843.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Chinese study puts developed countries' 'climate debt' to China at up to $25 trillion",
+     "summary": "SCMP reports researchers' new accounting model estimates developed countries, about half the US, intruded on China's carbon space for 64 years, costing up to US$25.24 trillion. Single source.",
+     "what": "New accounting model for historical climate responsibility.",
+     "why": "Feeds climate-finance negotiating arguments.",
+     "next": "Reaction and peer review.",
+     "importance": 2,
+     "event_type": "RESEARCH_FINDING",
+     "entities": [
+      "China",
+      "United States"
+     ],
+     "evidence": [
+      {
+       "item_id": "3691b8f096cc6825",
+       "url": "https://www.scmp.com/news/china/science/article/3377717/us-and-developed-countries-owe-china-us25-trillion-climate-debt-finds-study",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Preprint proves local energy dissipation cannot thermalize interacting quantum systems",
+     "summary": "An arXiv quant-ph paper proves strictly local dissipation, positive dynamics and exact global thermalization are incompatible for almost all interacting quantum systems.",
+     "what": "Theoretical no-go result.",
+     "why": "Constrains models of quantum thermalization.",
+     "next": "Follow-up work.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "256d82e2b80c3424",
+       "url": "https://arxiv.org/abs/2612.17690",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Physics First Exam benchmarks whether frontier agents can run physics experiments",
+     "summary": "arXiv cs.CL paper evaluates LLM agents on conducting foundational physics experiments rather than idealized simulators or textbook problems.",
+     "what": "New agent benchmark.",
+     "why": "Tests experimental, not just theoretical, capability.",
+     "next": "Model results.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "354c8c2764f5f2c0",
+       "url": "https://arxiv.org/abs/2612.17605",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.breakthroughs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "LLM-guided search turns 2D chemical probing into 3D RNA ensembles",
+     "summary": "arXiv paper uses autonomous LLM-guided search to build accurate 3D RNA structures, addressing scarce RNA data (about 2,000 PDB structures vs 200,000 proteins).",
+     "what": "New method preprint.",
+     "why": "RNA-targeting drug design needs structure data.",
+     "next": "Independent validation.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "a33fa7ccbe49cb66",
+       "url": "https://arxiv.org/abs/2612.17689",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Position paper argues language models need their own computer science",
+     "summary": "arXiv paper proposes a 'Computer Science of Language Models' and identifies seven fundamental differences from traditional computing theory.",
+     "what": "Position paper.",
+     "why": "Frames theory agenda for LLMs.",
+     "next": "Community response.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "37743c9b0f581768",
+       "url": "https://arxiv.org/abs/2612.17472",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RAG study separates answer correctness from citation provenance",
+     "summary": "With Qwen3-14B, strict answer correctness was 83% (base) and 80% (SFT) with RAG, showing correct answers do not guarantee verifiable citations.",
+     "what": "arXiv experiment on engineering standards.",
+     "why": "Citation reliability matters for engineering use.",
+     "next": "Replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Qwen3-14B"
+     ],
+     "evidence": [
+      {
+       "item_id": "f7948475f7459c62",
+       "url": "https://arxiv.org/abs/2612.17422",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-do_vUSMnJqw",
+   "url": "https://www.youtube.com/watch?v=do_vUSMnJqw",
+   "channel": "Machine Learning Street Talk",
+   "title": "Empty Mazes Break Reasoning Models - Subbarao Kambhampati",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Models trained on hard 30x30 mazes fail on empty mazes, filling context with wrong answers",
+    "A-star solves them trivially",
+    "Token length reflects distance from training distribution, not problem difficulty"
+   ]
+  },
+  {
+   "item_id": "yt-YhjEZ2zoChE",
+   "url": "https://www.youtube.com/watch?v=YhjEZ2zoChE",
+   "channel": "Machine Learning Street Talk",
+   "title": "What Epiplexity Actually Measures - Andrew Gordon Wilson",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Epiplexity is structural information a bounded learner can extract",
+    "Observer dependent, unlike Shannon or Kolmogorov",
+    "Approximated by area under training loss curve above final loss"
+   ]
+  },
+  {
+   "item_id": "yt-jjFPwswzZGg",
+   "url": "https://www.youtube.com/watch?v=jjFPwswzZGg",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why Do a PhD in the Age of AI? - Phillip Isola",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Everyone gets the same agents, so human depth is the differentiator",
+    "A PhD can be for the love of the game"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": []
+}

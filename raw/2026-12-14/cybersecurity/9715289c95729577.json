@@ -1,0 +1,26 @@
+{
+ "id": "9715289c95729577",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+ "title": "Microsoft says December security updates may fail on some PCs",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-14T11:46:23+00:00",
+ "fetched_at": "2026-12-14T13:30:28+00:00",
+ "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+ "text": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October.\nThis follows widespread user reports that the KB5135566 Windows 11 cumulative update fails to install and displays error code 0x800f081f.\nAs detailed in a service alert issued on Friday, this known issue affects devices running Windows 11 24H2 and later, even after the December update downloads successfully.\n\"Microsoft is investigating reports that some Windows devices might repeatedly fail to install the December 2026 security update (the Originating KBs listed above) and later updates,\" it warned.\n\"Some devices fail to install this update and show error 0x800f081f. This update might download successfully but the installation fails, sometimes after reaching 99%,\" Microsoft added.\n\"This issue might occur on devices after a Windows update released on or after October 28, 2026 (such as KB5127936) has been installed.\"\nPrevious Windows update deployment issues\nThis is not the first time Microsoft has had to resolve Windows update installation issues since the start of the year.\nIn March, it had to pull a buggy Windows 11 non-security preview update (KB5079391) because of 0x80073712 errors during installation and, in May, it fixed installation failures and 0x800f0922 errors when deploying the May 2026 Windows 11 security update (KB5089549).\nOne month later, Microsoft warned users of problems installing the latest monthly updates and seeing 0x80073712 or 0x800f0993 errors on some Windows devices upgraded to Windows 11 24H2 or 25H2.\nMore recently, in November, Microsoft confirmed reports that the November 2026 security updates failed to install on Windows 11 systems with the October preview update, displaying 0x80070306, 0x800f0989, or 0x800f0993 errors.\nLast week, it also fixed a known issue that breaks printing after installing the November 2026 Windows security updates and, on Friday, it released emergency out-of-band updates to resolve a known issue causing Bluetooth hands-free calling problems after installing this month's KB5135566 security update.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "ae81263eedad7161",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
