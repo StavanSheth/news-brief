@@ -1,0 +1,32 @@
+{
+ "id": "1b08d5cc7330a163",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
+ "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-13T19:22:59+00:00",
+ "fetched_at": "2026-12-14T03:56:14+00:00",
+ "summary": "In 2028, F1 teams can finally use GPUs and machine learning to speed up aerodynamics simulations.",
+ "text": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028 — new 125 kW TDP limit for CFD makes CPU-GPU optimization a new competition\nFIA is revamping its F1 rules for aerodynamics simulations to allow teams to use GPUs and add regulations for machine-learning simulation techniques.\nThe FIA is embracing AI and finally allowing F1 teams to use GPUs and machine learning techniques for computational fluid dynamics (CFD) testing, a significant shift as teams have always been limited to only using CPUs for simulations. The aerodynamics testing restrictions (ATR) still apply with teams being given limited computing budgets, but computing power is going to be calculated differently, using TDP instead of core-hour-based calculations. FIA is also extending its rules for simulations to include AI and machine-learning models for teams to run more advanced calculations.\nFIA regulates aerodynamics testing F1 teams can perform, both wind-tunnel and simulated fluid dynamics encapsulated in its ATR framework. Currently, the FIA only allows CPUs that fit the FIA’s requirements and limits the computing power available for simulation. The ATR uses a reverse order for the testing allowances, giving better teams less, and worse-performing teams more.\nThe computing allowances for CPUs are currently calculated in “Mega Allocation Unit hours,” MAUh for short, including a limited number of test designs, “Restricted Aerodynamic Test Geometries” (RATG) listed in the FIA 2027 F1 regulations. An MAUh is a million AUh, defined as (Clock speed * core count * CFD solver runtime in seconds) / 3600. In English, every hour a core solves CFD computations at peak clock speed counts as 1 AUh at 1GHz, with the standard allowance being 6 MAUh (6 million AUh) and 2,000 RATGs for each of the six testing periods. Increasing in 5% increments, the first-place team in the championship gets 70% of the allowance while tenth-place (and lower) and new teams get 115%.\nIn 2028, the calculation changes from AUh to total hardware thermal design power (TDP) limits, with the baseline limit being 125 kW. This budget isn’t just for GPUs, however, as it encompasses CPU TDP as well. FIA states combined CPU and non-CPU TDP must not exceed 125 kW, but it doesn’t state how teams can configure their computing power. A team could run mostly GPUs and get more out of the 125 kW budget than a team using mostly CPUs, as GPUs would be far more efficient per kW than CPUs at parallel workloads often found in CFD.\nThis is an odd move, considering the MAUh measurement is a great way to standardize compute power, while TDP is dependent on hardware efficiency. CFD still needs CPUs, however, so teams would not be able to run on 100% GPU power, making configuration optimization another thing teams would be competing on.\nAllowing GPUs also means machine learning and AI become more viable as aerodynamics simulation tools. Besides traditional CFD, the rules include the use of surrogate models that predict what expensive CFD results will look like for a certain design, and reduced-order models that simplify complex simulations into smaller mathematical representations — like using a simplified equation instead of doing millions of smaller operations.\nDespite the potentially faster simulation times, teams still face a 2,000 test baseline, with more or fewer awarded based on rankings, per testing period, so they can’t just go simulation-happy even if it finishes faster.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nJhet Borja is a serial hobbyist who was taking apart toys from childhood and sketching inventions. He now loves doing DIY projects ranging from designing custom 3D-printed parts, building PCs and keyboards, all the way to woodworking. If he's not getting his hands dirty, he's probably brainstorming his next project.\n- derekullo while TDP is dependent on hardware efficiency. CFD still needs CPUs, however, so teams would not be able to run on 100% GPU power, making configuration optimization another thing teams would be competing on. \nTDP is affected by hardware efficiency but is not dependent on it.\n100+ watt cpus existed in the 2000s ... Pentium 4 ... https://www.techpowerup.com/cpu-specs/pentium-4-2-40.c322100+ watt cpus exist now ... https://www.techpowerup.com/cpu-specs/ryzen-7-9800x3d.c3891\nAs for computational fluid dynamics, you do indeed need a cpu of some kind to boot the system, but just like with cryptomining you could absolutely get the cheapest cpu you could afford and then load up on as many of the most efficient GPUs as would fit tuned to your specific cryptocurrency's needs ... back then it was the Geforce 1060 !!!\n(I'm not saying Ferrari is going to buy Celerons for their modeling computer, but the point is you want the cpu to do essentially nothing since it is much less efficient than the GPU at parallel tasks.)\nEven if your cpu was a Ryzen 7 9800x, the amount of heat it generates while essentially idle is a fraction of the total TDP the graphics cards would generate. Reply",
+ "text_kind": "full",
+ "content_hash": "3b8e2b41722e244f",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.gpus",
+   "score": 7,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

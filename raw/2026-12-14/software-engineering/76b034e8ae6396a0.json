@@ -1,0 +1,32 @@
+{
+ "id": "76b034e8ae6396a0",
+ "kind": "news",
+ "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-azure-outage-disrupts-cloud-services-across-multiple-regions-80-of-affected-vms-restored/articleshow/136714130.cms",
+ "title": "Microsoft Azure outage disrupts cloud services across multiple regions; 80% of affected VMs restored",
+ "source_id": "et-tech",
+ "source": "ET Tech",
+ "tier": 2,
+ "published_at": "2026-12-14T02:48:10+00:00",
+ "fetched_at": "2026-12-14T03:56:14+00:00",
+ "summary": "Microsoft's Azure cloud services continued to face disruptions across multiple regions on Monday, affecting storage resources, virtual machines and databases, even as the company reported that around 80 per cent of impacted virtual machines had been recovered.",
+ "text": "Microsoft's Azure cloud services continued to face disruptions across multiple regions on Monday, affecting storage resources, virtual machines and databases, even as the company reported that around 80 per cent of impacted virtual machines had been recovered.\nMicrosoft said it had identified the issue at around 17:30 UTC on December 13. The disruption affected a subset of its Azure Storage infrastructure, making some storage resources unavailable to customers and potentially affecting other services dependent on the impacted infrastructure.\nThe company's investigation identified failures involving the Host Agent, also known as RDAgent, a software component responsible for managing the underlying servers that support Azure Storage. The component was unexpectedly terminating or failing to start, causing affected servers to become unhealthy and unavailable to process storage requests.\nMicrosoft said its initial analysis found no evidence of a cybersecurity incident. It also detected indications of memory corruption within the Host Agent, which may explain the failures.\nThe company said the timing of the disruption and a decline in new server failures after deployment activity was paused suggested a possible link to a recent software or configuration change. However, it has not confirmed the specific change or the underlying root cause, and its investigation is continuing.\nOn recovery, Microsoft reported signs of improvement across regions, with around 80 per cent of affected virtual machines restored. SQL Database, MySQL and other data platforms were also showing steady improvement.\nThe company is rolling out a recovery procedure across additional storage clusters to speed up restoration, while some affected clusters still require further investigation and manual recovery.\nThe outage has also affected services dependent on Microsoft's cloud infrastructure. IndiGo on Monday announced adjustments to its flight schedule, including cancellations, citing technical issues linked to the global Microsoft service disruption.\nThe airline advised passengers to check their flight status before proceeding to airports. The Ministry of Civil Aviation said it was monitoring the situation and coordinating with the airline and airports to assist affected passengers.\nMicrosoft said its immediate priority remained restoring affected storage resources safely and at scale, while monitoring recovered servers to ensure they remain healthy. The company said it would provide further updates as recovery progresses.\nThe company had also faced a major global outage on November 12 and 13, 2026, affecting Microsoft 365 services, including Outlook, Teams, SharePoint and Copilot. The disruption affected users across regions, with the company later attributing it to infrastructure and network-related issues.\nSynopsis\nMicrosoft's Azure cloud services continued to face disruptions across multiple regions on Monday, affecting storage resources, virtual machines and databases, even as the company reported that around 80 per cent of impacted virtual machines had been recovered.\n(Catch all the Technology News News, and Latest News Updates on The Economic Times.)\n...more",
+ "text_kind": "full",
+ "content_hash": "67c92c03085f3223",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "score": 5,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "startups-venture-capital",
+   "micro_topic": "startups-venture-capital.failures",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "83c6ede8ad0d935b",
+ "kind": "news",
+ "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+ "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-14T00:02:00+00:00",
+ "fetched_at": "2026-12-14T03:56:14+00:00",
+ "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more The post Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU) appeared first on Semiconductor Engineering .",
+ "text": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.”\nAbstract excerpt\n“Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose arithmetic incurs high latency: carry propagation serializes addition across all bits, and multiplication consists of many additions. Our key observation is that no single number representation performs best across all PUD-offloadable loops, so supporting multiple representations greatly reduces arithmetic latency. Selecting a representation for each loop poses three challenges: (1) loops differ in operations and iteration counts, which are often known only at runtime, (2) representations trade off supported operations, parallelism, and latency, and (3) conversions between representations add latency. We propose PolyPUM, a hardware/software framework that selects a representation for each loop at compile time and runtime, using three components.”\nFind the technical paper here. December 2026.\nSgouras, Konstantinos, İsmail Emir Yüksel, Harsh Songara, F. Bostancı, Konstantina Koliogeorgi, Nika Mansouri Ghiasi, Ataberk Olgun, Konstantinos Kanellopoulos, and Onur Mutlu. “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” arXiv preprint arXiv:2612.12989 (2026).",
+ "text_kind": "full",
+ "content_hash": "5b2c68dab73164a2",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "CH"
+ ]
+}
