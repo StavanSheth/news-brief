@@ -1,0 +1,32 @@
+{
+ "id": "bf1601f51e87cd75",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+ "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-14T14:04:56+00:00",
+ "fetched_at": "2026-12-14T14:46:32+00:00",
+ "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+ "text": "Attackers impersonated more than 100 well-known brands in phishing messages that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal.\nBecause the messages passed Microsoft's legitimate checks (SPF, DMARC, and ARC), they landed in recipients' inboxes without triggering any alerts.\nGuardio security researcher Yuval Barkan says that the campaign started in October and impersonated 101 brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS.\nThe cybersecurity company reported its findings to the Microsoft Security Response Center (MSRC) on November 9, and the tech giant deployed a fix on December 6, acknowledging the issue via a security advisory published December 10.\n“Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own,” reads Microsoft’s bulletin.\n“Under certain inbound connector configurations, these messages could pass sender authentication checks such as SPF and DMARC at the receiving mail system, making spoofed mail appear legitimate to recipients at other organizations.”\nOver a period of two months, Guardio observed 50,000 phishing emails targeting its customers, which it extrapolated to an estimated 10 million emails for this campaign. Guardio told BleepingComputer that this figure is a conservative estimate.\nThe attacks abused legitimate Microsoft 365 features to relay spoofed emails through an attacker-controlled tenant.\nThey also manipulated Exchange's Enhanced Filtering mechanism by inserting a forged header containing an IP address copied from the impersonated company's SPF record, tricking the mechanism into marking the email as SPF-authenticated.\nMicrosoft cryptographically signed the fraudulent authentication results using Authenticated Received Chain (ARC), and the messages were relayed through the company’s shared outbound email infrastructure while preserving the impersonated domain as the envelope sender.\nBecause the targeted domains authorized Microsoft's outbound mail servers in their SPF records, Gmail's own SPF and DMARC checks also passed.\nThis way, the phishing emails appeared to originate from genuine corporate email addresses and would all land at the target’s inbox without any warning.\nDue to active exploitation, Microsoft pushed an out-of-band fix for the SoftSeal vulnerability before this month’s Patch Tuesday. Guardio confirms that the malicious activity went silent after the patch was deployed.\nMicrosoft notes that users do not need to take any action, as it has deployed a worldwide containment rule in Microsoft Defender for Office 365 that blocks or filters this attack pattern.\nHowever, it recommends that organizations sign all outbound emails using DKIM, configure DMARC with a quarantine or reject policy once legitimate mail sources are properly authenticated, and regularly review DMARC aggregate reports for unauthorized sending activity.\nMicrosoft explicitly advises against turning off Enhanced Filtering for Connectors in response to the issue.\nGuardio confirmed to BleepingComputer that the malicious tenants behind this massive phishing campaign have been taken down.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "d78440965668ec6e",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 10,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.campaigns",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
