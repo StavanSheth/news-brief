@@ -1,0 +1,563 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ECB, BoE and BoJ decisions this week as dollar holds near 21-month high",
+     "summary": "At least three central banks are expected to raise rates this week; the dollar index sits at 105.49 after a seventh weekly gain, and Nikkei lists five Asian banks deciding, with BoJ widely expected to hike on Friday.",
+     "what": "Markets pivot from the Fed's 25bp hike to ECB, BoE and BoJ reviews.",
+     "why": "A synchronised tightening cycle keeps the dollar strong and pressures Asian currencies.",
+     "next": "BoJ press conference with Ueda on Friday; ECB and BoE decisions.",
+     "importance": 4,
+     "event_type": "CENTRAL_BANK_PREVIEW",
+     "entities": [
+      "ECB",
+      "Bank of England",
+      "Bank of Japan",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "2fcac6b0ab291978",
+       "url": "https://www.livemint.com/market/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-11797211717386.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "08ad01064d302b1a",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "2689f02efc7757cf",
+       "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": {
+      "id": "global-central-bank-hikes",
+      "title": "Central bank hiking cycle",
+      "before": "13 Dec: five Asian central banks decide rates; BOJ seen hiking",
+      "today": "Reuters: ECB, BoE, BoJ in focus; dollar near 21-month high",
+      "next": "BoJ on Friday"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI 14-day repo auction clears at 6.01% cut-off",
+     "summary": "RBI allotted Rs 47,797 crore of the Rs 50,000 crore notified in the variable rate repo auction.",
+     "what": "Routine liquidity operation.",
+     "why": "Shows liquidity stance after the RBI's hike.",
+     "next": "Next auction.",
+     "importance": 1,
+     "event_type": "LIQUIDITY_OPERATION",
+     "entities": [
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "949bd8399d51838c",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India rate swaps signal traders see end of RBI hiking cycle",
+     "summary": "After the RBI's half-point hike, its biggest in over four years, the 1-5 year swap spread is negative and 2s10s is near inversion.",
+     "what": "Swaps market prices an end to tightening.",
+     "why": "Suggests rates peak despite RBI keeping the door open.",
+     "next": "RBI commentary and inflation data.",
+     "importance": 3,
+     "event_type": "RATE_EXPECTATIONS",
+     "entities": [
+      "RBI",
+      "Nomura"
+     ],
+     "evidence": [
+      {
+       "item_id": "4f332d3c43724cd2",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "rbi-hike-cycle",
+      "title": "RBI hiking cycle",
+      "before": "9 Dec: Fed hikes; India rate backdrop",
+      "today": "Swaps see end of RBI tightening",
+      "next": "CPI data"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gold rebounds from one-week low as Fed hike outlook weighs",
+     "summary": "Spot gold rose 0.4% to $3,744.82 after the Fed raised rates 25bp and signalled more increases next year.",
+     "what": "Rebound after lowest level since 4 Dec.",
+     "why": "Fed path continues to cap gold.",
+     "next": "Fed commentary.",
+     "importance": 3,
+     "event_type": "COMMODITY_MOVE",
+     "entities": [
+      "Federal Reserve",
+      "Gold"
+     ],
+     "evidence": [
+      {
+       "item_id": "95a9efb00415dc1e",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed December hike",
+      "before": "9 Dec: Fed raises rates a quarter point, signals more in 2027",
+      "today": "Gold weighed by further-hike expectations",
+      "next": "Fed speakers"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.inflation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India CPI and WPI inflation due this week alongside crude and FII flows",
+     "summary": "Business Standard says CPI and WPI prints, crude and FII flows will guide Indian markets.",
+     "what": "Week-ahead calendar.",
+     "why": "Data guides rate expectations.",
+     "next": "CPI and WPI releases.",
+     "importance": 2,
+     "event_type": "DATA_PREVIEW",
+     "entities": [
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "1597a71de62ba1ef",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObjZQWE5seWEyWFZQMklSYWNhajdDSnNjMnhZYW5DQWhKcVBZUjVZcy1vdzd5U19tMEZTRzk0NTVfLWMtWHlFY01rTER4cnNyNXByVG4xQ0h1eFlPWDlPQjRteXB5d1VrUko3NGxMZXpEZzdiMHk4aGY4aHpxUnJoR0JHTWR2SnF1V1NMV1RnaUdoR3VGRkcxQ3FOSjdmQ2FSTW5uSDZvMnlTeUR3MFJRWU9kQ3FmcEdmWVJUS1BsN1pHQzJYVENUOXZCQThyVDRJMnJIUmpzSDVnd9IB2gFBVV95cUxObjZQWE5seWEyWFZQMklSYWNhajdDSnNjMnhZYW5DQWhKcVBZUjVZcy1vdzd5U19tMEZTRzk0NTVfLWMtWHlFY01rTER4cnNyNXByVG4xQ0h1eFlPWDlPQjRteXB5d1VrUko3NGxMZXpEZzdiMHk4aGY4aHpxUnJoR0JHTWR2SnF1V1NMV1RnaUdoR3VGRkcxQ3FOSjdmQ2FSTW5uSDZvMnlTeUR3MFJRWU9kQ3FmcEdmWVJUS1BsN1pHQzJYVENUOXZCQThyVDRJMnJIUmpzSDVndw?oc=5",
+       "source": "Business Standard"
+      }
+     ],
+     "thread": {
+      "id": "india-cpi-wpi",
+      "title": "India inflation data",
+      "before": "13 Dec: CPI and WPI due this week",
+      "today": "Still flagged",
+      "next": "Release"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Asian shares bounce as AI selling pauses; Oracle, Micron earnings ahead",
+     "summary": "Asian markets rallied after a Wall Street bounce; tech sentiment faces Oracle and Micron results and Commerce Secretary Lutnick's Thursday testimony on Nvidia.",
+     "what": "Hope for a break in AI-driven selling after a Nasdaq drop of more than 3% last week.",
+     "why": "AI valuation worries persist; Al Jazeera says bubble fears have eased but not gone.",
+     "next": "Oracle, Micron earnings; Lutnick testimony.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "Oracle",
+      "Micron",
+      "Howard Lutnick"
+     ],
+     "evidence": [
+      {
+       "item_id": "08ad01064d302b1a",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "83e37670e2ce4788",
+       "url": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "c180f047102f139b",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027/articleshow/136712956.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "4dc42483fd08bfb8",
+       "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "ai-tech-selloff",
+      "title": "AI tech selloff",
+      "before": "13 Dec: US closes China AI chip loopholes",
+      "today": "Asia bounces; Oracle and Micron next",
+      "next": "Earnings"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sensex, Nifty slip after early gains as PSU banks fall 2%",
+     "summary": "Sensex opened at 84,916 but turned lower, Nifty below 25,900; Nifty PSU Bank index fell 2% after a Supreme Court order, with Union Bank, PNB and Canara down up to 4%.",
+     "what": "Indian indices reversed opening gains amid rising crude.",
+     "why": "PSU banks led losses.",
+     "next": "Nifty resistance at 26,150.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Sensex",
+      "Nifty",
+      "Union Bank of India",
+      "PNB"
+     ],
+     "evidence": [
+      {
+       "item_id": "b64480e96487b972",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-wipro-glenmark-pharma-share-price-14-december-2026/liveblog/136713293.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "6f457907c660cf05",
+       "url": "https://www.livemint.com/market/stock-market-news/nifty-psu-bank-index-falls-2-after-this-supreme-court-order-union-bank-pnb-canara-down-up-to-4-opportunity-to-buy-11797223254549.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "05c83e9264bcdbd3",
+       "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-today-ashok-leyland-kwality-walls-netweb-technologies-jk-tyre-top-picks-11797217996983.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "e88a788d328f2481",
+       "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-14-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797209003024.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Corporate actions: NIIT Learning buyback, Patanjali Foods board meet, Tips Films delisting",
+     "summary": "NIIT Learning Systems approved a Rs 181 crore buyback at Rs 220; Patanjali Foods board meets on 16 Dec on a buyback after a 15.2% fall; Tips Films seeks delisting.",
+     "what": "Several Indian corporate announcements.",
+     "why": "Buyback and delisting activity.",
+     "next": "Patanjali board decision on 16 Dec.",
+     "importance": 2,
+     "event_type": "CORPORATE_ACTION",
+     "entities": [
+      "NIIT Learning Systems",
+      "Patanjali Foods",
+      "Tips Films"
+     ],
+     "evidence": [
+      {
+       "item_id": "453fbedecf45dbf6",
+       "url": "https://www.livemint.com/market/stock-market-news/buyback-after-demerger-company-announces-first-ever-share-repurchase-of-rs-181-crore-at-rs-220-apiece-11797216088548.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "a7f12833ce8f1a84",
+       "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-share-buyback-board-to-consider-buyback-proposal-on-december-16-what-should-investors-know-11797215941899.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "0e38b1f7bd20a824",
+       "url": "https://www.livemint.com/market/stock-market-news/tips-films-shares-jump-4-as-promoters-push-for-delisting-stock-gains-15-in-3-months-what-lies-ahead-for-small-cap-co-11797221321811.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Australian shares edge up after 2.4% Friday fall amid cyber incidents",
+     "summary": "ASX 200 rose 0.1% to 8,880.50; sentiment fragile after cybersecurity incidents and raised unemployment and inflation forecasts from Treasurer Chalmers.",
+     "what": "Reuters market report.",
+     "why": "Cyber and economic worries.",
+     "next": "ASX direction.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "ASX 200",
+      "Jim Chalmers"
+     ],
+     "evidence": [
+      {
+       "item_id": "bfb98df738cf868a",
+       "url": "https://www.livemint.com/market/australian-shares-inch-higher-despite-economic-concerns-cyber-incidents-11797208209537.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Wall Street banks see emerging-market local bonds returning 10-11% in 2027",
+     "summary": "Goldman forecasts about 10% and BofA 11%; EM bonds returned 3.6% in 2026 versus a 3.4% fall for developed markets.",
+     "what": "EM debt on track to beat developed peers for a sixth year.",
+     "why": "Rate hikes in the US have not derailed EM debt.",
+     "next": "Flows into EM local debt.",
+     "importance": 3,
+     "event_type": "FORECAST",
+     "entities": [
+      "Goldman Sachs",
+      "Bank of America"
+     ],
+     "evidence": [
+      {
+       "item_id": "8384f51e1738e443",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Rupee turns best in Asia in November after record low",
+     "summary": "Rupee gained 2.7% in November, its best month in eight years, after a record low of 96.83 in May, helped by about $17bn of foreign equity inflows.",
+     "what": "Mint analysis of 2027 outlook; RBI reserve needs and oil are risks.",
+     "why": "FPI return reversed rupee weakness.",
+     "next": "Oil and RBI reserve rebuilding.",
+     "importance": 3,
+     "event_type": "CURRENCY_TREND",
+     "entities": [
+      "Indian rupee",
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "e43a3b97c32d5218",
+       "url": "https://www.livemint.com/market/rbi-forex-reserve-needs-oil-prices-rupee-2027-remarkable-turnaround-11796894776017.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "rupee-fpi",
+      "title": "Rupee and FPI flows",
+      "before": "13 Dec: dollar and 5% US yields test FPI flows",
+      "today": "Rupee turnaround analysis",
+      "next": "Oil and reserves"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gold fall hits gold-loan lenders",
+     "summary": "MCX gold is down 28% from its January peak; PL Capital checks show branch footfall down 30-40% and LTV pressure.",
+     "what": "Mint analysis of gold-loan sector.",
+     "why": "Asset quality risk for lenders.",
+     "next": "Gold price and lender results.",
+     "importance": 3,
+     "event_type": "SECTOR_ANALYSIS",
+     "entities": [
+      "PL Capital",
+      "Gold-loan lenders"
+     ],
+     "evidence": [
+      {
+       "item_id": "a42abb166a60274f",
+       "url": "https://www.livemint.com/market/mark-to-market/falling-gold-prices-market-recover-11797150363184.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "4c9c58274af7627c",
+       "url": "https://www.livemint.com/market/commodities/bought-gold-at-its-peak-in-2026-history-shows-how-long-you-may-have-to-wait-for-gold-prices-to-reclaim-record-highs-11797154867681.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "gold-below-peak",
+      "title": "Gold below 2026 peak",
+      "before": "13 Dec: gold 29% below peak; Jefferies sees floor near 3,500",
+      "today": "Lenders feel the fall",
+      "next": "Lender results"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.asset-managers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Axis MF CIO says debt is underappreciated; LIC raises Tata Power stake",
+     "summary": "Retail debt-fund investment rose 2% since March 2023 versus 145% for equity funds; LIC lifted Tata Power stake by over 2%.",
+     "what": "Two Indian institutional-investor items.",
+     "why": "Signals shifting asset allocation.",
+     "next": "Flows into debt funds.",
+     "importance": 2,
+     "event_type": "INVESTOR_VIEW",
+     "entities": [
+      "Axis Mutual Fund",
+      "LIC",
+      "Tata Power"
+     ],
+     "evidence": [
+      {
+       "item_id": "d9a0d0289227ad3f",
+       "url": "https://www.livemint.com/market/stock-market-news/debt-is-underappreciated-and-underinvested-today-there-is-fantastic-value-axis-mf-s-cio-sivakumar-11797103955270.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "1bd6a9b0e31b6a6e",
+       "url": "https://www.livemint.com/market/stock-market-news/tata-group-stock-no-return-in-3-years-still-lic-raises-stake-by-2-should-you-buy-shares-what-market-experts-say-11797162624139.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "lic-tata-power",
+      "title": "LIC Tata Power stake",
+      "before": "13 Dec: LIC lifts stake",
+      "today": "Mint analysis",
+      "next": "Stake changes"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.macroeconomics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India-Canada trade deal lifts Indian market sentiment",
+     "summary": "Mint expects a positive open after India-Canada trade deal; Bloomberg video notes record Indian IPO fundraising for a third year with 116 companies cleared.",
+     "what": "Trade pact gives risk-on cue.",
+     "why": "Supports India equity optimism.",
+     "next": "Signing planned for 2027.",
+     "importance": 2,
+     "event_type": "MACRO_THEME",
+     "entities": [
+      "India",
+      "Canada"
+     ],
+     "evidence": [
+      {
+       "item_id": "e88a788d328f2481",
+       "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-14-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797209003024.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "4ee9260b139a83ad",
+       "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-wipro-black-box-bhel-vedanta-oil-g-shares-in-focus-on-monday-14-dec-full-list-11797212253373.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "india-canada-cepa-markets",
+      "title": "India-Canada CEPA",
+      "before": "13 Dec: CEPA seen helping six sectors",
+      "today": "Markets cheer the deal",
+      "next": "Signing 2027"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-vW292ad9LH4",
+   "url": "https://www.youtube.com/watch?v=vW292ad9LH4",
+   "channel": "Bloomberg Television",
+   "title": "Xi Arrives in Florida for G20 Amid US-China Chip Tensions",
+   "transcript_state": "available",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Xi arrives in Florida for his last meeting of the year with Trump",
+    "Huawei says AI chip sales topped 1 million in 2026",
+    "Reprieve after a brutal tech selloff, though some see positioning not fully washed out"
+   ]
+  },
+  {
+   "item_id": "yt-_-x-mLt5Pao",
+   "url": "https://www.youtube.com/watch?v=_-x-mLt5Pao",
+   "channel": "Bloomberg Television",
+   "title": "Asian Stocks Rise on Tech Rebound",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.central-banks",
+   "points": [
+    "Chapters: AI trade risks seen fueling volatility in 2027",
+    "Hope fading for big G20 deals in Florida",
+    "Oil steadies near August low as glut concerns outweigh Hormuz risks"
+   ]
+  },
+  {
+   "item_id": "yt-mphBPRb50TY",
+   "url": "https://www.youtube.com/watch?v=mphBPRb50TY",
+   "channel": "Bloomberg Television",
+   "title": "Another Record Year for Indian IPOs",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.equities",
+   "points": [
+    "India set an IPO fundraising record for a third straight year",
+    "116 companies cleared to go public next year, 90 more awaiting approval"
+   ]
+  },
+  {
+   "item_id": "yt-_6Uajf7TuI8",
+   "url": "https://www.youtube.com/watch?v=_6Uajf7TuI8",
+   "channel": "Bloomberg Television",
+   "title": "San Francisco Rents Surge 22% Amid AI Boom",
+   "transcript_state": "available",
+   "micro_topic": "finance.macroeconomics",
+   "points": [
+    "San Francisco median rents up 22% year over year, sales prices up 19% to nearly $1.7m",
+    "AI wealth, including the Anthropic IPO, minted thousands of new millionaires in the Bay Area"
+   ]
+  },
+  {
+   "item_id": "yt-mSCuOgISYWM",
+   "url": "https://www.youtube.com/watch?v=mSCuOgISYWM",
+   "channel": "CNBC-TV18",
+   "title": "Indices Open Marginally Higher; Sensex Up 117 Points At 84,722, Nifty At 25,963 | CNBC TV18",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Sensex up 117 points to 84,722, Nifty up 42 to 25,963 at the open",
+    "1,748 shares advanced against 874 declining"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "BoJ Friday decision",
+  "ECB, BoE decisions this week",
+  "Patanjali Foods board 16 Dec",
+  "India CPI/WPI"
+ ]
+}

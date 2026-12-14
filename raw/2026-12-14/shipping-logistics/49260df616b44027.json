@@ -1,0 +1,26 @@
+{
+ "id": "49260df616b44027",
+ "kind": "news",
+ "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-says-azure-outage-contained-customer-data-not-at-risk-as-recovery-continues/articleshow/136715251.cms",
+ "title": "Microsoft says Azure outage contained, customer data not at risk as recovery continues",
+ "source_id": "et-tech",
+ "source": "ET Tech",
+ "tier": 2,
+ "published_at": "2026-12-14T04:10:59+00:00",
+ "fetched_at": "2026-12-14T05:11:41+00:00",
+ "summary": "Microsoft has identified the cause of the disruption affecting a subset of its Azure storage infrastructure and stopped the issue from spreading, while assuring customers that their data is not at risk of being lost. The company is continuing efforts to restore services across affected regions.",
+ "text": "Microsoft has identified the cause of the disruption affecting a subset of its Azure storage infrastructure and stopped the issue from spreading, while assuring customers that their data is not at risk of being lost. The company is continuing efforts to restore services across affected regions.\nIn a statement, a Microsoft spokesperson said the disruption had prevented some Azure customers from accessing their storage, but added that the company had contained the problem and was accelerating recovery efforts.\n\"This is not a cyberattack and customer data is not at risk of being lost,\" the spokesperson said.\n\"We've identified the cause, stopped the issue from spreading and are restoring affected services. Customers are seeing improvements, and we're accelerating mitigation efforts to restore services for all impacted customers,\" the spokesperson added.\nThe company also acknowledged the disruption caused to customers, saying, \"We know how disruptive this is and are working urgently to resolve it.\"\nThe latest statement follows an outage that began at around 17:30 UTC on December 13 and affected a subset of Microsoft's Azure Storage infrastructure. The disruption made some storage resources unavailable and had a wider impact on services dependent on the affected infrastructure.\nIn its earlier updates, Microsoft had reported that around 80 per cent of affected virtual machines had been restored. SQL Database, MySQL and other data platforms were also showing improvement, while recovery work was being extended across additional storage clusters.\nThe company's earlier investigation had identified failures involving the Host Agent, also known as RDAgent, a software component that manages the underlying servers supporting Azure Storage. The component was unexpectedly terminating or failing to start, leaving some affected servers unavailable to process storage requests.\nMicrosoft had also said its initial analysis found no evidence of a cybersecurity incident. It had detected indications of memory corruption within the Host Agent, although the specific software or configuration change behind the disruption had not been confirmed.\nThe outage also affected services relying on Microsoft's cloud infrastructure. IndiGo announced adjustments to its flight schedule, including cancellations, citing technical issues linked to the global Microsoft service disruption. The Ministry of Civil Aviation said it was monitoring the situation.\nMicrosoft's immediate focus remains on restoring access for all impacted customers and ensuring that recovered services remain stable.\nSynopsis\nMicrosoft has identified the cause of the disruption affecting a subset of its Azure storage infrastructure and stopped the issue from spreading, while assuring customers that their data is not at risk of being lost. The company is continuing efforts to restore services across affected regions.\n(Catch all the Technology News News, and Latest News Updates on The Economic Times.)\n...more",
+ "text_kind": "full",
+ "content_hash": "eef6afa46f236cc3",
+ "classification": [
+  {
+   "domain": "shipping-logistics",
+   "micro_topic": "shipping-logistics.disruptions",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

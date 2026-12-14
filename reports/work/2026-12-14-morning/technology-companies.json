@@ -1,0 +1,356 @@
+{
+ "domain": "technology-companies",
+ "micro_topics": [
+  {
+   "micro_topic": "technology-companies.infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Global Microsoft Azure outage cancels 281 IndiGo flights, later resolved",
+     "summary": "A global Azure outage disrupted IndiGo's check-in and boarding; 281 flights were cancelled by 8.30 am Monday before the airline said the outage was resolved and operations were stabilising.",
+     "what": "Azure service outage cascading to airline systems in India.",
+     "why": "Shows concentration risk in cloud providers.",
+     "next": "Microsoft root-cause statement; government review.",
+     "importance": 4,
+     "event_type": "INCIDENT_OR_ACCIDENT",
+     "entities": [
+      "Microsoft Azure",
+      "IndiGo"
+     ],
+     "evidence": [
+      {
+       "item_id": "1630a16e31e6352e",
+       "url": "https://indianexpress.com/article/india/microsoft-azure-outage-live-updates-indigo-flights-cancelled-chennai-airport-passengers-stranded-11004727/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "12ab48493075afb8",
+       "url": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+       "source": "The Hindu National"
+      },
+      {
+       "item_id": "f86754c50c84e76f",
+       "url": "https://www.thehindu.com/news/national/kerala/microsoft-azure-outage-indigo-flight-from-thiruvananthapuram-to-chennai-cancelled-three-delayed/article71812758.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.product-launches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Wired: Google's Nano Banana 3 marks AI's editing era",
+     "summary": "Wired's hands-on of Google's Nano Banana 3 image model says AI editing has arrived.",
+     "what": "Hands-on review of the model launched earlier.",
+     "why": "Raises the bar for consumer image editing.",
+     "next": "Rival responses.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Nano Banana 3"
+     ],
+     "evidence": [
+      {
+       "item_id": "a6126056e5388ab9",
+       "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+       "source": "Wired"
+      }
+     ],
+     "thread": {
+      "id": "nano-banana-3",
+      "title": "Google Nano Banana 3",
+      "before": "13 Dec: Google launches Nano Banana 3 for editing precision",
+      "today": "Wired review",
+      "next": "Adoption"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Apple reportedly plans smart glasses and record iPhone lineup in 2027",
+     "summary": "Bloomberg's Mark Gurman reports Apple plans its most iPhones ever in a year, including iPhone 18 and 18e, plus smart glasses for the iPhone's 20th anniversary.",
+     "what": "Report of 2027 product roadmap.",
+     "why": "Signals Apple's push into wearables.",
+     "next": "Official confirmation.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Apple",
+      "Mark Gurman"
+     ],
+     "evidence": [
+      {
+       "item_id": "7d9bd49f7a3238b9",
+       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.acquisitions",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "Samsung reportedly acquiring Modexus in $14.5bn cooling deal",
+     "summary": "A low-tier site headlines a $14.5bn Samsung-Modexus cooling acquisition; single source, no detail.",
+     "what": "Reported cooling-technology deal.",
+     "why": "Would be a large data-centre cooling deal.",
+     "next": "Confirmation from Samsung.",
+     "importance": 2,
+     "event_type": "ACQUISITION",
+     "entities": [
+      "Samsung",
+      "Modexus"
+     ],
+     "evidence": [
+      {
+       "item_id": "ae81f3e82debea9b",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORExVMW9XbFl1NFM2WW9xZVhCdWtxR3kyTS1maWlKZDduRWlGUlRIOWxtelZNbm5wNmtMSUx3RjBzeTlwMlFhenNIQmtsYzdYSjVmTjdYd3lqSEpQRVd0STdWanBLNHdhUzlZcFhxeUFtQWdrTTU4S2d4enBNWVF3cWVZOVNnNWlNbjZkcXBCNTYtdkdBSnYwNER4ZkNTSEZX?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.strategy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Vance urges Fortune 100 CEOs to fund Trump Accounts for workers' children",
+     "summary": "At the G20 Business Roundtable in Miami, JD Vance called on employers to match Trump Accounts.",
+     "what": "Appeal to business leaders.",
+     "why": "Seeks corporate backing for a signature policy.",
+     "next": "Which firms pledge.",
+     "importance": 3,
+     "event_type": "STATEMENT",
+     "entities": [
+      "JD Vance"
+     ],
+     "evidence": [
+      {
+       "item_id": "cbc450767aad2733",
+       "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Adobe CEO calls AI both headwind and catalyst",
+     "summary": "Adobe's CEO said AI is both a headwind and a catalyst for growth.",
+     "what": "CEO comment on AI strategy.",
+     "why": "Shows software firms balancing AI disruption.",
+     "next": "Adobe earnings commentary.",
+     "importance": 2,
+     "event_type": "STATEMENT",
+     "entities": [
+      "Adobe"
+     ],
+     "evidence": [
+      {
+       "item_id": "01e088d0b2e2dcda",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWGkwNGEtd01TVzlxczlBNHY0a1N4M3laSDg0bWloU25QUk9uZFRrczJrVVEtX25hQllYcV8wYlphNHlTTndZUWhvSDMtRWxMYktJMjJQME1Xd29LMGpiMThCaTBNV1lzV2NTdHI4RVJqWVdaa1VYSjNvTzdzQ3g2aW93TW01QUE0TjlBUlNxeWFfZ2c0NmRxLXNZcHRSQ3VRaTM0R25RYXE?oc=5",
+       "source": "Business Chief"
+      }
+     ],
+     "thread": {
+      "id": "adobe-ai-headwind",
+      "title": "Adobe AI stance",
+      "before": "13 Dec: Adobe CEO calls AI headwind and catalyst",
+      "today": "Same",
+      "next": "Earnings"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.partnerships",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "South Africa eyes AI collaboration with OpenAI; Pakistan signs three Huawei MoUs",
+     "summary": "South Africa's government agency reports interest in an OpenAI collaboration; Pakistan signed three Huawei MoUs and eyes a national AI hub.",
+     "what": "Government-AI company tie-ups.",
+     "why": "Countries courting AI vendors.",
+     "next": "Formal agreements.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "OpenAI",
+      "South Africa",
+      "Huawei",
+      "Pakistan"
+     ],
+     "evidence": [
+      {
+       "item_id": "2619b82920f75cea",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR0tzQUNPR29VSDFPY2drZnhJRmtBcXBSVlFBSlpNZEFWMDVTNFpfUFF4eGtsNndUc0NOZEJFR21VWVMxMFlMNnNhbkpqVl9sTHB3WXBxWnlWaDBHT3ZxUG1nanFSMWJqamlYemcxZ3RST0ZhVzRjSkFqYUF4alFXZ1hpMmd0dFE?oc=5",
+       "source": "South African Government News Agency"
+      },
+      {
+       "item_id": "b30ff298ee0cdd95",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPalExT1VDdndTbWhMcExQcHJaX2pzNmRaaTlRUUtackhBN1lyZ1o1LWF5eHhTclFabVNrS3JjR21ZOS1LaURPTzV2d05PYUJQcTNMM2JLcUhGWEt6OS11a2k3WXlwN0lqQW5JX0N1ZGlNYmt4Tm91VUMzYWM4Qy1id1MtWkhsUUd1?oc=5",
+       "source": "Digital Pakistan"
+      }
+     ],
+     "thread": {
+      "id": "south-africa-openai",
+      "title": "South Africa and OpenAI",
+      "before": "13 Dec: South Africa eyes AI collaboration with OpenAI",
+      "today": "Carried again",
+      "next": "Agreement terms"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.earnings",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Oracle and Micron earnings headline tech-heavy week",
+     "summary": "Week-ahead previews list ORCL, MU, BB, ACN and others reporting, with Fed speeches and PPI.",
+     "what": "Earnings calendar.",
+     "why": "Oracle and Micron are AI-infrastructure bellwethers.",
+     "next": "Results and guidance.",
+     "importance": 3,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "Oracle",
+      "Micron",
+      "Accenture"
+     ],
+     "evidence": [
+      {
+       "item_id": "0fdbea27084f1a24",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOW1SeTMxVkplckttOTktSlRGMEJEandrSDdTQS0xNWgxY091UEJ5dk1oUnM3bVBzU1h1dmNCX2dTcDNwTzRCWlJlelZYSTROOUw5b0NHWE1HYzFNaFhFRzVvTWRYd09nNUxDYk91anJoN1RacHV5c1lWd2NKci1EVHkzV1VCa0VoS0FxU2s1ZU56cGRKR3k2TW1PWkp2TlhLMmtfa29NUHEtS3hZeVJFaE91LXctVWtPeVZMeXFib0xWd0lpenZPNExuQ19KQWRZS2VfdEwwZjdiV1RHVXBiamxBeDE?oc=5",
+       "source": "TradingView"
+      },
+      {
+       "item_id": "4f36b8151e1d946e",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmFJa2xaa1AwRDB3amdPREFacFd1MkU2enhXdWliVHp1MlRMYUNvb3pnN2N1MXlVYk1XMjVkcUxNYWotUkdRNWdUYTU0TzFtYTl5Wm5rZmdCUTN1SUdBZkhVOTZOMEYtd1dpMHc5Y3dQMnRabnpOTGF4cnlZQXZ1T0xBN1I3clFqcjM3NnhtSS14YjdnRXUzZg?oc=5",
+       "source": "Seeking Alpha"
+      }
+     ],
+     "thread": {
+      "id": "oracle-micron-earnings",
+      "title": "Oracle and Micron earnings",
+      "before": "13 Dec: tech-heavy week previewed",
+      "today": "Previews continue",
+      "next": "Results"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "SK Hynix wins second straight GSA award, cites HBM4 and 100 trillion won quarterly revenue",
+     "summary": "SK Hynix was recognised by GSA; single source.",
+     "what": "Award announcement.",
+     "why": "Highlights HBM4 momentum.",
+     "next": "Next earnings.",
+     "importance": 2,
+     "event_type": "CORPORATE_ACTION",
+     "entities": [
+      "SK Hynix"
+     ],
+     "evidence": [
+      {
+       "item_id": "9f00c722d0bc4e68",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sbkticmxmOEI5RFEzaDUyQVFwWlVKTzBIMnotWUsyUUU5OVF3ZlBQUXBrZFVJWDFYbUNFSHYxbHRwSmFqckpNOEdnM3B4ck9QVkQzUUlWTHJmc2xKUHhFSk1HYi1NMVU2VFNrWmFWVm9nOWl4dWc?oc=5",
+       "source": "BigGo Finance"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.platform-changes",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Android 18 beta opens to 22 Pixel devices",
+     "summary": "Android 18 beta is available for 22 Pixel devices; downgrading could wipe data.",
+     "what": "Beta rollout.",
+     "why": "Early access for developers.",
+     "next": "Stable release timing.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Android 18"
+     ],
+     "evidence": [
+      {
+       "item_id": "15935507faa21ec3",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ05XVGd1OEhIM1JwSUNZUkRfbXdfVzdHT0tjQ200U2RfZkdiWF9WYnVtRUpYUE41ZzhBaExqaU15S3ZlbjRXZWdWaTJOc21yYkdWWlpiYllIVWlUeXZSN0ctQzhNMGc5d3A2MzRnSGZRR3AyaEpzWGlZTUEzWC02YUpTSGRyMGQwRVVqNy0tYzBIUUpUcWpVMmhCWnRjU3dXOFNURFd2TGxQUnZYa0RIMlAyamtENEYzZmV5by1B?oc=5",
+       "source": "YugaTech"
+      }
+     ],
+     "thread": {
+      "id": "android-18-beta",
+      "title": "Android 18 beta",
+      "before": "13 Dec: beta opens to 22 Pixels",
+      "today": "Same",
+      "next": "Stable release"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.corporate-ai-technology-strategy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic CEO Amodei tells 60 Minutes AI is 'unpredictable'",
+     "summary": "Amodei said some chip and software executives underestimate AI's unpredictability, according to CBS 60 Minutes preview coverage.",
+     "what": "CBS interview.",
+     "why": "Frames lab leadership's safety stance.",
+     "next": "Industry response.",
+     "importance": 3,
+     "event_type": "STATEMENT",
+     "entities": [
+      "Dario Amodei",
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "1ff2d24641ae4da6",
+       "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "0a47107820b7aeff",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Oracle and Micron earnings this week",
+  "Microsoft Azure outage root cause"
+ ]
+}

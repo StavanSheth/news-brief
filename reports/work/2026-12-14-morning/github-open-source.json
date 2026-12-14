@@ -1,0 +1,280 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Developer runs Microsoft Word 1.0 entirely in a GPU shader in the browser",
+     "summary": "The late-1980s Windows word processor runs in any WebGPU-capable browser, including GPU-side PDF 1.4 export, Tom's Hardware reports.",
+     "what": "Hobby project release.",
+     "why": "Pushes the limits of WebGPU compute.",
+     "next": "Source code reaction.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Microsoft Word 1.0",
+      "WebGPU"
+     ],
+     "evidence": [
+      {
+       "item_id": "1755331d192c5a5b",
+       "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "f6bbce09b27aea3b",
+       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNNWg3NWRSY2JzWEVMTTk5REFuckszWGZ2MFd6UFRvOXBfV3lRTVpnVWxsYUV5S19ZQlk0X1N2T0xMaGM5OWtLMnpRWWxxeC1CRlU5NnY1WkNaTEU4eG1nZkR1ejFiRU5TdGhFVlREckZ2d2xlUXkxQnhEd2k4cjJOSEZ0ZlAyeU1iUnJ2a1otc0pBb2t0Mjk0dnl2REI1X1BCcUNySkRkbk1GY2NpbXUzblZldU1kYVdfTUNNY1FiLVc5MVViZ2lUVjhFVTZLa2pubHd3dWwzZjJfWUlIem5SLUFIOEljRVU2Znh5S3J1YTdmdUdjZnVzNUwtcTNMMW0xYXZVWlotZzdQeEVKSnppaWtFWjFrUDMxYjNUT2NvbHd5cy1wenNyNzNBSnVza1QwQ0R3OVU3MV81OEJ5c0xn?oc=5",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "word-gpu-shader",
+      "title": "Word 1.0 in a GPU shader",
+      "before": "13 Dec: Microsoft Word 1.0 released running entirely in a GPU shader",
+      "today": "Follow-up coverage",
+      "next": "Project updates"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google DeepMind releases AlphaFold Kinome with 154M kinase predictions",
+     "summary": "MarkTechPost reports predictions across 6 species. Single source.",
+     "what": "Dataset release.",
+     "why": "Large public resource for kinase research.",
+     "next": "Independent evaluation.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google DeepMind",
+      "AlphaFold"
+     ],
+     "evidence": [
+      {
+       "item_id": "4a42bd4e42c9d66f",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd09PRjJHdW1jcHZrbkFILUp1LXNGS0VRMWgxUll1NURIcEZWMmg3RGFQWURwTTlZc0lxTGpoZWh0MVhqVy0tbGdFN1ZlaU04UEcwRHBsUks5dnBHbk9JMWxDYVprNUJ5UjBZRUZXNDZyY1JiclRIRUZuV3hoeFBMRDcwYmZfcE4xOWlUNVJmMjRiME9LUXVNenpsSVVFd3k5ZEUwbjRBazBWcE1X0gGsAUFVX3lxTE53T09GMkd1bWNwdmtuQUgtSnUtc0ZLRVExaDFSWXU1REhwRlYyaDdEYVBZRHBNOVlzSXFMamhlaHQxWGpXLS1sZ0U3VmVpTThQRzBEcGxSSzl2cEduT0kxbENhWms1QnlSMFlFRlc0NnJjUmJyVEhFRm5XeGh4UExENzBiZl9wTjE5aVQ1UmYyNGIwT0tRdU16emxJVUV3eTlkRTBuNEFrMFZwTVc?oc=5",
+       "source": "MarkTechPost"
+      }
+     ],
+     "thread": {
+      "id": "alphafold-kinome",
+      "title": "AlphaFold Kinome",
+      "before": "13 Dec: DeepMind releases AlphaFold Kinome",
+      "today": "Further coverage",
+      "next": "Uptake by researchers"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Linux 7.4-rc7: Torvalds tells maintainers to ignore LLM noise over the holidays",
+     "summary": "The prepatch note says anything not merged before the holidays should not land during them, and to delete LLM noise reports.",
+     "what": "LWN kernel prepatch.",
+     "why": "Shows kernel maintainers triaging AI-generated reports.",
+     "next": "Final 7.4 release.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Linux Torvalds",
+      "Linux kernel"
+     ],
+     "evidence": [
+      {
+       "item_id": "009825db9fcc7d44",
+       "url": "https://lwn.net/Articles/1113256/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": {
+      "id": "linux-kernel-releases",
+      "title": "Linux 7.4 release cycle",
+      "before": "07 Dec: Linux 7.4-rc6 released",
+      "today": "rc7 prepatch",
+      "next": "Final 7.4"
+     },
+     "reclassified_from": "github-open-source.releases"
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "tiann/iDroid project aims to run iOS apps natively on Android",
+     "summary": "A repository covered by news.lavx.hu targets native iOS app execution on Android phones. Single source, headline-level.",
+     "what": "GitHub project coverage.",
+     "why": "Cross-platform compatibility ambitions.",
+     "next": "Technical demos.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "tiann",
+      "iDroid"
+     ],
+     "evidence": [
+      {
+       "item_id": "271c6e6cd0f4fa10",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaW1oSFREa212Y3lmZFQ1YVBYU3JhUW4xdTJGWEZnRTlDWWV3V0oxR0FveDlIclRXaTNKZlBING54ZUVTQmJxeDNBSVVqc1hOSXJvRXlJSGxtSjdyX04wQzdtM0lsb2NCcGpWQ2pWVU95QmUyWjEzT0RmbGE2M0Q2d1ZNS1VnZWZBbjFkLXNXLVZsRFdaUmlF?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "thread": {
+      "id": "idroid",
+      "title": "iDroid",
+      "before": "13 Dec: iDroid project aims to run iOS apps on Android",
+      "today": "Further coverage",
+      "next": "Demos"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Blood memory-safe language announces Rust-beating CLI tool ports",
+     "summary": "Its site lists bgrep, bfd, bdu, bjq and bawk, with 1.15x faster ripgrep-style literal search; compiler and docs due next week.",
+     "what": "Project announcement, vendor benchmarks.",
+     "why": "New systems language targeting Rust-level tooling.",
+     "next": "Compiler release next week.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Blood"
+     ],
+     "evidence": [
+      {
+       "item_id": "24e438863572decb",
+       "url": "https://blood-lang.org/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Guide traces PostgreSQL production builds with eBPF and DWARF",
+     "summary": "The post shows how to trace optimized, stripped distribution builds of PostgreSQL.",
+     "what": "Hacker News blog post.",
+     "why": "Practical database observability.",
+     "next": "Wider adoption.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "PostgreSQL",
+      "eBPF"
+     ],
+     "evidence": [
+      {
+       "item_id": "8d113c63fd535b67",
+       "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "postgres-ebpf-dwarf",
+      "title": "PostgreSQL eBPF tracing",
+      "before": "13 Dec: Guide to tracing PostgreSQL production builds",
+      "today": "Same guide",
+      "next": "Tooling"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Training-free gate calibrates tool context for MCP agents with small LLMs",
+     "summary": "The paper replaces fixed defaults only when out-of-fold statistics support the choice, for frozen small open-weight models facing large MCP tool pools.",
+     "what": "arXiv preprint.",
+     "why": "Large MCP tool pools distract small models.",
+     "next": "Benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "MCP"
+     ],
+     "evidence": [
+      {
+       "item_id": "04c17a9679dcb4e1",
+       "url": "https://arxiv.org/abs/2612.17474",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FitKV sets KV-cache budget per input for long-context inference",
+     "summary": "Training-free method reads attention agreement of final prompt queries to size the budget between a minimum and the full prompt.",
+     "what": "arXiv preprint.",
+     "why": "KV cache dominates long-context memory.",
+     "next": "Integration in serving engines.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "FitKV"
+     ],
+     "evidence": [
+      {
+       "item_id": "d39b2546859480cc",
+       "url": "https://arxiv.org/abs/2612.17470",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.model-tooling",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.agent-frameworks",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.adoption",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.high-impact-projects",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Blood compiler and docs release next week",
+  "S-CORE 1.0 due 15 Dec"
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Physics First Exam tests whether frontier agents can run physics experiments",
+     "summary": "arXiv paper argues existing agent evaluations focus on theory or idealized simulators and asks if agents can conduct real experiments.",
+     "what": "A benchmark for agents performing foundational physics experiments.",
+     "why": "Moves agent evaluation beyond textbook problems.",
+     "next": "Reported results on frontier agents.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "354c8c2764f5f2c0",
+       "url": "https://arxiv.org/abs/2612.17605",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "research.physics"
+    },
+    {
+     "headline": "Ai2 opens paid 2027 research internship",
+     "summary": "Global South Opportunities lists a paid open-AI research internship at Ai2 in the USA (headline only).",
+     "what": "Ai2 internship listing.",
+     "why": "Entry route into open AI research.",
+     "next": "Check deadline.",
+     "importance": 2,
+     "event_type": "OPPORTUNITY",
+     "entities": [
+      "Allen Institute for AI"
+     ],
+     "evidence": [
+      {
+       "item_id": "6707ce8231fa0dfe",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydm8wMmlkX0tPak9FZFdodWU4QUlaWXRFRDhVSURWOUYxT1dYMkl5Tk1Jb1ZkX1BidFNRMzgxMGhFVkdwNUkwdEk1WThQV25wSDExTEs5Z2VqYXR4NjgwbzU1Y01lLWM?oc=5",
+       "source": "Global South Opportunities"
+      }
+     ],
+     "thread": {
+      "id": "ai2-internship-2027",
+      "title": "Ai2 internship",
+      "before": "13 Dec: Ai2 opens paid 2027 internship",
+      "today": "Listing re-surfaced",
+      "next": "Application deadline"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Position paper argues language models need their own computer science",
+     "summary": "arXiv paper proposes a 'Computer Science of Language Models' and identifies seven fundamental differences from traditional CS.",
+     "what": "Position paper calls for a distinct theory for LMs.",
+     "why": "Challenges complexity-theory framing of LMs.",
+     "next": "Community response.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "37743c9b0f581768",
+       "url": "https://arxiv.org/abs/2612.17472",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Paper lays algebraic foundations for a geometry of possible languages",
+     "summary": "arXiv article introduces a formal theory of language geometry and leaves optimization procedures open.",
+     "what": "Theoretical framework for language structure.",
+     "why": "Formal basis for linguistic theory.",
+     "next": "Follow-up on optimization part.",
+     "importance": 1,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "0b0eff62c105bc17",
+       "url": "https://arxiv.org/abs/2612.17492",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.medicine",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Simplified transplant protocol reports 96.2% survival in children with thalassaemia",
+     "summary": "Multi-centre study of 176 children under 14 from five countries (2022-2025) using matched sibling donor transplants with commonly available medicines. Single source.",
+     "what": "Study reports 96.2% overall survival.",
+     "why": "Suggests cheaper protocols can match complex ones.",
+     "next": "Wider adoption and longer follow-up.",
+     "importance": 3,
+     "event_type": "RESEARCH_FINDING",
+     "entities": [
+      "Thalassaemia"
+     ],
+     "evidence": [
+      {
+       "item_id": "e9576f2af0920c22",
+       "url": "https://www.thehindu.com/news/national/karnataka/simplified-bone-marrow-transplant-protocol-reports-962-survival-in-children-with-thalassaemia/article71791843.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Biomedical text corpus released to interpret clinical vision-language models",
+     "summary": "arXiv dataset compiles biomedical imaging phrases for TextSpan-style interpretation of VLMs.",
+     "what": "New dataset for explainability.",
+     "why": "Addresses opacity of clinical VLMs.",
+     "next": "Adoption by interpretability work.",
+     "importance": 1,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "e612dc10a842f188",
+       "url": "https://arxiv.org/abs/2612.17478",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Proof: local energy dissipation cannot thermalize most interacting quantum systems",
+     "summary": "arXiv paper proves strictly local dissipation, positive dynamics and exact global thermalization are incompatible for almost all interacting quantum systems.",
+     "what": "No-go result on thermalization.",
+     "why": "Limits dissipative state-preparation schemes.",
+     "next": "Response from the quantum community.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "256d82e2b80c3424",
+       "url": "https://arxiv.org/abs/2612.17690",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Monitored Clifford matchgate circuits show strong-to-weak symmetry breaking",
+     "summary": "Any finite dephasing rate turns the critical entangling phase into an SWSSB phase of fermion parity.",
+     "what": "Phase result for monitored circuits.",
+     "why": "Clarifies mixed-state phases.",
+     "next": "Further studies.",
+     "importance": 1,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "e0f9bb6d8d982763",
+       "url": "https://arxiv.org/abs/2612.17818",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Non-Markovian treatment of two-photon emission in structured baths",
+     "summary": "arXiv paper goes beyond Born-Markov treatment of two-photon emission and bound states.",
+     "what": "Theory of enhanced two-photon emission.",
+     "why": "Relevant to photonic devices.",
+     "next": "Experimental tests.",
+     "importance": 1,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "6e85a159d4852dd4",
+       "url": "https://arxiv.org/abs/2612.17602",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Chinese study puts developed countries' 'climate debt' to China at up to US$25 trillion",
+     "summary": "Researchers' accounting model says historical emissions, about half from the US, intruded on China's carbon space for 64 years, costing up to US$25.24 trillion. Single source.",
+     "what": "New accounting model for historical climate responsibility.",
+     "why": "Feeds climate-finance negotiation arguments.",
+     "next": "Peer response and policy use.",
+     "importance": 3,
+     "event_type": "RESEARCH_FINDING",
+     "entities": [
+      "China",
+      "United States"
+     ],
+     "evidence": [
+      {
+       "item_id": "3691b8f096cc6825",
+       "url": "https://www.scmp.com/news/china/science/article/3377717/us-and-developed-countries-owe-china-us25-trillion-climate-debt-finds-study",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Global fossil fuel emissions falling, with a catch",
+     "summary": "Science Daily headline says fossil emissions are finally falling but with caveats (headline only).",
+     "what": "Emissions decline reported.",
+     "why": "Tracks global emissions trend.",
+     "next": "Details of the caveat.",
+     "importance": 2,
+     "event_type": "RESEARCH_FINDING",
+     "entities": [
+      "Global Carbon Project"
+     ],
+     "evidence": [
+      {
+       "item_id": "6b18fe8c04354ca6",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OWVVmRWlwSzlOc1g3SG5xdm1HamdUOFJJTDZjNFpXSE5Wa2Z1dk9zZnZ0S1IxV1F5TWdsekdOVXJweFlLRS1sQ2xkVlk3SFpqdi0zdllSeGkxVzZZNjJsUnZlaXlTenZPT2JuaG9RYw?oc=5",
+       "source": "Science Daily"
+      }
+     ],
+     "thread": {
+      "id": "fossil-emissions-falling",
+      "title": "Fossil emissions falling",
+      "before": "13 Dec: Science Daily headline on falling emissions",
+      "today": "Re-surfaced",
+      "next": "Full findings"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RAG study separates answer correctness from verifiable citations for engineering standards",
+     "summary": "In a 2x2 Qwen3-14B experiment, strict answer correctness with RAG was 83% (base) and 80% (SFT), showing correct answers do not guarantee verifiable citations.",
+     "what": "Controlled experiment on RAG provenance.",
+     "why": "Citation reliability matters for engineering use.",
+     "next": "Replication on other models.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Qwen3-14B"
+     ],
+     "evidence": [
+      {
+       "item_id": "f7948475f7459c62",
+       "url": "https://arxiv.org/abs/2612.17422",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "MIT professors build National Engineering Institute for a new affordable university",
+     "summary": "Nonprofit NEI, led by Sanjay Sarma on leave from MIT, plans a stackable, hands-on engineering education model; board includes Joseph Aoun.",
+     "what": "New engineering university effort.",
+     "why": "Targets engineer shortage.",
+     "next": "Launch details.",
+     "importance": 2,
+     "event_type": "ORGANIZATION_ACTION",
+     "entities": [
+      "MIT",
+      "Sanjay Sarma",
+      "NEI"
+     ],
+     "evidence": [
+      {
+       "item_id": "abe577640bc13a82",
+       "url": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.breakthroughs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "LLM-guided search turns 2D chemical probing into 3D RNA ensembles",
+     "summary": "arXiv paper uses autonomous LLM-guided search to build 3D RNA tertiary ensembles, given only ~2,000 RNA structures in the PDB.",
+     "what": "Method for RNA structure modelling.",
+     "why": "Could help RNA-targeting drug design.",
+     "next": "Independent validation.",
+     "importance": 3,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "a33fa7ccbe49cb66",
+       "url": "https://arxiv.org/abs/2612.17689",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-do_vUSMnJqw",
+   "url": "https://www.youtube.com/watch?v=do_vUSMnJqw",
+   "channel": "Machine Learning Street Talk",
+   "title": "Empty Mazes Break Reasoning Models - Subbarao Kambhampati",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Models trained on 30x30 mazes fail on empty mazes where A* goes straight from S to G",
+    "They fill the context with tokens and give wrong answers",
+    "Token length reflects distance from training distribution, not problem difficulty"
+   ]
+  },
+  {
+   "item_id": "yt-jjFPwswzZGg",
+   "url": "https://www.youtube.com/watch?v=jjFPwswzZGg",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why Do a PhD in the Age of AI? Phillip Isola",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Everyone gets the same agents up to what they can pay for",
+    "Advantage comes from what you have in your head",
+    "A PhD can be for the love of the game"
+   ]
+  },
+  {
+   "item_id": "yt-YhjEZ2zoChE",
+   "url": "https://www.youtube.com/watch?v=YhjEZ2zoChE",
+   "channel": "Machine Learning Street Talk",
+   "title": "What Epiplexity Actually Measures - Andrew Gordon Wilson",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Epiplexity is structural information a computationally bounded learner can extract",
+    "Unlike Shannon or Kolmogorov measures it is observer dependent",
+    "Approximated by area under the training loss curve above the final loss"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Reaction to the CSLM position paper"
+ ]
+}

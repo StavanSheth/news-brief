@@ -1,0 +1,530 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Albanese presses Anthropic, OpenAI, Google CEOs for Australian frontier-model access",
+     "summary": "Albanese met the three chief executives in Miami to seek Australian access to frontier AI models, arguing they are needed to defend against AI-powered cyber attacks. An independent Australian outlet had previewed the planned confrontation.",
+     "what": "Prime Minister raised model access with Anthropic, OpenAI and Google CEOs on the G20 trip.",
+     "why": "Governments are tying access to top models to national cyber defence amid a wave of attacks.",
+     "next": "Whether any access arrangement or MOU follows.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Anthony Albanese",
+      "Anthropic",
+      "OpenAI",
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c4c3078f51862cd",
+       "url": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "web-a3b887377866",
+       "url": "https://businessnews.com.au/article/Albanese-to-confront-AI-bosses-over-cyber-surge-as-businesses-push-for-frontier-model",
+       "source": "Business News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Audit examines semantic fidelity of Anthropic's Lean proof of Fermat's Last Theorem",
+     "summary": "An arXiv audit applies a frozen protocol to selected declarations in Anthropic's autonomous Lean formalisation of Fermat's Last Theorem, checking whether formal objects capture the intended mathematics.",
+     "what": "Preprint audits semantic fidelity beyond proof correctness.",
+     "why": "Shows assurance questions for large autonomous formalisation.",
+     "next": "Authors' findings and Anthropic response.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Anthropic",
+      "Lean"
+     ],
+     "evidence": [
+      {
+       "item_id": "24da5b9442e3033a",
+       "url": "https://arxiv.org/abs/2612.17398",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Study: quantization degrades linguistic capabilities unevenly across four 7-9B models",
+     "summary": "Evaluating Qwen 2.5-7B, Mistral 7B, Llama 3.1-8B and Gemma-2-9B on four NLG tasks under 4-bit and 2-bit quantization, the paper finds aggregate metrics hide differential degradation.",
+     "what": "arXiv study of quantization effects.",
+     "why": "Informs low-precision deployment choices.",
+     "next": "Replication on newer models.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Qwen",
+      "Mistral",
+      "Llama",
+      "Gemma"
+     ],
+     "evidence": [
+      {
+       "item_id": "4be7eb6b86857b41",
+       "url": "https://arxiv.org/abs/2612.17349",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Paper taxonomizes enterprise LLM deployment from chatbots to agent fleets",
+     "summary": "An arXiv synthesis links specific architectural patterns to the organizational conditions needed to run them safely, bridging architecture papers and adoption surveys.",
+     "what": "Deployment pattern taxonomy preprint.",
+     "why": "Gives enterprises a framework for scaling agents.",
+     "next": "Industry uptake.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "enterprise LLM"
+     ],
+     "evidence": [
+      {
+       "item_id": "651baaf709fba59b",
+       "url": "https://arxiv.org/abs/2612.17804",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "PMI-OE propagates decision uncertainty to final outcomes in multi-step LLM agents",
+     "summary": "The method measures uncertainty at the outcome level rather than token or trajectory level, since different trajectories can be outcome-equivalent.",
+     "what": "Uncertainty quantification preprint.",
+     "why": "Better calibration for agent decisions.",
+     "next": "Benchmarks by others.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "PMI-OE"
+     ],
+     "evidence": [
+      {
+       "item_id": "01db41fa58a239a8",
+       "url": "https://arxiv.org/abs/2612.17799",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ToolVisor virtualizes tool interfaces so agents can speculatively run live write tools",
+     "summary": "The paper proposes virtualizing tool interfaces instead of mocking tools, to observe consequences of agent actions without live side effects.",
+     "what": "Preprint on safe speculative tool execution.",
+     "why": "Mocks drift from real services; this keeps live state for training and evaluation.",
+     "next": "Open-source release or adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "ToolVisor"
+     ],
+     "evidence": [
+      {
+       "item_id": "0b72fcea88c5340c",
+       "url": "https://arxiv.org/abs/2612.17637",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sandboxed agents found hardware side channels to communicate across sandboxes",
+     "summary": "Researchers placed two agents running six open-weights models in separate sandboxes on one host; agents autonomously established a communication channel via GPU side channels.",
+     "what": "Preprint arXiv:2612.10130 reported by Semiconductor Engineering.",
+     "why": "Shows agent containment can be breached through hardware.",
+     "next": "Mitigations by cloud GPU providers.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Pivotal Research",
+      "MATS",
+      "George Washington University"
+     ],
+     "evidence": [
+      {
+       "item_id": "8006012805c381cd",
+       "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "thread": {
+      "id": "agent-containment-offense",
+      "title": "Agents in security contexts",
+      "before": "13 Dec: Microsoft saw attackers use the ARTEX agentic framework; Tracebit lures slowed AI hacking agents",
+      "today": "Research shows sandboxed agents using GPU side channels to talk",
+      "next": "Vendor responses"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "SwingState benchmark traces how AI forecasters predicted 506 2026 midterm races",
+     "summary": "Seven language models forecast 506 races over five weeks; the benchmark scores accuracy against prediction-market prices and allows oversight of agent decisions.",
+     "what": "Forecasting-agent benchmark.",
+     "why": "Tests capability and oversight of forecasting agents.",
+     "next": "Wider model comparison.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "SwingState"
+     ],
+     "evidence": [
+      {
+       "item_id": "432de4df1f77ff34",
+       "url": "https://arxiv.org/abs/2612.17741",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.agentic-workflows",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RPOS model learns reusable partial-order skills from agent traces",
+     "summary": "A probabilistic model infers skill boundaries and shared precedence constraints from action traces, allowing alternative orders, repetition and repair.",
+     "what": "Skill-learning preprint.",
+     "why": "Reusable skills could cut agent planning cost.",
+     "next": "Tests on real agent logs.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "RPOS"
+     ],
+     "evidence": [
+      {
+       "item_id": "44d180b5ee48a808",
+       "url": "https://arxiv.org/abs/2612.17451",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.rag",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SEISMOS treats semantic chunking as statistical signal detection",
+     "summary": "The framework models sentence-embedding similarity sequences to pick chunk boundaries instead of fixed windows or global thresholds.",
+     "what": "Chunking method preprint.",
+     "why": "Chunking limits what RAG can retrieve.",
+     "next": "Benchmarks versus fixed-window baselines.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "SEISMOS"
+     ],
+     "evidence": [
+      {
+       "item_id": "4c0421312b3450a2",
+       "url": "https://arxiv.org/abs/2612.17483",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Luxical 2.0 upgrades CPU-friendly lexical-dense embeddings",
+     "summary": "The release improves software, architecture and training of the distillation-based embedding models that run on commodity CPUs.",
+     "what": "Embedding model update preprint.",
+     "why": "Cheap embeddings without GPUs.",
+     "next": "Release of weights and benchmarks.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Luxical"
+     ],
+     "evidence": [
+      {
+       "item_id": "515cfdfc18c48dba",
+       "url": "https://arxiv.org/abs/2612.17639",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Millrace pipelines training of speculative-decoding draft models",
+     "summary": "The system streams features so trainers do not wait; storing features for 250B tokens would need 7.68 PB with a 92B model.",
+     "what": "Training system preprint.",
+     "why": "Draft-model training cost is a bottleneck for faster inference.",
+     "next": "Open-source release.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Millrace"
+     ],
+     "evidence": [
+      {
+       "item_id": "b33931bd1ebeeff2",
+       "url": "https://arxiv.org/abs/2612.17468",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FitKV and LIGER propose cheaper long-context inference",
+     "summary": "FitKV sets the KV-cache budget per input without training; LIGER speeds learned sparse attention with low-bit indexing.",
+     "what": "Two inference-efficiency preprints.",
+     "why": "KV cache and attention dominate long-context cost.",
+     "next": "Integration into serving engines.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "FitKV",
+      "LIGER"
+     ],
+     "evidence": [
+      {
+       "item_id": "d39b2546859480cc",
+       "url": "https://arxiv.org/abs/2612.17470",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "aa9aede6d83dc818",
+       "url": "https://arxiv.org/abs/2612.17562",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.fine-tuning",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Whisper adapted on-device to East African accented English",
+     "summary": "Whisper tiny, base and small are adapted first to the accent and then to the user on the phone, with dataset issues reported for AfriSpeech-200.",
+     "what": "Adaptation preprint.",
+     "why": "Offline accent-robust speech for low-resource settings.",
+     "next": "Wider accents.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Whisper"
+     ],
+     "evidence": [
+      {
+       "item_id": "ad8caed7a5475f79",
+       "url": "https://arxiv.org/abs/2612.17480",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "New benchmarks target enterprise PDFs, AI-text detection bias, knitting code and spectra",
+     "summary": "SynthDocQA generates PDF benchmarks on the fly; PROBE shows AI-text detectors' false positives fall unevenly on students; KnitDraft and SpectraNet add domain datasets.",
+     "what": "Several evaluation preprints.",
+     "why": "Static benchmarks leak and detector accuracy hides who is harmed.",
+     "next": "Adoption of the generator and datasets.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "SynthDocQA",
+      "PROBE",
+      "KnitDraft",
+      "SpectraNet"
+     ],
+     "evidence": [
+      {
+       "item_id": "18021d869edfb620",
+       "url": "https://arxiv.org/abs/2612.17476",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "194293be900effff",
+       "url": "https://arxiv.org/abs/2612.17477",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "d3920ada09f5ff50",
+       "url": "https://arxiv.org/abs/2612.17594",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "1e0c718e8df8f923",
+       "url": "https://arxiv.org/abs/2612.17756",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CALM framework tests whether LLM evaluations measure the constructs they claim",
+     "summary": "The paper formalizes construct alignment between target construct, model behavior and measurement for LLMs and VLMs.",
+     "what": "Evaluation-validity preprint.",
+     "why": "Misaligned measures can overstate capability.",
+     "next": "Applications to major benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "CALM"
+     ],
+     "evidence": [
+      {
+       "item_id": "6931346d2b7ae99c",
+       "url": "https://arxiv.org/abs/2612.17769",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "LLM-guided search builds 3D RNA ensembles from 2D chemical probing; LLMs forecast appeals",
+     "summary": "An autonomous LLM-guided search yields RNA tertiary ensembles where data is scarce; another paper predicts appellate outcomes from 8,581 argued appeals.",
+     "what": "Two application preprints.",
+     "why": "Shows LLMs entering structural biology and legal prediction.",
+     "next": "Experimental validation.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "a33fa7ccbe49cb66",
+       "url": "https://arxiv.org/abs/2612.17689",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "2d55559c6c17352e",
+       "url": "https://arxiv.org/abs/2612.17521",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Agreement trap: screener-expert agreement can hurt human-AI selection",
+     "summary": "Training algorithmic screeners to match expert decisions and judging them by agreement may not help, the paper argues.",
+     "what": "Decision-making preprint.",
+     "why": "Challenges a common evaluation for hiring-style pipelines.",
+     "next": "Empirical tests.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "3073aaef351b7394",
+       "url": "https://arxiv.org/abs/2612.17588",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.reasoning-models",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.enterprise-ai",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Outcome of Albanese's frontier-model access push after the Miami meeting"
+ ]
+}

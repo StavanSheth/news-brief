@@ -1,0 +1,146 @@
+{
+ "domain": "conferences",
+ "micro_topics": [
+  {
+   "micro_topic": "conferences.neurips",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NeurIPS 13 Dec workshops cover agent testing and benchmark trust",
+     "summary": "Digg headlines say organizers announced a 13 Dec workshop on testing AI agents beyond one right answer and an 'Evals for evals' roundtable on whether benchmarks can be trusted. Headline-only, single source.",
+     "what": "Two NeurIPS sessions on AI evaluation were announced for 13 Dec.",
+     "why": "Shows evaluation reliability is a live conference theme.",
+     "next": "Look for workshop outputs and papers on agent evals.",
+     "importance": 2,
+     "event_type": "CONFERENCE_EVENT",
+     "entities": [
+      "NeurIPS"
+     ],
+     "evidence": [
+      {
+       "item_id": "8c0997862c188e92",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1acHdnLV9ZaENmel9Sa253WUk4SVY4X1NMbERuejRGV21GeE1oY01OQndxb2VpT1ItNTFRa0M5YjE4QQ?oc=5",
+       "source": "Digg"
+      },
+      {
+       "item_id": "9b7a274914da0981",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5jTENSamx1Z1ktSFJrR3NtdjgzeElfSnh6cGU5NHFjSHkzTi1qQnhSQkQtcnAtdVZWSC1FWGZBcHY0Zw?oc=5",
+       "source": "Digg"
+      }
+     ],
+     "thread": {
+      "id": "neurips-2026-workshops",
+      "title": "NeurIPS workshops",
+      "before": "13 Dec: workshops on agent testing and benchmark trust announced",
+      "today": "Same items re-surfaced in the 14 Dec window",
+      "next": "Workshop outcomes"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "conferences.major-industry-events",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India plans large delegation to WEF Davos meeting",
+     "summary": "BusinessLine says chief ministers and CEOs from India will have a big presence at Davos (headline only, single source).",
+     "what": "India is sending state leaders and business heads to WEF.",
+     "why": "Signals India's investment outreach at Davos.",
+     "next": "Delegation list and announcements at the meeting.",
+     "importance": 2,
+     "event_type": "CONFERENCE_EVENT",
+     "entities": [
+      "WEF",
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "160d0faa53beddd0",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2tPQ1o2WUJ4dUwyUHZzMGpYVEc1NmhfcHlCWG52bmhJa2R0S0RyM0tNQlRYZE44cDUtckwxR0RPMlJsZzRNX0MxLVMxWG9Ja05PNTNQcldHSlJNeGt6MFVyRloxWkJFYVk0MDNEb1lwTXNpSE55RWxRZ3RPWFI5OERLYWp5cVQ3NzY0bUtlVUQ5VGo2aVo2bzJueVY5ZWg5amJOYzAwdHdlNjdCbTl2TVJFczhZOWJNNm9TOWxienhUUnNtVmfSAcwBQVVfeXFMTUFnZ0t5U3pSN0llaHpBVDNaazJUX3FtU3BfY2VpV2tKQU1Wdms1NENVRFc0R1RKajV5YVF5bWVsQXpwU1NWM3BpdzlFUXlkUUhCdy1CSWFmVl9kTERhbzBoZHlSQ2ZUR1RreWRCWVQ3OTZ6Qm9nNVJRNVJPVFkzN2dPb0xYTklYSlBuaGw1aWV3Vi11Sk9NLUpDZ3pPVUFYSEFDalNvZkpwYk05MTZLcmRzYUVVOXB6OVZoWndCamJpOWQtTzZ1YTlndHc5?oc=5",
+       "source": "BusinessLine"
+      }
+     ],
+     "thread": {
+      "id": "india-wef-davos",
+      "title": "India at WEF Davos",
+      "before": "13 Dec: India plans large delegation",
+      "today": "Item re-surfaced",
+      "next": "Delegation details"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-3fLoCBW7N5Q",
+   "url": "https://www.youtube.com/watch?v=3fLoCBW7N5Q",
+   "channel": "AWS Events",
+   "title": "Security leverage at AI velocity: the operating model shift",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Coding agents open many pull requests, so scanner findings still needing human verdicts create a speed gap",
+    "Threat actors exploit new vulnerabilities same day, sometimes in minutes",
+    "Proposes a new operating model across threat modeling, vulnerability management and pen testing",
+    "Shows how to test an agentic security tool against your own historical fixed findings"
+   ]
+  },
+  {
+   "item_id": "yt-BHxlpZO3qBI",
+   "url": "https://www.youtube.com/watch?v=BHxlpZO3qBI",
+   "channel": "AWS Events",
+   "title": "From proofs to production: Neurosymbolic AI and provable security",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Talk centers on Amazon's neurosymbolic AI, referencing the Greenlight announcement in the keynote",
+    "Covers the history of splitting machine learning and automated reasoning, now converging",
+    "Cites agentic AI investment as the driver"
+   ]
+  },
+  {
+   "item_id": "yt-epzti2y1kVA",
+   "url": "https://www.youtube.com/watch?v=epzti2y1kVA",
+   "channel": "AWS Events",
+   "title": "Architect resilient, multi-region workforce access on AWS",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Most customers have a DR plan for applications but not for admins signing in",
+    "Walks through what can break on a bad day and the order of a recovery path"
+   ]
+  },
+  {
+   "item_id": "yt-gBE4ynBAvnM",
+   "url": "https://www.youtube.com/watch?v=gBE4ynBAvnM",
+   "channel": "AWS Events",
+   "title": "From our Agents to yours: Build, Optimize and Certify",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Speaker built an MCP server with 18 tools to automate AWS certification exam question drafting and review",
+    "Covers production lessons including OpenTelemetry wiring"
+   ]
+  },
+  {
+   "item_id": "yt-jZG1c8tHN98",
+   "url": "https://www.youtube.com/watch?v=jZG1c8tHN98",
+   "channel": "AWS Events",
+   "title": "Building production AI agents on AWS: compute, security, state, and cost",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "300-level session on serverless agents: compute choices, defense in depth, durable state, cost",
+    "Uses a storefront analyst agent case study for 50,000 merchants"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "NeurIPS workshop outputs on agent evaluation"
+ ]
+}

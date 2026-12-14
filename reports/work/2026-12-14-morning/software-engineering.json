@@ -1,0 +1,261 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Azure outage hits storage, VMs and databases across regions; 80% of VMs restored",
+     "summary": "Microsoft says about 80% of affected virtual machines are recovered after multi-region disruption on Monday; an IndiGo flight was cancelled and three delayed.",
+     "what": "Multi-region Azure disruption continued Monday.",
+     "why": "Cloud outage had real-world knock-on effects on aviation.",
+     "next": "Root-cause statement and full recovery.",
+     "importance": 4,
+     "event_type": "INCIDENT_OR_OUTAGE",
+     "entities": [
+      "Microsoft Azure",
+      "IndiGo"
+     ],
+     "evidence": [
+      {
+       "item_id": "76b034e8ae6396a0",
+       "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-azure-outage-disrupts-cloud-services-across-multiple-regions-80-of-affected-vms-restored/articleshow/136714130.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "f86754c50c84e76f",
+       "url": "https://www.thehindu.com/news/national/kerala/microsoft-azure-outage-indigo-flight-from-thiruvananthapuram-to-chennai-cancelled-three-delayed/article71812758.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "microsoft-365-azure-outages",
+      "title": "Microsoft cloud outages",
+      "before": "13 Dec: Microsoft 365 weekend outage resolved",
+      "today": "Azure outage across regions affects storage, VMs, databases",
+      "next": "Post-incident report"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "CloudFront peaked at 122 Tbps, 4x normal, during GTA VI launch",
+     "summary": "AWS says CloudFront delivered large parts of the 200+ GB game download, plus Twitch and IVS video traffic.",
+     "what": "InfoQ and a second outlet report the AWS figures.",
+     "why": "Shows CDN capacity under a record launch.",
+     "next": "AWS technical write-ups.",
+     "importance": 2,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Amazon CloudFront",
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "963e9c0b65eb0de9",
+       "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      },
+      {
+       "item_id": "ac79e43a93d0aa67",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGxXNk1PUG9RT0VRQnlhb3E1eURMRUZIYUZYMHZjeWcwcDhLRmxwcGt1V0h4MEUzY01jTUs0TjhDY3E0ZkFrUUFreWJHOExfNGtXY2o2UGNTVjN3aThRamhSclBYaTBQQXBhZlYxQS15R0tlWGVlWjJWS3hYWDdrRFZIa0U5YzNJcERQWGlxYjFMOVU?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "thread": {
+      "id": "cloudfront-gta-vi",
+      "title": "CloudFront GTA VI traffic",
+      "before": "13 Dec: CloudFront peaked at 122 Tbps",
+      "today": "InfoQ adds detail on traffic mix",
+      "next": "AWS write-ups"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Blood memory-safe systems language posts benchmarks against Rust, C and Go",
+     "summary": "Its site claims its ripgrep port is 1.15x faster on literal 'fn ' search, with the compiler and docs due next week.",
+     "what": "Hacker News front-page project announcement; vendor benchmarks.",
+     "why": "Another entrant in memory-safe systems languages.",
+     "next": "Compiler and docs release next week.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Blood"
+     ],
+     "evidence": [
+      {
+       "item_id": "24e438863572decb",
+       "url": "https://blood-lang.org/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Essay argues Rust must decentralize amid AI reimplementations",
+     "summary": "Part 4 of a series on what Rust should do about AI reimplementations, drawing on OSS funding and LLM incentives.",
+     "what": "Blog essay by jyn.",
+     "why": "Debates open-source governance under LLM pressure.",
+     "next": "Community response.",
+     "importance": 2,
+     "event_type": "OPINION",
+     "entities": [
+      "Rust"
+     ],
+     "evidence": [
+      {
+       "item_id": "895a7d965e81d044",
+       "url": "https://jyn.dev/rust-needs-to-decentralize/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.frontend",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Edge and Chromium ship Web Install API for easier PWA installs",
+     "summary": "Microsoft Edge team describes work with Chromium to simplify discovery and installation of web apps.",
+     "what": "Edge blog post surfaced on Hacker News.",
+     "why": "Lowers friction for PWAs.",
+     "next": "Rollout in Chrome and Edge.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Microsoft Edge",
+      "Chromium"
+     ],
+     "evidence": [
+      {
+       "item_id": "15988a42b9f8dcfb",
+       "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "web-install-api",
+      "title": "Web Install API",
+      "before": "13 Dec: Edge and Chromium ship Web Install API",
+      "today": "Blog detail resurfaces",
+      "next": "Wider browser support"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "DuckDB Scales runs one DuckDB query across many nodes, in preview on Athena",
+     "summary": "DuckLabs' extension keeps DuckDB's SQL dialect; open-source release is planned. Single source.",
+     "what": "InfoQ report.",
+     "why": "Brings distributed analytics to DuckDB users.",
+     "next": "Open-source release.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "DuckLabs",
+      "DuckDB",
+      "Amazon Athena"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b871449393dd42a",
+       "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RScode rebuilds VS Code 1.150.0 as a native Rust app on GPUI",
+     "summary": "Workbench and editor are Rust; extensions run unchanged in VS Code's extension host on Bun.",
+     "what": "GitHub project on Hacker News.",
+     "why": "Native VS Code alternative.",
+     "next": "Benchmarks.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "RScode",
+      "VS Code"
+     ],
+     "evidence": [
+      {
+       "item_id": "bcb9c709c69edb73",
+       "url": "https://github.com/rokartur/rscode",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.ci-cd"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "KDE previews Plasma 6.9; X.Org input drivers get first updates in years",
+     "summary": "Plasma 6.9 adds sticky note colors, Bluetooth auto-reconnect and a redesigned time zone map; X.Org input drivers gain Meson builds.",
+     "what": "Wisevoter headlines.",
+     "why": "Desktop Linux stack activity.",
+     "next": "Plasma 6.9 release.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "KDE",
+      "X.Org"
+     ],
+     "evidence": [
+      {
+       "item_id": "21f0b7faa0fddf75",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wMUVBQVhaSjFIY2dBMjA1MTMzS2QzVi05d1NBQ3lpZFE4MXFfREx6eXJpS0VBbkphYUFoMUxpaGtlaG52UmVySXZfa290S2NDZnI5YmZCcDdISTNnRnFHQXNPcENFZU5RWE5zTXdYbF90ZEJDR3lNY093Zw?oc=5",
+       "source": "Wisevoter"
+      },
+      {
+       "item_id": "9c23b5010a27cf51",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlBYS01YTFl4VWNpY3pDcUNtc3FsaXlSTGNJdjVEM1BFRHFodGZOUEpLSjdrazBfLVZHNVVXX2c5WTJlYjdOY2dvZmpyVDhiemFhUFhQbWF5eEpfRjU5YTJjN2YxUTAxbUFJcFZLWU90bGZsVVBhQVdlY1RTZnpLbVg4QQ?oc=5",
+       "source": "Wisevoter"
+      }
+     ],
+     "thread": {
+      "id": "kde-plasma-6-9",
+      "title": "KDE Plasma 6.9 and X.Org",
+      "before": "13 Dec: KDE previews Plasma 6.9; X.Org drivers updated",
+      "today": "Weekly roundups repeat",
+      "next": "Plasma 6.9 release"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Azure post-incident report",
+  "Plasma 6.9 release"
+ ]
+}

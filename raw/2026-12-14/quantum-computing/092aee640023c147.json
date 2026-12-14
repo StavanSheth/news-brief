@@ -1,0 +1,26 @@
+{
+ "id": "092aee640023c147",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.17727",
+ "title": "An efficient quantum Fourier transform over $SU(2)$",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-14T05:00:00+00:00",
+ "fetched_at": "2026-12-14T05:11:41+00:00",
+ "summary": "arXiv:2612.17727v1 Announce Type: new Abstract: We give a quantum Fourier transform over $SU(2)$ whose gate count is polylogarithmic in the degree cutoff and in the inverse error. The input is a function on $SU(2)\\cong S^3$ of degree at most $D$, sampled on a grid, and the output is the state $\\sum_{j,m,n}c^j_{mn}|2j,2m,2n\\rangle$ of its coefficients in the normalized Wigner $D$-functions. For error $\\epsilon$, the circuit uses $\\text{poly}(\\log(D),\\log(1/\\epsilon))$ quantum gates. As applications of this construction, we obtain circuits with polylogarithmic gate counts for the quantum Jacobi and Hahn transforms with integer parameters, for evolution under the trigonometric P\\\"oschl--Teller Hamiltonians, for the Clebsch--Gordan transform and Schur transforms with polylogarithmic depth, and for spherical harmonic transforms on spheres of every dimension. These results substantially further the study of quantum algorithms for orthogonal polynomial transforms, and resolve open questions p",
+ "text": "Quantum Physics\n  [Submitted on 10 Dec 2026]\nTitle:An efficient quantum Fourier transform over $SU(2)$\nView PDF HTML (experimental)\n            Abstract:We give a quantum Fourier transform over $SU(2)$ whose gate count is polylogarithmic in the degree cutoff and in the inverse error. The input is a function on $SU(2)\\cong S^3$ of degree at most $D$, sampled on a grid, and the output is the state $\\sum_{j,m,n}c^j_{mn}|2j,2m,2n\\rangle$ of its coefficients in the normalized Wigner $D$-functions. For error $\\epsilon$, the circuit uses $\\text{poly}(\\log(D),\\log(1/\\epsilon))$ quantum gates. As applications of this construction, we obtain circuits with polylogarithmic gate counts for the quantum Jacobi and Hahn transforms with integer parameters, for evolution under the trigonometric Pöschl--Teller Hamiltonians, for the Clebsch--Gordan transform and Schur transforms with polylogarithmic depth, and for spherical harmonic transforms on spheres of every dimension. These results substantially further the study of quantum algorithms for orthogonal polynomial transforms, and resolve open questions posed by Low (2007) and by Prakash, Sureshbabu, Herman, and Chakrabarti (2026). Using the hydrogen atom as an intermediate system, we map normalized Wigner $D$-function to a single number state of four harmonic oscillators, with occupation numbers $j\\pm m$ and $j\\pm n$, which are then read out using quantum Hermite transform.\n    \nCurrent browse context:\nquant-ph\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "2420dc3df2412acb",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

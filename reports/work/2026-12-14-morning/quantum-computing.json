@@ -1,0 +1,327 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "New decoder papers target faster quantum error correction",
+     "summary": "PanDEMonium uses parallel perturbed detector error models; a recurrent neural decoder for surface codes targets FPGA deployment; another paper decodes planar stabilizer codes at full radius.",
+     "what": "Several arXiv preprints.",
+     "why": "Real-time decoding is a bottleneck for fault tolerance.",
+     "next": "Hardware demonstrations.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "PanDEMonium"
+     ],
+     "evidence": [
+      {
+       "item_id": "23c38c19a8576d96",
+       "url": "https://arxiv.org/abs/2612.17800",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "bf39852330ddbab6",
+       "url": "https://arxiv.org/abs/2612.17631",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "d8e8912436409bbd",
+       "url": "https://arxiv.org/abs/2612.17839",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Quantum locally repairable codes built from bicycle codes",
+     "summary": "The paper studies qLRCs derived from bicycle codes.",
+     "what": "arXiv preprint.",
+     "why": "Code design for qLDPC-style architectures.",
+     "next": "Follow-up.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "bicycle codes"
+     ],
+     "evidence": [
+      {
+       "item_id": "2230155bb4efac39",
+       "url": "https://arxiv.org/abs/2612.17450",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Efficient quantum Fourier transform over SU(2) with polylog gate count",
+     "summary": "The paper gives a QFT over SU(2) with gate count polylogarithmic in the dimension.",
+     "what": "arXiv preprint.",
+     "why": "Extends QFT to non-abelian groups.",
+     "next": "Applications.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "SU(2)"
+     ],
+     "evidence": [
+      {
+       "item_id": "092aee640023c147",
+       "url": "https://arxiv.org/abs/2612.17727",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Papers link nonstabilizerness to QAOA hardness and offer unbiased partition-function algorithm",
+     "summary": "Results relate non-stabilizer resources to QAOA problem hardness; another estimates quantum partition functions without the matrix.",
+     "what": "arXiv preprints.",
+     "why": "Clarifies where quantum speedups may exist.",
+     "next": "Numerical tests.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "QAOA"
+     ],
+     "evidence": [
+      {
+       "item_id": "b05e4e3c334e0e36",
+       "url": "https://arxiv.org/abs/2612.17633",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "86344940f7f05e5a",
+       "url": "https://arxiv.org/abs/2612.17359",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Granular aluminum characterized for superconducting circuits",
+     "summary": "Microwave calibration and temperature response compare films grown at room temperature and on cooled substrate.",
+     "what": "arXiv preprint.",
+     "why": "Materials data for superconducting qubit components.",
+     "next": "Device tests.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "granular aluminum"
+     ],
+     "evidence": [
+      {
+       "item_id": "0bdca230df2f5e04",
+       "url": "https://arxiv.org/abs/2612.17653",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum fears keep weighing on Bitcoin as post-quantum upgrade debate continues",
+     "summary": "Outlets report Bitcoin near $40,800 with a record-low fear index, Adam Back backing a SHRINCS plus P-521 upgrade, and Cloudflare's CEO more optimistic about Bitcoin post-quantum plans. Headline-level reports.",
+     "what": "Multiple crypto outlets on quantum and AI risk to Bitcoin.",
+     "why": "Quantum risk is driving market and protocol-upgrade debate.",
+     "next": "Upgrade proposals and Ethereum's Q1 2027 Hegota timetable.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Bitcoin",
+      "Adam Back",
+      "Cloudflare"
+     ],
+     "evidence": [
+      {
+       "item_id": "182e2db52539f63c",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1saVJqVm1FSW1ZUnFwUHhoSWFpdl9tOFNsTVdOczJZWmFrbUlKMEtoZkVVNHh1SGNVNzNaaUNOaHBSdkhWazJ3V0Y4WHMxQzdVV3k1Z0NuSGcwMUw5b0FhZnAydXBnT19HNU1xbVFMak9sRG5PTUE?oc=5",
+       "source": "BigGo Finance"
+      },
+      {
+       "item_id": "56cd78beb497e087",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85NHBnQzBYM1MwdmxoWjZjMW5HQUtEU0RLQThfY202WU0wRV8tN3RGN1Zlb0ZBMlEwbi1ZMVZ3akdZak9MR0VmdS1VTkwzYXU0ZUFQeWNCU2I1RjVFdGcyTWwwdzFJcm1SczBCYzhoVDg2cHlfXzV3cGlpQQ?oc=5",
+       "source": "Crypto News"
+      },
+      {
+       "item_id": "200e3e58a557779f",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBWndVZkNlZk81VEkzX2NVWEpoVmhBX2NPSXZPU3RYZWU1dEV3WHdEWGRCTU5UanpUOWdQVVg2dzNDM0tFRDFBbWNwNXlQUFhtS2F1VnN2SC1oUVU?oc=5",
+       "source": "www.tokenpost.com"
+      },
+      {
+       "item_id": "1488be5d9c135699",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQU1FVUU5MmpJM3A0VXhHOUNCUE16ZUZFYjVmSDBmbnBKMkdJZ0R3ZndMLVZOc0M2QnNMVXZxd2VDUVFUdFNMa3JFUVBCRU1uX21hSGtUUnZ1R053clNOcGlIWEtLS19LZkZaU2xRZlNtWkc5S3JjSHljZWR1WXVxZmdKZ193NjdoVmNVYUp5Wk96YWtoSnRrT2k5Z0NXWDFFLXczdjR0MkpzWVlBOHQ2SmhqLW83WHNfbnByZ1ZoX1pObzNPRldrVVBoaHIzN0FZNTRJ?oc=5",
+       "source": "Dimsum Daily"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Quantum risk and crypto",
+      "before": "09 Dec: Ethereum Foundation makes quantum security top priority",
+      "today": "Bitcoin quantum upgrade debate intensifies",
+      "next": "Upgrade proposals"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Cryptographic characterization of randomness certification",
+     "summary": "The paper characterizes certifying randomness from a single quantum device in cryptographic terms.",
+     "what": "arXiv preprint.",
+     "why": "Underpins certified randomness protocols.",
+     "next": "Follow-up.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "randomness certification"
+     ],
+     "evidence": [
+      {
+       "item_id": "38230768ee46b3fe",
+       "url": "https://arxiv.org/abs/2612.17642",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.government-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Azerbaijan and IonQ sign deal for national quantum computing center",
+     "summary": "Mena FN reports an agreement to establish a national quantum computing center. Single source, headline-level.",
+     "what": "Agreement reported.",
+     "why": "National program with a US vendor.",
+     "next": "Details and funding.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP_OR_DEAL",
+     "entities": [
+      "Azerbaijan",
+      "IonQ"
+     ],
+     "evidence": [
+      {
+       "item_id": "3382d1aea7ba24a3",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLWlTQkFfbzl2MUpjN1p2bzNKVUdGZy10QUFKUmtpLXRHMXAtUmExZF85WmE3UTltVDBhaUowU2ZWS3lQWVpxZXp1NlZFYnpXeDdqZUlYMWRwZ3lBblVyQVNMaFJoTTJMRlJpbHhoaVNpN1JJajA3OGlUZVMycHlfekYwSXdLZGdBOVZBNGJUdzR1WEkyUnRmcEJyN09Mell3czZHSXVPbUFCNlJjZmpkLQ?oc=5",
+       "source": "Mena FN"
+      }
+     ],
+     "thread": {
+      "id": "azerbaijan-ionq",
+      "title": "Azerbaijan IonQ center",
+      "before": "13 Dec: Azerbaijan and IonQ sign deal",
+      "today": "Further coverage",
+      "next": "Funding details"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Theory preprints on thermalization, speed limits and measurement trade-offs",
+     "summary": "Papers show local dissipation generically does not thermalize quantum systems, bound speed limits for weak values, and give optimal joint-measurement error trade-offs.",
+     "what": "arXiv preprints.",
+     "why": "Foundational results.",
+     "next": "Follow-up work.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "256d82e2b80c3424",
+       "url": "https://arxiv.org/abs/2612.17690",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "91b3b712a1aa4c34",
+       "url": "https://arxiv.org/abs/2612.17531",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "8cd5cb44852e8df4",
+       "url": "https://arxiv.org/abs/2612.17628",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Differentiable Ising module and QCeNN-Laya target hybrid quantum-classical neural networks",
+     "summary": "Papers propose a differentiable Ising module for hybrid networks and a quantum-native decision approach for near-term processors.",
+     "what": "arXiv preprints.",
+     "why": "Hybrid ML is a near-term application route.",
+     "next": "Benchmarks.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "QCeNN-Laya"
+     ],
+     "evidence": [
+      {
+       "item_id": "8fbcb86fa157c8ae",
+       "url": "https://arxiv.org/abs/2612.17457",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "fc10855ac768eecb",
+       "url": "https://arxiv.org/abs/2612.17792",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Bitcoin post-quantum upgrade proposals"
+ ]
+}

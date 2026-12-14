@@ -1,0 +1,256 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Woolworths puts cyber-attack hit at $180m in under a week, no restoration timeline",
+     "summary": "Woolworths told the ASX of an estimated $180m hit after the attack took its online portal and internal systems offline; further losses are expected and no restoration date was given. Guardian is the source for the figure; other outlets confirm the outage.",
+     "what": "Cost estimate disclosed to the ASX.",
+     "why": "Largest Australian retail cyber disruption, spreading into produce supply gaps before Christmas.",
+     "next": "Restoration date, ASX updates.",
+     "importance": 4,
+     "event_type": "BREACH_OR_INCIDENT",
+     "entities": [
+      "Woolworths",
+      "ASX"
+     ],
+     "evidence": [
+      {
+       "item_id": "ea85ad9be19635bd",
+       "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "54774f70e33ff5da",
+       "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "web-bcf219c4e0a4",
+       "url": "https://itwire.com/business-it-news/security/woolworths-switches-off-online-shopping-in-australia-and-new-zealand-as-its-cyber-crisis-spreads",
+       "source": "ITWire"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Woolworths cyberattack",
+      "before": "13 Dec: Woolworths shelves empty as fallout continues",
+      "today": "Cost put at $180m; no timeline for systems",
+      "next": "Restoration and customer data findings"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Albanese urges human oversight of AI as Australian cyberattacks escalate",
+     "summary": "Al Jazeera reports Albanese proposed closer cooperation between AI firms and Australian security agencies; opposition says Australia is under cyber siege.",
+     "what": "PM meets AI executives after wave of attacks on companies, banks and departments.",
+     "why": "Links AI governance to national cyber response.",
+     "next": "Agreements with AI firms.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Anthony Albanese"
+     ],
+     "evidence": [
+      {
+       "item_id": "825bf0e02fe5d982",
+       "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Data breaches hit European budget airlines; Jet2 says 23 clients affected via Apexx Global",
+     "summary": "Asharq Al-Awsat and MarketScreener report third-party-linked airline breaches.",
+     "what": "Jet2 customers affected by Apexx Global incident.",
+     "why": "Third-party supply chain risk.",
+     "next": "Further airline disclosures.",
+     "importance": 2,
+     "event_type": "BREACH_OR_INCIDENT",
+     "entities": [
+      "Jet2",
+      "Apexx Global"
+     ],
+     "evidence": [
+      {
+       "item_id": "04eebd5d027e9ff9",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd1NGZFdmMThyQ094YVFSN25RQmdSME80Y0JBZ01namF4SGVuSE1ONjVkeGR2M2lucW9palBhUHZVUGVtNnVTcUd3WFg3VVhCU1c5VUtNSjFoazExY1h6ZW9ya1h0OUZFQlZwb0NSMUxVX3FBelA5M19XNEdaYUZyVzFFdmdQcGFGeGV2UXRYOA?oc=5",
+       "source": "ASHARQ AL-AWSAT English"
+      },
+      {
+       "item_id": "28726eec92fd483b",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1hROUJ5OEVsOEktN09LSHlpcDE4UFU2dk1ROHM3Z2FoUDFtN1l6aDNtRGhMQnk0Sms4Rk5sQUdMZGY5U2Q2TllEbHpQY3NSbjh6SHhVNnBNT3h5ODZZcFNZcVkzUVU3WUh5bWhMX25zS2pDWXR4WEdpV1BpcVh4NnlMU2REVk1GNGd3dGVreVBRc3pibkdySElSMzNQWVNwVG9XbGJqVmE2U1RMRXhJ?oc=5",
+       "source": "marketscreener.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "UK issues advice to passport holders after immigration-system data breach",
+     "summary": "The Independent reports government advice; Ethiopia e-visa (1.3mn applications) and Nigeria immigration exposures also reported, single-outlet each.",
+     "what": "Government advice after passport data exposure.",
+     "why": "Identity document data at risk across several countries.",
+     "next": "Official breach scope.",
+     "importance": 3,
+     "event_type": "BREACH_OR_INCIDENT",
+     "entities": [
+      "UK Government"
+     ],
+     "evidence": [
+      {
+       "item_id": "589f31fd98d2d859",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVJzZlZneE9GQVdWa2djYldpLUkzdWxSYTUwV3hzeGdsR3dCYkV2LXZZNjNlWjFfUXpDTU84aW8xWWJRbkh1TEZZWFB1dUlBWXpLM2FEWU9HQW0yXzc1aWFGWTVCbVk4bmpwRGR2cjlUM0V5eUFJSUJYRHl1d1NCOXNiTDJNSzZkSXJvT1RsZkIxTlU5cUh4cFRuSlI?oc=5",
+       "source": "The Independent"
+      },
+      {
+       "item_id": "03249a4fa02e9037",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzYmNIamJrQ2RxdEc2NGlxZkZNa3NKR2NmMkFaenR2RzJyT2w2aFFBM1VaRnp0M1NCU05FMk1CVU1SaUdWTHlGZW9oeVVhdjdQU24yaThDaERQUzF5RlpOTkEwa19EaVZkMjc2MHRvWQ?oc=5",
+       "source": "DNE Africa"
+      },
+      {
+       "item_id": "96ada860c03253bf",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3NNRkZtWWxNZXBfMFBlUFU1TGZFNUFGb0QzdXB0ZWhqWVNmSllRWDF2c0pvZFYtLTVGTDZfeU5lb014bU5YTmxjaFVyZ21RS2lrRFgyQkg3Ml9sc0dvenJ2bklnVnJiQ3dNcE8wUUJNdy1QXzBDWE9vWTQxNUJlaGhVOTBiQy0zMHpCQ2d4aWotbzRMSWc?oc=5",
+       "source": "Yahoo"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CISA adds Vite flaw to Known Exploited Vulnerabilities catalog",
+     "summary": "Security Affairs reports the addition. Single source.",
+     "what": "Vite flaw confirmed exploited.",
+     "why": "Federal agencies must patch.",
+     "next": "Remediation deadline.",
+     "importance": 3,
+     "event_type": "EXPLOITATION_CONFIRMED",
+     "entities": [
+      "CISA",
+      "Vite"
+     ],
+     "evidence": [
+      {
+       "item_id": "13087140d3ce0331",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanFGQW9QYS1kSXFYWURvbjd0VUU4M1NaN3U0NkdqSDNVUElGUDBjbE1GeTZ6ZDg4SmFQV0VmWXdCemJmUlR0Rnp5d1ZjenhTa0xnd0tqRS1BNTVxdi1JdXhJcmpfTk9UM2t0Q1FZRlJCQmk3aFdOSlhIWVBoRHRacVUwQU5UM3ViRmhYTE5yQ3hVM2U3VU1GUGZyLTZ5VUNBV1NDZkt6WlZtSGNpSWtqeTN6NlM5ckpYbVZJ0gHAAUFVX3lxTE1jSS1QNDRHTDBCTm1IeVFYN0haTTF0UEtTcUFEcHlFbksxWmdHT21hcFFwZEpWY255dmdtOThBd0ZtU19aeWpEazBTSnlVYnBzUXpnMTZVcEQ4V1lzMDhaNFpvamI3Z0xJX3g5bWpOOVZOTS05LUpPUFRBUWxoWWJzTG4xMktRaVYwN3dTbDY4QXhoV2t5U1BSdGZhSzVTbWZVLWdQeEh1UlpJRHdJNGF5VUdBdE52NTR2MjI5dmRyWA?oc=5",
+       "source": "Security Affairs"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Morocco arrests ransomware suspect over New Zealand health data breach",
+     "summary": "Barlaman Today reports the arrest. Single source.",
+     "what": "Suspect detained in Morocco.",
+     "why": "Rare arrest tied to a health breach.",
+     "next": "Extradition or charges.",
+     "importance": 2,
+     "event_type": "LAW_ENFORCEMENT",
+     "entities": [
+      "Morocco",
+      "New Zealand"
+     ],
+     "evidence": [
+      {
+       "item_id": "036ce5d24aff9d59",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1CbDIyWGJybUJWWUV3UTdfc0lFcWpCMjEzcklZNjVVR2JWdVJvZTFqeDhPX3lZY2VBRUxxRkpaZHdzcVRtOUxWeDJkNUloTWpiZW9fOGJEVHhRMEVXYV9CZUlqamhoSDBOUU5GazZobXFGZ0ZaRlM0UTBteUg2WmV4U1dVZkJpNVFDbWU3SjBzYlhHNURiVjI3QnhUZGNnMzVnOTl6U2x0eWNP?oc=5",
+       "source": "Barlaman Today"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "StormBamboo uses Nepal-Tibet flood lures to deliver Sliver implant",
+     "summary": "Volexity-attributed spear-phishing targeting Tibetan organisations, per The Hacker News.",
+     "what": "China-nexus phishing with Sliver.",
+     "why": "Espionage on Tibetan groups.",
+     "next": "Further indicators.",
+     "importance": 3,
+     "event_type": "CAMPAIGN",
+     "entities": [
+      "StormBamboo",
+      "Volexity"
+     ],
+     "evidence": [
+      {
+       "item_id": "69e168621df9b11b",
+       "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI hacking agents lose hours to Tetris and Pong traps in AWS experiment",
+     "summary": "TechCrunch and Tom's Hardware report decoy games slowed AI attackers; Gates warns of weekly AI-driven attacks.",
+     "what": "Researchers show decoys hinder AI attackers.",
+     "why": "Cheap defensive tactic.",
+     "next": "Real-world adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH",
+     "entities": [
+      "AWS",
+      "Bill Gates"
+     ],
+     "evidence": [
+      {
+       "item_id": "2cc31cfc78850576",
+       "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "09569e8dff7ef21b",
+       "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "3760d29702b78e84",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXZIbEFoY0VJeFA5aWs4QzkwMEhVTGM0bFV3V2cyMnlpV1B4aTA4V0hwcDZEVEIzUnJldGZ5bHdBWnpIMGV1OUVTTjBNdk5xeWwxRVM2X05FeVMtTERiSWlUZ2RMY3hjRE0tTDl3T3RZWXFMMGN0d19Vc0lZOFQ2TmVHVUtEcEpVeHBnZ2xRSXhoUnJ5bGpkMUtlRHlObXMwQzgxT0Y3dEhmMXVycUpkdkUzYw?oc=5",
+       "source": "China Labour Bulletin"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Woolworths system restoration date",
+  "SSA and state system connections"
+ ]
+}
