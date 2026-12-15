@@ -1,0 +1,323 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UK says Russia's FSB Centre 16 hit energy sector, same unit as Poland grid attack",
+     "summary": "The UK government said the FSB 'almost certainly' ran an offensive attack on a UK energy target in June, the first of its kind by Russia against Britain, and sanctioned the unit. Impact was limited and supply was not threatened; the same unit is blamed for a December 2025 attack on Poland's grid. The Kremlin called the claims groundless.",
+     "what": "UK attribution and sanctions against FSB Centre 16; EU adopted separate sanctions over hybrid attacks.",
+     "why": "Rare formal state attribution of an attack on energy infrastructure.",
+     "next": "Further sanctions and sector hardening guidance.",
+     "importance": 4,
+     "event_type": "ATTRIBUTION_AND_SANCTIONS",
+     "entities": [
+      "FSB Centre 16",
+      "Andy Burnham",
+      "UK government",
+      "Russia"
+     ],
+     "evidence": [
+      {
+       "item_id": "dfa679a794808bb0",
+       "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "758949de3a42620c",
+       "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "d1a0bc969f23d851",
+       "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "uk-russia-energy",
+      "title": "UK Russia energy attack",
+      "before": "14 Dec: UK blamed Russia's FSB for the energy-sector attack and sanctioned a unit",
+      "today": "Coverage adds the link to the Poland grid attack and limited impact.",
+      "next": "Follow-on sanctions and Russian response."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "AJ Bell reports suspected cyberattack after Hargreaves Lansdown breach last week",
+     "summary": "AJ Bell said a small number of customers' information was compromised; assets remain secure. Hargreaves Lansdown lost client data including National Insurance numbers last week; no link is established.",
+     "what": "Second UK investment platform disclosed a security incident.",
+     "why": "Wealth platforms are being hit in quick succession.",
+     "next": "What data was taken and whether the incidents are linked.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "AJ Bell",
+      "Hargreaves Lansdown"
+     ],
+     "evidence": [
+      {
+       "item_id": "2bb322f8e9f635c7",
+       "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "TAFE NSW hit by cyber incident exposing 1,600 staff and student IDs",
+     "summary": "Email addresses and user IDs of about 1,600 people were accessed, but no evidence yet that data was downloaded. Cyber Security NSW is investigating. Single source.",
+     "what": "Unauthorised access to TAFE NSW systems.",
+     "why": "Adds to the wave of Australian incidents following Woolworths and Bunnings.",
+     "next": "Source of the breach.",
+     "importance": 2,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "TAFE NSW",
+      "Cyber Security NSW"
+     ],
+     "evidence": [
+      {
+       "item_id": "919d4f8d8137dcdd",
+       "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australian cyberattack wave",
+      "before": "14 Dec: Woolworths put its cyberattack hit at $180m; Bunnings flagged a further breach",
+      "today": "TAFE NSW and a Guardian Q&A add to the wave; Woolworths remains offline at a $180m cost.",
+      "next": "Further disclosures."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI-driven NemesIIS campaign compromises dozens of US government web servers",
+     "summary": "Attackers exploited NemesIIS (CVE-2026-142748), a critical unauthenticated RCE in .NET/IIS, within hours of disclosure, planting backdoors and getting SYSTEM on some machines. Microsoft patched on 8 December; SOCRadar tied one campaign to the Artex penetration-testing framework.",
+     "what": "Mass exploitation of the IIS flaw against federal, state and local agencies.",
+     "why": "Shows AI-assisted attack speed against newly disclosed bugs on public-sector servers.",
+     "next": "Patch uptake and agency disclosures.",
+     "importance": 4,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "Microsoft",
+      "SOCRadar",
+      "InfraWatch"
+     ],
+     "evidence": [
+      {
+       "item_id": "0d6673b4b2537be7",
+       "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "bee3b8a25342e7d4",
+       "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+       "source": "Dark Reading"
+      },
+      {
+       "item_id": "669879feff8da85d",
+       "url": "https://economictimes.indiatimes.com/tech/technology/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/articleshow/136744801.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS ASP.NET attacks",
+      "before": "14 Dec: Etherscan said attackers exploited ASP.NET and IIS flaws",
+      "today": "Security firms report dozens of US government servers compromised.",
+      "next": "Government disclosures and remediation."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Operation Dystopia disrupts Akira ransomware: 300 servers and domains, EUR3M seized",
+     "summary": "Europol and Eurojust coordinated 13 countries on 9 December, arresting a suspect in Romania. Authorities count over 12,000 victims and EUR355M extorted since March 2023.",
+     "what": "International takedown of Akira infrastructure.",
+     "why": "Hits one of the most prolific ransomware groups.",
+     "next": "Group reconstitution or further arrests.",
+     "importance": 4,
+     "event_type": "LAW_ENFORCEMENT",
+     "entities": [
+      "Akira",
+      "Europol",
+      "Eurojust"
+     ],
+     "evidence": [
+      {
+       "item_id": "f78f25fc8e8c0eb5",
+       "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SoftSeal flaw let attackers spoof 101 brands past Microsoft 365 checks",
+     "summary": "Phishing emails passed SPF, DMARC and ARC from October; Guardio reported it on 9 November and Microsoft fixed it on 6 December.",
+     "what": "Microsoft 365 authentication bypass abused for brand spoofing.",
+     "why": "Authenticated phishing evades standard filters.",
+     "next": "Further disclosure of scale.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Microsoft",
+      "Guardio"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf1601f51e87cd75",
+       "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Critical fastcore path traversal CVE-2026-65320 still unpatched five months on",
+     "summary": "The TAR extraction flaw was reported to VulnCheck on 20 July and exploit code released on 26 September; no fix exists.",
+     "what": "Unpatched path-traversal in fastcore.xtras with public exploit.",
+     "why": "Widely used Python library; allows writing files outside extraction directory.",
+     "next": "Maintainer patch.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "fastcore",
+      "VulnCheck"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf850b9468922aab",
+       "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cloudflare CEO expects two years of AI-driven disruption before a safer internet",
+     "summary": "Matthew Prince said less-prepared banks and organisations will be compromised as AI exposes hidden vulnerabilities. Cloudflare earlier moved up a post-quantum deadline. Single source.",
+     "what": "CNBC interview on AI and security.",
+     "why": "Industry leader forecasts a bumpy transition.",
+     "next": "Further incidents.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Cloudflare",
+      "Matthew Prince"
+     ],
+     "evidence": [
+      {
+       "item_id": "2314b7bd196bdb8a",
+       "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.identity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Amazon Cognito Identity SDK for JavaScript v10 adds passkey support",
+     "summary": "Version 10 offers a single library for sign-up, sign-in and session management in browser, server and edge apps, with passkeys among supported features.",
+     "what": "AWS released Cognito Identity SDK v10.",
+     "why": "Simplifies passkey adoption for developers.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon Cognito",
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "cccdb3e6db320f58",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "cybersecurity.threat-actors",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "cybersecurity.campaigns",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-AFCkfNi4eHQ",
+   "url": "https://www.youtube.com/watch?v=AFCkfNi4eHQ",
+   "channel": "John Hammond",
+   "title": "Malware Packaging Explained",
+   "transcript_state": "available",
+   "micro_topic": "cybersecurity.malware",
+   "points": [
+    "The sample ships an entire portable Python 3.12 install, so it works whether or not Python is present",
+    "It bundles libraries such as requests and PyCryptodome",
+    "A native .pyd module handles AES-GCM decryption",
+    "Real payloads are encrypted Python bytecode, hiding them from simple unzipping"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Patching of NemesIIS (CVE-2026-142748) on public-sector IIS servers",
+  "Further Australian breach disclosures (Woolworths, Bunnings, TAFE NSW)",
+  "Akira reconstitution after Operation Dystopia"
+ ]
+}

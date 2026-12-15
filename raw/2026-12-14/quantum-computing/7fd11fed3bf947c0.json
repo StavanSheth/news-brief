@@ -1,0 +1,32 @@
+{
+ "id": "7fd11fed3bf947c0",
+ "kind": "news",
+ "url": "https://thequantuminsider.com/2026/12/14/qedma-banana-codes-quantum-error-correction/",
+ "title": "Qedma Introduces Banana Codes for Quantum Error Correction",
+ "source_id": "quantum-insider",
+ "source": "The Quantum Insider",
+ "tier": 3,
+ "published_at": "2026-12-14T15:19:36+00:00",
+ "fetched_at": "2026-12-15T05:40:00+00:00",
+ "summary": "Insider Brief Qedma Quantum Computing researchers have introduced Banana Codes, a family of planar quantum error-correcting codes designed to improve logical qubit density while retaining local error correction. The proposed syndrome-extraction circuits achieve net encoding rates of 25% and approximately 18%, with up to six and four connections per qubit, respectively. Simulations show 3.1-fold and […]",
+ "text": "Qedma Introduces Banana Codes for Quantum Error Correction\nInsider Brief\n- Qedma Quantum Computing researchers have introduced Banana Codes, a family of planar quantum error-correcting codes designed to improve logical qubit density while retaining local error correction.\n- The proposed syndrome-extraction circuits achieve net encoding rates of 25% and approximately 18%, with up to six and four connections per qubit, respectively.\n- Simulations show 3.1-fold and 4.3-fold improvements in bulk logical qubit density over standard Surface-17 implementations, with comparable logical memory error rates under the tested noise conditions.\nPRESS RELEASE — Researchers at Qedma Quantum Computing have developed Banana Codes, a new family of quantum error-correcting codes that combines high encoding density, low-weight error checks, planar qubit connectivity, shallow syndrome-extraction circuits, and local error correction capabilities.\nThe paper presents two fault-tolerant syndrome-extraction circuits: one achieving a net encoding rate of 25% with at most six connections per qubit, and another achieving an asymptotic net rate of approximately 18% using only planar nearest-neighbor connections, with at most four connections per qubit.\nCompared with standard distance-three Surface-17 code implementations, the Banana Code implementations offer approximately 3.1-fold and 4.3-fold improvements in bulk logical qubit density. Under the simulated noise conditions, the designs achieve comparable logical memory error rates per logical qubit per round, as inferred from joint logical error probabilities.\nBanana Codes take their name from their geometric layout, in which five qubits form a banana-shaped unit that repeats across a heavy-hex lattice. Neighboring bananas work together to protect quantum information, combining the efficiency of collective encoding with the benefits of local error correction.\nThe underlying mathematical construction is equally notable. Banana Codes achieve a 40% encoding rate with error checks involving just five qubits, approaching the asymptotic theoretical upper bound of 42.9% for distance-three stabilizer codes with weight-five generators and exceeding the corresponding 33.3% upper bound for CSS codes.\nAlthough Banana Codes have a conventional code distance of three, their highly local structure allows any number of sufficiently separated errors to be corrected independently in the periodic construction, opening the door to fast, parallel decoding.\n“At Qedma, our mission is to accelerate the realization of commercial quantum computing by reducing and correcting quantum errors while minimizing the resources required,” said Dr. Asif Sinay, CEO of Qedma. “Building on our world-leading expertise in quantum errors and the creativity and innovation of our researchers, we are proud to introduce Banana Codes, a new family of quantum error-correcting codes that represents another step toward realizing this vision.”\nThese high encoding rates raise the prospect of protecting around a hundred logical qubits on quantum processors containing only hundreds of physical qubits. Banana Codes may also serve as promising building blocks for concatenated codes offering greater error protection. Experimental hardware validation, fault-tolerant logical operations, and the demonstration of practical advantages over existing approaches remain directions for future work.\nThe paper, Banana codes: High-Rate Planar Quantum Error Correction, by Yosi Atia, Dorit Aharonov, Zvika Brakerski, Maor Shutman, Oded Kenneth, Netanel Lindner, and Omri Golan, provides detailed code constructions, circuit schedules, theoretical analysis and numerical results.\nThe research represents a further advancement in Qedma‘s efforts to reduce quantum errors and the resource overhead associated with quantum error correction. Qedma welcomes scientific discussion, independent benchmarking, and collaboration toward experimental validation of Banana Codes.\nRead the research paper: Banana codes: High-Rate Planar Quantum Error Correction\nYou're in. Check your inbox for a welcome email.\nKeep track of everything going on in the Quantum Technology Market. In one place.\nMohib Ur Rehman\nGet the latest research, company news, and market intelligence every week.\nMENTIONED IN THE ARTICLE",
+ "text_kind": "full",
+ "content_hash": "d6ea508ca2731d71",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.error-correction",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "government-policy",
+   "micro_topic": "government-policy.implementation",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

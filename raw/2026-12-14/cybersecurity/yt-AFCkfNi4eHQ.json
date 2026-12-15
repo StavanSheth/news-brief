@@ -1,0 +1,18 @@
+{
+ "id": "yt-AFCkfNi4eHQ",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=AFCkfNi4eHQ",
+ "title": "Malware Packaging Explained",
+ "source_id": "yt-UCVeW9qkBjo3zosnqUbG7CFw",
+ "source": "John Hammond",
+ "tier": 3,
+ "domain": "cybersecurity",
+ "published_at": "2026-12-14T18:55:25+00:00",
+ "fetched_at": "2026-12-15T05:46:02+00:00",
+ "description": "There's more than one way to bring the tools you need with you.\n\nA look at an interesting approach to packaging and concealing a malware payload.\n\nFull video: https://youtu.be/uOl963VB3oA?si=1lzA5JOYEj_vmTLH",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "It's an entire portable Python 3.12 installation. The DLLs, the standard library, bundled packages like requests and PyCryptodome. The attacker doesn't care whether you already have Python installed or not. They just bring in their own. Plus, there's a native module called lcyfagci.pyd. This is a compiled extension whose whole job is just ASGCM decryption. The real payloads are encrypted Python bytecode, so if you just unzip it and go looking, the good stuff is all locked up.",
+ "content_hash": "42b51706de79b8c2",
+ "countries": []
+}

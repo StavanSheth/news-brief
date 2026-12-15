@@ -1,0 +1,32 @@
+{
+ "id": "bf850b9468922aab",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+ "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-14T19:32:22+00:00",
+ "fetched_at": "2026-12-15T05:40:00+00:00",
+ "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+ "text": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available.\nThe security issue is a path traversal vulnerability tracked as CVE-2026-65320 that affects an archive extraction utility in the fastcore.xtras module.\nThe vulnerability was discovered by researcher Rahul Karne, who privately reported it to VulnCheck on July 20 before releasing an exploit on September 26.\nAn attacker successfully exploiting the CVE-2026-65320 flaw can provide a crafted TAR archive to write files outside the intended extraction directory.\nThe exploitation scenarios range from arbitrary file writes and modification of application configuration and data, similar to the Zip-Slip bug in 2018, and tampering with executables, to arbitrary code execution and denial of service.\nKarne told BleepingComputer that as of December 14 the flaw remains unaddressed, despite fastcore releasing multiple versions since his report.\nAlthough NVD officially lists the affected range as ending at 2.2.44, Karne confirmed to BleepingComputer that the same vulnerable implementation exists in all subsequent releases, including the latest, version 2.3.20, released yesterday.\nFastcore is an open-source Python library that provides utilities for common programming tasks, including file handling, data manipulation, and parallel processing.\nOriginally developed for the fast.ai machine learning ecosystem, the library has more than 19 million monthly downloads.\nKarne does not have an estimate of how many endpoints might be exposed to CVE-2026-65320, but he highlighted projects that depend on the library, such as Google Colab, Kaggle, fast.ai, FastDownload, and also popular packages like ghapi, fastspec, and fasttransport.\nExploit code available\nKarne developed proof-of-concept exploit code that was successful on Windows with fastcore 2.1.3 and Python 3.10.11. The researcher demonstrated unauthorized file creation of a controlled application file outside the intended extraction directory.\nSubsequently, the exploit executes Python code through a simulated application reload.\nThe researcher repeated the same demonstration on fastcore 2.2.30, confirming that the issue remains exploitable in later releases.\nKarne proposed a regression test-based fix, but the related pull request has not received a public maintainer review, and no alternative fix has been identified in any of the more recent releases.\nThe researchers told us that more than 30 commits have touched the affected source file since his original submission without fixing the vulnerable functions.\nKarne is not aware of any maintainer response to VulnCheck. BleepingComputer has contacted VulnCheck to learn more about the fastcore maintainers’ response and why the issue remains unpatched, but we have not received a response yet.\nAs of writing, there have been no confirmed cases of CVE-2026-65320 being exploited in attacks.\nWhen we asked about this, Karne noted that exploitation may be difficult to detect and attribute to FastCore specifically, because the library operates as an underlying dependency in other applications.\nThe researcher cautioned that the absence of publicly reported attacks does not necessarily mean exploitation has not occurred.\nKarne proposes upgrading to Python 3.14 or later, which defaults to a stricter TAR extraction policy, as a temporary mitigation until an official patch is released.\nAvoid extracting untrusted TAR archives with fastcore, and instead use extraction implementations that enforce directory boundaries and reject unsafe inputs before writing files.\nKarne also warned that vulnerability scanners may not flag the newest releases as vulnerable because the officially documented affected range excludes them, giving a false sense of safety.\nUpdate 15/12 - VulnCheck told BleepingComputer that the library maintainers never responded to their reports.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "097c41de0185bf5b",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 12,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 9,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

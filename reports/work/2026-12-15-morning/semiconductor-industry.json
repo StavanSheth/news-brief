@@ -1,0 +1,325 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.fabs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SK Hynix plans first Japan chip plant in Miyagi",
+     "summary": "Nikkei reports SK Hynix plans a back-end facility in Miyagi prefecture near equipment and materials suppliers as AI demand grows. Single source.",
+     "what": "SK Hynix is eyeing Miyagi for its first Japan production site, a back-end (packaging/assembly) plant.",
+     "why": "Moves memory back-end capacity next to Japanese suppliers of chipmaking materials and equipment.",
+     "next": "Official confirmation, investment size and timing.",
+     "importance": 3,
+     "event_type": "FACILITY_OR_CAPACITY",
+     "entities": [
+      "SK Hynix",
+      "Miyagi"
+     ],
+     "evidence": [
+      {
+       "item_id": "8143f8452b19b410",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.foundries",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": [
+    {
+     "headline": "Nikkei podcast examines TSMC's $265bn Arizona expansion",
+     "summary": "Nikkei Asia's Tech Latest podcast discusses TSMC's $265 billion Arizona build-out and the challenges of a US hub.",
+     "what": "Podcast episode on the Arizona expansion and Taiwanese engineers' relocation.",
+     "why": "Context on the scale of TSMC's US commitment; no new announcement.",
+     "next": "Arizona construction milestones.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "TSMC"
+     ],
+     "evidence": [
+      {
+       "item_id": "6483023ff607ba45",
+       "url": "https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/tsmc-s-265bn-bet-on-america",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": {
+      "id": "us-fab-build-out",
+      "title": "US fab build-out",
+      "before": "07 Dec: TSMC starts Arizona plant construction while reconsidering Longtan fab",
+      "today": "Nikkei podcast reviews the $265bn Arizona plan",
+      "next": "Further Arizona milestones"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia closes at $123.62, erasing gains since Huang's return",
+     "summary": "Nvidia fell 3.1% to its lowest close since May 2025, below the pre-announcement price of $125.53; StoneX cut its target to $200 from $270. BBC separately asks whether the scandal helps rivals, noting Nvidia holds over 76% of the AI chip market per Yole.",
+     "what": "Nvidia shares dropped 3.1% on Monday, wiping out the 31% jump that followed Huang's reinstatement.",
+     "why": "Shows investor confidence still eroding amid the China-chips scandal.",
+     "next": "Any guidance cut; 10-Q filing; Trump-Xi talks.",
+     "importance": 4,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang",
+      "StoneX",
+      "Yole Group"
+     ],
+     "evidence": [
+      {
+       "item_id": "35caf63a71f59965",
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "9b3f5107501d4776",
+       "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang scandal",
+      "before": "14 Dec: analysts say Nvidia may need to cut guidance to help chip stocks find a bottom",
+      "today": "Shares hit lowest close since May 2025",
+      "next": "Guidance and filing"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Oracle says it quickly resold GPU capacity Microsoft abandoned",
+     "summary": "On its earnings call Oracle confirmed Microsoft wound down a large cloud contract and said it immediately sold the freed GPUs; Oracle beat estimates with $22.1bn revenue.",
+     "what": "Oracle co-CEO Magouyrk confirmed the Microsoft wind-down and rapid GPU resale.",
+     "why": "Signals GPU demand still exceeds supply despite stock weakness.",
+     "next": "Oracle capacity commentary and GPU pricing.",
+     "importance": 3,
+     "event_type": "CORPORATE",
+     "entities": [
+      "Oracle",
+      "Microsoft",
+      "Clay Magouyrk"
+     ],
+     "evidence": [
+      {
+       "item_id": "bc03beb9cef9b4da",
+       "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "4f966dcd83cf6d08",
+       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.packaging",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Intel works with Toray Engineering on custom bonding machines",
+     "summary": "Nikkei Asia reports Intel is developing bespoke bonding tools with Japan's Toray Engineering to lift advanced-packaging capacity for customers such as Google and Microsoft. Single source.",
+     "what": "Intel and Toray Engineering co-develop bonding machines; Intel also announced $2.7bn more for Penang packaging.",
+     "why": "Bonding is a bottleneck for AI chip packaging.",
+     "next": "Customer wins and Penang ramp.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "Intel",
+      "Toray Engineering"
+     ],
+     "evidence": [
+      {
+       "item_id": "aebea2b0a0e1ec89",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Micron down 40% from June peak on memory-price and CXMT worries",
+     "summary": "Nikkei says Micron shares fell 40% as investors fear AI-driven memory prices are peaking and China's CXMT gains share. Single source.",
+     "what": "Micron faces concerns over peak memory pricing and CXMT competition.",
+     "why": "Tests how long the AI memory upcycle lasts.",
+     "next": "Micron results and DRAM contract prices.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Micron",
+      "CXMT"
+     ],
+     "evidence": [
+      {
+       "item_id": "50248f746e1016de",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/micron-s-ai-boom-faces-twin-threats-peak-memory-prices-and-china-rival-cxmt",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": {
+      "id": "memory-shortage-2026",
+      "title": "Memory shortage costs",
+      "before": "09 Dec: Verge says memory crisis forced tech price hikes in 2026",
+      "today": "Micron stock slides on peak-price fears",
+      "next": "Price trend"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.hbm",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "TSMC roadmap targets 830x bandwidth via 3D-stacked SRAM by 2029",
+     "summary": "At its European OIP workshop TSMC projected 34x HBM bandwidth per SiP from 2024 to 2029, 115x with stacked DRAM and 830x with stacked SRAM; CoWoS scales to 24 HBM5E stacks. Single source.",
+     "what": "TSMC disclosed memory-bandwidth and CoWoS scaling targets.",
+     "why": "Shows packaging and memory stacking as the main AI scaling path.",
+     "next": "Customer adoption of 3D SRAM.",
+     "importance": 3,
+     "event_type": "ROADMAP",
+     "entities": [
+      "TSMC"
+     ],
+     "evidence": [
+      {
+       "item_id": "5652b56a7a87ceeb",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US worldwide curbs on backside-power chip design tools hit Intel and TSMC customers",
+     "summary": "Tom's Hardware says BIS announced global export controls on EDA software and process recipes for backside power delivery, reaching non-A:5 countries including US firms' overseas units. Single source today; earlier editions cited web coverage.",
+     "what": "BIS controls cover backside power delivery design and production technology worldwide.",
+     "why": "Extends controls beyond China to Intel overseas fabs and TSMC A16 customers.",
+     "next": "Effective 15 Dec; comments to 13 Feb 2027.",
+     "importance": 3,
+     "event_type": "EXPORT_CONTROL",
+     "entities": [
+      "BIS",
+      "Intel",
+      "TSMC"
+     ],
+     "evidence": [
+      {
+       "item_id": "4d702f536edcec57",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "bsp-export-rule",
+      "title": "Backside power export rule",
+      "before": "14 Dec: US imposes worldwide licence requirement on backside power EDA and recipes",
+      "today": "Detail on Intel and TSMC exposure",
+      "next": "Effective date and comments"
+     },
+     "reclassified_from": "semiconductor-industry.fabs"
+    },
+    {
+     "headline": "Wired maps Nvidia 'Chips for China' scandal across Trump administration",
+     "summary": "Wired says the scandal's blast radius extends beyond Huang to administration conduct over Huang, Nvidia and Megaspeed. CNBC notes Megaspeed blacklist and a reported Nvidia ban on chips to Southeast Asia weigh on US-China ties ahead of the G20 meeting.",
+     "what": "Analysis of the Huang/Megaspeed affair; CNBC frames it within US-China tension at the Miami G20.",
+     "why": "Policy and legal risk for Nvidia and export-control credibility.",
+     "next": "Trump-Xi talks at the G20; further probes.",
+     "importance": 3,
+     "event_type": "INVESTIGATION",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang",
+      "Megaspeed",
+      "Trump",
+      "Xi Jinping"
+     ],
+     "evidence": [
+      {
+       "item_id": "a4c72c794b880d41",
+       "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+       "source": "Wired"
+      },
+      {
+       "item_id": "fb30ab090b9c37f1",
+       "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia probe",
+      "before": "14 Dec: Megaspeed probe 'just the tip of the iceberg'",
+      "today": "Wired and CNBC trace political fallout",
+      "next": "G20 Trump-Xi talks"
+     },
+     "reclassified_from": "semiconductor-industry.gpus"
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.supply-chains",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": [
+    {
+     "headline": "CNBC: Trump and Xi have not solved the rare earths problem",
+     "summary": "CNBC's China Connection newsletter says US partners remain worried about rare earth access despite repeated Trump-Xi meetings.",
+     "what": "Newsletter on rare earth supply uncertainty before the G20 summit.",
+     "why": "Rare earths feed chip and equipment supply chains.",
+     "next": "Outcome of the Trump-Xi G20 meeting.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Trump",
+      "Xi Jinping"
+     ],
+     "evidence": [
+      {
+       "item_id": "0101d20bbd67abd1",
+       "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "reclassified_from": "semiconductor-industry.export-controls"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Trump-Xi meeting at the Miami G20 (15-16 Dec)",
+  "BIS backside-power rule effective 15 Dec; comments due 13 Feb 2027",
+  "Nvidia 10-Q filing and any 2027 guidance cut"
+ ]
+}

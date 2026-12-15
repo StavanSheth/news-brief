@@ -1,0 +1,18 @@
+{
+ "id": "yt-1vYQMn2WH7U",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=1vYQMn2WH7U",
+ "title": "Am I paying for a giant model I don't need?",
+ "source_id": "yt-UCsMica-v34Irf9KVTh6xx-g",
+ "source": "Microsoft Developer",
+ "tier": 3,
+ "domain": "conferences",
+ "published_at": "2026-12-14T17:00:28+00:00",
+ "fetched_at": "2026-12-15T05:46:02+00:00",
+ "description": "Check out Foundry: https://aka.ms/foundry-portal\nFull video: https://www.youtube.com/watch?v=MOMk8rPUB4w\n\nModel Router routes to the best model for the task. But, before you switch, you'll want to know: will it save me money on my workload without hurting quality?  In this episode we use the open-source Model Router Auto Evaluation toolkit.",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "Just how do I know whether Model Router is going to give me the results that I'm looking for? Well, that's where Model Router Auto Evaluation comes in. Model Router Auto Evaluation is an open source project that provides automated quality, cost, [music] and latency evaluation of the Microsoft Foundry Model Router against any baseline model. The project comes with a sample set of 10 prompts that can be used for evaluation. However, you can use your own custom data set like what I have here based on my agent's scope. And based on the 10 prompts that were used for my evaluation, there was a 37.7% [music] cost savings with the Model Router. The dashboard provided gives us a look at how both models compare to one another across the data set. But down here below is just what I'm looking for, the quality breakdown. I can see in the quality score comparison on the right that GPT-5.6-soul [music] was more accurate than the Model Router. However, it's just by a bit based on what the chart tells us. For my risk advisor [music] agent, I'd likely run another round of evaluations with roughly 30 or more prompts since 10 prompts is simply too small of a data set to pass any [music] real judgment. But as for your agent, well, think about which aspects of your agent has the most weight in your decision making. For me, it's quality. But [music] for you, it may be latency or cost or even a combination of all three. In any case, give Model Router Auto Evaluation [music] a try to evaluate whether Model Router is a better choice for your agent.",
+ "content_hash": "512cfe49227c0dd5",
+ "countries": []
+}

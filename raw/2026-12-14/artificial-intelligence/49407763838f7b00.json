@@ -1,0 +1,32 @@
+{
+ "id": "49407763838f7b00",
+ "kind": "news",
+ "url": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
+ "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-14T08:01:43+00:00",
+ "fetched_at": "2026-12-15T05:40:00+00:00",
+ "summary": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together. The post Architecting AI Factories: What The Next AI Stack Makes Possible appeared first on Semiconductor Engineering .",
+ "text": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together.\nAI factories are being rebuilt around the rack.\nThe rack brings together the GPUs, memory, and storage needed to support AI workloads — whether for inference, training, or other tasks. And it determines how efficiently those workloads deliver output.\nAs the industry pushes for increasingly powerful racks, it’s fair to ask why these advances are needed and what they enable. Next-generation AI factories will be able to run much bigger models, deliver real-time multimodal inference, and support agentic workflows at a practical cost per token.\nIn other words: more performance, more efficiency, more possibility.\nTo achieve these gains, a handful of hard problems must be solved. And they have to be solved together.\nInside the silicon, compute is moving into 3D. The main die is consumed by compute cores, which pushes I/O and high-bandwidth memory (HBM) onto separate dies. Stacking those dies keeps them close, gives compute direct access to memory, and saves power. Across the rack, many accelerators are connected together and tied to storage and memory through fast interconnects, both die-to-die and rack-scale.\nDistance becomes a problem as data rates rise. With copper reaching its limits, the industry is shifting from pluggable optical modules to co-packaged optics, bringing optical connections closer to the silicon.\nAnd the interfaces themselves are being tailored to the work.\nFor two decades, interface IP was built to a standard. As customers design the rack as an integrated system, nearly every interface IP has to be customized for the workload and delivered as a silicon-proven subsystem — one that already accounts for the conditions it will face. We used to call these harsh data center conditions. Now they are harsh rack conditions.\nNone of these challenges can be solved in isolation.\nManaging heat within a 3D package, delivering power, choosing where copper gives way to optics — each decision affects the others. That is the work of extreme co-design: designing silicon, IP, memory, cooling, and power as one system, with the rack treated as one machine.\nWhen those problems are solved, the payoff shows up in familiar terms: token per dollar, performance per watt, and total cost of ownership. As racks march toward one megawatt of power, every one of those measures is set by how well the whole system is designed to work together.\nUsable AI is the measure.\nWhen a user submits a workload — a coding task, for example — it lands on a collection of GPUs connected closely to memory and storage to perform that task. How fast that work gets done, and at what cost per token, is what separates an efficient AI factory from an expensive one.\nThat efficiency is what will make the next generation of AI models practical to run. Bigger models, real-time multimodal inference, and agentic workflows are expensive to serve today. Bringing down the cost and energy of every token is what moves them from possible to affordable at scale.\nAI workloads continue to change quickly. What a factory runs today is not what it will run next month, and the models keep growing.\nA rack built only for today’s workload is already behind.\nRack designs, therefore, have to leave room for adaptation. Connecting many accelerators into a scale-up fabric — and tying them together with fast interconnects and memory — lets a rack take on larger models and reconfigure around new ones. Adaptability is becoming as important as raw compute, and it must be built into the architecture of the rack and every component inside it.\nBetween now and the end of the decade, AI factories will scale in two directions at once: inside the silicon through 3D stacking, and within the rack as more accelerators are connected and tied together with fast interconnects and memory capacity.\nThat trajectory is set, but it is not easy.\nStacking dies concentrates heat in a smaller space. Tailoring each interface to its workload means more design work, not less. Power delivery, cooling, and signal integrity must be addressed together rather than one at a time. There is no single fix for any of it.\nWhat makes the effort worth it is the resulting machine. A rack built and optimized as one system, drawing close to a megawatt, able to take on models that keep growing and changing. These are the foundations of the next-generation AI factory.\nMore performance, more efficiency, more possibility.",
+ "text_kind": "full",
+ "content_hash": "21b60bd96148a317",
+ "classification": [
+  {
+   "domain": "manufacturing-industrial-policy",
+   "micro_topic": "manufacturing-industrial-policy.factories",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.inference",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

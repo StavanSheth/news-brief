@@ -1,0 +1,18 @@
+{
+ "id": "yt--TdPrW_yVek",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=-TdPrW_yVek",
+ "title": "🎹 Turning everyday sounds into music with Gemini 4",
+ "source_id": "yt-UC_x5XG1OV2P6uZZ5FSM9Ttw",
+ "source": "Google for Developers",
+ "tier": 3,
+ "domain": "conferences",
+ "published_at": "2026-12-14T17:00:35+00:00",
+ "fetched_at": "2026-12-15T05:46:02+00:00",
+ "description": "Turn rubber bands, wine glasses, and birdsong into music.\n\nAlex recorded everyday clips, and Gemini 4 in Google Antigravity wrote the code to slice hundreds of sounds, map them to piano keys, and label every object. With a MIDI keyboard plugged in, every key triggers its real-world clip and sound live.\n\nEven this video was edited in Antigravity.\n\nTry building today → https://antigravity.google/ \n\nSubscribe to Google for Developers → https://goo.gle/developers \n\nProducts Mentioned: Gemini 4, Google Antigravity\nSpeaker: Alexander Chen",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "In this demo, I wanted to see if\nI could use Gemini four to make music with everyday sounds,\nrubber bands, strings, glasses, things in nature and more. The main challenge was\nto see if the model could analyze and organize all\nof these sounds for me. So I dropped my videos into a\nfolder, then used anti-gravity to start analyzing them. Gemini four wrote code to\ndetect the onset of every sound. Slicing them into samples. Then it found the fundamental\nfrequency of each sample and mapped it to a piano key. It did this across\nhundreds of sounds. It even identified\nwhat was in each video, labeling and organizing\nall my files for me. Then I asked the\nmodel to build me an interactive Console where\nI could inspect and explore all the sounds. Finally, I asked it to integrate\nweb, midi, and a live camera so that I could record my\nperformance right from my MIDI keyboard. Here's how it all came together.",
+ "content_hash": "4a926e55270175c8",
+ "countries": []
+}

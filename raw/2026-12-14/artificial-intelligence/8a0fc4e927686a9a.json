@@ -1,0 +1,32 @@
+{
+ "id": "8a0fc4e927686a9a",
+ "kind": "news",
+ "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
+ "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-14T21:36:42+00:00",
+ "fetched_at": "2026-12-15T05:40:00+00:00",
+ "summary": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip... » read more The post Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale) appeared first on Semiconductor Engineering .",
+ "text": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.”\nAbstract\n“As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip SRAM dominates energy and area costs during LLM inference. 2T GainCell (GC) memories are a promising alternative due to higher density and lower-leakage than SRAM. However, their limited retention and read bandwidth have prevented their use as general-purpose cache. No prior work has explored LLM inference mapping on 2.5D accelerators while replacing the SRAM cache hierarchy with such energy-efficient but short-retention, slower memories. We present Let2Gain, an end-to-end framework evaluating 2T GainCells as on-chip cache in 2.5D LLM accelerators. Using a GainCell-aware scheduler/mapper along with data-lifetime and thermal simulation-guided refresh energy evaluation, Let2Gain shows that SRAM can be fully replaced by GainCells if occasional throughput loss is acceptable. Across diverse LLMs and serving workloads, we find that for moderately sized caches, nearly all data tiles fit within retention limits, yielding <1% refresh energy overhead. A pure GainCell cache hierarchy reduces inference energy by up to 2.15x, improves efficiency (tokens/s/(W-mm2)) by up to 2.83x-though at the cost of up to 1.21x slower inference than SRAM-based designs. Design space exploration (DSE) further finds that throughput-prioritized designs favor a hybrid GC-SRAM split, achieving up to 2.2x efficiency at iso-runtime with SRAM, while energy-optimal designs converge on a pure GainCell stack with >2x inference energy reduction.”\nFind the technical paper here. November 2026.\nArkapravo Ghosh, XinXin Wang, Shuhan Liu, Varun Manjunath, H.-S. Philip Wong, and Priyadarshini Panda. “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” arXiv:2611.40538, November 30, 2026. DOI: 10.48550/arXiv.2611.40538.",
+ "text_kind": "full",
+ "content_hash": "9338cf6fc2a5a9b3",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": "github-open-source.inference-serving",
+   "score": 7,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.llms",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

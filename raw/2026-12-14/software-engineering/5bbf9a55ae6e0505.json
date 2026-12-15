@@ -1,0 +1,26 @@
+{
+ "id": "5bbf9a55ae6e0505",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+ "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-14T22:31:00+00:00",
+ "fetched_at": "2026-12-15T05:40:00+00:00",
+ "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs as a blue/green deployment in Amazon Managed Service for Apache Flink. A new job is prepared on new infrastructure while your current job keeps processing data. Your current job then stops and hands its state to the new job, which picks up where the current job left off with the same processing semantics, including exactly-once. The reduced downtime applies automatically to applications running Flink version 2.2 and later on Amazon Managed Service for Apache Flink, and requires no changes to your application code or configuration. It is available in all AWS Regions where Amazon Managed Service for Apache Flink is available. To learn more, see the Amazon Managed Service for Apache Flink Devel",
+ "text": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%\nApplications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs as a blue/green deployment in Amazon Managed Service for Apache Flink. A new job is prepared on new infrastructure while your current job keeps processing data. Your current job then stops and hands its state to the new job, which picks up where the current job left off with the same processing semantics, including exactly-once.\nThe reduced downtime applies automatically to applications running Flink version 2.2 and later on Amazon Managed Service for Apache Flink, and requires no changes to your application code or configuration. It is available in all AWS Regions where Amazon Managed Service for Apache Flink is available.\nTo learn more, see the Amazon Managed Service for Apache Flink Developer Guide.",
+ "text_kind": "full",
+ "content_hash": "75881d90a6f05072",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

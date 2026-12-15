@@ -1,0 +1,295 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Official zotero-mcp-server hijacked on PyPI to deliver Windows and macOS malware loader",
+     "summary": "Attackers compromised the package on 10 Dec; it has over 10,000 weekly PyPI downloads and more than 6,400 GitHub stars.",
+     "what": "A software supply-chain attack turned a popular MCP server release into a malware loader.",
+     "why": "MCP servers run with local access for AI assistants, so a poisoned release reaches many developer machines.",
+     "next": "Maintainer remediation and clean release; check installs made after 10 Dec.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "zotero-mcp-server",
+      "Zotero",
+      "PyPI"
+     ],
+     "evidence": [
+      {
+       "item_id": "03ade0e1c4da372e",
+       "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "38c5e2277616f2d2",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hRWxFRm1WMnpnYVlHTlA4aDRZUTFkLUU1OERGWFJteExvOXlNZmd6X0ZydHRwbVRRdXJJZm96a1dhX2RFMnNyME9yb0MzYXd2OWfSAVdBVV95cUxOTjVoaUt2TzVpX0dVQl9jUzkyNUtubGU2UTdwWDFpaXRkTFZ1MlVITlYzYUd0VGdnQXpWQnZnWFF1YV9xeldNWWV4TGdmdTdZWEp3U0tlYXM?oc=5",
+       "source": "GBHackers News"
+      }
+     ],
+     "thread": {
+      "id": "zotero-mcp-compromise",
+      "title": "Zotero MCP server compromise",
+      "before": "14 Dec: GBHackers and The Hacker News reported the Zotero MCP server was compromised",
+      "today": "Detail added: attack dated 10 Dec, 10,000+ weekly downloads, 6,400+ stars",
+      "next": "Remediation"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Antigravity CLI bug rewrote a 25 MB task log, writing 287 GB in 3.5 hours",
+     "summary": "A GitHub issue on Antigravity CLI 1.5.11 says an orphaned background task made the agy process rewrite its log about once a second; press reports up to 1 TB in 10 minutes.",
+     "what": "A runaway log-rewrite bug in Google's Antigravity CLI causes heavy SSD writes.",
+     "why": "Excess writes wear consumer SSDs; the report is user-measured, not confirmed by Google.",
+     "next": "A Google fix or response on issue 1641.",
+     "importance": 3,
+     "event_type": "BUG_OR_VULNERABILITY",
+     "entities": [
+      "Google",
+      "Antigravity CLI"
+     ],
+     "evidence": [
+      {
+       "item_id": "085a977f87cda9ff",
+       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "c50aa6a57800cf0a",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaVR4TzJWYzR0eHZYelNVX0lPRHUzWU1lNlRLSG11SnZoRUVHYUgxQ0NqVjc0aEdlcktVX3Nfd3RINXREZmRYTXlYMGYxYWhWdlJ5ZG5rU2lfT0hRalRZLWwxa2hMQzBPU3k5Y3pLakR0Rng1UFJ3VEduZTdEYmV2U0k1UXNwVmxDTGh1NUhFRHM0NzJwX1E5X1E3MGNYaTJHYTJzYVM0QjlzZElQ?oc=5",
+       "source": "Notebookcheck"
+      }
+     ],
+     "thread": {
+      "id": "antigravity-cli-ssd-writes",
+      "title": "Antigravity CLI SSD writes",
+      "before": "14 Dec: GitHub issue reported 287 GB written in about 3.5 hours",
+      "today": "Notebookcheck and lavx repeat the 1 TB in 10 minutes claim",
+      "next": "Google fix"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Magnitude tops GitHub Trending by running large AI models from an SSD",
+     "summary": "Technology Org reports the project reached the top of GitHub Trending for running large models from SSD storage; no further detail in the item.",
+     "what": "A trending repo for SSD-backed model inference.",
+     "why": "Signals interest in running big models on modest memory. Single source, headline only.",
+     "next": "Benchmarks and repo details.",
+     "importance": 2,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Magnitude"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf3eec9b49c39570",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeVFTTG5vZUYtVjJDTnlCQl9tYzY1Y24tUTJSYzRDOEx1QjA3Y0YtbkhkaFJVeU5rUGl2cGZ3T2ZDUk1mNUFIR0daM0hmQ0xKVXRiLW96YWptd0RyNTI3VXQweGMzM2Y3WTBNRFVrSkItRFh3T0JlbjNVRWVNRmNFTU1MdWxZc3lNb0ZLYy1RdWJMcHJma2gwdHo2LU80NVRHWGJFR1BvM18?oc=5",
+       "source": "Technology Org"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cloudflare releases Clef 2, a 57B open-weight decision model on Workers AI",
+     "summary": "Technology Org reports the open-weight model is available on Workers AI; no other detail in the item.",
+     "what": "Cloudflare released a 57B-parameter open-weight model.",
+     "why": "Adds a hosted open-weight option on Cloudflare's edge platform. Single source, headline only.",
+     "next": "Licence, benchmarks and Cloudflare's own announcement.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Cloudflare",
+      "Clef 2",
+      "Workers AI"
+     ],
+     "evidence": [
+      {
+       "item_id": "e12cd6b792ff5d66",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQXzdrZUlUQjU1YWctS2RWTm56ZGQ0NnNyeUJ2ZTI1ZFFKNG80cldqX3FfMzNoRjl1d0NXcGR6a09Sel9yODVxSk9QZ2FCYUJRdkhneldhZmhlQVFFWktHRjk0eXpDdGVYMDNqQ1FsVUJ5WC1FZ0JVQzItMGNDNlJyU1dlWHRTQl84cXRhdjZQdUdYbFZVUHJBNkxRTUdDcTQ?oc=5",
+       "source": "Technology Org"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Greg Kroah-Hartman ships five stable Linux kernels: 7.3.9, 6.18.68, 6.12.122, 6.6.165, 6.1.195",
+     "summary": "Each carries a large set of fixes and users are urged to upgrade.",
+     "what": "Monday stable kernel releases across five branches.",
+     "why": "Routine but important security and bug-fix updates for distributions.",
+     "next": "Distribution backports.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Greg Kroah-Hartman",
+      "Linux kernel"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa6b6681d1437124",
+       "url": "https://lwn.net/Articles/1113853/",
+       "source": "LWN.net"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Epic Games releases Unreal Engine 5.9 with AI tools for developers",
+     "summary": "Chosunbiz reports the release; the item gives no further detail.",
+     "what": "Unreal Engine 5.9 shipped with AI developer tools.",
+     "why": "Major engine release; single source, headline only.",
+     "next": "Release notes.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Epic Games",
+      "Unreal Engine"
+     ],
+     "evidence": [
+      {
+       "item_id": "7d4bfcabeba928e7",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WU1V3a0tkWmVtUEdpVHdONVB0WnU2NVBNQUpyN1RpbTZNbm5nV195MTZsMTBVUFgxWUpxZWF1S19EMXc1NUs0Z0REcjlEVjV0UlBMOXlQdk5KakRUM2FqbEJEZ2pkb01DOWdMcFVDVXZ5M1E5dXpUalNR0gGOAUFVX3lxTFByTW9yNHpNQ0lqQk5SWE5TXzJUdkVKM0ZtN2NUR3MwRTZSZm1XWDRFc0pQZXR5MlZmUndQX2piRC0zOTRvWE42aGJmLXlhdFkzMlY0LWg3M2xyR2xnRUNKRnRWWGdpOTR2OWM4N01sUjhhYmQ0dzVHS2ZsaHpHMjY0X0hZMjBZX01PeUszRmc?oc=5",
+       "source": "Chosunbiz"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "openSUSE members vote on governance proposal adding two committees",
+     "summary": "The proposal would add two governing committees and clarify board powers; critics say it gives the board too much power over volunteers, supporters say it lets non-SUSE contributors be heard.",
+     "what": "openSUSE governance referendum 2026 is under way.",
+     "why": "First major governance change since 2007 guiding principles, as the sponsor company changed hands several times.",
+     "next": "Referendum result.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "openSUSE",
+      "SUSE"
+     ],
+     "evidence": [
+      {
+       "item_id": "27ef6ba2f67190fb",
+       "url": "https://lwn.net/Articles/1112708/",
+       "source": "LWN.net"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "GZDoom GitHub repo archived as UZDoom takes over; Ubuntu Studio loses project lead",
+     "summary": "GamesHub reports GZDoom's repository was archived with UZDoom as successor; It's FOSS reports Ubuntu Studio and Edubuntu lost their project lead. Both single-source, headline-level.",
+     "what": "Two maintainer changes in open-source projects.",
+     "why": "Leadership and stewardship shifts affect project continuity.",
+     "next": "Successor leadership for Ubuntu Studio and Edubuntu.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "GZDoom",
+      "UZDoom",
+      "Ubuntu Studio",
+      "Edubuntu"
+     ],
+     "evidence": [
+      {
+       "item_id": "b964db942a9a32f4",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNckFMVHVTbmowVlBKdjFkZjJZaVZIYXhqay15ZVJZR19jbVpVbFBwTlhZdjZEbGFiTDJJWkxpbnY3THh1MXZiUzRJRUJRN013VmYyWElQZ2ZKbVJid0ZrQ081OXpLUVNVaUx6aE1TazRiTFcwcEd2dnF1dHdKOHZfdTJB?oc=5",
+       "source": "GamesHub"
+      },
+      {
+       "item_id": "13f47ab6bd404c4e",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXbzlBbkdpTk5oNm9Xb0MtdlRFa1V5dDA4c3VMNnJQdUctcDRvNm5rSzhjYmJHSDJ3YjFnZzVXNG1LdUxIZnl0T1g4VVlSVk1HYnRJaTdTSGk4RjgxMzFnS2RIY2ZveDJ2dFo4VGFWNWRnb3J0VVR3?oc=5",
+       "source": "It's FOSS"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Open-IOV-RS splits one RTX 3090 into four VMs without vGPU licensing",
+     "summary": "shattered.io and a weekly roundup (rscode and 7 more) list the project among this week's notable repositories.",
+     "what": "Open-source Rust module sharing one consumer GPU across VMs.",
+     "why": "Avoids Nvidia vGPU licensing for multi-VM GPU sharing.",
+     "next": "Real-world performance reports.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Open-IOV-RS",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "ad91b1c98fcca201",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVlpsU2t1aXFNcEZ4dmhIRUc3YU9ULW5QOXlCcTB5TURWd0tXdDRQSUxoMFlEM2JuVWx5bmJ3NUxHUDl1M1NrdzUxc0RiU08tc3o0ejZIVzVSSnB6b19OaFB3cWtsRk1GeE9WZThBZ2ozQWlBQVA3NFRmdUtIMmJtRmE4MWtwZzdaMmJZQ0M2Y2w?oc=5",
+       "source": "shattered.io"
+      },
+      {
+       "item_id": "61b69b4afdacffde",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qZDF3MUhscXV2eUlOWkJTbGs4dnVRbUNGNHVwaXk4SFpPVTV0LVppVWc2bU5HY3F6cFYzSUFaTi1UaFE1RzFrNW5GbDJnQmdteXNtYTZDZmFlRG9xOVFNMHFxWkpaaHgwVFJNUGdiMmxXQVZCWm1yMmpiVEwzZw?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "thread": {
+      "id": "open-iov-rs",
+      "title": "Open-IOV-RS",
+      "before": "14 Dec: Open-IOV-RS split one RTX 3090 across four VMs without Nvidia vGPU licence",
+      "today": "Listed again in shattered.io and the week-50 open-source roundup",
+      "next": "Performance reports"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-qeB_0U4tqrg",
+   "url": "https://www.youtube.com/watch?v=qeB_0U4tqrg",
+   "channel": "GitHub",
+   "title": "GitHub Copilot app walkthrough: Copilot Fusion, canvases, and projects",
+   "transcript_state": "available",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Copilot Fusion as default model lets Copilot choose the model that best fits each task",
+    "Agent permissions can be auto, AI-assisted risk assessment, or ask every time",
+    "Connectors store MCP server configuration with the GitHub account so it is available in VS Code, the CLI and the cloud",
+    "Sessions are per repository and can run locally or in a sandboxed cloud environment, with the worktree openable in VS Code"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "openSUSE governance referendum result",
+  "Google response to Antigravity CLI issue 1641"
+ ]
+}

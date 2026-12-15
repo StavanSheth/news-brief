@@ -1,0 +1,490 @@
+{
+ "domain": "shipping-logistics",
+ "micro_topics": [
+  {
+   "micro_topic": "shipping-logistics.ports",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Panama Canal prequalifies MSC, APM Terminals, CMA CGM for $2.6B terminals",
+     "summary": "The Panama Canal Authority cleared three carrier-terminal groups to bid for concessions at Corozal and Telfers Island; no US firm was prequalified. Single source.",
+     "what": "ACP prequalified TIL (MSC), APM Terminals (Maersk) and CMA Terminals for two transshipment container terminals worth about $2.6B.",
+     "why": "The three groups handle almost half of 35.2M TEU of global box traffic, and US bidders were shut out of a strategic canal asset.",
+     "next": "Concession tender outcome and any US political reaction.",
+     "importance": 3,
+     "event_type": "CONTRACT_OR_AWARD",
+     "entities": [
+      "Panama Canal Authority",
+      "MSC",
+      "APM Terminals",
+      "CMA CGM"
+     ],
+     "evidence": [
+      {
+       "item_id": "c15582a36c7c53a8",
+       "url": "https://www.freightwaves.com/news/us-shut-out-of-panama-canals-2-6b-terminals-plan",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Trump permits new $275M Douglas-Agua Prieta commercial border crossing",
+     "summary": "A presidential permit authorises a new commercial port of entry 4.5 miles west of the existing Douglas crossing, with dedicated truck inspection lanes.",
+     "what": "Presidential permit issued Friday for a $275M Arizona-Sonora commercial crossing.",
+     "why": "Aims to cut truck congestion and expand US-Mexico freight flows.",
+     "next": "Construction timeline and funding.",
+     "importance": 2,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "Douglas",
+      "Agua Prieta",
+      "Donald Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "8378916a19807e30",
+       "url": "https://www.freightwaves.com/news/new-275m-arizona-border-crossing-aims-to-expand-mexico-trade",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "San Pedro Bay ports launch $31M Truck VIP voucher for electric trucks",
+     "summary": "The Ports of LA and Long Beach program offers $75,000 per eligible battery-electric or fuel-cell Class 8 truck, up to $100,000 for small fleets.",
+     "what": "Truck VIP replaces Long Beach's Ports Plus Up program.",
+     "why": "Lowers upfront cost for drayage fleets electrifying.",
+     "next": "Voucher uptake.",
+     "importance": 2,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "Port of Los Angeles",
+      "Port of Long Beach"
+     ],
+     "evidence": [
+      {
+       "item_id": "d66ba9c75305489a",
+       "url": "https://electrek.co/2026/12/14/san-pedro-bay-ports-pony-up-31-million-to-put-more-electric-trucks-to-work/",
+       "source": "Electrek"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Beirut port blast judge summons ex-PM Diab and 29 others",
+     "summary": "Judge Tarek Bitar summoned 30 previously questioned figures over the 2020 explosion, per AFP and Al Jazeera.",
+     "what": "Summonses issued to political, security, judicial and administrative figures.",
+     "why": "Renewed momentum in the long-stalled blast probe.",
+     "next": "Whether the summoned appear.",
+     "importance": 2,
+     "event_type": "LEGAL_OR_REGULATORY",
+     "entities": [
+      "Tarek Bitar",
+      "Hassan Diab"
+     ],
+     "evidence": [
+      {
+       "item_id": "242ee057ac5f0f9f",
+       "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "beirut-blast-summons",
+      "title": "Beirut port blast probe",
+      "before": "14 Dec: Bitar summoned 30 including Diab",
+      "today": "Same event now carried by Al Jazeera and Asharq Al-Awsat",
+      "next": "Hearing dates"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.shipping-lines",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OOCL orders 12 11,900-TEU ships, charters 15 more",
+     "summary": "Cosco unit OOCL signed for 12 newbuilds at Hudong-Zhonghua and lined up 15 charters, 240,600 TEU in total, delivering Q3 2029 to Q4 2030.",
+     "what": "A 27-ship expansion, newbuilds are conventional-fuel with scrubbers.",
+     "why": "Adds to a containership orderbook already expected to grow the fleet 9.6% in 2027.",
+     "next": "Further liner orders.",
+     "importance": 3,
+     "event_type": "CORPORATE_ACTION",
+     "entities": [
+      "OOCL",
+      "Cosco",
+      "Hudong-Zhonghua"
+     ],
+     "evidence": [
+      {
+       "item_id": "981a83670343eb45",
+       "url": "https://www.freightwaves.com/news/second-biggest-chinese-liner-orders-27-containerships-240600-teus-in-fleet-expansion",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "shipping-logistics.ports"
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.freight",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Kodiak runs daily driverless Ikea freight Dallas-Houston",
+     "summary": "Kodiak removed safety drivers on I-45 after four years and 800,000 supervised miles; first run was 5 Dec, one truck so far.",
+     "what": "Commercial driverless highway service for Ikea began, competing with Aurora on the same corridor.",
+     "why": "Second company with driverless commercial long-haul in Texas.",
+     "next": "Fleet scale-up beyond one truck.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Kodiak AI",
+      "Ikea",
+      "Aurora"
+     ],
+     "evidence": [
+      {
+       "item_id": "b3e3c4d2e889efa4",
+       "url": "https://www.freightwaves.com/news/kodiak-ikea-driverless-highway-launch",
+       "source": "FreightWaves"
+      },
+      {
+       "item_id": "0e247d0967825f35",
+       "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "8525ee1aac513bea",
+       "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+       "source": "The Verge"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Second nuclear verdict against a broker may double insurance premiums",
+     "summary": "CenterLine's president warns premiums could rise over 100% and many underwriters may exit; lawyers link it to the Supreme Court Montgomery ruling and an FMCSA transparency rule.",
+     "what": "Broker liability exposure rising after Montgomery and a TQL double-brokering verdict.",
+     "why": "Less insurance capacity means higher brokerage costs and driver-verification pressure.",
+     "next": "FMCSA broker transparency rule progress.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_REGULATORY",
+     "entities": [
+      "CenterLine Insurance",
+      "TQL",
+      "FMCSA"
+     ],
+     "evidence": [
+      {
+       "item_id": "7adec6263a0ebd4b",
+       "url": "https://www.freightwaves.com/news/can-freight-brokers-survive-another-nuclear-verdict",
+       "source": "FreightWaves"
+      },
+      {
+       "item_id": "d83f1d9c42b7f44c",
+       "url": "https://www.freightwaves.com/news/the-supreme-court-decision-that-changes-broker-liability-forever",
+       "source": "FreightWaves"
+      },
+      {
+       "item_id": "a602494052702f8d",
+       "url": "https://www.freightwaves.com/news/post-montgomery-freight-verify-the-driver-or-else",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "New England expedited freight index falls 13.5% in November",
+     "summary": "28Freight's index scored -1.5, ending two months of growth.",
+     "what": "Time-sensitive freight activity dropped from October.",
+     "why": "Regional gauge of industrial demand softness.",
+     "next": "December reading.",
+     "importance": 1,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "28Freight"
+     ],
+     "evidence": [
+      {
+       "item_id": "f6b32044f20012be",
+       "url": "https://www.freightwaves.com/news/new-england-critical-freight-index-expedited-activity-falls-13-5-in-november",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.chokepoints",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Iran claims three more tankers hit mines east of Hormuz",
+     "summary": "The Iranian navy says three tankers burned after hitting mines in its declared prohibited area; unverified and single source.",
+     "what": "Claim follows Sunday's claim of five vessels, which CENTCOM denied.",
+     "why": "Adds to insurer and owner risk assessments for Gulf transits.",
+     "next": "CENTCOM response or independent confirmation.",
+     "importance": 4,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "Iranian Navy",
+      "Strait of Hormuz",
+      "CENTCOM"
+     ],
+     "evidence": [
+      {
+       "item_id": "ef671df8dc9cd9ca",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-blockade",
+      "title": "Hormuz blockade and Gulf shipping",
+      "before": "14 Dec: IRGC said five tankers hit mines, CENTCOM denied",
+      "today": "Iran claims three more tankers hit mines on Monday",
+      "next": "Independent verification"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "IMO sets up UN group to protect seafarers in armed conflicts",
+     "summary": "IMO Secretary-General Dominguez announced the coordination group at MSC 112 in London, warning against normalising attacks on merchant ships.",
+     "what": "New UN coordination group for crews caught in conflicts.",
+     "why": "Seafarers face attacks and detention on major trade routes.",
+     "next": "Group's mandate and membership.",
+     "importance": 3,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "IMO",
+      "Arsenio Dominguez"
+     ],
+     "evidence": [
+      {
+       "item_id": "0280e1565c864a10",
+       "url": "https://gcaptain.com/un-establishes-new-group-to-protect-seafarers-caught-in-armed-conflicts/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Salinity from lake intrusion threatens Panama Canal, Bloomberg reports",
+     "summary": "A bull shark caught in Gatun Lake illustrates rising salinity, with implications for canal operations and drinking water.",
+     "what": "Canal's freshwater supply is becoming more saline.",
+     "why": "Canal depends on freshwater for lock operations.",
+     "next": "Canal Authority mitigation.",
+     "importance": 2,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Panama Canal"
+     ],
+     "evidence": [
+      {
+       "item_id": "a6912665f759377e",
+       "url": "https://gcaptain.com/a-shark-in-the-panama-canal-shows-the-threat-of-salty-waters-to-the-trade-hub/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.container-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US truckload spot rate $3.79 a mile, near record $3.80",
+     "summary": "FreightWaves says tender rejections are at two-year highs, LA/Long Beach congestion is pushing shippers off contract guides, and no relief is expected before January.",
+     "what": "Spot rates approach the all-time NTI record.",
+     "why": "Tight capacity and port congestion lift freight costs into 2027.",
+     "next": "Whether $3.80 is broken this weekend.",
+     "importance": 3,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "FreightWaves",
+      "Craig Fuller",
+      "Zach Strickland"
+     ],
+     "evidence": [
+      {
+       "item_id": "6acc7b177172bf77",
+       "url": "https://www.freightwaves.com/news/spot-rates-near-record-high-3-80-could-break-this-weekend",
+       "source": "FreightWaves"
+      },
+      {
+       "item_id": "89b3641dd27ef879",
+       "url": "https://www.freightwaves.com/news/spot-rates-exploding-what-shippers-need-to-know",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "shipping-logistics.freight"
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.disruptions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Azure outage cancels 287 IndiGo flights, 51,000 passengers hit",
+     "summary": "A Microsoft Azure storage failure took down IndiGo's check-in and crew systems for nearly eight hours; Railways ran eight special trains and the shares closed 1.4% lower.",
+     "what": "About 12% of IndiGo's roughly 2,250 daily flights were cancelled, Delhi worst affected.",
+     "why": "Shows single-vendor cloud dependency in a carrier with dominant market share.",
+     "next": "Refunds and any regulator review.",
+     "importance": 3,
+     "event_type": "OUTAGE_OR_INCIDENT",
+     "entities": [
+      "IndiGo",
+      "Microsoft Azure",
+      "Ram Mohan Naidu"
+     ],
+     "evidence": [
+      {
+       "item_id": "0dabe8a3b3b84dc5",
+       "url": "https://www.thehindu.com/news/national/indigo-check-in-systems-restored-after-global-microsoft-azure-outage-says-ministry-of-civil-aviation/article71813260.ece",
+       "source": "The Hindu National"
+      },
+      {
+       "item_id": "6e4541f9f1fda5a4",
+       "url": "https://indianexpress.com/article/india/passengers-hit-287-indigo-flights-cancelled-microsoft-azure-outage-k-rammohan-naidu-11005042/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "99d39995b1f8082f",
+       "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "d4dae676e936bbce",
+       "url": "https://www.livemint.com/market/stock-market-news/interglobe-aviation-shares-edge-lower-as-microsoft-azure-outage-triggers-mass-indigo-flight-cancellations-11797242136488.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "eca5fbce7d5eafb6",
+       "url": "https://indianexpress.com/article/india/indigo-flight-cancellations-microsoft-azure-outage-indian-railways-trains-11005593/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": {
+      "id": "indigo-azure-outage",
+      "title": "IndiGo Azure outage",
+      "before": "14 Dec: about 281 flights cancelled",
+      "today": "Final count 287, 51,000 passengers, 8 special trains",
+      "next": "Refund compliance"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Woolworths cyber attack costs A$180M in sales, suppliers exposed",
+     "summary": "Shares fell 4.7% and online shopping stays down; small suppliers like Nippy's risk $50,000 weekly losses.",
+     "what": "Online service still offline with no restart date.",
+     "why": "Supply chain knock-on to producers whose deliveries stall.",
+     "next": "Restart date and breach disclosures.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Woolworths",
+      "Nippy's"
+     ],
+     "evidence": [
+      {
+       "item_id": "8b54e516816f49ab",
+       "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "11602cfd1a4b4b3d",
+       "url": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyber",
+      "title": "Woolworths cyber attack",
+      "before": "14 Dec: A$180m lost sales reported",
+      "today": "Shares drop 4.7% on Monday",
+      "next": "Online restart"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Meta apps restored after outage hits WhatsApp, Instagram, Facebook",
+     "summary": "Over 40,000 users reported Instagram problems; Meta said a technical issue was fixed.",
+     "what": "Early Monday outage across several countries.",
+     "why": "Minor logistics relevance; broad platform dependency.",
+     "next": "Root cause statement.",
+     "importance": 1,
+     "event_type": "OUTAGE_OR_INCIDENT",
+     "entities": [
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "e6d3c5a3a9868d91",
+       "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "85c8a9a2b531b2d7",
+       "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.resilience",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Australian regulators urge financial firms to harden cyber defences",
+     "summary": "The Council of Financial Regulators said security updates may force temporary service suspensions amid attacks on retail, health and services firms. Single source.",
+     "what": "Quarterly CFR statement prioritising system-wide resilience.",
+     "why": "Context of the Woolworths attack.",
+     "next": "Firm-level engagement.",
+     "importance": 2,
+     "event_type": "REGULATORY_OR_POLICY",
+     "entities": [
+      "Council of Financial Regulators"
+     ],
+     "evidence": [
+      {
+       "item_id": "fb610a9aaacae158",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australian-regulators-urge-financial-firms-to-bolster-cyber-defences-as-attacks-mount/articleshow/136746913.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Whether US truckload spot rates break the $3.80 per mile record this weekend",
+  "CENTCOM response to Iran's latest Hormuz mine claims",
+  "South Korea Arctic shipping law takes effect 17 Dec"
+ ]
+}

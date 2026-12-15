@@ -1,0 +1,81 @@
+{
+ "domain": "conferences",
+ "micro_topics": [
+  {
+   "micro_topic": "conferences.major-industry-events",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt--TdPrW_yVek",
+   "url": "https://www.youtube.com/watch?v=-TdPrW_yVek",
+   "channel": "Google for Developers",
+   "title": "🎹 Turning everyday sounds into music with Gemini 4",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Demo uses Gemini 4 with the Antigravity tool to turn recordings of rubber bands, strings and glasses into music",
+    "Model wrote code to detect each sound onset, slice samples and map each fundamental frequency to a piano key",
+    "Built an interactive console with web MIDI and live camera input to record a performance"
+   ]
+  },
+  {
+   "item_id": "yt-1vYQMn2WH7U",
+   "url": "https://www.youtube.com/watch?v=1vYQMn2WH7U",
+   "channel": "Microsoft Developer",
+   "title": "Am I paying for a giant model I don't need?",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Model Router Auto Evaluation is an open source project that scores Microsoft Foundry Model Router on quality, cost and latency against a baseline model",
+    "In the demo, 10 prompts showed 37.7% cost savings with the router; the baseline GPT model was slightly more accurate",
+    "Speaker says 10 prompts is too small and recommends 30 or more"
+   ]
+  },
+  {
+   "item_id": "yt-5BckAUxSCAk",
+   "url": "https://www.youtube.com/watch?v=5BckAUxSCAk",
+   "channel": "AWS Events",
+   "title": "Building fast, serverless web apps with AWS Lambda Web Functions",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "AWS lightning talk on Lambda Web Functions, which let apps listen on a port instead of using the event-handler model",
+    "Demo deploys a Node.js app with one \"lambda web deploy\" command that creates the package, role and an endpoint",
+    "Aimed at running web apps from a dev environment or coding agent without changes"
+   ]
+  },
+  {
+   "item_id": "yt-cZa3vsxGyNE",
+   "url": "https://www.youtube.com/watch?v=cZa3vsxGyNE",
+   "channel": "AWS Events",
+   "title": "Voice AI on AWS silicon: Cartesia’s AWS Trainium stack",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "Cartesia co-founder describes voice AI models run on AWS Trainium",
+    "Frames interactive intelligence around quality, efficiency (cost, latency, throughput) and control",
+    "Talk given at re:Invent"
+   ]
+  },
+  {
+   "item_id": "yt-unZ8pKbSZc4",
+   "url": "https://www.youtube.com/watch?v=unZ8pKbSZc4",
+   "channel": "AWS Events",
+   "title": "AWS Certification & Proficiency Path: How to be Proficient in the Age of AI Agents?",
+   "transcript_state": "available",
+   "micro_topic": "conferences.major-industry-events",
+   "points": [
+    "AWS session on certification path for the agentic AI era, built around four proficiency pillars",
+    "Cites an AWS partner survey of 1,300+ US companies: 92% plan AI adoption by 2028, 75% cannot find AI talent",
+    "Pillars include orchestrating agents, memory and RAG architecture, evaluation and guardrails, responsible AI"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Whether AWS re:Invent sessions on Lambda Web Functions and agent sandboxes lead to announced launches"
+ ]
+}

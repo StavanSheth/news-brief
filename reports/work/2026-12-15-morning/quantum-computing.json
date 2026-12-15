@@ -1,0 +1,117 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "QuamCore raises $34M Series A-1 for compact superconducting quantum computer",
+     "summary": "Israeli firm QuamCore raised $34M led by Aleph, taking total funding to $69M. It targets a 128-qubit demonstration by end-2027 and one million qubits in a single cryostat longer term.",
+     "what": "Series A-1 round led by Aleph to fund superconducting qubit chips, integrated control electronics and 3D chip packaging.",
+     "why": "Shows continued private funding for superconducting architectures aiming at dense, single-cryostat scaling.",
+     "next": "128-qubit system demonstration targeted by end of 2027.",
+     "importance": 3,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "QuamCore",
+      "Aleph"
+     ],
+     "evidence": [
+      {
+       "item_id": "657a07ee524acac8",
+       "url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Alice & Bob: cat qubits could cut FeMoco simulation hardware 15-39x",
+     "summary": "Alice & Bob estimate FeMoco-54 needs 6,808 physical qubits in 23.6 hours and FeMoco-76 needs 7,462 qubits in about 3.3 days, assuming negligible bit-flip errors. Single source.",
+     "what": "Resource estimate comparing cat-qubit architecture with surface-code approaches for a standard quantum chemistry benchmark.",
+     "why": "Hardware-efficient error suppression could bring useful chemistry calculations within reach of far smaller machines.",
+     "next": "Experimental demonstration that bit-flip errors are suppressed as assumed.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Alice & Bob"
+     ],
+     "evidence": [
+      {
+       "item_id": "bcb68652c2de50fc",
+       "url": "https://thequantuminsider.com/2026/12/14/cat-qubits-could-reduce-hardware-needs-for-quantum-chemistry-calculations-by-up-to-39-times/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Qedma introduces Banana Codes with up to 4.3x logical qubit density over Surface-17",
+     "summary": "Qedma researchers propose planar codes with net encoding rates of 25% and about 18%. Simulations show 3.1x and 4.3x bulk logical-qubit density gains with comparable logical memory error rates. Single source (press release).",
+     "what": "New family of planar, locally connected quantum error-correcting codes with syndrome-extraction circuits.",
+     "why": "Higher logical density on planar hardware lowers physical-qubit overhead for fault tolerance.",
+     "next": "Tests under realistic hardware noise and on devices.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Qedma"
+     ],
+     "evidence": [
+      {
+       "item_id": "7fd11fed3bf947c0",
+       "url": "https://thequantuminsider.com/2026/12/14/qedma-banana-codes-quantum-error-correction/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.government-programs",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "QuamCore 128-qubit demonstration, targeted by end of 2027",
+  "Egypt national quantum strategy implementation (30% critical systems to quantum-resistant crypto)"
+ ]
+}

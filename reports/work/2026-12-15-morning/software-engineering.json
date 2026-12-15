@@ -1,0 +1,296 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Azure Storage outage cascades to MongoDB, Snowflake and 280+ IndiGo flight cancellations",
+     "summary": "Microsoft traced the outage, found at about 17:30 UTC on 13 Dec, to Azure Storage and the RDAgent Host Agent; about 80% of affected VMs were recovered by Monday, and IndiGo cancelled 282 flights after six hours of check-in disruption.",
+     "what": "A multi-region Azure Storage failure hit VMs and databases, with downstream impact on MongoDB, Snowflake and Indian aviation; NYT notes it came a month after a major disruption.",
+     "why": "Shows how single-provider storage faults break dependent SaaS and real-world operations, and that redundancy fell short.",
+     "next": "Microsoft's root-cause report and remaining VM recovery.",
+     "importance": 4,
+     "event_type": "INCIDENT_OR_OUTAGE",
+     "entities": [
+      "Microsoft Azure",
+      "IndiGo",
+      "MongoDB",
+      "Snowflake",
+      "RDAgent"
+     ],
+     "evidence": [
+      {
+       "item_id": "76b034e8ae6396a0",
+       "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-azure-outage-disrupts-cloud-services-across-multiple-regions-80-of-affected-vms-restored/articleshow/136714130.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "1fdf98aeb1f5a5a8",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWEdJRjFaZi1xNVdwMHRENEtBUGdGWUF1Mi1oamcwM2tLc19pR2VjT1FqRkN6ZEgxRzV6WUliVjk0ZzlRMWVlN29hMkFsc3lfM3JNQXRxYUJxbDF1OUdnLTJRczF1T0l4T1ZRM21tQzhFdkpUQXNBMVJjbWJjeHNyeHdTYVNQa0M0Yk9hNGR0eWg4VDIzUzZkNDl6MG5jVS1WaDhiZFRyZXd5R1hkMnVJSjB0bloyMnN2NF9aaFBOMWtSV0hjX2owSXE4M1VXbHo4d1lSLVBKai03dEpQd2E3Sg?oc=5",
+       "source": "Open Magazine"
+      },
+      {
+       "item_id": "8bc28badb1514bb8",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaElySFp4cDRwR3BFVEFEVXYtNlM1aWpsTkY2Y0FsSjdXNmFHajFQTUF2NVI2b0RMM25aWGFoZWtDLUluTjE4NG0xOHZGbEFQZ2NSX3Y4X3h3a181ZFBBaEtOR09MbzZxZTFEUGFPcGl5aEc3UFBmWFdXMnpfZ1R2LWpVYVcwVXNLemVrQ1RucG9CY0NHR1V6Mmk2enlaZlc2aDFybXE2OTd6TC01UWdkbGU0N19oNmJMVW1oUWpCR2ExRVF4Zzlj?oc=5",
+       "source": "Network World"
+      },
+      {
+       "item_id": "5044a642199250fd",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5",
+       "source": "The New York Times"
+      }
+     ],
+     "thread": {
+      "id": "azure-outage-dec",
+      "title": "Microsoft cloud outages",
+      "before": "14 Dec: Azure storage outage disrupted VMs, databases and flights; about 80% of VMs restored",
+      "today": "Fallout detailed: IndiGo cancelled 282 flights, MongoDB and Snowflake hit, a month after a prior major disruption",
+      "next": "Root-cause report"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Instagram, WhatsApp and Facebook hit by global outage, later recover",
+     "summary": "Meta platforms went down for tens of thousands of users worldwide on the same day as the Azure outage; News18 asked about a link but the items establish none.",
+     "what": "Meta services suffered an apparent global outage and then recovered.",
+     "why": "Coincided with Azure disruption, so cause is a natural question, though unconfirmed.",
+     "next": "Meta's explanation.",
+     "importance": 2,
+     "event_type": "INCIDENT_OR_OUTAGE",
+     "entities": [
+      "Meta",
+      "Instagram",
+      "WhatsApp"
+     ],
+     "evidence": [
+      {
+       "item_id": "412f872d0573e9c4",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTTAxUl8zMTJVS1hTLXFETG81bTRULTNKb01tWEdLZHM2cEkwNG1jUFl2NUUzUUFmd0pFM3lTLTFycnVLaW5PV3FTdW02N2hreTVsNjA2bnp5SUdfR0l5ZlJkcTJEREJuU0R0aWhhS1JQNFgyZkpCbVRVWWNULUVxV1NPRVRLN1BhMXM5dEZ2dWtzLUFUVFdZY3lLRzdBZ1l4czgtdlhUMA?oc=5",
+       "source": "ABS-CBN"
+      },
+      {
+       "item_id": "87756bef1c2c7af0",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOVpkb2xRaTNQSkw3Tk82MlZtT3g1cFdTdjd5R2sxRFdFX1R0aFJQQzZZVFhTYVhuVWxWY3J1dHJmSVFzS1oxaTdWLXZVS25qUFN4SDdFVjhYcHc0djBzSzdEVDdlMFBXRnBqOTlQdmpzZXh4TkRlOTc1VWtSbHhRdjhlNlNNS1RfNVE1aE5vQWtzanQ3YmptSFBiMVFqUjVhRGNJcHlQd3RYNm1SMWlfTA?oc=5",
+       "source": "Yeni Safak English"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS adds Transit Gateway policy-based routing and CodeBuild on Lambda MicroVMs",
+     "summary": "Transit Gateway PBR routes on source/destination IP, port and protocol; CodeBuild can now run builds in per-build Lambda MicroVMs with up to 16 vCPUs, 32 GB memory and 8-hour timeouts.",
+     "what": "Two AWS infrastructure launches on 14 Dec.",
+     "why": "PBR removes multi-VPC workarounds for traffic steering; MicroVM builds give isolated, per-second-billed CI compute.",
+     "next": "Regional availability and pricing details.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS Transit Gateway",
+      "AWS CodeBuild",
+      "Lambda"
+     ],
+     "evidence": [
+      {
+       "item_id": "01dc32d3369a2975",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "229122740097442e",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "DynamoDB can convert existing single-Region tables to multi-Region strong consistency",
+     "summary": "DynamoDB copies existing data to new replicas while the original table keeps serving traffic, giving strongly consistent cross-Region reads and zero RPO for acknowledged writes.",
+     "what": "AWS added in-place conversion of populated single-Region tables to MRSC global tables.",
+     "why": "Existing applications can adopt MRSC without a replacement table or migration pipeline.",
+     "next": "Adoption; related Aurora DSQL Melbourne-Sydney peering also launched.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon DynamoDB",
+      "Aurora DSQL"
+     ],
+     "evidence": [
+      {
+       "item_id": "5f66358cc6f391a8",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "c1c0af01362d26c1",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Managed Flink cuts downtime during updates and scaling by at least 70%",
+     "summary": "On Apache Flink 2.2+, updates, maintenance and scaling run as blue/green deployments, handing state from old to new job.",
+     "what": "Amazon Managed Service for Apache Flink changed how updates run.",
+     "why": "Reduces downstream processing lag in streaming pipelines.",
+     "next": "Comparison against self-managed Flink in practice.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon Managed Service for Apache Flink"
+     ],
+     "evidence": [
+      {
+       "item_id": "5bbf9a55ae6e0505",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.sdks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Amazon Cognito Identity SDK for JavaScript reaches v10 with passkey support",
+     "summary": "One library covers sign-up, sign-in and sessions across browser, server and edge, ending the choice between an outdated SDK, the raw AWS SDK or Amplify.",
+     "what": "AWS released version 10 of the Cognito Identity SDK for JavaScript.",
+     "why": "Brings passkeys and recent Cognito features to a standalone SDK.",
+     "next": "Migration guidance from older versions.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Amazon Cognito"
+     ],
+     "evidence": [
+      {
+       "item_id": "cccdb3e6db320f58",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Netflix previews ja, a terminal Java environment for modules, Maven and Gradle",
+     "summary": "Apache-2.0 preview from Netflix's JVM Ecosystem Team builds, tests and distributes directly from module-info.java by orchestrating jig, jfmt, jist and jdocserver; requires JDK 25+.",
+     "what": "Netflix announced a composable terminal toolchain aimed at developers and coding agents.",
+     "why": "Offers an IDE-free path for Java formatting, navigation and docs. Single source.",
+     "next": "Feedback on the preview.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Netflix",
+      "Danny Thomas"
+     ],
+     "evidence": [
+      {
+       "item_id": "4edd59e167613ba4",
+       "url": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Hacker News piece urges treating CI/CD workflows with production access as privileged identities",
+     "summary": "It cites GitHub guidance that an attacker on a compromised runner can harvest referenced secrets and job tokens, and calls for control over who edits workflows.",
+     "what": "Security guidance article on pipeline access.",
+     "why": "A compromised third-party component in a deploy job can reuse its credentials. Opinion/guidance, single source.",
+     "next": "None specific.",
+     "importance": 1,
+     "event_type": "OPINION",
+     "entities": [
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "860b8c99f41c0fa4",
+       "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "Kubernetes 1.38 reportedly nears as three branches get security fixes",
+     "summary": "Single headline-level report from shattered.io; no detail in the item.",
+     "what": "Security fixes across three Kubernetes branches ahead of 1.38.",
+     "why": "Patch relevance for cluster operators. Single source, headline only.",
+     "next": "Official Kubernetes release notes.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Kubernetes"
+     ],
+     "evidence": [
+      {
+       "item_id": "8e55321244c7a204",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFkzWVdBaDZlUEM0UWdXQ0t2a1AwRFJJVEg3MVVnMERBQ2IxUEpEN2FFZFFITFd5bEhPcTJqR05ZejVNOXhFcmpRQjJIdFNHZ1hldEpMdi16dGl2UzR4LWM1ZWRQbVAwRzFLc2U2bjBsWFZaN3lPNl82MnpRUFY4YTdLZTluV3VCdFlmN1VaWExTekc1M2hxbjIxcnJ0cGxSTFE?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "thread": {
+      "id": "kubernetes-1-38",
+      "title": "Kubernetes 1.38",
+      "before": "14 Dec: shattered.io reported 1.38 nearing with security fixes on three branches",
+      "today": "Same report resurfaces, no new detail",
+      "next": "Release notes"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-kQf7sUyjQ_o",
+   "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+   "channel": "Fireship",
+   "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+   "transcript_state": "available",
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "points": [
+    "Says OpenAI released GPT Astra 6.3 about 24 days after GPT 6.2, which he calls disappointing",
+    "Claims 6.3 natively watches video and hears audio rather than reading a transcript",
+    "Describes a new persistent mode where you give a deadline such as 24 hours instead of picking reasoning effort",
+    "Also mentions Anthropic's reported trillion-dollar IPO and Google's Gemini Neon"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Microsoft Azure root-cause report for the 13-14 Dec storage outage",
+  "Blood language compiler and docs, promised the week of 21 Dec"
+ ]
+}

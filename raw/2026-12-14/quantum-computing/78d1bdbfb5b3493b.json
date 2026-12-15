@@ -1,0 +1,32 @@
+{
+ "id": "78d1bdbfb5b3493b",
+ "kind": "news",
+ "url": "https://thequantuminsider.com/2026/12/14/quantum-art-compiler-reduce-clifford-operations/",
+ "title": "Quantum Art Develops Compiler to Reduce Clifford Operations to Four Gates or Fewer",
+ "source_id": "quantum-insider",
+ "source": "The Quantum Insider",
+ "tier": 3,
+ "published_at": "2026-12-14T15:24:31+00:00",
+ "fetched_at": "2026-12-15T05:40:00+00:00",
+ "summary": "Insider Brief Quantum Art has developed a compiler that reduces Clifford operations to four programmable multiqubit gates or fewer on its reconfigurable trapped-ion architecture. The compiler identifies cases where Clifford operations can be implemented using only one, two or three gates, building on the company’s earlier four-gate implementation method. Quantum Art reports up to 1,000-fold […]",
+ "text": "Quantum Art Develops Compiler to Reduce Clifford Operations to Four Gates or Fewer\nInsider Brief\n- Quantum Art has developed a compiler that reduces Clifford operations to four programmable multiqubit gates or fewer on its reconfigurable trapped-ion architecture.\n- The compiler identifies cases where Clifford operations can be implemented using only one, two or three gates, building on the company’s earlier four-gate implementation method.\n- Quantum Art reports up to 1,000-fold circuit compression for relevant workloads compared with standard-gate implementations, with potential benefits for error correction, benchmarking and circuit execution.\nPRESS RELEASE — Quantum Art, a developer of full-stack, fault tolerant quantum computers based on trapped-ion qubits and a proprietary, dynamically reconfigurable multi-core architecture, today announced the development of an advanced compiler that compresses Clifford operations into as little as a single operation. This offers simplified error correction unique to Quantum Art‘s proprietary reconfigurable multiqubit architecture and provides their hardware with significant overhead benefits over competitors.\nDetailed in newly published work, this builds on the company’s earlier demonstration that any Clifford operation, of any size, can be implemented with no more than four of its multiqubit gates. The new compiler also identifies when even fewer gates are enough, and the four-gate method remains available as needed.\nFor customers, the benefit is significant and practical. Clifford operations run throughout error correction, benchmarking, qubit permutation, and routing, and every entangling step that is removed shortens the circuit and limits the errors that accumulate across a computation. Across relevant workloads, Quantum Art‘s multiqubit gates can deliver up to 1,000x circuit compression compared with standard-gate implementations, which can help users make fuller use of a processor’s available coherence time.\nThe advantage also grows with machine size. Built from standard two-qubit gates, an arbitrary Clifford operation on n qubits requires on the order of n²/log(n) entangling gates in the worst case, a cost that climbs strongly with every qubit added. With Quantum Art‘s programmable multiqubit gates, any Clifford operation requires no more than four, regardless of circuit size, and the new compiler identifies when one, two, or three will do. At 100 qubits, that is roughly 1,500 gates against four, or even better in some cases.\n“Quantum computers only matter if they scale, and scaling cannot be practically possible if the cost of core operations grows dramatically with every qubit you add. That gap separates us from platforms that build every operation from two-qubit gates: as those systems grow, the cost of a Clifford operation grows with them. With our new compiler, any Clifford operation needs four of our multiqubit gates or fewer, regardless of circuit or machine size. That is what an architecture designed to scale looks like,” said Amit Ben Kish, Chief Technology Officer at Quantum Art.\nYou're in. Check your inbox for a welcome email.\nKeep track of everything going on in the Quantum Technology Market. In one place.\nTopics\nMohib Ur Rehman\nGet the latest research, company news, and market intelligence every week.\nMENTIONED IN THE ARTICLE",
+ "text_kind": "full",
+ "content_hash": "1936503d4668c943",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.error-correction",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "government-policy",
+   "micro_topic": "government-policy.implementation",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

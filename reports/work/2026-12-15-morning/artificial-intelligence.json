@@ -1,0 +1,249 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google launches Gemini Agent, a proactive assistant, challenging Meta's Muse",
+     "summary": "Google added an Agent tab to the Gemini app with a continuous thread; it can be messaged by text or email and handles emails, schedules and errands, free in the US, Canada, Australia and South Korea.",
+     "what": "Google announced Gemini Agent on Monday; it flags urgent emails, drafts Gmail replies, compares prices and tracks deals in the background.",
+     "why": "It puts Google directly against Meta's Muse (35M+ downloads since September) and OpenAI's always-on agents in the race for proactive consumer agents.",
+     "next": "Rollout to more countries early next year; uptake versus Muse.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Gemini",
+      "Meta",
+      "OpenAI",
+      "Josh Woodward"
+     ],
+     "evidence": [
+      {
+       "item_id": "07246117de74ff01",
+       "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+       "source": "Wired"
+      },
+      {
+       "item_id": "d3a968e320e7b466",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-launches-gemini-ai-assistant-to-handle-emails-and-errands/articleshow/136745682.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bedrock adds Claude Sonnet 5.5 and Haiku 5.5 in-region inference in London",
+     "summary": "Amazon Bedrock now serves Claude Sonnet 5.5 and Haiku 5.5 with inference kept inside the UK (eu-west-2), aimed at regulated sectors.",
+     "what": "AWS extended in-region inference for two Claude models to the London Region.",
+     "why": "UK financial, health and public-sector customers can use current Claude models without data leaving the country.",
+     "next": "Further regional expansions.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon Bedrock",
+      "Anthropic",
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "fc48d8eee35d8ae9",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS Network Firewall adds detection of agentic offensive frameworks",
+     "summary": "Active threat defense rule groups now include IoCs for frameworks such as ARTEX, HexStrike, PentAGI and Strix, which attackers use to automate reconnaissance.",
+     "what": "AWS added indicators of compromise for 11 named agentic offensive frameworks, applied automatically.",
+     "why": "Shows AI-driven attack tooling is now common enough for cloud vendors to ship managed signatures.",
+     "next": "More frameworks added as AWS observes them.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS",
+      "ARTEX",
+      "HexStrike",
+      "PentAGI",
+      "Strix"
+     ],
+     "evidence": [
+      {
+       "item_id": "18d18ae73233f2ae",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": {
+      "id": "agent-containment-offense",
+      "title": "Agents in security contexts",
+      "before": "13 Dec: Microsoft reported attackers using the ARTEX agentic framework in NemesIIS exploits",
+      "today": "AWS ships firewall IoCs covering ARTEX and ten other agentic offensive frameworks",
+      "next": "Further vendor detections"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "ClickHouse raises $500M at $25B valuation for AI-agent data infrastructure",
+     "summary": "Goldman Sachs Alternatives led a $500M Series E, up from $15B at the January Series D.",
+     "what": "ClickHouse, offering databases and observability for AI agents, raised $500M at $25B.",
+     "why": "Valuation rose about 67% in under a year on demand for agent-scale data infrastructure.",
+     "next": "Use of proceeds and product expansion.",
+     "importance": 3,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "ClickHouse",
+      "Goldman Sachs Alternatives",
+      "Dragoneer"
+     ],
+     "evidence": [
+      {
+       "item_id": "3d39d1aba1ad6025",
+       "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+       "source": "TechCrunch"
+      }
+     ],
+     "reclassified_from": "artificial-intelligence.ai-startups"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Oracle says AI build-out fully funded through fiscal 2030, Abilene campus done",
+     "summary": "Oracle's fiscal Q2 2027 results beat on sales; it said its FY2027-2030 investment cycle is funded excluding refinancing and finished its gigawatt-scale Abilene, Texas campus early.",
+     "what": "Oracle reassured investors on funding of its AI data-center commitments; TechCrunch notes one earnings figure bears will cite.",
+     "why": "Funding of AI build-outs is the central worry in the current AI sell-off.",
+     "next": "Investor reaction and debt figures in Oracle's filings. Single source.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Oracle"
+     ],
+     "evidence": [
+      {
+       "item_id": "c2212ada8cb53f00",
+       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+       "source": "TechCrunch"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "IBM Research's Programmatic Inference compiles requests into self-verifying programs",
+     "summary": "ProgInf pairs a Program Generator that writes a request-specific Python program with an executor, so checkable requirements such as word limits or totals are verified automatically.",
+     "what": "IBM published a Granite technology demo on Hugging Face.",
+     "why": "Moves answer checking and retry logic from the application harness into generated code.",
+     "next": "Benchmarks and Granite integration.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "IBM Research",
+      "Granite",
+      "Hugging Face"
+     ],
+     "evidence": [
+      {
+       "item_id": "227cc7531f91ba32",
+       "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "BBC: Nvidia leadership scandal may open door for rival AI chipmakers",
+     "summary": "Analyst Hugo Antoine of Yole Group says Nvidia holds over 76% of AI chips; Jensen Huang's admitted affairs, one with a suspected Chinese spy, are a distraction rivals may exploit.",
+     "what": "BBC analysis of how the scandal could affect Nvidia's market dominance.",
+     "why": "Nvidia supplies most chips used to train and run AI.",
+     "next": "Whether customers shift orders. Single source.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang",
+      "Yole Group"
+     ],
+     "evidence": [
+      {
+       "item_id": "9b3f5107501d4776",
+       "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI essay warns delegation to AI can erode human independent judgement",
+     "summary": "OpenAI argues that as models take on consequential decisions, delegation can become dependence, and calls for preserving human understanding.",
+     "what": "OpenAI published 'Preserving human understanding in the age of superintelligence'.",
+     "why": "Sets out a lab's framing of long-term dependence risk beyond capability benefits.",
+     "next": "Any concrete commitments or research follow-ups.",
+     "importance": 2,
+     "event_type": "OPINION",
+     "entities": [
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "062ab09e0119b326",
+       "url": "https://openai.com/index/preserving-human-understanding",
+       "source": "OpenAI News"
+      }
+     ],
+     "reclassified_from": "artificial-intelligence.training"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-pcAHBLaR3jY",
+   "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+   "channel": "Two Minute Papers",
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "transcript_state": "unavailable",
+   "micro_topic": "artificial-intelligence.ai-research",
+   "points": [
+    "Covers DeepMind's AlphaFold Kinome work on mapping the internal wiring of the cell (from the description)",
+    "Links the paper 'Structure-based prediction of kinase signalling across evolution'",
+    "Transcript unavailable; points taken from description only"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Gemini Agent rollout to more countries early 2027",
+  "Market reaction to Oracle's funding claim"
+ ]
+}

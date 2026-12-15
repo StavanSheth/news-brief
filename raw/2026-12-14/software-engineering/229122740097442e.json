@@ -1,0 +1,28 @@
+{
+ "id": "229122740097442e",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+ "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-14T16:10:00+00:00",
+ "fetched_at": "2026-12-15T05:40:00+00:00",
+ "summary": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM offer customers fast startup times, Docker support, and build timeouts of up to 8 hours. Each build gets its own MicroVM, providing high isolation. CodeBuild on Lambda MicroVM compute configurations provide up to 32 GB memory, 16 vCPUs, and 128 GB of disk space. With the MicroVM pricing model, you pay per second for the base resources, and additionally only for the extra resources allocated on top. To learn more, see the AWS CodeBuild pricing page . This new compute option is ideal for teams building containerized applications, using self-hosted runners, or executing frequent build jobs that benefit from rapid initialization. Existing buildspec files work unchanged. CodeBuild on Lambda MicroVM compute is now av",
+ "text": "AWS CodeBuild now supports Lambda MicroVM compute\nAWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM offer customers fast startup times, Docker support, and build timeouts of up to 8 hours. Each build gets its own MicroVM, providing high isolation.\nCodeBuild on Lambda MicroVM compute configurations provide up to 32 GB memory, 16 vCPUs, and 128 GB of disk space. With the MicroVM pricing model, you pay per second for the base resources, and additionally only for the extra resources allocated on top. To learn more, see the AWS CodeBuild pricing page. This new compute option is ideal for teams building containerized applications, using self-hosted runners, or executing frequent build jobs that benefit from rapid initialization. Existing buildspec files work unchanged.\nCodeBuild on Lambda MicroVM compute is now available in US East (Ohio, N. Virginia), US West (N. California, Oregon), Canada (Central), South America (Sao Paulo), Europe (Frankfurt, Ireland, London, Paris, Stockholm, Spain), Asia Pacific (Hong Kong, Tokyo, Seoul, Osaka, Singapore, Sydney, Malaysia, Thailand, Mumbai). For more information about the AWS Regions where CodeBuild is available, see the AWS Regions page.\nTo learn more, visit the AWS CodeBuild product page.",
+ "text_kind": "full",
+ "content_hash": "816f5fce7d9abcdd",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US"
+ ]
+}

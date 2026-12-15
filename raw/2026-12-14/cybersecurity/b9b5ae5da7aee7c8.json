@@ -1,0 +1,26 @@
+{
+ "id": "b9b5ae5da7aee7c8",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+ "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-14T21:56:54+00:00",
+ "fetched_at": "2026-12-15T05:40:00+00:00",
+ "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+ "text": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.\nAccording to researchers at WordPress security platform Wordfence, the incident impacted Popup Maker Core versions 1.17.1 through 1.24.0.\nThe latest version of the plugin, 1.25.0, no longer includes the mechanism that retrieves remote community notices.\nPopup Maker is a WordPress plugin that allows website owners to create customizable pop-up windows for newsletter subscriptions, promotional offers, lead generation, and announcements.\nThe plugin, which has 600,000 installs, provides targeting and triggering options that control when and where pop-ups appear, such as when visitors click a button or spend a certain amount of time on a page.\nThe attackers poisoned the vendor-controlled notification feed with a malicious global notice, triggering JavaScript execution when an administrator opened a WordPress dashboard page displaying the notice.\nThe JS payload, hosted on look-alike domains (wpopupmakerr[.]com), leveraged the administrator’s authenticated session to install and activate a rogue plugin that targets account credentials.\n“Static analysis of the recovered loader found code to obtain WordPress’s plugin-upload security token, download an attacker-selected ZIP file, upload or replace the plugin, attempt to activate it, invoke its status endpoint, send returned credentials and a passwordless login URL to the attacker, and, when supplied with a working file-manager endpoint and token, write a PHP probe under wp-content/uploads,” Wordfence says about the malicious code.\nThe supply-chain technique closely resembles last week's ExtendThemes compromise, which also leveraged poisoned notification feeds to execute malicious JS code in administrators’ browsers.\nThe malicious plugin uploaded to target sites was disguised as ‘WP Uploads Manager,’ and like in the ExtendThemes attack, it also enabled the threat actors to add hidden administrator accounts for persistence.\nThe plugin also gave the attackers PHP code execution and file management capabilities on breached websites.\nDefending and cleaning the sites\nThe first reported malicious plugin upload occurred on Sunday, December 13, at 23:02 UTC. Wordfence says the malicious notice was still being served on December 14 at 03:58 UTC.\nWebsite owners and administrators are strongly recommended to update to version 1.25.0 from outside the WordPress dashboard.\nAlthough 1.25.0 is not impacted by this attack, updating to it does not remove malicious plugins, rogue administrator accounts, or other remnants of a compromise.\nTherefore, it is advisable to clear any cached malicious notices and thoroughly examine the website for unauthorized accounts and backdoors.\nAlthough Wordfence documented both attacks on ExtendThemes and Popup Maker, the security firm did not link them to the same threat actor.\nAccording to WordPress.org, roughly half of Popup Maker users are on versions below 1.25, so about 300,000 sites are currently exposed to the supply-chain attack.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "44f98d364c0fd572",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.malware",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
