@@ -1,0 +1,18 @@
+{
+ "id": "yt-vktcG_ZgKzg",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=vktcG_ZgKzg",
+ "title": "OpenSSH + FIDO Workshop - Alan Alvarez & Dennis Hills, Yubico",
+ "source_id": "yt-UCfX55Sx5hEFjoC3cNs6mCUQ",
+ "source": "The Linux Foundation",
+ "tier": 3,
+ "domain": "github-open-source",
+ "published_at": "2026-12-14T21:33:14+00:00",
+ "fetched_at": "2026-12-15T19:48:24+00:00",
+ "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nOpenSSH + FIDO Workshop - Alan Alvarez & Dennis Hills, Yubico\n\nOpenSSH has had built-in support for FIDO security keys since version 8.2 (released in 2020). This means you can protect your SSH private keys with a security key, instead of keeping them in a file on your laptop.\n\nCompared with other hardware options, FIDO security keys are easier to use, inexpensive, and need no vendor-specific software. The same key can also store your passkeys for the web.\n\nIn this hands-on, 90-minute workshop you will:\n- Create an SSH key on a security key and sign in to GitHub with it\n- Sign a Git commit and see \"Verified\" on GitHub\n- See how attestation proves that a key was created on real hardware\n\nEvery step is on the slides, and security keys are provided.\n\nIMPORTANT NOTES\nThis is a hands-on workshop. To maximize our time together, please have the following set up before the session. It takes about 10 minutes.\n\nBring\n- A laptop (Linux, macOS or Windows 11) with a USB-C port\n- A GitHub account. GitLab works too, but our steps show GitHub.\n- A USB-C security key is provided. You can bring your own FIDO2 key if you like.\n\nEveryone\n- OpenSSH 8.4 or newer. Check: ssh -V\n- Git 2.34 or newer. Check: git --version\n\nLinux\n- Install the FIDO2 command-line tools: sudo apt install fido2-tools\n\nmacOS\n- The built-in OpenSSH does not support security keys. Install Homebrew (brew.sh), then run: brew install openssh\n- Open a new terminal. Run which ssh-keygen. It should show a Homebrew path, not /usr/bin.\n\nWindows 11\n- Use PowerShell, not Git Bash.\n- ssh -V should start with OpenSSH_for_Windows and show 8.9 or newer. Current Windows 11 already has it. Older versions may not: download the latest from github.com/PowerShell/Win32-OpenSSH/releases\n- Using WSL2? Set this environment variable in WSL, then open a new shell:\n  echo 'export SSH_SK_HELPER=\"/mnt/c/Windows/System32/OpenSSH/ssh-sk-helper.exe\"' ›› ~/.bashrc",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "f234f541e7ed43ab",
+ "countries": []
+}

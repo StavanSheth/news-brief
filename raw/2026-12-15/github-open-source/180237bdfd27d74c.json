@@ -1,0 +1,26 @@
+{
+ "id": "180237bdfd27d74c",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1112695/",
+ "title": "[$] Cancellation support in BPF",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-15T14:50:44+00:00",
+ "fetched_at": "2026-12-15T19:47:35+00:00",
+ "summary": "BPF programs can exit abnormally for many reasons: a loop that runs too long, a recursive function that uses too much stack, or an explicit call to bpf_throw() . Until now, those eventualities have all been implemented in different ways. Now, Kumar Kartikeya Dwivedi has shared a patch set that implements a uniform way for BPF programs to be canceled mid-execution. This mechanism includes a way for the kernel to automatically release resources held by BPF programs, opening the possibility of such programs being canceled in more circumstances than is currently possible, but also introduces a security restriction on how such programs can be loaded.",
+ "text": "BPF programs can exit abnormally for many reasons: a loop that runs too long, a recursive function that uses too much stack, or an explicit call to bpf_throw() . Until now, those eventualities have all been implemented in different ways. Now, Kumar Kartikeya Dwivedi has shared a patch set that implements a uniform way for BPF programs to be canceled mid-execution. This mechanism includes a way for the kernel to automatically release resources held by BPF programs, opening the possibility of such programs being canceled in more circumstances than is currently possible, but also introduces a security restriction on how such programs can be loaded.",
+ "text_kind": "summary",
+ "content_hash": "3f201ae4fe8e56c6",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

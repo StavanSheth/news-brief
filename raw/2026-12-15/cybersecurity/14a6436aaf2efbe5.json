@@ -1,0 +1,34 @@
+{
+ "id": "14a6436aaf2efbe5",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+ "title": "Trend Micro discloses data breach after NemesIIS attacks",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-15T16:00:30+00:00",
+ "fetched_at": "2026-12-15T19:47:35+00:00",
+ "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+ "text": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials.\nThe critical vulnerability, tracked as CVE-2026-142748, has been exploited in widespread attacks since its disclosure on December 8, allowing threat actors to compromise thousands of servers, steal credentials, and deploy ransomware and other malware.\nIn a security notice published Tuesday on its Japanese website, Trend Micro confirmed that it was among the organizations impacted by attacks exploiting the vulnerability.\nThe cybersecurity company says it identified more than 50,000 assets across its corporate group potentially impacted by the vulnerability and implemented defensive measures.\nWhile Trend Micro detected and contained attempted attacks early on, threat actors still stole customer information from one of its affected Microsoft IIS servers.\nIn a statement to BleepingComputer, Trend Micro confirmed that the compromised server was a resource server for Japan and that the breach was discovered during efforts to patch and mitigate the NemesIIS vulnerability.\n\"Through this process, we found that a specific resource server for Japan was impacted. In line with our responsibilities, Trend Micro addressed the issue on the affected server and directly notified the affected parties,\" a Trend Micro spokesperson told BleepingComputer.\n\"Trend Micro is actively ensuring that its SaaS products and services have been properly mitigated and protected.\"\nThe exposed data is associated with the company's partner portal and includes first and last names, company names, email addresses, usernames, and partner portal login passwords.\nTrend Micro's partner portal provides business partners with access to sales tools, training resources, licensing information, and lead generation campaigns.\nTrend Micro says it has since reset all affected passwords and has not detected any unauthorized logins using the exposed information.\nHowever, the company is urging impacted customers to change passwords on other services where they have been reused and to watch for phishing emails impersonating Trend Micro.\nTrend Micro says the incident has not affected its products, services, or customer contracts, and that it is notifying affected customers individually. It has also reported the incident to the authorities.\nThe company has not disclosed how many customers were impacted, when the breach occurred, or whether the exposed passwords were hashed, encrypted, or stored in plaintext. It is also unclear whether the breach impacted customers globally or only those in Japan.\nBleepingComputer contacted Trend Micro with questions about the breach and will update the story if we receive a response.\nWidespread NemesIIS attacks\nNemesIIS is a critical remote code execution vulnerability (CVSS score: 9.8) in Microsoft's Internet Information Services (IIS) web server and ASP.NET Framework that Microsoft patched as part of its December 8 Patch Tuesday security updates.\nThe vulnerability was discovered by Searchlight Cyber security researcher Adam Kues with assistance from OpenAI's Daybreak AI models.\nThe NemesIIS flaw allows unauthenticated attackers to remotely execute code on vulnerable servers using a single HTTP request without requiring user interaction.\nAs the vulnerability is in the underlying platform, it impacts numerous enterprise applications, including Microsoft Exchange's Outlook Web App, Remote Desktop Web Access, and Windows Server Update Services (WSUS).\nThreat actors began widely exploiting NemesIIS within hours of its disclosure, deploying web shells, cryptocurrency miners, credential-stealing tools, and Mallox ransomware.\nAttackers have also stolen ASP.NET machine keys to maintain access to breached servers even after the vulnerability has been patched.\nSome threat actors are using ARTEX, an open-source AI-powered penetration testing framework, to automate exploitation, with cybersecurity firm Binary Defense observing more than 4,000 nodes conducting mass exploitation.\nOn December 12, managed detection and response firm Huntress reported that NemesIIS attacks had already impacted at least 3,395 servers across 3,066 organizations.\nYesterday, ESET reported that threat actors are using self-spreading malware dubbed NemesIIS Autohunt to automatically discover and compromise vulnerable servers across 74 countries.\nThe widespread exploitation prompted warnings from both the U.S. Cybersecurity and Infrastructure Security Agency (CISA) and the UK's National Cyber Security Centre (NCSC), urging organizations to secure vulnerable systems immediately.\nCISA also added NemesIIS to its Known Exploited Vulnerabilities catalog, ordering federal agencies to patch affected servers by December 12.\nAdministrators are strongly advised to install Microsoft's December 8 .NET Framework security updates and the December 10 emergency IIS updates, and then reboot servers.\nOrganizations should also investigate previously exposed servers for signs of compromise and rotate ASP.NET machine keys, as installing security updates will not detect or mitigate previous breaches.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "249e14871081ed2f",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 13,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 12,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "JP"
+ ]
+}

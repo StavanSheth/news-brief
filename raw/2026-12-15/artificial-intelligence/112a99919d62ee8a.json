@@ -1,0 +1,34 @@
+{
+ "id": "112a99919d62ee8a",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+ "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-15T14:37:00+00:00",
+ "fetched_at": "2026-12-15T19:47:35+00:00",
+ "summary": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Dashboards. Rules that use them map Bedrock spend to your business units, with results in Cost Explorer, Budgets, and the AWS Cost and Usage Report (CUR). With this launch, finance teams can allocate spend on each model or provider to the teams using it. The attributes include model (such as Claude Sonnet 5), model provider (such as Anthropic), inference type (such as input tokens), and feature (such as batch inference). Rules can combine them with accounts, cost allocation tags, and other dimensions, and support Is, Is not, Contains, Starts with, and Ends with, so Model Contains Claude covers all Claude models. Rules also add a Service dimension with the service names shown in Cost Explorer, and the existing dime",
+ "text": "AWS Cost Categories now supports Amazon Bedrock product attributes\nAWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Dashboards. Rules that use them map Bedrock spend to your business units, with results in Cost Explorer, Budgets, and the AWS Cost and Usage Report (CUR).\nWith this launch, finance teams can allocate spend on each model or provider to the teams using it. The attributes include model (such as Claude Sonnet 5), model provider (such as Anthropic), inference type (such as input tokens), and feature (such as batch inference). Rules can combine them with accounts, cost allocation tags, and other dimensions, and support Is, Is not, Contains, Starts with, and Ends with, so Model Contains Claude covers all Claude models. Rules also add a Service dimension with the service names shown in Cost Explorer, and the existing dimension is renamed Service code.\nAmazon Bedrock product attributes and the Service dimension in AWS Cost Categories are available today at no additional charge in all AWS Regions, excluding the AWS GovCloud (US) Regions and the China (Beijing) and China (Ningxia) Regions. To learn more, see Organizing costs using AWS Cost Categories and the AWS Cost Categories product page.",
+ "text_kind": "full",
+ "content_hash": "4979181b86f6532a",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.inference",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "CN"
+ ]
+}
