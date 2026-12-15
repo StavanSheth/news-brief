@@ -1,0 +1,713 @@
+{
+ "domain": "government-policy",
+ "micro_topics": [
+  {
+   "micro_topic": "government-policy.regulation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "EU states vote to approve Tesla Assisted Driving across all 27 countries",
+     "summary": "Electrek and Automotive News report a TCMV vote approving Tesla's supervised driving system EU-wide after eight months; web search could not independently confirm the result.",
+     "what": "Member states voted to extend the Dutch RDW authorisation after Tesla renamed the system, cut speed margin to 10% and tightened driver monitoring.",
+     "why": "Opens the EU market to a key driver-assistance product.",
+     "next": "Formal Commission steps and rollout.",
+     "importance": 4,
+     "event_type": "REGULATORY_DECISION",
+     "entities": [
+      "Tesla",
+      "RDW",
+      "European Commission"
+     ],
+     "evidence": [
+      {
+       "item_id": "d132563ad0294a59",
+       "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+       "source": "Electrek"
+      },
+      {
+       "item_id": "2dad0e6e3d0be708",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemlSNExwdmFLWUR0c05OenQ0cDl2cGlmeVRPenJyY0VnN19RT21nNGg2T0dDTTRwbF9CSWwtSHd4MzlhTnJvLUMyMnRSWE0zcnRfc2NZeXZoWjU2cjktd2tib1Y2dk5hX19MVEJyeUpZUF92OV9JbEV6dnVfWmxRY3ZiWDN5M3c?oc=5",
+       "source": "Automotive News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bombay High Court rejects Volkswagen's appeal over $1.2bn India tax bill",
+     "summary": "OilPrice reports the court rejected VW's appeal against about $1.2bn in retrospective customs dues.",
+     "what": "Court ruling against Volkswagen.",
+     "why": "Large tax exposure for the carmaker in India.",
+     "next": "Possible Supreme Court appeal.",
+     "importance": 3,
+     "event_type": "COURT_RULING",
+     "entities": [
+      "Volkswagen",
+      "Bombay High Court"
+     ],
+     "evidence": [
+      {
+       "item_id": "0620576508d07fc0",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Volkswagen-Loses-12-Billion-Tax-Bill-Challenge-in-India.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": {
+      "id": "vw-india-tax",
+      "title": "Volkswagen India tax case",
+      "before": "14 Dec: Bombay High Court rejects VW India appeal",
+      "today": "OilPrice details the $1.2bn claim",
+      "next": "Appeal"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "eSafety says tech giants still fail to detect child abuse material",
+     "summary": "Australia's eSafety report finds Meta, Google and Apple lack tools to proactively detect child sexual abuse material; data will inform the new Digital Duty of Care laws.",
+     "what": "Transparency report two years after notices began.",
+     "why": "Feeds enforcement of new Australian duty-of-care laws.",
+     "next": "Implementation of Digital Duty of Care.",
+     "importance": 3,
+     "event_type": "REPORT",
+     "entities": [
+      "eSafety",
+      "Meta",
+      "Google",
+      "Apple"
+     ],
+     "evidence": [
+      {
+       "item_id": "5bd8b379af2fd19f",
+       "url": "https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Australian financial regulators urge stronger cyber defences",
+     "summary": "Council of Financial Regulators says security updates may require temporary suspension of online services after attacks across retail, healthcare and services.",
+     "what": "Quarterly statement on cyber resilience.",
+     "why": "Sets supervisory priorities for banks.",
+     "next": "Engagement with institutions on crisis preparedness.",
+     "importance": 3,
+     "event_type": "REGULATORY_GUIDANCE",
+     "entities": [
+      "Council of Financial Regulators"
+     ],
+     "evidence": [
+      {
+       "item_id": "fb610a9aaacae158",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australian-regulators-urge-financial-firms-to-bolster-cyber-defences-as-attacks-mount/articleshow/136746913.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "SEBI not keen to extend trading hours; liquidity is priority",
+     "summary": "Mint reports SEBI is not looking to extend market hours like Nasdaq.",
+     "what": "Regulator stance.",
+     "why": "Shapes Indian market structure.",
+     "next": "Margin-trading and SLBM review.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "SEBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "0eff8d799a6d27fe",
+       "url": "https://www.livemint.com/market/stock-market-news/sebi-not-keen-on-extending-indian-stock-market-trading-hours-like-nasdaq-cash-liquidity-remains-priority-report-11797246800480.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "sebi-hours",
+      "title": "SEBI trading hours",
+      "before": "14 Dec: Sebi not keen on longer trading hours",
+      "today": "Mint report on cash-liquidity priority",
+      "next": "Margin trading review"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.legislation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India-US trade deal: Congress calls it opaque, Goyal says farm goods protected",
+     "summary": "Goyal says dairy, poultry, rice and wheat are outside the pact; Congress says terms are unpublished and tilted to the US (Hindu, Indian Express).",
+     "what": "Dispute over the concluded India-US interim trade agreement.",
+     "why": "Farm exposure is politically sensitive.",
+     "next": "Publication of agreement text.",
+     "importance": 3,
+     "event_type": "POLITICAL_DISPUTE",
+     "entities": [
+      "Piyush Goyal",
+      "Congress",
+      "Rahul Gandhi"
+     ],
+     "evidence": [
+      {
+       "item_id": "36ff5809ac21aa64",
+       "url": "https://www.thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece",
+       "source": "The Hindu National"
+      },
+      {
+       "item_id": "65908c2f5e644833",
+       "url": "https://indianexpress.com/article/india/india-us-trade-deal-piyush-goyal-farmers-protection-congress-tariff-cuts-11006191/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "5b9774f23b2e793f",
+       "url": "https://www.thehindu.com/news/national/rahul-gandhi-on-india-us-trade-deal/article71817698.ece",
+       "source": "The Hindu National"
+      },
+      {
+       "item_id": "e517cb6e38818149",
+       "url": "https://indianexpress.com/article/india/india-news-live-updates-15-december-2026-breaking-news-delhi-mumbai-weather-congress-india-us-trade-deal-g20-modi-11006053/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ghana parliament passes anti-LGBT bill a third time",
+     "summary": "BBC says the bill goes to President Mahama, who has pledged to sign, after a November vote was reversed over text errors.",
+     "what": "Third passage of the bill.",
+     "why": "Among Africa's toughest anti-LGBT laws.",
+     "next": "Presidential assent.",
+     "importance": 3,
+     "event_type": "LEGISLATION_PASSED",
+     "entities": [
+      "Ghana",
+      "John Mahama"
+     ],
+     "evidence": [
+      {
+       "item_id": "e4e5140575e0bec1",
+       "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Senegal's president decrees 2027 budget, bypassing parliament, to unlock IMF loan",
+     "summary": "Faye enacted the budget by decree, a step toward a $2.2bn IMF programme.",
+     "what": "Second override of parliament in a month.",
+     "why": "Unlocks IMF bailout but deepens political conflict.",
+     "next": "IMF board approval.",
+     "importance": 3,
+     "event_type": "EXECUTIVE_ACTION",
+     "entities": [
+      "Bassirou Diomaye Faye",
+      "IMF"
+     ],
+     "evidence": [
+      {
+       "item_id": "d03cda503d39d52c",
+       "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Saxony-Anhalt's AfD government moves to defund MDR and set up remigration office",
+     "summary": "DW reports Premier Siegmund will file a motion to cancel the MDR contract and plans an office overseeing deportations.",
+     "what": "First actions of AfD-led state government.",
+     "why": "First AfD state premier tests media and migration policy.",
+     "next": "Parliament vote this week.",
+     "importance": 4,
+     "event_type": "POLICY_ACTION",
+     "entities": [
+      "Ulrich Siegmund",
+      "AfD",
+      "MDR"
+     ],
+     "evidence": [
+      {
+       "item_id": "16951dfd9f6721ac",
+       "url": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "d96a52c10c97e447",
+       "url": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "US funding bill adds $27bn for defence until March 19",
+     "summary": "Defense News says the continuing resolution signed Friday includes $27bn for equipment, shipbuilding, cybersecurity and AI.",
+     "what": "Funding extended to March 19.",
+     "why": "Defence acquisition boost.",
+     "next": "March 19 deadline.",
+     "importance": 3,
+     "event_type": "LEGISLATION_SIGNED",
+     "entities": [
+      "Donald Trump",
+      "Pentagon"
+     ],
+     "evidence": [
+      {
+       "item_id": "89a5797af833d617",
+       "url": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+       "source": "Defense News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Delimitation row: Congress and DMK trade barbs",
+     "summary": "Indian Express and Hindu report continued sparring over the passed Delimitation Bill.",
+     "what": "Political dispute.",
+     "why": "Affects opposition unity.",
+     "next": "Further conference outcomes.",
+     "importance": 2,
+     "event_type": "POLITICAL_DISPUTE",
+     "entities": [
+      "Congress",
+      "DMK",
+      "BJP"
+     ],
+     "evidence": [
+      {
+       "item_id": "1c59631f4285d92b",
+       "url": "https://indianexpress.com/article/india/rahul-gandhi-as-chameleon-stalins-khaki-plot-twist-congress-dmk-spar-with-ai-videos-11005025/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "916b5f5d0a05a83c",
+       "url": "https://www.thehindu.com/news/cities/bangalore/with-delimitation-bjp-trying-to-alter-desh-kaal-and-patra-yogendra-yadav/article71811032.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "india-delimitation-bill",
+      "title": "India delimitation bill",
+      "before": "14 Dec: Rahul Gandhi calls DMK support a betrayal",
+      "today": "AI-video sparring and analysis",
+      "next": "Opposition conference"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.ministries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "IndiGo cancels 287 flights after Microsoft Azure outage",
+     "summary": "About 12% of daily flights cancelled; the Civil Aviation Ministry monitored the disruption.",
+     "what": "Outage lasted nearly eight hours.",
+     "why": "Shows cloud concentration risk.",
+     "next": "Restoration and review.",
+     "importance": 4,
+     "event_type": "INCIDENT",
+     "entities": [
+      "IndiGo",
+      "Microsoft",
+      "Ministry of Civil Aviation"
+     ],
+     "evidence": [
+      {
+       "item_id": "0dabe8a3b3b84dc5",
+       "url": "https://www.thehindu.com/news/national/indigo-check-in-systems-restored-after-global-microsoft-azure-outage-says-ministry-of-civil-aviation/article71813260.ece",
+       "source": "The Hindu National"
+      },
+      {
+       "item_id": "ceeaa36235f339cd",
+       "url": "https://www.thehindu.com/sci-tech/technology/indigo-flights-microsoft-azure-disruptions-updates/article71812634.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "indigo-azure",
+      "title": "IndiGo Azure outage",
+      "before": "14 Dec: ministry monitors disruption, 281 flights cancelled",
+      "today": "Count rises to 287; systems restored",
+      "next": "Post-mortem"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "German economy ministry sees only modest recovery",
+     "summary": "Ministry outlook points to a modest recovery at year-end.",
+     "what": "Official assessment.",
+     "why": "Signals weak German growth.",
+     "next": "January projections.",
+     "importance": 2,
+     "event_type": "ECONOMIC_OUTLOOK",
+     "entities": [
+      "German economy ministry"
+     ],
+     "evidence": [
+      {
+       "item_id": "489bb8ccd62c444a",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY3JaTG9ocm1ibjVnY1RnNnVYNTRmbU1LUkZtOUhRdk1Tc0pyODNTRF9fUnFFVHk0ak1MU3NPMXpFZk9ON0tGRExCbHFxdWRwVXdzb0lESUNwOGNYaVlKbWhIQnRNNFExS18tazExMnp0dC1IaXB0WmFHNUMwVVNBdnhIb1l0UQ?oc=5",
+       "source": "Idaho Statesman"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Elbit wins $500m Israeli Defense Ministry contract",
+     "summary": "Israel Defense reports the award.",
+     "what": "Procurement contract.",
+     "why": "Large munitions/defence order.",
+     "next": "Delivery terms.",
+     "importance": 2,
+     "event_type": "CONTRACT",
+     "entities": [
+      "Elbit Systems"
+     ],
+     "evidence": [
+      {
+       "item_id": "476eccf59de45070",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TOEVBRmtzVmgxbkFGU1JZWEtWc0FTSGRBcXFkbGRlc3FpeFdFZzhLVFJXYzQ1b0ppUlV3czhzWlBneVNJRDhQNGo3Q0RianU0WE5OTndjeWQ?oc=5",
+       "source": "Israel Defense"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.digital-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Sri Lanka to secure $98m ADB loan for digital economy programme",
+     "summary": "Daily Mirror says Sri Lanka will secure the ADB loan.",
+     "what": "Financing for digital programme.",
+     "why": "Funds digital public infrastructure.",
+     "next": "Loan signing.",
+     "importance": 2,
+     "event_type": "FINANCING",
+     "entities": [
+      "Sri Lanka",
+      "ADB"
+     ],
+     "evidence": [
+      {
+       "item_id": "05978c73a755ea57",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXN3THpZVUFhR2lyZWI3b1d0SVQtdUp3d2hMZVJEa3NHWGFWbGJqSl9JMEd3ZG1sdUhzSUJDOFBieHlaOE40MXlGdzdMNjV6SnI2UG9pckg2S21Bdjc4ZHlRRzJQcnZ3akpsenZ1RTd2UlNxN1VWWF9UalB0RmNhQkxrZEVKZHdzbmFqbDl1bmZ3TkZ5b3RDMTQxRVBiQnlBdVZwN0FKXzd0d0JtblI4RjNleWtRT2JFYWk1TTFybEREZw?oc=5",
+       "source": "Daily Mirror - Sri Lanka"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Malaysia and Singapore to boost online safety cooperation",
+     "summary": "Minister Fahmi says the two will strengthen cooperation.",
+     "what": "Bilateral statement.",
+     "why": "Cross-border online harms.",
+     "next": "Joint measures.",
+     "importance": 2,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "Malaysia",
+      "Singapore",
+      "Fahmi"
+     ],
+     "evidence": [
+      {
+       "item_id": "2ad21245bfd0872c",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDhqeEhGbjZEcXNzOWR1czFHOUJIUjJ5SlBKNmdpdFBOLXFPbFhjQWI5SkQ3U0xjelBYV0JOWGl6QVBHa2FMZGhWUUtpRUNmVGR3LTl0Q2VkRW9reXllUjVzak5wZWo4cms0ZWVQVzlRX2pNY1pLREUtd2RTbklseXlqRjBKb213SUFtSERkLVAyWUN4YTc4SV9McGdweThtbVNrQllwdURGajFoNXBXUF9qSFlkTUU?oc=5",
+       "source": "The Malaysian Reserve"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.ai-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "South Korea launches three free native AI chatbots",
+     "summary": "Government's AI for All initiative announced chatbots; Science Minister Bae says services will be free.",
+     "what": "Chatbots launched Tuesday.",
+     "why": "Homegrown alternative to US models.",
+     "next": "Adoption numbers.",
+     "importance": 3,
+     "event_type": "PRODUCT_LAUNCH",
+     "entities": [
+      "South Korea",
+      "Bae Kyung-hoon"
+     ],
+     "evidence": [
+      {
+       "item_id": "b08f22ab3c6af842",
+       "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft's Brad Smith urges Congress to pass AI safety law by midyear",
+     "summary": "PRESS Insider reports the call.",
+     "what": "Industry lobbying.",
+     "why": "Pushes US AI regulation.",
+     "next": "Congress response.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Brad Smith",
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "9be55842d58c7260",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkJpLUxCeUNJTXZXa1RXQTNidDlYb2djYllvcGdMaG5JRFZoLVQxV2xRdFNKMk0zcEFROXB3bmtaUHVmMG1Pek9FdndQM3k2Y056eURHSE5iZ1JCM2RRdjQ2Z1lRZms2d0hyYXRvU3Z2UXdNUUo2WEM2LWNjSUx0T0JwNEZ2ZEp1djFyUFFMeXVqM1hLQWpMRWlUSVZ5TXgtdlp4Yw?oc=5",
+       "source": "PRESS Insider"
+      }
+     ],
+     "thread": {
+      "id": "smith-ai-law",
+      "title": "Smith AI safety law",
+      "before": "14 Dec: Brad Smith urges Congress to pass AI safety law",
+      "today": "Further coverage",
+      "next": "Congress"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "AI threat looms over G20 in Miami",
+     "summary": "ABC analysis says AI is a major test as Trump hosts leaders.",
+     "what": "G20 preview.",
+     "why": "AI governance on the summit agenda.",
+     "next": "Summit outcome.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "G20",
+      "Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "803c05aa61bfa4b2",
+       "url": "https://www.abc.net.au/news/2026-12-14/ai-threat-looms-large-as-trump-prepares-to-host-world-powers/107492130",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "g20-ai",
+      "title": "G20 Miami and AI",
+      "before": "14 Dec: G20 to test leaders on AI",
+      "today": "ABC analysis",
+      "next": "Leaders' declaration"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.industrial-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Modi meets Tim Cook and Sundar Pichai at G20 in Miami",
+     "summary": "Both CEOs praised Modi after Sunday meeting.",
+     "what": "Meeting on sidelines.",
+     "why": "Investment signalling.",
+     "next": "Follow-on announcements.",
+     "importance": 2,
+     "event_type": "MEETING",
+     "entities": [
+      "Narendra Modi",
+      "Tim Cook",
+      "Sundar Pichai"
+     ],
+     "evidence": [
+      {
+       "item_id": "4e936604a180b2a6",
+       "url": "https://indianexpress.com/article/india/narendra-modi-meets-tim-cook-sundar-pichai-india-data-centre-project-11004661/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": {
+      "id": "modi-ceos",
+      "title": "Modi meets tech CEOs",
+      "before": "14 Dec: Modi meets Cook and Pichai",
+      "today": "Quotes published",
+      "next": "Investment news"
+     },
+     "reclassified_from": "government-policy.ministries"
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.subsidies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "10-kg LPG refill gets Rs 500 cut under deposit scheme",
+     "summary": "OMCs offer refill at Rs 1,096.50 in Delhi with Rs 3,000 deposit versus Rs 1,597.50 free-trade price.",
+     "what": "New enrolment-based model.",
+     "why": "Cheaper fuel for those without connections.",
+     "next": "Rollout.",
+     "importance": 2,
+     "event_type": "SCHEME_LAUNCH",
+     "entities": [
+      "Oil marketing companies"
+     ],
+     "evidence": [
+      {
+       "item_id": "1db4e7700f97522e",
+       "url": "https://www.thehindu.com/business/Industry/10-kg-lpg-refill-gets-500-price-cut-under-deposit-scheme/article71813648.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.grants",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Venezuela grants amnesty to over 1,000 detainees",
+     "summary": "Acting president Delcy Rodriguez granted the largest pardon, mostly protesters.",
+     "what": "Constitutional clemency.",
+     "why": "Political opening signal.",
+     "next": "Releases.",
+     "importance": 3,
+     "event_type": "AMNESTY",
+     "entities": [
+      "Delcy Rodriguez"
+     ],
+     "evidence": [
+      {
+       "item_id": "c83a744450b7487f",
+       "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Uttar Pradesh launches CM Kamal Yojana for women",
+     "summary": "Indian Express explains eligibility for the women-centric scheme announced Dec 11.",
+     "what": "Scheme guide.",
+     "why": "Women entrepreneurship support.",
+     "next": "Applications.",
+     "importance": 2,
+     "event_type": "SCHEME_LAUNCH",
+     "entities": [
+      "Yogi Adityanath"
+     ],
+     "evidence": [
+      {
+       "item_id": "59987a20e113e9e8",
+       "url": "https://indianexpress.com/article/india/yogi-adityanath-launches-cm-kamal-yojana-for-women-entrepreneurs-how-to-apply-online-documents-required-procedure-timeline-features-11005512/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.tenders",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Taiwan opens NT$32.19bn tender for 2,299 drone systems",
+     "summary": "Taiwan News and Focus Taiwan report the tender.",
+     "what": "Military tender.",
+     "why": "Mass drone buy.",
+     "next": "Bidding.",
+     "importance": 3,
+     "event_type": "TENDER",
+     "entities": [
+      "Taiwan"
+     ],
+     "evidence": [
+      {
+       "item_id": "4cff585daf5eb3de",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LeEh2blFCQmZfZUZQcGVnR1ZyRTJPaVItcVRqU2FxU3RJdmVVcE81UHJVWmZ5TVp0VDVxaXl5VWlzQUZaNHF3WGZzWWFjNU5OX0hCMGRjQ2w?oc=5",
+       "source": "Taiwan News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-q_JNDRbedZw",
+   "url": "https://www.youtube.com/watch?v=q_JNDRbedZw",
+   "channel": "Brookings Institution",
+   "title": "How Brookville, Indiana turned tax policy into main street revival",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.implementation",
+   "points": [
+    "Federal tax incentive for distressed communities unlocked millions in Brookville",
+    "Residents' decades of commitment turned it into a revival",
+    "Renovated historic hotel, local newspaper and reimagined Main Street"
+   ]
+  },
+  {
+   "item_id": "yt-HlmwA4PeV4s",
+   "url": "https://www.youtube.com/watch?v=HlmwA4PeV4s",
+   "channel": "PBS NewsHour",
+   "title": "How FEMA's outdated flood maps leave homeowners exposed to hidden risks",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.regulation",
+   "points": [
+    "FEMA flood maps may not reflect full threat as climate changes",
+    "Report from Houston after El Nino-fuelled storms",
+    "Part of the Tipping Point series"
+   ]
+  },
+  {
+   "item_id": "yt-PcLKGA6Xf0E",
+   "url": "https://www.youtube.com/watch?v=PcLKGA6Xf0E",
+   "channel": "PBS NewsHour",
+   "title": "Tamara Keith and Amy Walter on what the Republican-led Congress accomplished",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.legislation",
+   "points": [
+    "Republicans won two Louisiana House runoffs",
+    "Review of GOP-led Congress's two years",
+    "White House committee of inquiry into Fed governor Lisa Cook"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Publication of India-US trade deal text",
+  "Ghana presidential assent on anti-LGBT bill",
+  "Saxony-Anhalt vote on MDR contract this week",
+  "US funding deadline March 19"
+ ]
+}

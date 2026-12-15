@@ -7,23 +7,23 @@
  "source": "arXiv cs.AI",
  "tier": 1,
  "published_at": "2026-12-15T05:00:00+00:00",
- "fetched_at": "2026-12-15T10:15:11+00:00",
+ "fetched_at": "2026-12-15T13:30:31+00:00",
  "summary": "arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage. Across 16 standard benchmarks Sphota-240M averages 54.82, the highest of the seven sub-billion-parameter models we evaluate and 4.01 points above LFM2-700M, a model with 2.9x as many parameters. It leads all four IFEval measures (79.1 prompt-level strict) while using a fraction of the training tokens reported for its closest competitors (2T, against 6-36T), and it needs the least arithmetic per request and the lowest peak me",
  "text": "Computer Science > Artificial Intelligence\n  [Submitted on 11 Dec 2026]\nTitle:Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale\nView PDF HTML (experimental)\n            Abstract:We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage.\nAcross 16 standard benchmarks Sphota-240M averages 54.82, the highest of the seven sub-billion-parameter models we evaluate and 4.01 points above LFM2-700M, a model with 2.9x as many parameters. It leads all four IFEval measures (79.1 prompt-level strict) while using a fraction of the training tokens reported for its closest competitors (2T, against 6-36T), and it needs the least arithmetic per request and the lowest peak memory at 32K context in our comparison. The same backbone adapts to narrow tasks from small fine-tuning sets. Sphota Decision models match CLM-8B and Jev on T-Rex survival using only a CPU, a chess checkpoint plays at about 3,017 Elo on a Stockfish-calibrated scale, and a poker checkpoint reaches 91.03% action accuracy on PokerBench.\nWe describe the data, training recipe, long-context extension and post-training, including a detailed account of reward exploitation in instruction-following reinforcement learning and the interventions that contained it, together with evaluation, efficiency, downstream-adaptation and safety results, and our plans for scaling the architecture to 600M and 1B parameters.\nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
  "text_kind": "full",
  "content_hash": "fe37d51e298d143a",
  "classification": [
   {
-   "domain": "research",
-   "micro_topic": null,
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
    "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   },
   {
    "domain": "artificial-intelligence",
-   "micro_topic": null,
+   "micro_topic": "artificial-intelligence.llms",
    "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   }
  ],
  "collector": "rss",

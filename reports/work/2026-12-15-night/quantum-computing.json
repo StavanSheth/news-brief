@@ -1,0 +1,447 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Continuously reloaded Yb-Rb neutral-atom array demonstrated",
+     "summary": "An arXiv preprint realises a continuously reloaded 171Yb-87Rb atom array, with Rb replenishment and imaging that preserve Yb nuclear-spin coherence.",
+     "what": "Experiment pairs Yb data qubits with Rb ancilla atoms, delivered from a separate chamber at tunable rates.",
+     "why": "Continuous operation with distinct atom roles is a requirement for fault-tolerant neutral-atom machines.",
+     "next": "Peer review and any scaling to larger arrays.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Yb",
+      "Rb"
+     ],
+     "evidence": [
+      {
+       "item_id": "f97caaf7315757fc",
+       "url": "https://arxiv.org/abs/2612.19591",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Brain cells grown on silicon wafers for AI hardware",
+     "summary": "SCMP, citing Science and Technology Daily, says Shanghai Brain Intelli Technology is culturing human stem-cell neural tissue on wafers as a living computing system; it is biocomputing, not quantum.",
+     "what": "Firm cultivates mini-brains in batches on wafers.",
+     "why": "Tagged to hardware but tangential to quantum computing.",
+     "next": "Independent technical evidence.",
+     "importance": 1,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Shanghai Brain Intelli Technology"
+     ],
+     "evidence": [
+      {
+       "item_id": "e50df00e26f4eca5",
+       "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": [
+    {
+     "headline": "Granular aluminum kinetic inductance cross-checked for superconducting circuits",
+     "summary": "Six films grown on room-temperature or cooled substrates show transport and microwave inductance estimates agreeing within 8%.",
+     "what": "Resonator measurements validate transport-based estimates.",
+     "why": "Reliable inductance values help design superconducting circuit elements.",
+     "next": "Follow-up device use.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "granular aluminum"
+     ],
+     "evidence": [
+      {
+       "item_id": "0bdca230df2f5e04",
+       "url": "https://arxiv.org/abs/2612.17653",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Qubitization algorithm proposed for vibronic simulation of molecular aggregates",
+     "summary": "A preprint develops a qubitization-based algorithm for vibronic dynamics in aggregates with multiple electronic states and vibrational modes.",
+     "what": "Algorithm covers coordinate-dependent couplings with extensions to nonlinear multimode couplings.",
+     "why": "Targets energy-transport problems costly to simulate classically.",
+     "next": "Resource estimates and benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "0c3b9cf97e721fc2",
+       "url": "https://arxiv.org/abs/2612.19270",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Trotter error prediction and multi-texture block-encoding papers cut simulation cost estimates",
+     "summary": "One study spans about 436,000 exactly computed Trotter state errors for molecular Hamiltonians; another block-encodes multi-texture lattice Hamiltonians with the ASER router.",
+     "what": "Two preprints refine resource estimation and block-encoding for Hamiltonian simulation.",
+     "why": "Tighter estimates than operator-norm bounds inform fault-tolerant resource planning.",
+     "next": "Adoption in resource estimators.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "5cf26991a5ef9b3f",
+       "url": "https://arxiv.org/abs/2612.19465",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "969a32029f58cc86",
+       "url": "https://arxiv.org/abs/2612.19634",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "QAOA finite-size corrections and QFedSGD quantum federated learning preprints",
+     "summary": "One expands QAOA energy density in powers of 1/n on spin glasses; QFedSGD proposes quantum federated SGD with bounded latency.",
+     "what": "Theory preprints on QAOA performance and federated quantum optimisation.",
+     "why": "Add analytic understanding of near-term optimisation algorithms.",
+     "next": "Numerical or hardware validation.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "QAOA",
+      "QFedSGD"
+     ],
+     "evidence": [
+      {
+       "item_id": "11b4e02b79c33b90",
+       "url": "https://arxiv.org/abs/2612.19258",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "39ff94a231a85a7c",
+       "url": "https://arxiv.org/abs/2612.19836",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Excitation Propagation proposed for classical simulation of fermionic circuits",
+     "summary": "A framework exploiting G^3=G of excitation generators extends Pauli and Majorana Propagation for classically simulating fermionic circuits.",
+     "what": "New approximate Heisenberg-evolution simulator.",
+     "why": "Better classical simulators raise the bar for claimed quantum advantage.",
+     "next": "Benchmarks versus Majorana Propagation.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "bc12a7b1ff3b0068",
+       "url": "https://arxiv.org/abs/2612.19244",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Learned decoder improves quantum Tanner code logical error rates",
+     "summary": "A learned generalized-check decoder keeps exact BCJR component decoding and learns only global message passing, improving logical error rates under code-capacity depolarizing noise.",
+     "what": "Machine-learned message passing for quantum Tanner codes.",
+     "why": "Fast decoding of good qLDPC codes is a bottleneck for fault tolerance.",
+     "next": "Tests under circuit-level noise.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "quantum Tanner codes"
+     ],
+     "evidence": [
+      {
+       "item_id": "cc46bfe7af199e88",
+       "url": "https://arxiv.org/abs/2612.19483",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Translation-invariant CSS codes classified by fusion theories",
+     "summary": "A preprint gives a complete characterization of translation-invariant CSS codes in any dimension on arbitrary qudits via fusion theories.",
+     "what": "Algebraic classification up to Clifford-circuit equivalence.",
+     "why": "Theoretical map of the code landscape.",
+     "next": "Constructive uses.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "747c70988d133d72",
+       "url": "https://arxiv.org/abs/2612.19382",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Papers size multiplexing and repeater policies for quantum networks",
+     "summary": "One estimates interconnects needed for distilled Bell pairs in distributed quantum computing; another finds optimal swap and discard policies for 4-9 node repeater chains versus swap-ASAP.",
+     "what": "Two preprints on entanglement distribution design.",
+     "why": "Interconnect counts and repeater control policies set network performance.",
+     "next": "Experimental validation.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "543e8c34ce1a6af4",
+       "url": "https://arxiv.org/abs/2612.19602",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "5799a5f6aa82c38c",
+       "url": "https://arxiv.org/abs/2612.19476",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Finite-key security proved for Gaussian CVQKD without symmetrisation, formalised in Lean",
+     "summary": "Preprint proves composable finite-key security against general attacks for Gaussian-modulated heterodyne CVQKD; the proof is formalised in Lean.",
+     "what": "Uses Gaussian de Finetti theorem and a new operator inequality.",
+     "why": "Machine-checked proofs strengthen QKD security claims.",
+     "next": "Implementations adopting the bound.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "CVQKD"
+     ],
+     "evidence": [
+      {
+       "item_id": "cc23f81cb685d90c",
+       "url": "https://arxiv.org/abs/2612.19372",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Leakage cost of tailored traps in verifiable blind quantum computation quantified",
+     "summary": "Preprint shows tailored trap placement leaks information about the client's computation to the server.",
+     "what": "Compares informed and leak-limited servers.",
+     "why": "Shows a trade-off in verification protocol design.",
+     "next": "Improved trap schemes.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "ba134dde23fbf173",
+       "url": "https://arxiv.org/abs/2612.19504",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Fermi polaron parity protection observed on up to 24 qubits of a quantum processor",
+     "summary": "Preprint reports a parity-protected topological crossover above a critical threshold at N=12 and Cooper-pair parity bifurcation as evidence of Anderson orthogonality catastrophe.",
+     "what": "Quantum-processor simulation of the Fermi polaron.",
+     "why": "Physics demonstration on a 24-qubit device.",
+     "next": "Which processor and replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "a27f93a8be1faaa4",
+       "url": "https://arxiv.org/abs/2612.19089",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Levitated ferromagnet motion read out with NV spins",
+     "summary": "Proof-of-principle system couples an NV spin ensemble to a levitated magnet to read out mechanical motion.",
+     "what": "Spin-based readout of a levitated ferromagnet.",
+     "why": "Route to non-classical states of macroscopic oscillators.",
+     "next": "Improved coupling.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "NV centers"
+     ],
+     "evidence": [
+      {
+       "item_id": "1897d434cfb2634a",
+       "url": "https://arxiv.org/abs/2612.19250",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Theory preprints on quantum walks, Fisher metrics and reservoir computing",
+     "summary": "Papers cover quantum-walk state transfer, OTOC dynamics, block quantum Fisher metrics and multi-task quantum reservoir computing.",
+     "what": "Several theory results posted.",
+     "why": "Incremental foundational work.",
+     "next": "None specific.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "2902d511ea328aec",
+       "url": "https://arxiv.org/abs/2612.19592",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "33dd6956bc75202d",
+       "url": "https://arxiv.org/abs/2612.19687",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "4f8e13ae367c8ae2",
+       "url": "https://arxiv.org/abs/2612.19789",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "8c186d4202b5eb9f",
+       "url": "https://arxiv.org/abs/2612.19485",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "All-optical NV magnetometer demonstrated for power-transformer cores above 1 T",
+     "summary": "Preprint demonstrates an all-optical NV-diamond device measuring magnetic fields at transformer core flux levels that can exceed 1 T.",
+     "what": "Dielectric probe aimed at insulation-degradation diagnostics.",
+     "why": "Quantum sensing applied to grid equipment.",
+     "next": "Field trials.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "NV centers"
+     ],
+     "evidence": [
+      {
+       "item_id": "ab9b01ecb0bddbb2",
+       "url": "https://arxiv.org/abs/2612.19333",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Quantum compilation simulated for multilevel retail pricing",
+     "summary": "Simulated annealing and QAOA compilations of a frustrated-spin pricing model lose accuracy through encoding mechanisms such as coupling-precision erasure.",
+     "what": "Classical simulation only.",
+     "why": "Shows limits of penalty encodings on quantum optimisers.",
+     "next": "Hardware tests.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "QAOA"
+     ],
+     "evidence": [
+      {
+       "item_id": "9f5f3eb99ebf88f1",
+       "url": "https://arxiv.org/abs/2612.19771",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Reaction to Azerbaijan-IonQ national quantum center deal and Egypt quantum strategy follow-ups"
+ ]
+}

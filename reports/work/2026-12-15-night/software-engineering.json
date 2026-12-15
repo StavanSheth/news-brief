@@ -1,0 +1,544 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": [
+    {
+     "headline": "Blood language site repeats benchmarks, compiler promised next week",
+     "summary": "The Blood project page claims its ripgrep-style tools are 1.15x to 3.26x faster than ripgrep and a binary 1.87x smaller; compiler and language reference are due next week.",
+     "what": "Self-reported benchmarks on an M5 Max; no compiler yet.",
+     "why": "Vendor-run numbers are unverified until the compiler ships.",
+     "next": "Compiler release next week.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Blood",
+      "ripgrep"
+     ],
+     "evidence": [
+      {
+       "item_id": "24e438863572decb",
+       "url": "https://blood-lang.org/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "blood-language",
+      "title": "Blood memory-safe systems language",
+      "before": "14 Dec: Blood posted benchmarks against Rust, C and Go",
+      "today": "Page still shows benchmarks; compiler and docs due next week",
+      "next": "Compiler release"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS Transit Gateway adds policy-based routing",
+     "summary": "Transit Gateway PBR forwards by source and destination IP, ports and protocol instead of destination IP alone, removing multi-VPC routing hops.",
+     "what": "AWS announced general availability.",
+     "why": "Simplifies traffic steering and workload isolation.",
+     "next": "Regional rollout and pricing.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS",
+      "Transit Gateway"
+     ],
+     "evidence": [
+      {
+       "item_id": "01dc32d3369a2975",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.sdks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Amazon Cognito Identity SDK for JavaScript reaches v10 with passkey support",
+     "summary": "Version 10 offers one library for sign-up, sign-in and sessions across browser, server and edge, adding passkeys and choice-based sign-in.",
+     "what": "AWS launched v10 of the Cognito Identity SDK for JavaScript.",
+     "why": "Removes the choice between the old SDK, the AWS SDK or Amplify.",
+     "next": "Migration from older versions.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon Cognito"
+     ],
+     "evidence": [
+      {
+       "item_id": "cccdb3e6db320f58",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "ONLYOFFICE and Neurotechnology expand SDK offerings",
+     "summary": "Techaeris reports ONLYOFFICE Agent Skills for building on its SDKs; Bergen Record carries Neurotechnology adding text-to-speech and real-time transcription to its AI SDK. Headline-level, single sources.",
+     "what": "Two vendor SDK announcements.",
+     "why": "Minor vendor updates.",
+     "next": "Details.",
+     "importance": 1,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "ONLYOFFICE",
+      "Neurotechnology"
+     ],
+     "evidence": [
+      {
+       "item_id": "11e5adeba989ee96",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ia0VhVkVCSFRfTGFTMnNlOUlZTTFZbzZ0eFdVRTJ1OFFuaWFlZUtsZFdnSE5BcUI4UmRlZk00OGhCZ2JaT1hUc2xoX0lXc1VoRklMMEpCN0xxRnJVRUo4c2FpbGVSb3J2?oc=5",
+       "source": "Techaeris"
+      },
+      {
+       "item_id": "3b308fae372888a1",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYlBXNTQ1MnlNd2gxSWpCeEpubG4xLVkzd09heC1NeDJ0bjNCZkFUX2VhdmU1N1A5c2N1aEJidkplMHpNZWhOVWpaemMzRlNRZ0RMLWFQRU0zT0VqMF96SnduVkNBMl9nekZDRFFIckU2MXNzVlhGdDc3YUtBVmgtaUFzaUVCTkxCa0UxcW5zMVB5Wkt6MmxxZ1M3UDlncUMySFFvbW83cFFJdHRVTVlLNHhwUzJGbGRpV0xIREhnNHB0bVhrazNTZnotS2diazBPNG04aVo1Ymx1YWlqQml5cVhuMkNWUzg?oc=5",
+       "source": "Bergen Record"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Aurora PostgreSQL to S3 Tables integration enters preview",
+     "summary": "AWS previews a managed integration that continuously replicates Aurora PostgreSQL data to S3 Tables in Apache Iceberg format, configurable by database, schema or table with PII exclusion.",
+     "what": "Replication without self-built pipelines.",
+     "why": "Lets dashboards and agents query operational data minutes old.",
+     "next": "General availability date.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS",
+      "Aurora PostgreSQL",
+      "S3 Tables"
+     ],
+     "evidence": [
+      {
+       "item_id": "d2774ab14b009601",
+       "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "DynamoDB converts populated single-Region tables to multi-Region strong consistency",
+     "summary": "Existing tables with data can become global tables with MRSC, copying data to replicas while the original keeps serving, giving zero RPO for acknowledged writes.",
+     "what": "AWS added in-place conversion.",
+     "why": "Avoids migration pipelines for adopting MRSC.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon DynamoDB"
+     ],
+     "evidence": [
+      {
+       "item_id": "5f66358cc6f391a8",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Aurora DSQL multi-Region peering extends to Melbourne and Sydney",
+     "summary": "DSQL can now use these Asia Pacific Regions as peer or witness Regions for multi-Region clusters.",
+     "what": "Regional expansion.",
+     "why": "More in-country options for active-active clusters.",
+     "next": "More regions.",
+     "importance": 1,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon Aurora DSQL"
+     ],
+     "evidence": [
+      {
+       "item_id": "c1c0af01362d26c1",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.devops",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Azure DevOps repos supported in GitHub Copilot app, public preview",
+     "summary": "Copilot app agent sessions can now branch, change code, commit and open pull requests directly on Azure Repos repositories.",
+     "what": "Microsoft announced the preview via the Azure DevOps blog.",
+     "why": "Extends coding agents to teams not hosted on GitHub.",
+     "next": "General availability.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Microsoft",
+      "GitHub Copilot",
+      "Azure DevOps"
+     ],
+     "evidence": [
+      {
+       "item_id": "1f3c8de5cdf44ad8",
+       "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS Network Firewall adds OR and NOT for container attribute filters; Flink downtime cut 70%",
+     "summary": "Network Firewall filters for EKS and ECS accept OR/NOT; Managed Flink 2.2+ updates run as blue/green with at least 70% less downtime than open-source Flink.",
+     "what": "Two AWS operations updates.",
+     "why": "Fewer rules to maintain and less processing lag during updates.",
+     "next": "Wider Flink version support.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "42d5e581aec042ba",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "5bbf9a55ae6e0505",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS CodeBuild adds Lambda MicroVM compute",
+     "summary": "Builds run in per-build MicroVMs with Docker support, up to 8-hour timeouts, 32 GB memory, 16 vCPUs and 128 GB disk, billed per second.",
+     "what": "AWS launched the compute option.",
+     "why": "High isolation with fast start for CI.",
+     "next": "Regional availability.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS CodeBuild"
+     ],
+     "evidence": [
+      {
+       "item_id": "229122740097442e",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Pieces urge governing pipeline credentials and developer guardrails",
+     "summary": "The Hacker News carries pieces arguing CI/CD jobs with production access should be treated as privileged identities and that AI hooks can catch credentials as typed. Vendor-style advice, not news of an incident.",
+     "what": "Two opinion/advice articles.",
+     "why": "Follows recent HashiCorp CI compromise coverage.",
+     "next": "None specific.",
+     "importance": 1,
+     "event_type": "OPINION",
+     "entities": [
+      "The Hacker News"
+     ],
+     "evidence": [
+      {
+       "item_id": "860b8c99f41c0fa4",
+       "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "dd800cac0cab5331",
+       "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Essay proposes loop engineering for autonomous AI coding",
+     "summary": "A blog post argues for designing loops where AI works, evaluates and corrects itself toward a measurable goal, aiming for meta-stability.",
+     "what": "Opinion piece on HN front page.",
+     "why": "Reflects agentic development practice debate.",
+     "next": "None.",
+     "importance": 1,
+     "event_type": "OPINION",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "3acaee064f26dab6",
+       "url": "https://jonathannen.com/principles-of-loop-engineering/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft details Azure storage outage as IndiGo cancels 282-287 flights",
+     "summary": "Microsoft says a Host Agent (RDAgent) failure hit a subset of Azure Storage from about 17:30 UTC on 13 Dec; about 80% of affected VMs were back by Monday, and IndiGo check-in systems were down about six hours with 282 flights cancelled per the minister (other outlets say 287).",
+     "what": "Microsoft published details of the multi-region storage outage and India flight fallout continued.",
+     "why": "A single storage-layer fault disrupted VMs, databases and airline operations.",
+     "next": "Microsoft's final post-incident report.",
+     "importance": 4,
+     "event_type": "OUTAGE_OR_INCIDENT",
+     "entities": [
+      "Microsoft Azure",
+      "IndiGo"
+     ],
+     "evidence": [
+      {
+       "item_id": "76b034e8ae6396a0",
+       "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-azure-outage-disrupts-cloud-services-across-multiple-regions-80-of-affected-vms-restored/articleshow/136714130.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "3194398c2544e53d",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TWTJQZnBVM2M4MjNfTEZGMkpWaDlrSTRHSHF3TjdvbUJQQkstUDBLQmNpM1NBVHkxQkZUNi1ZaHVNSlNNZW9JenY0MERKWkxjVHlLeG5tZzhqSWYxeXFWRXJITlU5d1pTVUdYRkZR?oc=5",
+       "source": "Peradaban.id"
+      },
+      {
+       "item_id": "68c123ba3855b6d8",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pxU0NHRjJvVFVFbGJEblZYZEowMVZqNHNJc1VZUHlNamdZNDhUeU1ZY294NmxpRHI5R3VPNjlESUVHYlZIS2tkWVk0TmdGQzdZTnlXU0tEX0ZzcmNKREduQXZRbTZ2NVdmY0E0VGFZZHV2aVRsNnMwbE1ocl9LSnNCcmptczhmRElkSG1JbFZHZEZ2Yjdpb0RR?oc=5",
+       "source": "Daily Voice Of Asia"
+      },
+      {
+       "item_id": "1fdf98aeb1f5a5a8",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWEdJRjFaZi1xNVdwMHRENEtBUGdGWUF1Mi1oamcwM2tLc19pR2VjT1FqRkN6ZEgxRzV6WUliVjk0ZzlRMWVlN29hMkFsc3lfM3JNQXRxYUJxbDF1OUdnLTJRczF1T0l4T1ZRM21tQzhFdkpUQXNBMVJjbWJjeHNyeHdTYVNQa0M0Yk9hNGR0eWg4VDIzUzZkNDl6MG5jVS1WaDhiZFRyZXd5R1hkMnVJSjB0bloyMnN2NF9aaFBOMWtSV0hjX2owSXE4M1VXbHo4d1lSLVBKai03dEpQd2E3Sg?oc=5",
+       "source": "Open Magazine"
+      },
+      {
+       "item_id": "f86754c50c84e76f",
+       "url": "https://www.thehindu.com/news/national/kerala/microsoft-azure-outage-indigo-flight-from-thiruvananthapuram-to-chennai-cancelled-three-delayed/article71812758.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "azure-outage-dec",
+      "title": "Microsoft cloud outages",
+      "before": "14 Dec: Azure storage outage disrupted VMs, databases and flights; about 80% of VMs restored",
+      "today": "Microsoft detailed the cause and services reported restored; IndiGo cancellations tallied at 282-287",
+      "next": "Post-incident report"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "New Microsoft 365 and Teams outage under investigation",
+     "summary": "Ammon News reports Microsoft is investigating a fresh outage affecting Microsoft 365 services including Teams; single source, no cause given.",
+     "what": "Headline-level report of a new incident.",
+     "why": "Second Microsoft incident in days.",
+     "next": "Microsoft status updates.",
+     "importance": 2,
+     "event_type": "OUTAGE_OR_INCIDENT",
+     "entities": [
+      "Microsoft 365",
+      "Teams"
+     ],
+     "evidence": [
+      {
+       "item_id": "2fefcd8903cc34c4",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Db2JxUGtDN0ZYY1BwTmwzNFNDUnBSRXM4Wl9tTmdKY1kyMkpDeDUxcGl2emJMRncteFAxQzY2RFN1Mk00OXZJMGNxa0hCdw?oc=5",
+       "source": "Ammon News"
+      }
+     ],
+     "thread": {
+      "id": "azure-outage-dec",
+      "title": "Microsoft cloud outages",
+      "before": "13 Dec: Microsoft 365 weekend outage resolved",
+      "today": "A new Microsoft 365 outage is being investigated",
+      "next": "Resolution and cause"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "NVIDIA to take 14% of L&T's AI infrastructure arm for Rs 219 crore; Bridge Data Centres enters Japan",
+     "summary": "Inc42 says NVIDIA subscribed to up to 14.04% of LTN Compute for Rs 218.6 crore; Nikkei says Bridge Data Centres will enter Japan via a joint venture with Itochu. Both single-source.",
+     "what": "Two data-centre investment moves.",
+     "why": "AI infrastructure capital keeps flowing in Asia.",
+     "next": "Closing conditions.",
+     "importance": 2,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "NVIDIA",
+      "L&T",
+      "Bridge Data Centres",
+      "Itochu"
+     ],
+     "evidence": [
+      {
+       "item_id": "ee694052db450aca",
+       "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
+       "source": "Inc42"
+      },
+      {
+       "item_id": "b8c62e73788bd9e2",
+       "url": "https://asia.nikkei.com/business/technology/singapore-s-bridge-data-centres-enters-japan-amid-us-chip-curbs",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS expands S3 Express One Zone to six regions and MSK Express to sovereign cloud",
+     "summary": "S3 Express One Zone reaches Osaka, Milan, Tel Aviv, Hyderabad, Melbourne and Thailand; MSK Express brokers arrive in the European Sovereign Cloud (Germany).",
+     "what": "Regional expansions.",
+     "why": "Wider data residency options.",
+     "next": "More regions.",
+     "importance": 1,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "c343f8863b7869bf",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "e5b5c2704894d2c8",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Eclipse S-CORE 1.0 open-source automotive platform released",
+     "summary": "The automotive industry's S-CORE 1.0 software platform is announced as delivered, matching the earlier plan for a 15 Dec release.",
+     "what": "GlobeNewswire press release carried by Yahoo Finance UK.",
+     "why": "Shared open-source base for vehicle software across carmakers.",
+     "next": "Adoption by OEMs.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Eclipse Foundation",
+      "S-CORE"
+     ],
+     "evidence": [
+      {
+       "item_id": "159d97b6cdedcc73",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1dMUGNGNkVzVExfN0d6ajV1UEVsQ1NVTlhHLTNzcnFFbktCT1pZMlg4ODhHSnFPVGswSUNpUE9GUVlkYXpkb0dDT3lpN1BqUkdhdDdyblNEREM3X3A3RzlhXzBXaXg3RGhNTGFUdEpFS1lPaExVdGUtN1M1U2NiOV9RTWdKcktTX0lId3ppdXU5aVZReGc?oc=5",
+       "source": "Yahoo Finance UK"
+      }
+     ],
+     "thread": {
+      "id": "s-core-open-source",
+      "title": "S-CORE automotive platform",
+      "before": "09 Dec: BMW, Mercedes-Benz and VW platform S-CORE 1.0 due 15 Dec",
+      "today": "S-CORE 1.0 announced",
+      "next": "OEM adoption"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": [
+    {
+     "headline": "TortillaGit client site promotes native cross-platform git UI",
+     "summary": "TortillaGit pitches a file-manager-integrated git client using native widgets on Windows and Linux, with pull request status from GitHub, GitLab, Azure, Gitea and Forgejo.",
+     "what": "Project site on HN front page; already covered 14 Dec.",
+     "why": "Another TortoiseGit alternative.",
+     "next": "Downloads and reviews.",
+     "importance": 1,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "TortillaGit"
+     ],
+     "evidence": [
+      {
+       "item_id": "8f2381c1c3a8dd40",
+       "url": "https://tortillagit.org",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "tortillagit",
+      "title": "TortillaGit",
+      "before": "14 Dec: TortillaGit launched as TortoiseGit-style client",
+      "today": "Still on HN front page",
+      "next": "Feedback"
+     },
+     "reclassified_from": "software-engineering.ci-cd"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-kQf7sUyjQ_o",
+   "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+   "channel": "Fireship",
+   "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+   "transcript_state": "available",
+   "micro_topic": "software-engineering.apis",
+   "points": [
+    "Claims OpenAI released GPT Astra 6.3 about 24 days after GPT 6.2, which the host called a poor model.",
+    "Says 6.3 natively watches video and hears audio rather than reading transcripts.",
+    "Describes a persistent mode where users set a deadline such as 24 hours instead of a reasoning effort.",
+    "Host-made claims in a comedic format; not independently verified."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Microsoft post-incident report on the Azure storage outage and the new Microsoft 365/Teams incident",
+  "Blood compiler and language reference release due the week of 21 Dec"
+ ]
+}

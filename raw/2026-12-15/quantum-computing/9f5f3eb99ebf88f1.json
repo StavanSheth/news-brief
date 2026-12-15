@@ -7,7 +7,7 @@
  "source": "arXiv quant-ph",
  "tier": 1,
  "published_at": "2026-12-15T05:00:00+00:00",
- "fetched_at": "2026-12-15T10:15:11+00:00",
+ "fetched_at": "2026-12-15T13:30:31+00:00",
  "summary": "arXiv:2612.19771v1 Announce Type: new Abstract: Multilevel retail pricing with competing substitute (cannibalization) and complementary (halo) cross-elasticities defines a frustrated spin system under global linear constraints. We simulate its compilation, classically, for quantum annealers (simulated annealing on quantized, noisy Ising Hamiltonians) and for gate-model processors running the quantum alternating operator ansatz (QAOA). Quadratic penalty encodings lose accuracy through four mechanisms: finite-precision erasure of couplings, slow single-flip Metropolis mixing, chain breaks after minor embedding, and SWAP routing with gate and readout errors. We bound the error of quadratic truncation with a tight Walsh-Hadamard inequality and construct penalty-free surjective binary codes for every integer $K\\ge 3$. We also derive the analog noise floor that penalties must exceed, split global constraints into two sparse blocks, and use a domain-wall mixer that preserves feasibility. On D",
  "text": "Quantum Physics\n  [Submitted on 12 Dec 2026]\nTitle:Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing\nView PDF HTML (experimental)\n            Abstract:Multilevel retail pricing with competing substitute (cannibalization) and complementary (halo) cross-elasticities defines a frustrated spin system under global linear constraints. We simulate its compilation, classically, for quantum annealers (simulated annealing on quantized, noisy Ising Hamiltonians) and for gate-model processors running the quantum alternating operator ansatz (QAOA). Quadratic penalty encodings lose accuracy through four mechanisms: finite-precision erasure of couplings, slow single-flip Metropolis mixing, chain breaks after minor embedding, and SWAP routing with gate and readout errors. We bound the error of quadratic truncation with a tight Walsh-Hadamard inequality and construct penalty-free surjective binary codes for every integer $K\\ge 3$. We also derive the analog noise floor that penalties must exceed, split global constraints into two sparse blocks, and use a domain-wall mixer that preserves feasibility. On Dominick's scanner-data instances with 20-level coupling quantization, surjective codes keep 100% feasibility and a mean profit ratio of 0.909. On the unembedded logical graph, two-block splitting lowers the mean penalized optimality gap from 48.57% (augmented-Lagrangian QUBO) to 3.88%; a single embedded iteration is feasible in only 50% of runs. In simulated Pegasus embeddings, energy-minimizing chain decoding lowers the apparent gap of the dense formulation from 52.6% to 14.9% while 70.0% of its chains are broken. On a simulated heavy-hexagonal lattice, warm-started two-spin QAOA needs up to $5.18\\times$ fewer routed CNOT gates than one-hot QAOA. Exact classical solvers and CPU metaheuristics remain more accurate. These results describe compilation costs and failure boundaries; they do not show a quantum speedup.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
  "text_kind": "full",
@@ -15,15 +15,9 @@
  "classification": [
   {
    "domain": "quantum-computing",
-   "micro_topic": null,
+   "micro_topic": "quantum-computing.algorithms",
    "score": 0,
-   "confidence": "LOW"
-  },
-  {
-   "domain": "research",
-   "micro_topic": null,
-   "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   }
  ],
  "collector": "rss",

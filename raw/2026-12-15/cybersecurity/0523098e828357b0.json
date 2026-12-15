@@ -1,0 +1,32 @@
+{
+ "id": "0523098e828357b0",
+ "kind": "news",
+ "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+ "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+ "source_id": "hackernews-sec",
+ "source": "The Hacker News",
+ "tier": 3,
+ "published_at": "2026-12-15T12:35:00+00:00",
+ "fetched_at": "2026-12-15T13:30:31+00:00",
+ "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+ "text": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance.\nSuccessful exploitation of the flaw hinges on an attacker having access to the Citrix NetScaler SVM Management interface.\nIt was patched by Citrix in the following versions last week in the following versions -\n- Citrix NetScaler ADC and Citrix NetScaler Gateway 14.1-73.64 and later releases of 14.1\n- Citrix NetScaler ADC and Citrix NetScaler Gateway 13.1-64.43 and later releases of 13.1\n- Citrix NetScaler ADC 14.1-FIPS 14.1-73.64 FIPS and later releases of 14.1-FIPS\n- Citrix NetScaler ADC 13.1-FIPS and 13.1-NDcPP 13.1-37.296 and later releases of 13.1-FIPS and 13.1-NDcPP\n- Citrix NetScaler SVM 14.1-73.64 and later releases of 14.1\n- Citrix NetScaler SVM 13.1-64.43 and later releases of 13.1\nIn an X post shared today, Defused Cyber said it detected an artificial intelligence (AI) or agentic threat actor exploiting CVE-2026-141110 from rotating IP addresses.\n\"A single AI pentest agent, rotating across three IPs ran the public CVE-2026-141110 PoC, then spent six hours on recon, config theft, egress tests, bind shells, and tampering,\" Defused Cyber added.\nIn light of the exploitation activity, organizations are recommended to apply the fixes as soon as possible, restrict access to the SVM management interface, and ensure it's not exposed to untrusted networks.",
+ "text_kind": "full",
+ "content_hash": "582cf129d5a095f2",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 8,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 7,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

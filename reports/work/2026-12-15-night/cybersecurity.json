@@ -1,0 +1,471 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UK blames Russia's FSB for June energy-sector cyberattack and sanctions Centre 16",
+     "summary": "PM Andy Burnham said the UK is almost certain the FSB's Centre 16 carried out a June attack on British energy, the first known Russian state attack of its kind; impact was limited, and the unit is also blamed for Poland's grid attack in Dec 2025. Moscow calls it groundless.",
+     "what": "UK attribution and sanctions on an FSB unit.",
+     "why": "First public UK attribution of a Russian state attack on its energy infrastructure.",
+     "next": "Russian response and allied attributions.",
+     "importance": 5,
+     "event_type": "ATTRIBUTION_AND_SANCTIONS",
+     "entities": [
+      "Andy Burnham",
+      "FSB Centre 16",
+      "Russia",
+      "Poland"
+     ],
+     "evidence": [
+      {
+       "item_id": "f44151a01eab4191",
+       "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "d1a0bc969f23d851",
+       "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "dfa679a794808bb0",
+       "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "758949de3a42620c",
+       "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "5324b773adbfe4b5",
+       "url": "https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": {
+      "id": "uk-russia-energy",
+      "title": "UK Russia energy attack",
+      "before": "14 Dec: UK blames Russia's FSB and sanctions a unit; Guardian profiles Centre 16",
+      "today": "Reports add the Poland Dec 2025 link and Kremlin denial",
+      "next": "Further sanctions and details of the target"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Woolworths puts sales loss at A$180m as more Australian organisations report breaches",
+     "summary": "Woolworths reports about A$180m in lost sales, online shopping halted and empty shelves after attacks on 4 and 8 Dec exposed about 14 million customers' data; NSW Police, NIB travel, Tafe and Legal Aid also reported incidents per the Guardian.",
+     "what": "Woolworths fallout deepens and the Australian wave widens.",
+     "why": "Shows cyber incidents disrupting retail supply chains nationally.",
+     "next": "Restart date for online shopping and new victim disclosures.",
+     "importance": 4,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Woolworths",
+      "NSW Police",
+      "NIB",
+      "Legal Aid"
+     ],
+     "evidence": [
+      {
+       "item_id": "b5383421dbc12765",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "c157087e4efda944",
+       "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "86ee426e92013099",
+       "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Woolworths cyberattack",
+      "before": "14 Dec: Woolworths puts hit at $180m; Bunnings flags further breach, AJ Bell hit",
+      "today": "Empty shelves and halted online shopping; NSW Police and others report incidents",
+      "next": "Restoration timeline"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Yotpo breach exposes Barnes & Noble and European retailers' customer data",
+     "summary": "Barnes & Noble told customers hackers breached review provider Yotpo; payment data was not exposed, and CTech and Cybernews say retailers across Europe are affected.",
+     "what": "Third-party breach at an e-commerce marketing platform.",
+     "why": "Another supplier-chain exposure hitting many brands.",
+     "next": "Other Yotpo clients disclosing.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Yotpo",
+      "Barnes & Noble"
+     ],
+     "evidence": [
+      {
+       "item_id": "c21cd2555f3203e0",
+       "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "27f4c5d68da467af",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ISmFVVTk4aVFvY1N2OHdtT25XbVlyc1F1Qy1BT3V0eXAydUNVY0NOdnc3eFJXZ2haR2lqNV8zaFZyTE1OR0k2ZDNEeEtWYUhWZTJ2a09ObDI3aHhRblp1VTBFRy0xak0?oc=5",
+       "source": "CTech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sainsbury's, AJ Bell and MetLife disclose data breaches",
+     "summary": "Sainsbury's Food to Order site lost names, contact details and addresses; AJ Bell reported a suspected attack on a small number of customers; MetLife disclosed a breach (Reuters via TradingView, headline only).",
+     "what": "Further breach disclosures in UK retail and finance, plus MetLife.",
+     "why": "Part of a continuing run of corporate incidents.",
+     "next": "Scope details and regulator notices.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Sainsbury's",
+      "AJ Bell",
+      "MetLife"
+     ],
+     "evidence": [
+      {
+       "item_id": "f73a09f09b473c1a",
+       "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "2bb322f8e9f635c7",
+       "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "1e405296ff406aa6",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLW1yc3N6V0xabEdtMFpWaUpiT251Y3JxaXZQZk10Y0tqUnllRTFQdnRyY3B4d0dXeE9JdnNHS25KLWZRRU9HRHhOaUhpREJnV25ZcnhmQVNDVTFMb1RzVVhsZkpmdWdaaFFwa0M2ZEdNR2U5Q1pwQTc2TV9GcHQ1cXo1Q05KNjF6ZEFyQVhWNUNSTmZyRkN5Umc2aHZCd1FET0l6azh4MFlMQ2NnWFdNUzVwVEE1X0V2emc?oc=5",
+       "source": "TradingView"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI-driven NemesIIS attacks hit dozens of US government web servers",
+     "summary": "Attackers exploiting the critical .NET/IIS flaw CVE-2026-142748 (patched 8 Dec) used the Artex framework to plant backdoors and gain SYSTEM on servers at dozens of US agencies, per SOCRadar and other firms.",
+     "what": "Mass exploitation of an unpatched IIS bug against federal, state and local sites.",
+     "why": "Shows AI-assisted exploitation outpacing patching.",
+     "next": "Agency remediation and further campaigns.",
+     "importance": 4,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "Microsoft",
+      "SOCRadar",
+      "InfraWatch",
+      "Artex"
+     ],
+     "evidence": [
+      {
+       "item_id": "669879feff8da85d",
+       "url": "https://economictimes.indiatimes.com/tech/technology/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/articleshow/136744801.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "bee3b8a25342e7d4",
+       "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+       "source": "Dark Reading"
+      },
+      {
+       "item_id": "0d6673b4b2537be7",
+       "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS ASP.NET attacks",
+      "before": "14 Dec: Etherscan says attackers exploited ASP.NET and IIS flaws",
+      "today": "Government agencies confirmed hit",
+      "next": "Patching deadlines"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Citrix NetScaler SVM flaw CVE-2026-141110 reportedly exploited by AI agent; single source",
+     "summary": "The Hacker News cites Defused Cyber saying an agentic actor exploited the CVSS 9.4 auth bypass in Citrix NetScaler SVM and stole configs in six hours; single source, a web search found no confirmation of exploitation.",
+     "what": "Reported exploitation days after a patch.",
+     "why": "Management-interface flaws are high-value targets.",
+     "next": "Independent confirmation or CISA listing.",
+     "importance": 3,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "Citrix",
+      "Defused Cyber"
+     ],
+     "evidence": [
+      {
+       "item_id": "0523098e828357b0",
+       "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Self-spreading NemesIIS Autohunt malware scans for vulnerable IIS servers",
+     "summary": "BleepingComputer reports malware that automates discovery and exploitation of CVE-2026-142748, prioritising 34 countries of a 74-country target set; single source.",
+     "what": "Worm-like automation of the IIS exploit.",
+     "why": "Raises the speed and scale of exploitation.",
+     "next": "Spread and attribution.",
+     "importance": 3,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "NemesIIS Autohunt"
+     ],
+     "evidence": [
+      {
+       "item_id": "83d46b96bd270957",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS ASP.NET attacks",
+      "before": "13 Dec: attackers use ARTEX AI to hunt ASP.NET keys",
+      "today": "Self-spreading malware automates exploitation",
+      "next": "Patching progress"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Akira ransomware disrupted: 300 servers and domains taken down, Romanian arrest",
+     "summary": "Operation Dystopia on 9 Dec across 13 countries, coordinated by Europol and Eurojust, led to an arrest in Romania and seizure or disruption of over 300 servers and domains and more than EUR3m in assets; Akira has claimed over 12,000 victims and about EUR355m.",
+     "what": "Law-enforcement takedown of a major ransomware gang.",
+     "why": "Dents a prolific group's infrastructure.",
+     "next": "Whether Akira rebuilds or rebrands.",
+     "importance": 4,
+     "event_type": "LAW_ENFORCEMENT",
+     "entities": [
+      "Akira",
+      "Europol",
+      "Eurojust"
+     ],
+     "evidence": [
+      {
+       "item_id": "f78f25fc8e8c0eb5",
+       "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Official zotero-mcp-server release hijacked to deliver malware",
+     "summary": "Attackers compromised the PyPI package (10,000+ weekly downloads) on 10 Dec to deliver a loader for Windows and macOS.",
+     "what": "Supply-chain attack on an AI-assistant connector.",
+     "why": "MCP servers are a growing attack surface.",
+     "next": "Removal and affected-user guidance.",
+     "importance": 3,
+     "event_type": "SUPPLY_CHAIN",
+     "entities": [
+      "zotero-mcp-server",
+      "PyPI"
+     ],
+     "evidence": [
+      {
+       "item_id": "03ade0e1c4da372e",
+       "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Mailbird installer compromised; fake GTA 6 ports spread crypto stealers",
+     "summary": "Mailbird Next 4.38.2 installers and updates were modified to give attackers Windows access (limited users); Huntress warns fake GTA 6 PC ports carry crypto-stealing malware.",
+     "what": "Trojanised installer and lure-based malware.",
+     "why": "Official channels can be abused.",
+     "next": "Vendor remediation.",
+     "importance": 2,
+     "event_type": "SUPPLY_CHAIN",
+     "entities": [
+      "Mailbird",
+      "Huntress"
+     ],
+     "evidence": [
+      {
+       "item_id": "898c6464c1b008c7",
+       "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "542d334c41b67e3a",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2OW9wVjJlLWZZUTRlOTNVSnItYmtpZWpoTU5XSXl0a2w5LV9nQ2VrWFE5a2xqVE9GdTdUejBLSlFtU2ptYzNTMFk2bnBBajFSbmN2dk54S0JHSDZ2eFpCSzhCV1dMQVp4U0VTcmxlQQ?oc=5",
+       "source": "Crypto Briefing"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.identity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Murli Manohar Joshi says X account hacked after post on Modi's Canada visit",
+     "summary": "The veteran BJP leader says a post questioning Modi's Canada visit was not his and is filing a complaint.",
+     "what": "Social account takeover of a political figure.",
+     "why": "Shows reputational risk from account hijacks.",
+     "next": "Police complaint outcome.",
+     "importance": 2,
+     "event_type": "ACCOUNT_COMPROMISE",
+     "entities": [
+      "Murli Manohar Joshi"
+     ],
+     "evidence": [
+      {
+       "item_id": "14b50b43da05c648",
+       "url": "https://indianexpress.com/article/india/murli-manohar-joshi-x-account-hacked-modi-canada-visit-11006734/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Amazon Cognito Identity SDK for JavaScript v10 adds passkeys",
+     "summary": "AWS released v10 supporting passkeys and other newer Cognito features in one library.",
+     "what": "SDK release.",
+     "why": "Eases passwordless sign-in adoption.",
+     "next": "Uptake.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS",
+      "Amazon Cognito"
+     ],
+     "evidence": [
+      {
+       "item_id": "cccdb3e6db320f58",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Paper finds LLM compiler optimiser can silently miscompile and be prompt-injected",
+     "summary": "An arXiv case study of LLM-VeriOpt shows Alive2 approval and correctness diverge on loops.",
+     "what": "Preprint on verifier weaknesses.",
+     "why": "Formal checkers may not catch LLM errors.",
+     "next": "Replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "LLM-VeriOpt",
+      "Alive2"
+     ],
+     "evidence": [
+      {
+       "item_id": "06fcd567a5548488",
+       "url": "https://arxiv.org/abs/2612.19294",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Australian financial regulators urge firms to bolster cyber defences",
+     "summary": "The Council of Financial Regulators says security updates may force temporary suspension of online services; single source.",
+     "what": "Quarterly regulator statement amid the attack wave.",
+     "why": "Signals tougher resilience supervision.",
+     "next": "Follow-up engagement.",
+     "importance": 3,
+     "event_type": "REGULATORY_OR_POLICY",
+     "entities": [
+      "Council of Financial Regulators"
+     ],
+     "evidence": [
+      {
+       "item_id": "fb610a9aaacae158",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australian-regulators-urge-financial-firms-to-bolster-cyber-defences-as-attacks-mount/articleshow/136746913.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-AFCkfNi4eHQ",
+   "url": "https://www.youtube.com/watch?v=AFCkfNi4eHQ",
+   "channel": "John Hammond",
+   "title": "Malware Packaging Explained",
+   "transcript_state": "available",
+   "micro_topic": "cybersecurity.malware",
+   "points": [
+    "The sample bundles a full portable Python 3.12 install so it runs whether or not Python exists.",
+    "It ships a native module, lcyfagci.pyd, that only does decryption.",
+    "Real payloads are encrypted Python bytecode, so unzipping reveals little."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Patching of NemesIIS CVE-2026-142748",
+  "Russian response to UK attribution",
+  "Woolworths online shopping restoration"
+ ]
+}

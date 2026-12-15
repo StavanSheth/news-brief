@@ -1,0 +1,494 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google updates Gemini Agent with continuous thread and text or email tasking",
+     "summary": "Gemini Agent, announced Monday, adds a continuous conversation thread and lets users message it by text or email to complete digital tasks, aimed at Meta's Muse, which has passed 35 million downloads since September.",
+     "what": "Gemini becomes a proactive assistant.",
+     "why": "Escalates the assistant-agent race between Google and Meta.",
+     "next": "Rollout scope and usage numbers.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Gemini Agent",
+      "Meta",
+      "Muse",
+      "Josh Woodward"
+     ],
+     "evidence": [
+      {
+       "item_id": "07246117de74ff01",
+       "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+       "source": "Wired"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Amazon Bedrock adds in-region Claude Sonnet 5.5 and Haiku 5.5 in London",
+     "summary": "UK customers in regulated sectors can now run Claude Sonnet 5.5 and Haiku 5.5 inference inside the London (eu-west-2) region, alongside Opus 5.5.",
+     "what": "Regional availability expansion on Bedrock.",
+     "why": "Meets UK data-residency needs in finance, health and public sector.",
+     "next": "More regions.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon Bedrock",
+      "Anthropic",
+      "Claude Sonnet 5.5",
+      "Claude Haiku 5.5"
+     ],
+     "evidence": [
+      {
+       "item_id": "fc48d8eee35d8ae9",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nex N3-266B-Base report: 266B MoE trained on 15.8T tokens with agent-built data pipelines",
+     "summary": "The 13B-active mixture-of-experts model was trained in two months; researchers set quality standards and agents test and rebuild every data pipeline. Single source (arXiv).",
+     "what": "Technical report on human supervision of the whole pre-training corpus.",
+     "why": "Shows a data-pipeline approach to pre-training quality.",
+     "next": "Weights and benchmark results.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Nex N3-266B-Base"
+     ],
+     "evidence": [
+      {
+       "item_id": "255940d53ad059b2",
+       "url": "https://arxiv.org/abs/2612.19608",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.ai-evaluation"
+    },
+    {
+     "headline": "243 Qwen3 runs profile the systems cost of RL post-training",
+     "summary": "A paper crosses PPO, GRPO and DAPO with different rollout schedules at 0.6B, 1.7B and 4B parameters to measure compute cost hidden by reward curves.",
+     "what": "Cost-profiling study.",
+     "why": "Helps predict RL post-training budgets for reasoning models.",
+     "next": "Code and replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Qwen3"
+     ],
+     "evidence": [
+      {
+       "item_id": "0e826d44616e10f9",
+       "url": "https://arxiv.org/abs/2612.19411",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "IBM Research's ProgInf has models write self-verifying Python programs per request",
+     "summary": "A Program Generator writes a request-specific program and an Executor runs it, so checkable constraints such as word limits, ordering and totals are verified instead of left to retries.",
+     "what": "Granite technology demonstration on Hugging Face.",
+     "why": "Shifts output checking out of the agent harness.",
+     "next": "Benchmark results.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "IBM Research",
+      "Granite"
+     ],
+     "evidence": [
+      {
+       "item_id": "227cc7531f91ba32",
+       "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "New paper targets speculative decoding under sampling in looped language models",
+     "summary": "The paper blames a refinement-sampling mismatch for weak parallel drafting and proposes trajectory-coherent drafting.",
+     "what": "Speculative-decoding research.",
+     "why": "Faster generation for looped models.",
+     "next": "Reproduction.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "08161a27345b5c7a",
+       "url": "https://arxiv.org/abs/2612.19421",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Suspected AI agent exploits critical Citrix NetScaler SVM flaw, steals configs in six hours",
+     "summary": "Defused Cyber says an agentic threat actor exploited CVE-2026-141110 (CVSS 9.4), an authentication bypass patched last week that needs access to the SVM management interface.",
+     "what": "Agent-driven attack on a patched flaw.",
+     "why": "Shows agentic attackers compress exploit timelines against fresh patches.",
+     "next": "Patch to NetScaler 14.1-73.64 or later; further attribution.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Citrix",
+      "Defused Cyber"
+     ],
+     "evidence": [
+      {
+       "item_id": "0523098e828357b0",
+       "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "agent-containment-offense",
+      "title": "Offensive AI agents",
+      "before": "13 Dec: Microsoft said attackers use the ARTEX agentic framework in ASP.NET exploits",
+      "today": "Suspected agent exploits Citrix NetScaler flaw",
+      "next": "More agent-driven exploitation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS Network Firewall adds indicators for agentic offensive frameworks",
+     "summary": "Active threat defense rule groups now cover ARTEX, Cairn, CyberStrike, HexStrike, PentAGI, RedAmon, Strix and others, with no rule updates needed by customers.",
+     "what": "Managed detections for offensive agent tooling.",
+     "why": "Cloud vendors now treat agentic attack tools as a distinct threat class.",
+     "next": "Coverage of additional frameworks.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS",
+      "ARTEX",
+      "HexStrike",
+      "PentAGI"
+     ],
+     "evidence": [
+      {
+       "item_id": "18d18ae73233f2ae",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": {
+      "id": "agent-containment-offense",
+      "title": "Offensive AI agents",
+      "before": "13 Dec: Microsoft linked attackers to the ARTEX framework",
+      "today": "AWS ships detections for ARTEX and ten other frameworks",
+      "next": "More frameworks added"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Guardian: AI hacking agents get distracted by video games, study finds",
+     "summary": "The Guardian covers the study of retro-game lures slowing AI attack agents; its page text did not load, so details come from the earlier report that it slowed AWS attacks 2.5x. Single source.",
+     "what": "Study covered in mainstream press.",
+     "why": "Suggests a cheap defensive tactic against agent attackers.",
+     "next": "Replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "The Guardian"
+     ],
+     "evidence": [
+      {
+       "item_id": "15f35c074b7e41eb",
+       "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": {
+      "id": "retro-game-lures",
+      "title": "Retro-game lures for AI attackers",
+      "before": "13 Dec: lures reportedly slowed AWS attacks 2.5x",
+      "today": "Guardian covers the study",
+      "next": "Follow-up research"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "CloudGym benchmark tests agents managing shared cloud infrastructure",
+     "summary": "The benchmark evaluates coordination with other participants whose actions can invalidate plans; a separate paper proposes ToolVisor-style speculative tool execution.",
+     "what": "New agent benchmark.",
+     "why": "Static-plan tests miss multi-actor interference.",
+     "next": "Model results.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "9c5aea9d2aebd2f4",
+       "url": "https://arxiv.org/abs/2612.19067",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "South Korea launches three free homegrown 'AI for All' chatbots",
+     "summary": "Three chatbots launched Tuesday under the government's AI for All initiative; Science Minister Bae Kyung-hoon said services will be free for each life stage, as about half of Koreans already use generative AI.",
+     "what": "State-backed chatbots go live.",
+     "why": "A national alternative to US models.",
+     "next": "Adoption numbers.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "South Korea",
+      "Bae Kyung-hoon"
+     ],
+     "evidence": [
+      {
+       "item_id": "b08f22ab3c6af842",
+       "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "3dea56a0677c2402",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVzJOVWJUUlhaNUstcTY4THdqUWp1dS1LSm9BamFibGVYOFBYc3U1LU5jQ0lWTHlrNEpwaTQ0U216YjZqeWpiRmw2X3M4bmxDS3pwdzZVSzNYOVlWT3luVE5kSTcxQmc3cDBaQ2pZUnExUG9tbzhXV3Vyc01DVzhTX3cyel9KMm5RQlBFSmZ2Njc5QjlDWlRpbVQyRFhyZmZMRnc?oc=5",
+       "source": "Daily Sabah"
+      }
+     ],
+     "thread": {
+      "id": "korea-ai-for-all",
+      "title": "Korea AI for All",
+      "before": "14 Dec: South Korea to launch free state-backed AI services",
+      "today": "Three chatbots launched",
+      "next": "Uptake"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ClickHouse raises $500M Series E at $25B valuation",
+     "summary": "citybiz, Verdict and Yahoo Finance report the T. Rowe Price-backed database firm's round.",
+     "what": "Large late-stage raise.",
+     "why": "Signals investor demand for AI-era data infrastructure.",
+     "next": "Use of proceeds.",
+     "importance": 3,
+     "event_type": "FUNDING",
+     "entities": [
+      "ClickHouse",
+      "T. Rowe Price"
+     ],
+     "evidence": [
+      {
+       "item_id": "ca3127f12d668fc0",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUNIVTktVnJ1U3Y0MWJaanFLaGd4cHdfMU1fRUdKX1AyTHFlU1ZndXJZb0FYQnFCYlhhMHlFRFg5X2NzSXlhMFh6eERfbWJWRGhob3FYanZ5M1gybGVhd0stYVhEQnc3VUZSckRmNmFlWEphVVN5YXdVUzRhSm9ETG13YXNkRVdrYjA4eldaZ0Jsa3hRNDVLSkc3ZHRlTmN4bGZ3ajN6UThORUU?oc=5",
+       "source": "citybiz"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Copula analysis finds benchmark agreement collapses among top LLMs",
+     "summary": "Across 4,497 Open LLM Leaderboard v2 models, benchmark pairs with Spearman rho above 0.73 show near-zero or reversed ranking agreement among top performers.",
+     "what": "Study of benchmark redundancy.",
+     "why": "Redundant benchmarks may not separate frontier models.",
+     "next": "Leaderboard responses.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Open LLM Leaderboard v2"
+     ],
+     "evidence": [
+      {
+       "item_id": "2e10c80dc8ce58a1",
+       "url": "https://arxiv.org/abs/2612.19047",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "97604711e9c8c476",
+       "url": "https://arxiv.org/abs/2612.19048",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": {
+      "id": "ai-benchmark-trust",
+      "title": "Benchmark trust",
+      "before": "13 Dec: NeurIPS roundtable asked whether benchmarks can be trusted",
+      "today": "New evidence on benchmark dependence and cultural-bias claims",
+      "next": "More audits"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Papers say jailbreak evaluations are flawed and harm classifiers disagree downstream",
+     "summary": "A systematisation paper argues jailbreak-attack benchmarks have evaluation flaws; another finds differences among 10 harm classifiers produce uneven downstream effects.",
+     "what": "Two safety-evaluation critiques.",
+     "why": "Reported attack success rates and alignment choices may be unreliable.",
+     "next": "Revised benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "0990fbab8909e47a",
+       "url": "https://arxiv.org/abs/2612.19281",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "10533e26a2b88589",
+       "url": "https://arxiv.org/abs/2612.19448",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.agentic-workflows",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Study asks where multi-agent pipelines actually help on planning tasks",
+     "summary": "The AJuG pipeline (debate, solver-verified checks, constraint repair) is tested on a hardened nine-task benchmark, finding ceiling effects and a safety-refusal confound.",
+     "what": "Evaluation of multi-agent benefit.",
+     "why": "Tempers claims for debate and verification on easy benchmarks.",
+     "next": "Wider replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "15cd8e78b63ec599",
+       "url": "https://arxiv.org/abs/2612.19414",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.reasoning-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Kerf paper measures early stopping of reasoning traces by forking decoding state",
+     "summary": "Kerf forks decoding at a detector trigger and swaps stops between two traces of the same question to isolate timing effects.",
+     "what": "Paired evaluation method.",
+     "why": "Tests whether early stopping saves tokens without hurting accuracy.",
+     "next": "Results on larger models.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "2461a58badb2eb6a",
+       "url": "https://arxiv.org/abs/2612.19764",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-OvlxQGTuwow",
+   "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+   "channel": "Two Minute Papers",
+   "title": "OpenAI's GPT 6.3 Astra Is Getting Harder To Control",
+   "transcript_state": "unavailable",
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "points": [
+    "Covers the GPT 6.3 Astra system card published on OpenAI's deployment safety site",
+    "Title says the model is getting harder to control; no transcript, so specifics are not available",
+    "Description cites user posts on X as sources"
+   ]
+  },
+  {
+   "item_id": "yt-pcAHBLaR3jY",
+   "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+   "channel": "Two Minute Papers",
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "transcript_state": "unavailable",
+   "micro_topic": "artificial-intelligence.ai-research",
+   "points": [
+    "Discusses DeepMind's AlphaFold Kinome work, mapping the cell's internal wiring",
+    "Links to the paper on structure-based prediction of kinase signalling across evolution",
+    "No transcript, so specifics are limited to the description"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Gemini Agent rollout and Muse response",
+  "Citrix NetScaler 14.1-73.64 patch uptake after reported agent exploitation",
+  "South Korea AI for All chatbot adoption"
+ ]
+}

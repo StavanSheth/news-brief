@@ -7,23 +7,17 @@
  "source": "arXiv cs.CL",
  "tier": 1,
  "published_at": "2026-12-15T05:00:00+00:00",
- "fetched_at": "2026-12-15T10:15:11+00:00",
+ "fetched_at": "2026-12-15T13:30:31+00:00",
  "summary": "arXiv:2612.19762v1 Announce Type: new Abstract: Prompts often pool demonstrations from several sources, such as annotators who apply different rules with the same labels, and a model asked to label an input for one source should apply that source's rule. Mechanistic accounts of in-context learning locate task information at the label positions of demonstrations, which suggests that letting the query read only the requested source's demonstrations isolates its rule. We show that it does not. While the prompt is processed, a source's label positions attend to the earlier answers of the other source, and when the sources share label words this path writes the other source's input-label association into the states that the query later reads. In eight models from four families, the other source's rule shifts the requested source's predictions by 0.14 to 1.50 nats even when the query cannot attend to it, and the shift vanishes when the sources use separate label words. Patching only the keys",
  "text": "Computer Science > Computation and Language\n  [Submitted on 12 Dec 2026]\nTitle:Whose Rule Is It Anyway? Shared Labels Mix and Names Separate Source-Specific Rules in In-Context Learning\nView PDF HTML (experimental)\n            Abstract:Prompts often pool demonstrations from several sources, such as annotators who apply different rules with the same labels, and a model asked to label an input for one source should apply that source's rule. Mechanistic accounts of in-context learning locate task information at the label positions of demonstrations, which suggests that letting the query read only the requested source's demonstrations isolates its rule. We show that it does not. While the prompt is processed, a source's label positions attend to the earlier answers of the other source, and when the sources share label words this path writes the other source's input-label association into the states that the query later reads. In eight models from four families, the other source's rule shifts the requested source's predictions by 0.14 to 1.50 nats even when the query cannot attend to it, and the shift vanishes when the sources use separate label words. Patching only the keys of these answer messages predicts how shared words change the requested source's label states without any fitted parameter, and removing the edges in the ordinary forward pass reduces the cross-source effect in every model. The same cross-source interaction also lets the model tell the rules apart: without it, predictions under conflicting rules fall to chance, and attention to the other source's name positions, which have read that source's demonstrations, restores most of the distinction. Blocking only the answer-to-label path improves source-conditioned accuracy in every model. Restricting the query also fails to isolate the requested source with real annotators whose rules only partly differ, with three label classes and with three sources.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
  "text_kind": "full",
  "content_hash": "f4604a2628ca6777",
  "classification": [
   {
-   "domain": "research",
-   "micro_topic": null,
-   "score": 0,
-   "confidence": "LOW"
-  },
-  {
    "domain": "artificial-intelligence",
-   "micro_topic": null,
+   "micro_topic": "artificial-intelligence.ai-research",
    "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   }
  ],
  "collector": "rss",

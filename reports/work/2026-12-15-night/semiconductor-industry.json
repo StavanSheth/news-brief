@@ -1,0 +1,381 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia reportedly pauses China shipments of export-permitted AI GPUs",
+     "summary": "Tom's Hardware, citing Reuters, says Nvidia stopped L20, RTX Pro 5000 and RTX Pro 6000D shipments and cancelled RTX Pro 5500 servers; single source, a web search found no confirmation.",
+     "what": "Quiet halt of China deliveries still allowed under US rules, duration unknown.",
+     "why": "Comes amid Megaspeed smuggling scrutiny and the Huang scandal.",
+     "next": "Confirmation from Nvidia or Reuters; Trump-Xi dinner 15 Dec.",
+     "importance": 4,
+     "event_type": "EXPORT_CONTROL",
+     "entities": [
+      "Nvidia",
+      "Reuters"
+     ],
+     "evidence": [
+      {
+       "item_id": "2cea6ab9ebde84bd",
+       "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "14 Dec: Lutnick says controls drove Nvidia to forecast zero China data-centre revenue",
+      "today": "Reported suspension of permitted China shipments",
+      "next": "Confirmation and duration"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia stock falls to lowest close since May 2025, erasing gains from Huang's return",
+     "summary": "Shares fell 3.1% to $123.62; StoneX cut its target to $200 from $270. BBC and DW examine the scandal's effect on supply chain scrutiny and rivals.",
+     "what": "CNBC market report plus BBC and DW analysis.",
+     "why": "Nvidia holds over 76% of AI chips per Yole, yet the scandal clouds its outlook.",
+     "next": "Possible guidance reset; analysts floated 2027 growth cut from 75% to 55-60%.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang",
+      "StoneX",
+      "Yole Group",
+      "Megaspeed"
+     ],
+     "evidence": [
+      {
+       "item_id": "35caf63a71f59965",
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "9b3f5107501d4776",
+       "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "4176c71c224af6b0",
+       "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "33555a23fa0305cd",
+       "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang probe",
+      "before": "14 Dec: analysts say Nvidia may need to cut guidance",
+      "today": "Stock hits lowest close since May 2025",
+      "next": "Earnings guidance"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia gave Amazon up to a year to pay for AI chips, FT reports",
+     "summary": "A 364-day payment contract for advanced GPUs, with Meta getting 90 days; Reuters could not verify. Single source.",
+     "what": "FT report relayed by ET Tech.",
+     "why": "Shows vendor financing behind AI buildout.",
+     "next": "Company comment.",
+     "importance": 3,
+     "event_type": "REPORT",
+     "entities": [
+      "Nvidia",
+      "Amazon",
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "779d0f2499e0a221",
+       "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft/articleshow/136749984.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Super Micro lobbying jumps to $1.9M as ex-executives face chip smuggling indictment",
+     "summary": "NPR says spending rose from about $10,000 last year after former executives were indicted for smuggling Nvidia-equipped servers to China.",
+     "what": "Lobbying disclosures reviewed by NPR.",
+     "why": "Server makers are in the export-control spotlight.",
+     "next": "Case developments.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_ENFORCEMENT",
+     "entities": [
+      "Super Micro Computer",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "45df3661d0cdbadd",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+       "source": "NPR News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Oracle sold Microsoft's abandoned GPU capacity and beat earnings on 80% cloud growth",
+     "summary": "Oracle said it immediately resold GPUs after Microsoft wound down a contract; revenue was $22.1B versus $21.32B expected.",
+     "what": "Q2 results and earnings call.",
+     "why": "Shows GPU demand absorbing released capacity.",
+     "next": "Oracle capex and AI contracts.",
+     "importance": 3,
+     "event_type": "EARNINGS",
+     "entities": [
+      "Oracle",
+      "Microsoft",
+      "Clay Magouyrk"
+     ],
+     "evidence": [
+      {
+       "item_id": "bc03beb9cef9b4da",
+       "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "4f966dcd83cf6d08",
+       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "DeepSeek says V4.1 Flash trained on Huawei Ascend 950DT alongside Nvidia GPUs",
+     "summary": "DeepSeek claims its model writes Ascend kernels about 3.57x faster than its predecessor, in its own tests. Single source.",
+     "what": "Model update reported by Tom's Hardware.",
+     "why": "Signals China's progress on domestic accelerators.",
+     "next": "Independent benchmarks.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "DeepSeek",
+      "Huawei",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "5fcf4468336bbf65",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Open-source tools let Nvidia and AMD GPUs share VRAM and split one RTX 3090 across four VMs",
+     "summary": "VRAMShare gave a 20% faster PyTorch training run on RTX 3080 plus RX 6800 XT; Open-IOV-RS runs four VMs on one RTX 3090 without a vGPU license.",
+     "what": "Two developer projects covered by Tom's Hardware.",
+     "why": "Workarounds around vendor licensing and memory limits.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "SOFTWARE",
+     "entities": [
+      "Kamil Skowron",
+      "Luke Hubbard"
+     ],
+     "evidence": [
+      {
+       "item_id": "f7a7b85374b743c7",
+       "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "41b6da748ed0869b",
+       "url": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Trump and Xi meet for fourth time as Lutnick faces Senate probe on China chip policy",
+     "summary": "A private dinner follows the G20; the trade truce expires 10 Jan and rare earths remain unresolved. Senators probe Lutnick's record while China warns over new US quantum and chip curbs.",
+     "what": "Al Jazeera, CNBC, Reuters-based items.",
+     "why": "Chip curbs are entangled with truce and rare-earth talks.",
+     "next": "Truce extension before 10 Jan.",
+     "importance": 4,
+     "event_type": "POLICY",
+     "entities": [
+      "Donald Trump",
+      "Xi Jinping",
+      "Howard Lutnick"
+     ],
+     "evidence": [
+      {
+       "item_id": "0e4ac0c8e2abd479",
+       "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "0101d20bbd67abd1",
+       "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "1b4d355b0dbdd5e7",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFBPR2h4RS03aHd3cUV2MHZ0eFlMRVhTSGdMa0gzSVVqN0czS2pQX01IdGhyVy1BNjhvTGxYeTJyczZjYVVBZVM2ampab0FMemxfZXZJTEF1UFFNaW51U3VLR3N6cmtiM1hHTTJ2dWJEeVZjNG50eC1SZGdmUDhsVnFSQUVOYVMxV3pwT0g1XzgxQzVhSVNXcHFkZXFEcHNueFlsYS00alhnczBYWXc?oc=5",
+       "source": "Modern Diplomacy"
+      },
+      {
+       "item_id": "6c704399c40811cf",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoRXJxY0QyR3M2RHBuSl9jcGJ0ZGtvSmRGQ0NDNFd3OFRUUDgzand3aTN5VlpjN3hpZUl2NXBkeUUxeS1LU1hHbzc0WWl5TWlQblE?oc=5",
+       "source": "Digg"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "14 Dec: Lutnick says controls drove zero China forecast; Trump-Xi meeting looms",
+      "today": "Dinner on 15 Dec; China warns over new curbs",
+      "next": "Truce expiry 10 Jan"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Omdia: memory chip prices to fall from 2028 after worst-ever shortage in 2027",
+     "summary": "Omdia expects DRAM prices to slide as supply outpaces demand once AI infrastructure spending slows.",
+     "what": "Forecast at a Seoul forum, carried by Reuters and ET.",
+     "why": "Marks a potential turning point of the shortage.",
+     "next": "2027 shortage peak.",
+     "importance": 3,
+     "event_type": "FORECAST",
+     "entities": [
+      "Omdia",
+      "M.S. Song"
+     ],
+     "evidence": [
+      {
+       "item_id": "35ce131ec7404755",
+       "url": "https://economictimes.indiatimes.com/tech/technology/memory-chip-prices-set-to-slide-from-2028-as-supply-outpaces-demand/articleshow/136751695.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "memory-shortage-2026",
+      "title": "Memory shortage costs",
+      "before": "9 Dec: Verge says shortage forced price hikes across 2026",
+      "today": "Omdia sees prices falling from 2028",
+      "next": "2027 shortage"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.fabs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SK Hynix plans first Japan chip plant, a back-end facility in Miyagi",
+     "summary": "Nikkei says the plant would sit near equipment and materials suppliers. Single source.",
+     "what": "Plans taking shape for Miyagi prefecture.",
+     "why": "Advanced packaging proximity for AI demand.",
+     "next": "Official announcement.",
+     "importance": 3,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "SK Hynix"
+     ],
+     "evidence": [
+      {
+       "item_id": "8143f8452b19b410",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rapidus turns to Nvidia digital twins amid 2nm delays; TSMC's $265B Arizona push profiled",
+     "summary": "Tom's Hardware says Rapidus' DREAM platform will use Nvidia Omniverse but cannot fix its existing delays; Nikkei podcast covers TSMC's Arizona build.",
+     "what": "Follow-up to the 9 Dec Rapidus announcement.",
+     "why": "Both show fab build-out challenges.",
+     "next": "Rapidus volume production timing.",
+     "importance": 2,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "Rapidus",
+      "Nvidia",
+      "TSMC"
+     ],
+     "evidence": [
+      {
+       "item_id": "3a9515585c2fcdb5",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "6483023ff607ba45",
+       "url": "https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/tsmc-s-265bn-bet-on-america",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": {
+      "id": "rapidus-nvidia-twins",
+      "title": "Rapidus digital twins",
+      "before": "9 Dec: Rapidus to use Nvidia-backed AI and digital twins",
+      "today": "Tom's Hardware questions benefit amid 2nm delays",
+      "next": "Production timeline"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.packaging",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "LG Innotek to invest $2.24B in semiconductor substrates",
+     "summary": "The Korea Times reports the investment, also carried by Chosun outlets.",
+     "what": "Substrate capacity investment.",
+     "why": "Packaging substrates are a bottleneck for AI chips.",
+     "next": "Plant location and timeline.",
+     "importance": 2,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "LG Innotek"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b989a4e5b6b416e",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDI4cnJtZ29YYWFOeldQdUJHQUE2ZmpTX2hpb3Y2bDNRVDBPNldrTmpEZUFKc2NKaVgtbEQ0aUpidDc1NG90UEFfNEd3M3JnU2tsU0hrenkzOUxiZV8yb1o3ZU1lZFJodnJMVTJpenFCUGJzQklTbElIODV4cVozVWEzYXBIUVZFSnBPQlVOQ2FNNS1mai1MY1RNOURaRjRBdEJUbEI3RmZ0MEwyaHNTQU8ybXPSAboBQVVfeXFMTjlLa3JtOEVpZkphX29tbXNnTFRZRDZPU1A3Z2tDRmpSb04taWM5XzVRa2ZhNFlqS0kteVBqbmlFdjJjdkZHMEpNNmVTNkwwVzdpQUdVaDhIWlV1eGdTeTFEaXpzS3A2MjlPUjI5MEFrOF9SRTY4UlFuOFVOR0Z6U2Q2T09CVV9mbWRlUDJDY3d0bDVYZlhIZ0V2aWlzR0RNbTdoS1NXUTBrMzdVcDBjbjJRWEZ0Y1ZmdTJB?oc=5",
+       "source": "The Korea Times"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Trump-Xi dinner outcome and truce extension before 10 Jan",
+  "Micron earnings 17 Dec",
+  "Confirmation of Nvidia China shipment pause",
+  "BIS backside-power rule effective 15 Dec, comments to 13 Feb 2027"
+ ]
+}

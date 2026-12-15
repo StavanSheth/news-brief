@@ -1,0 +1,484 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "New Shai-Hulud variant 'AI Hulud' targets AI agents via 385 GitHub repositories",
+     "summary": "Hackread reports a new Shai-Hulud variant dubbed AI Hulud that targets AI agents through 385 GitHub repositories; single source, headline only.",
+     "what": "Supply-chain worm variant aimed at AI agent tooling.",
+     "why": "Extends the earlier npm-style worm into agent ecosystems.",
+     "next": "Vendor advisories and repository takedowns.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Shai-Hulud",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "8a995eccd09052d1",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04aGgxak55N0taaENoaV80Nm1sWUhyN3U1RlFGc3psSUVreWk5SzEzMVFVNUI1N291VExjRGdSSTV0X3J3TnJqR3Z0RC1ZYzdfT3hYZHB2Y0RuN0dXanVpWHF0ZEZzMV90MlM3T0RhT3ZrNWZfN0gwcWx5VQ?oc=5",
+       "source": "Hackread"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Official Zotero MCP server hijacked on 10 December to deliver malware",
+     "summary": "Attackers compromised the zotero-mcp-server Python package (over 10,000 weekly PyPI downloads, 6,400+ GitHub stars) to deliver a malware loader to Windows and macOS.",
+     "what": "Software supply-chain attack on an MCP server release.",
+     "why": "Shows MCP servers are a live attack path into developer machines.",
+     "next": "Clean release, advisories and affected-install counts.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Zotero",
+      "PyPI"
+     ],
+     "evidence": [
+      {
+       "item_id": "03ade0e1c4da372e",
+       "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "zotero-mcp-compromise",
+      "title": "Zotero MCP compromise",
+      "before": "14 Dec: GBHackers and The Hacker News reported the server was compromised",
+      "today": "Details: 10 Dec attack, 10,000+ weekly downloads",
+      "next": "Remediation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nubank to provide an MCP server for AI agents; dbForge adds built-in MCP servers",
+     "summary": "Nubank's MCP site drew 100 points on Hacker News; Devart's dbForge 2026.3 adds built-in MCP servers and PostgreSQL database design. Both single source.",
+     "what": "Vendors exposing products to agents via MCP.",
+     "why": "Shows MCP adoption spreading to finance and database tools.",
+     "next": "Nubank scope and security model.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Nubank",
+      "dbForge",
+      "MCP"
+     ],
+     "evidence": [
+      {
+       "item_id": "15dd2ae9f3a29928",
+       "url": "https://nu-mcp.nubank.com.br/?lang=en",
+       "source": "Hacker News"
+      },
+      {
+       "item_id": "7a0d2ff30be3444d",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS2o5cUFnTXg0ZzNJeWRJWG1RaVlwd2dVQWVXRUJaNkxaN3hkOG51dmlfenBxa2tNSTY1dmliYnJKS29UZHVlaGVFUnc5LWd4QnI1Z0ZLOEl3UFEtanpkaV9HSGVOTDVXZUc4WTdNV3FXbW40R3pkTHBGcUFMckN0TUd4X1pDM2UtN01iTTBaY3V1MjlIYm5jN0l0ZTdMelV3dlZ1UlUwZFdWVjlvdmNud1NEa3gtdFB1a1JiLTRabmRFekdKbW1NdWtHb254YnhReDVpTHh3Y0x4VDVMUG51YlFIS3UzM0VwbUt0Tk5INF9OYXoz?oc=5",
+       "source": "The Detroit News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "IBM Research's Programmatic Inference compiles requests into self-verifying Python programs",
+     "summary": "ProgInf pairs a Program Generator that writes a request-specific Python program with an Executor, so checkable requirements such as word limits, ordering and totals are verified rather than left to the agent harness.",
+     "what": "Granite technology demonstration published on Hugging Face.",
+     "why": "Moves output verification into code instead of retries.",
+     "next": "Benchmarks and code release.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "IBM Research",
+      "Granite"
+     ],
+     "evidence": [
+      {
+       "item_id": "227cc7531f91ba32",
+       "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Neuralwatt says software can double inference capacity without new power plants",
+     "summary": "TechCrunch reports the startup's tooling squeezes more out of existing data-centre hardware for inference without noticeably hurting user experience. Single source; the doubling is the company's estimate.",
+     "what": "Startup pitches efficiency software for inference.",
+     "why": "Targets the power constraint on AI growth.",
+     "next": "Customer deployments and independent results.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Neuralwatt"
+     ],
+     "evidence": [
+      {
+       "item_id": "49ed5ffadecc7592",
+       "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "New papers on multi-domain speculative decoding drafters and per-input KV budgets",
+     "summary": "arXiv papers propose consolidating specialised drafters for speculative decoding and FitKV (per-input KV-cache budgets); a USC/Stanford/Yale paper proposes gain-cell memory for chiplet LLM inference.",
+     "what": "Research on inference efficiency.",
+     "why": "Lowers serving cost for open models.",
+     "next": "Reference implementations.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "USC",
+      "Stanford",
+      "Yale"
+     ],
+     "evidence": [
+      {
+       "item_id": "f76b39a65a6ea89d",
+       "url": "https://arxiv.org/abs/2612.19412",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "d39b2546859480cc",
+       "url": "https://arxiv.org/abs/2612.17470",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "8a0fc4e927686a9a",
+       "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "thread": {
+      "id": "fitkv",
+      "title": "FitKV",
+      "before": "14 Dec: FitKV sets KV-cache budget per input",
+      "today": "Further inference papers",
+      "next": "Code release"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google Antigravity CLI disk-write bug draws wider coverage",
+     "summary": "A GitHub issue says CLI 1.5.11 rewrote a 25 MB background task log about once a second, writing 287 GB in about 3.5 hours; Notebookcheck-linked coverage claims 1 TB in 10 minutes.",
+     "what": "SSD-wear bug reported on the Antigravity CLI repo.",
+     "why": "Could wear consumer SSDs quickly during agent runs.",
+     "next": "A fix release from Google.",
+     "importance": 3,
+     "event_type": "BUG_OR_VULNERABILITY",
+     "entities": [
+      "Google",
+      "Antigravity CLI"
+     ],
+     "evidence": [
+      {
+       "item_id": "085a977f87cda9ff",
+       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "35dbbd3578d4891c",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFcwcHhaZzdBY05HV2hVanNtRlAwZnQ5MmI4MW5lWnpGa2h2OFRkdDBTZTBNQmhUd1RkcmVLZGEwZTV4TWltVTFrWWUyalhvY3BzMEU5TGdXd24weG9JWFR4bXc0T2FhMGZjeGN4RW1NV29Fa0VFRG1JODFLZE52eExZd2dudjQ5OGItX1ZLajgtclNhN2c?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "thread": {
+      "id": "antigravity-ssd",
+      "title": "Antigravity CLI SSD writes",
+      "before": "14 Dec: GitHub issue reported hundreds of GB written from a background task",
+      "today": "Press coverage repeats the claim",
+      "next": "Fix from Google"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft rewrites Xbox PC app in Rust, cutting RAM use by up to 70%",
+     "summary": "Xbox CEO Asha Sharma says a small team's Rust rewrite boots in under 1.7 seconds; an experimental build is live for Xbox Insiders. Single source.",
+     "what": "Rust rewrite in preview.",
+     "why": "A high-profile Rust adoption by Microsoft.",
+     "next": "Wider rollout.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Microsoft",
+      "Xbox",
+      "Rust"
+     ],
+     "evidence": [
+      {
+       "item_id": "23a37d95723dcd9d",
+       "url": "https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Widely used Python library found vulnerable for nearly five months",
+     "summary": "Techzine reports a widely used Python library carried a vulnerability for almost five months; the library name is not in the item. Single source.",
+     "what": "Long-lived vulnerability disclosed.",
+     "why": "Downstream projects may need to update.",
+     "next": "Identify the package and patch version.",
+     "importance": 2,
+     "event_type": "BUG_OR_VULNERABILITY",
+     "entities": [
+      "Python"
+     ],
+     "evidence": [
+      {
+       "item_id": "7c2e44b01d72d9db",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlljdGJZSmluTENzUUhOQml6RzBHRFUtSTdxYWtWTWFCUTU3eEJtbzhhajBjekx2SFk4UThmU3ZkTzU2cjdDalc3ZElnLUZMb21UX1pONGRoci0zb05BT2swZWlhUjFybUw5MlNsQnpndG9GRU9XcUhsdGxpVE1lOEJ2eFlOd0JlYXYtS25vOTlvTDNQZ3BWdGFnRzllMy1iUHEzX3JJQlBTVjBzMnFKSC1KYw?oc=5",
+       "source": "Techzine Global"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Sakana AI releases open-source coding agent and Fugu Max V2",
+     "summary": "Unite.AI reports Sakana AI released an open-source coding agent alongside Fugu Max V2; single source, headline only.",
+     "what": "Open-source agent release.",
+     "why": "Adds an open competitor in coding agents.",
+     "next": "Benchmarks and licence terms.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Sakana AI"
+     ],
+     "evidence": [
+      {
+       "item_id": "a63566b27c507d28",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZENhbWZnc2ZEVVU4ZVdsa243Qk9ZcFU5YlJROGpRUEdOVjdSUlNBYXJ3bVB6azhQSTctandqZnJFcFZIX2N1YW9JUnRQcDU2MWJNMFA3cjh5MkZqN2ZBZjJGMjBmclV2M3dDZGg1YTcwd3cyR3cyWEVicnR1REhLNVdSSUdjUnNM?oc=5",
+       "source": "Unite.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Five Linux stable kernels released; Windows 11 27H2 to drop legacy BIOS boot",
+     "summary": "Greg Kroah-Hartman released 7.3.9, 6.18.68, 6.12.122, 6.6.165 and 6.1.195; Microsoft will remove legacy BIOS boot, with Insider builds from January 2027 and mainstream users on the next Windows 11 version.",
+     "what": "Routine kernel releases and a boot-platform change.",
+     "why": "Kernel users should upgrade; UEFI-only affects older hardware and VMs.",
+     "next": "Insider builds in January 2027.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Greg Kroah-Hartman",
+      "Linux kernel",
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa6b6681d1437124",
+       "url": "https://lwn.net/Articles/1113853/",
+       "source": "LWN.net"
+      },
+      {
+       "item_id": "7464c5d518ea4893",
+       "url": "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "linux-kernel-releases",
+      "title": "Linux 7.4 release cycle",
+      "before": "14 Dec: Linux 7.4-rc7 posted with holiday freeze guidance",
+      "today": "Five stable kernels",
+      "next": "7.4 final"
+     },
+     "reclassified_from": "github-open-source.releases"
+    },
+    {
+     "headline": "PureDarwin returns after eight years with a Wayland desktop",
+     "summary": "Linuxiac reports the PureDarwin OS is back after eight years with a new Wayland desktop; single source, headline only.",
+     "what": "Project revival.",
+     "why": "Niche open Darwin variant resumes development.",
+     "next": "Release details.",
+     "importance": 1,
+     "event_type": "RELEASE",
+     "entities": [
+      "PureDarwin"
+     ],
+     "evidence": [
+      {
+       "item_id": "1529de0dfa81c5b8",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2JYblh2c2QwQzhBMUVBS19GTjFaWlFFNnYzblc2ZW16NXI4TlRzY2lvd1pVeDNZT1A4djUyeDlPd2oyeTdyS0s4QkhmUXVJSUNrN0VXazlYM0djTjRpaGJTQ3lBZ2ZUclp3MTN5Ny1QSm9nN1pacXJtandqTkR2VnlXRk95bV9CVUY3R0ZNZUY4Zw?oc=5",
+       "source": "Linuxiac"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "openSUSE members vote on governance proposal adding two committees",
+     "summary": "LWN reports a membership referendum on a proposal adding two governing committees and clarifying board powers; critics say it gives the board too much power, supporters say it lets non-SUSE contributors be heard.",
+     "what": "Governance vote under way.",
+     "why": "Shapes volunteer autonomy as SUSE ownership has changed repeatedly.",
+     "next": "Referendum result.",
+     "importance": 3,
+     "event_type": "PROJECT_GOVERNANCE",
+     "entities": [
+      "openSUSE",
+      "SUSE"
+     ],
+     "evidence": [
+      {
+       "item_id": "27ef6ba2f67190fb",
+       "url": "https://lwn.net/Articles/1112708/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.adoption",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "BitterSecurity's Decepticon gains 1,689 GitHub stars in 24 hours",
+     "summary": "Blockchain News reports the security project added 1,689 stars in a day; single source, headline only.",
+     "what": "Rapid star growth.",
+     "why": "Signals developer interest in offensive-security tooling.",
+     "next": "Whether growth persists.",
+     "importance": 2,
+     "event_type": "ADOPTION",
+     "entities": [
+      "BitterSecurity",
+      "Decepticon"
+     ],
+     "evidence": [
+      {
+       "item_id": "0b1d4009fb402c26",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55RmJyLXAyUVVfY2c2cUN2NTNwUzQ1NWJFcUFEaFBtWklrc0NiZVhHU0VURU9zNDZObkozMjBSdlNvNWpLa09TX3doYWwtNG41YUVnUzFEbXp6YzFmcEZxY1l0MkdrLXhBN0NuZkhmblk1VFJWUTFST2Rn?oc=5",
+       "source": "Blockchain News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-H_2Uc-hJ1EI",
+   "url": "https://www.youtube.com/watch?v=H_2Uc-hJ1EI",
+   "channel": "GitHub",
+   "title": "Meet the rebuilt GitHub command palette",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Rebuilt command palette opens with Command K or Ctrl K",
+    "Prefix shortcuts jump to issues, pull requests, files, Projects or organisations",
+    "Command mode changes themes, creates repos and launches AI agent sessions",
+    "Built for assistive technology with customisable shortcuts (from the description)"
+   ]
+  },
+  {
+   "item_id": "yt-qeB_0U4tqrg",
+   "url": "https://www.youtube.com/watch?v=qeB_0U4tqrg",
+   "channel": "GitHub",
+   "title": "GitHub Copilot app walkthrough: Copilot Fusion, canvases, and projects",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Covers default model routing, global instructions and agent permissions",
+    "Synced MCP connectors work across VS Code and the cloud",
+    "Sessions connect to worktrees with files and terminal canvases",
+    "Task-based projects coordinate maintenance and multi-repo work (from the description)"
+   ]
+  },
+  {
+   "item_id": "yt-UkEyXFAmG78",
+   "url": "https://www.youtube.com/watch?v=UkEyXFAmG78",
+   "channel": "The Linux Foundation",
+   "title": "Findings From State of the OSPO 2026: From AI Governance To Agentic AI Adoption",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.adoption",
+   "points": [
+    "Preliminary data: 79% of OSPOs are involved beyond a minimal level in AI governance",
+    "35% co-lead or lead AI governance work",
+    "TODO Group working group explores OSPO role in MCP and A2A adoption (from the description)"
+   ]
+  },
+  {
+   "item_id": "yt-kW3P7l7_DPY",
+   "url": "https://www.youtube.com/watch?v=kW3P7l7_DPY",
+   "channel": "The Linux Foundation",
+   "title": "Navigating Open Source, InnerSource and Open Innovation",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.adoption",
+   "points": [
+    "Proposes Open Innovation as a single narrative tying together open source, InnerSource, hardware and data",
+    "Argues OSPOs and ISPOs face funding pressure and must justify their budgets (from the description)"
+   ]
+  },
+  {
+   "item_id": "yt-bcILxxqYPEE",
+   "url": "https://www.youtube.com/watch?v=bcILxxqYPEE",
+   "channel": "The Linux Foundation",
+   "title": "Building Privacy and Trust into Your Products: From Principles to Practice",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.adoption",
+   "points": [
+    "Mozilla Firefox speaker draws on Japan case studies and Firefox lessons",
+    "Argues privacy and trust can drive adoption when built in intentionally (from the description)"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Clean release and advisory for the Zotero MCP server",
+  "Fix for Antigravity CLI log-rewrite bug",
+  "S-CORE 1.0 automotive release, reported due 15 Dec (not confirmed in today's items)",
+  "openSUSE governance referendum result"
+ ]
+}
