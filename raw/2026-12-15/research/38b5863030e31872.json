@@ -1,0 +1,32 @@
+{
+ "id": "38b5863030e31872",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.19552",
+ "title": "Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-15T05:00:00+00:00",
+ "fetched_at": "2026-12-15T10:15:11+00:00",
+ "summary": "arXiv:2612.19552v1 Announce Type: new Abstract: Motivational Interviewing (MI) is an evidence-based counseling approach in which client response patterns through Change Talk (CT), Sustain Talk (ST) and Neutral Talk (NT) reflect the important indicators of the therapeutic session. While prior work has largely focused on utterance-level behavioral coding, session-level CT/ST/NT identification remains underexplored due to the complexity in interpreting ambivalence, therapist influence and behavioral shifts across full MI sessions. This paper introduces \\textbf{AnnoMI-STaR}, a session-level expert-annotated MI dataset derived from AnnoMI, containing original MI sessions and corresponding LLM-generated MI sessions, all annotated for CT/ST/NT using a Motivational Interviewing Treatment Integrity (MITI)-informed, Motivational Interviewing Skills Code (MISC)-aligned protocol. Inter-annotator agreement (IAA) on a shared pool of 15 sessions yielded Fleiss's kappa = 0.58$, confirming the task is ",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 12 Dec 2026]\nTitle:Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing\nView PDF HTML (experimental)\n            Abstract:Motivational Interviewing (MI) is an evidence-based counseling approach in which client response patterns through Change Talk (CT), Sustain Talk (ST) and Neutral Talk (NT) reflect the important indicators of the therapeutic session. While prior work has largely focused on utterance-level behavioral coding, session-level CT/ST/NT identification remains underexplored due to the complexity in interpreting ambivalence, therapist influence and behavioral shifts across full MI sessions. This paper introduces \\textbf{AnnoMI-STaR}, a session-level expert-annotated MI dataset derived from AnnoMI, containing original MI sessions and corresponding LLM-generated MI sessions, all annotated for CT/ST/NT using a Motivational Interviewing Treatment Integrity (MITI)-informed, Motivational Interviewing Skills Code (MISC)-aligned protocol. Inter-annotator agreement (IAA) on a shared pool of 15 sessions yielded Fleiss's kappa = 0.58$, confirming the task is difficult but reliably annotatable. Using this resource, we address two questions: whether LLM-generated MI sessions preserve the motivational orientation of their source MI sessions, and whether contemporary LLMs can approximate expert session-level annotations under session-only and quality-grounded (cues) prompting conditions. Preservation analysis across 97 training sessions shows that Gemini preserves orientation in 82.5% of cases while ChatGPT preserves only 54.6\\%, revealing model-specific motivational drift. In annotation experiments on a test set comprised of 34 sessions, the best LLM F1-score reaches 49.80 (Grok-3), and providing MI quality as contextual grounding does not consistently improve performance. In several models, cues as a source of domain knowledge degrade agreement, pointing to shortcut reasoning rather than deeper motivational understanding.\n    \nAdditional Features\nCurrent browse context:\ncs.CL\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "472c536b5c326ad4",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
