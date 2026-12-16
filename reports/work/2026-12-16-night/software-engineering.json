@@ -1,0 +1,270 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google reportedly shutting down Jules coding agent in favor of Antigravity",
+     "summary": "eWeek reports Google Jules is shutting down and compares Antigravity with GitHub Copilot. Headline-level, single source.",
+     "what": "Google's Jules agent is being retired.",
+     "why": "Consolidates Google's coding-agent offering around Antigravity.",
+     "next": "Official shutdown date and migration path.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Jules",
+      "Antigravity",
+      "GitHub Copilot"
+     ],
+     "evidence": [
+      {
+       "item_id": "0717e715ca66de13",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0RVVmFDMzNaYnVvcm8yT1ZSV2ttbm1wZ25GSDNDVllaTFk1OXVmUExFYjhfdEp1d0NGQjZhWXREWFI3ck9HVmRZLUN6UUlwSThtSUhONkJnYmVvYWdGX1N0MGt4dkNZUEhEY29vSVA5a1hHbll1NW1tMFdkUmlCYTh0QkxiUQ?oc=5",
+       "source": "eWeek"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.observability",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Jaeger v2.22 previews AI-assisted troubleshooting with MCP tools for OpenTelemetry traces",
+     "summary": "The CNCF project previewed a natural-language assistant, native MCP tools, reusable diagnostic skills and trace views for GenAI workloads, announced at KubeCon North America 2026.",
+     "what": "Experimental AI troubleshooting in Jaeger v2.22.",
+     "why": "Helps engineers sift traces with thousands of spans during incidents.",
+     "next": "Graduation from experimental status.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Jaeger",
+      "CNCF",
+      "OpenTelemetry"
+     ],
+     "evidence": [
+      {
+       "item_id": "2fadf4873900b854",
+       "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Amazon FSx for Lustre adds four CloudWatch metrics for export and import",
+     "summary": "New CompletedOperations and FailedOperations metrics show how many automatic exports and imports on data repository associations succeeded or failed.",
+     "what": "Four additional CloudWatch metrics.",
+     "why": "Gives visibility into previously opaque sync failures.",
+     "next": "Alarm patterns.",
+     "importance": 1,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon FSx for Lustre",
+      "CloudWatch"
+     ],
+     "evidence": [
+      {
+       "item_id": "6f2d0927352be563",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Wired: Meta set to miss 2.1 GW data-center target by about 40%",
+     "summary": "An internal presentation seen by Wired shows Meta aimed to bring 2.1 GW online by year end but was at risk in October of missing by 847 MW, amid infrastructure leadership changes. Single source.",
+     "what": "Meta is expected to miss its capacity goal.",
+     "why": "Signals execution strain in Meta's push into cloud computing.",
+     "next": "Meta response and capex commentary.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "523904be08cd528d",
+       "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+       "source": "Wired"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS Private CA adds synchronous certificate issuance and higher request rates",
+     "summary": "IssueCertificate can return the certificate and chain in one call when ReturnValues is set to CERTIFICATE.",
+     "what": "Synchronous issuance plus higher rate limits.",
+     "why": "Removes polling for certificates during demand spikes.",
+     "next": "Adoption by workloads.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS Private CA"
+     ],
+     "evidence": [
+      {
+       "item_id": "6491331f1b4466f2",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS posts sunset notices in service availability update, including Snowflake on Data Firehose",
+     "summary": "AWS lists services entering sunset, with Snowflake as an Amazon Data Firehose destination closed to new customers from 14 Jan 2027.",
+     "what": "Availability changes across several AWS services.",
+     "why": "Teams on listed services must plan migrations.",
+     "next": "Check the listed sunset dates.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS",
+      "Amazon Data Firehose",
+      "Snowflake"
+     ],
+     "evidence": [
+      {
+       "item_id": "edb872bbab223934",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "VPC Flow Logs adds four Transit Gateway fields for NAT, policy routing and firewall context",
+     "summary": "New fields show NAT-translated addresses, packets dropped for no matching policy rule, and the source context sent to a firewall.",
+     "what": "Flow log fields for Transit Gateway's newer features.",
+     "why": "Speeds troubleshooting after 1:1 NAT and policy-based routing.",
+     "next": "None specific.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon VPC Flow Logs",
+      "AWS Transit Gateway"
+     ],
+     "evidence": [
+      {
+       "item_id": "6bf9c9c03acc852c",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Fly.io Sprites 2 adds per-service URLs, forking and custom container images",
+     "summary": "Sprites 2 gives each service its own URL, grant-based internal networking, checkpoint forking of disks (not memory) and creation from any container image, including systemd images.",
+     "what": "Major revision of Fly.io's Sprites sandbox environments.",
+     "why": "Makes sandboxes easier to fan out and customize.",
+     "next": "Migration from Sprites 1.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Fly.io",
+      "Sprites"
+     ],
+     "evidence": [
+      {
+       "item_id": "2e2535ae3c5e38df",
+       "url": "https://docs.fly.io/sprites/sprites-2/overview",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.sdks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Blog: Anthropic and OpenAI Go SDKs add 75 MB to a compiled binary",
+     "summary": "A developer found 75 MB of a 100 MB Go binary came from the two SDKs and explains why Go's dead-code elimination did not help. Single-author blog.",
+     "what": "Analysis of SDK-driven binary bloat in Go.",
+     "why": "Large generated SDKs have real costs for small tools.",
+     "next": "Vendor response.",
+     "importance": 2,
+     "event_type": "OPINION",
+     "entities": [
+      "Anthropic",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "f3745232613f149d",
+       "url": "https://jo3-l.dev/posts/chonky-sdk/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ZRuby, a Ruby implementation in Zig using Prism and MMTk, targets Ruby 4.1",
+     "summary": "Aaron Patterson's project is a register-based optimizing implementation with MMTk garbage collection, started to try compiler techniques ahead of ZJIT.",
+     "what": "Experimental alternative Ruby implementation on GitHub.",
+     "why": "Testbed for Ruby compiler ideas.",
+     "next": "Compatibility progress.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_PROJECT",
+     "entities": [
+      "ZRuby",
+      "Zig",
+      "Ruby"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa7f32cd1dfc7f22",
+       "url": "https://github.com/tenderlove/zruby",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": "software-engineering.ci-cd"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "software-engineering.frontend",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Official Google statement on Jules shutdown timing",
+  "Jaeger AI troubleshooting moving beyond experimental"
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Bank Indonesia surprises with rate hike to defend rupiah",
+     "summary": "Bank Indonesia raised rates unexpectedly to defend a rupiah Reuters described as 'too cheap', with WSJ citing Fed rates and dollar strength as pressure.",
+     "what": "BI tightened again, a surprise to markets.",
+     "why": "Shows dollar strength forcing emerging-market central banks to hike.",
+     "next": "Next BI meeting and rupiah moves after Thursday's BoE and other decisions.",
+     "importance": 3,
+     "event_type": "RATE_DECISION",
+     "entities": [
+      "Bank Indonesia",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "70f489dae46aa80d",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "item_id": "33221a7903742105",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPendXdmpEN3NveTdrUkh0ZlFlZTlIa0hybms3aFZSbzVfMjFsN3RkMkwzckZ2QnNUYkpFaHI2bXMxaE5QMC1lUWE1QXFCVTFaeUQtTzRfREpzajliaWV5Y0dwN012eDgzNGhIWmpLUHI1bU1ITXM4ekduM1h6UkRFaHlrSjRpT0IyUGhNR1RxdUcxQ0V3MnFnbmdmRFJUYVd0cVdxazVJRTZQaUR6ekNnOEZTc1Z3RWRIbmc?oc=5",
+       "source": "WSJ"
+      }
+     ],
+     "thread": {
+      "id": "global-central-bank-hikes",
+      "title": "Central bank hiking cycle",
+      "before": "15 Dec: Europe slips and UK jobless rate rises ahead of ECB, BoE decisions",
+      "today": "Bank Indonesia hikes unexpectedly.",
+      "next": "BoE decision Thursday."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RBI 14-day repo auction fully allotted at 6.01% cut-off",
+     "summary": "RBI allotted all Rs 1,83,708 crore of bids in the 14-day variable rate repo auction against Rs 2,00,000 crore notified; cut-off 6.01%, weighted average 6.02%.",
+     "what": "Routine liquidity auction result.",
+     "why": "Shows liquidity demand at the 6% level amid the RBI hiking cycle.",
+     "next": "Next VRR auctions and RBI liquidity stance.",
+     "importance": 2,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "20327b11555aa990",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.inflation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UK inflation steady at 3.6% as cheaper fuel offsets food costs",
+     "summary": "UK CPI stayed at 3.6% in the year to November, ending four months of rises; fuel falls offset higher food and clothing prices, ahead of Thursday's Bank of England decision.",
+     "what": "ONS reported unchanged 3.6% inflation, still above the 2% target.",
+     "why": "Sets up the BoE hike-or-hold decision; BBC says inflation is expected to rise again in January.",
+     "next": "BoE decision Thursday; January CPI.",
+     "importance": 3,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "ONS",
+      "Bank of England"
+     ],
+     "evidence": [
+      {
+       "item_id": "bd9ab6075ca301a7",
+       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "428c317337fd4a77",
+       "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "uk-pay-inflation",
+      "title": "UK prices, pay and BoE",
+      "before": "15 Dec: UK real pay growth stalls for first time in over three years",
+      "today": "Inflation holds at 3.6%.",
+      "next": "BoE decision Thursday."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Canada inflation cools to 2.4% as gasoline tumbles",
+     "summary": "Canada's November inflation slowed to 2.4% from 3.1%, below the 2.6% Reuters poll, as gasoline fell 13.6% on the month; this strengthens the case for the Bank of Canada to hold in January after two hikes.",
+     "what": "Statistics Canada reported weaker-than-expected CPI.",
+     "why": "Raises odds of a Bank of Canada pause.",
+     "next": "Bank of Canada January decision.",
+     "importance": 3,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "Statistics Canada",
+      "Bank of Canada"
+     ],
+     "evidence": [
+      {
+       "item_id": "e1ee395485636084",
+       "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia falls 50% from high on fresh Huang revelations",
+     "summary": "Nvidia closed down 3.6% at $119.18, half its $239.24 peak of 6 Oct, after NYT and Reuters reported Huang told a closed-door House panel of more affairs with foreign nationals; Bloomberg adds a New York AG probe report.",
+     "what": "Shares slid on renewed scrutiny of CEO Jensen Huang and China chip shipment halts.",
+     "why": "Weighs on the AI trade and the world's most valuable chipmaker.",
+     "next": "Congressional follow-up and the NY AG probe; Trump defended Huang.",
+     "importance": 4,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang",
+      "Donald Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "9fc5b4e2c7921fba",
+       "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "c49432e8b63fd6e4",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "11a21f23c0cb49ce",
+       "url": "https://www.livemint.com/market/stock-market-news/nvidia-shares-down-45-since-affair-row-how-jensen-huangs-new-revelations-china-chip-halt-will-impact-shares-future-11797415264241.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "yt-ZQjTADp_0L0",
+       "url": "https://www.youtube.com/watch?v=ZQjTADp_0L0",
+       "source": "Bloomberg Television"
+      }
+     ],
+     "thread": {
+      "id": "ai-tech-selloff",
+      "title": "AI tech selloff",
+      "before": "15 Dec: Nvidia closes at $123.62, erasing gains since Huang's return as CEO",
+      "today": "Nvidia drops to $119.18, 50% off its high.",
+      "next": "Futures rose on Wednesday; watch Capitol Hill."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Wall Street falls despite Oracle's 9.9% jump; futures rebound",
+     "summary": "Oracle closed up 9.86% at $108.32 on a strong forecast, but the Dow fell 1.62%, S&P 500 1.30% and Nasdaq 0.87% on AI financing worries; futures rose on Wednesday ahead of economic data.",
+     "what": "US stocks closed lower after a rally faded.",
+     "why": "AI funding doubts keep tech volatile.",
+     "next": "US data and Fed policy path.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Oracle",
+      "Dow Jones",
+      "Nasdaq"
+     ],
+     "evidence": [
+      {
+       "item_id": "0d32145acde95576",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-oracle-stocks-rally-10-despite-dow-jones-nasdaq-crash-expert-sees-further-upside-heres-why-11797389869582.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "13d31aace1a6a08f",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "ai-tech-selloff",
+      "title": "AI tech selloff",
+      "before": "15 Dec: Asian stocks slip on AI jitters despite Oracle revenue beat",
+      "today": "Oracle rally fades into a Wall Street selloff.",
+      "next": "US economic data."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Svatantra Microfin raises Rs 631 crore from anchors before IPO",
+     "summary": "Ananya Birla-led Svatantra Microfin raised Rs 631 crore from anchors including SBI MF, ICICI Prudential MF and IFC ahead of its Rs 2,115 crore IPO opening 16 December.",
+     "what": "Anchor round completed.",
+     "why": "Gauges demand for microfinance listings.",
+     "next": "IPO subscription and listing.",
+     "importance": 3,
+     "event_type": "IPO",
+     "entities": [
+      "Svatantra Microfin",
+      "IFC"
+     ],
+     "evidence": [
+      {
+       "item_id": "01680ec55983f77d",
+       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ahead-of-ipo/articleshow/136775219.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Motilal Oswal upgrades IndusInd Bank to Buy, target Rs 1,250",
+     "summary": "Motilal Oswal upgraded IndusInd from Neutral to Buy after its Investor Day, citing governance and asset quality; shares closed 2% higher at Rs 982.",
+     "what": "Brokerage upgrade with 30% upside target.",
+     "why": "Signals recovery view on a troubled lender.",
+     "next": "Execution on growth and profitability.",
+     "importance": 2,
+     "event_type": "ANALYST_RATING",
+     "entities": [
+      "IndusInd Bank",
+      "Motilal Oswal"
+     ],
+     "evidence": [
+      {
+       "item_id": "14e288ca6be0f438",
+       "url": "https://www.livemint.com/market/stock-market-news/indusind-bank-can-motilal-oswals-buy-call-and-30-upside-target-help-the-stock-recover-as-bank-eyes-1-5-roa-by-fy30-11797419905770.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RBI T-bill auction: 364-day cut-off yield 6.73%",
+     "summary": "RBI accepted Rs 8,000 crore of 91-day (6.1342%), Rs 8,000 crore of 182-day (6.6400%) and Rs 7,000 crore of 364-day (6.7300%) T-bills.",
+     "what": "Weekly auction results.",
+     "why": "Upward-sloping short-end curve under the hiking cycle.",
+     "next": "Next auction.",
+     "importance": 2,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c6b94bbca4bed63",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
+       "source": "RBI press releases"
+      },
+      {
+       "item_id": "17091b518dc3ee76",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Poland finance ministry warns euro adoption could disrupt economy",
+     "summary": "Poland's finance ministry warned adopting the euro could disrupt the economy; the item is a headline, carried by Euronews and Yahoo News Canada.",
+     "what": "Ministry cautioned against joining the euro.",
+     "why": "Signals no near-term euro adoption push.",
+     "next": "Government and central bank statements.",
+     "importance": 2,
+     "event_type": "STATEMENT",
+     "entities": [
+      "Poland finance ministry"
+     ],
+     "evidence": [
+      {
+       "item_id": "2a83533a45132795",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdURISHBXcElaVFN0aTM3Z0Nxb25Ub0luOUZ0UkFwZnM3VFlmR0NFQk1VbXo1WHhDZEhrdXdwdEJBaHN6YVZVTDJDQ1NhS0QyM3Jta0plSy1NTVBRMm1TZmVuUXN1UU1VdzdBTmZKLXRpZEFWVDh1Y3dpeFFOWTdlNjloRnNuQUE?oc=5",
+       "source": "Yahoo News Singapore"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "MCX gold near Rs 1.26 lakh, silver Rs 1.49 lakh on strong dollar",
+     "summary": "MCX gold hovered near Rs 1,25,650 per 10 g and silver Rs 1,48,900 per kg as hawkish US Fed comments on 2027 hikes lifted the dollar.",
+     "what": "Bullion eased in early trade.",
+     "why": "Hawkish Fed keeps pressure on metals.",
+     "next": "Fed signals and rupee.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "MCX",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "33bbf860e2296783",
+       "url": "https://www.livemint.com/market/commodities/gold-silver-prices-today-mcx-gold-rate-in-india-at-rs-1-26-lakh-silver-near-rs-1-49-lakh-is-it-a-right-time-to-buy-11797392152058.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RBI issues final Branch Authorisation amendment directions",
+     "summary": "After feedback on an April 2026 draft, RBI issued final amendment directions on branch authorisation and the Business Correspondent framework, effective 1 April 2027.",
+     "what": "Final directions published.",
+     "why": "Changes bank branch and BC rules.",
+     "next": "Compliance by 1 April 2027.",
+     "importance": 2,
+     "event_type": "REGULATION",
+     "entities": [
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "1d4cbd2f32243406",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.macroeconomics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India-EU free trade pact reported due for signing in Brussels",
+     "summary": "CNBC-TV18 says the India-EU FTA is to be signed 16 December, with 91.4% of EU imports from India getting full tariff liberalisation and entry into force expected 2027; single source, web search did not confirm a 16 December signing.",
+     "what": "Modi arrives in Brussels for the deal.",
+     "why": "Large trade pact for India.",
+     "next": "Signing and ratification.",
+     "importance": 3,
+     "event_type": "TRADE",
+     "entities": [
+      "India",
+      "European Union",
+      "Narendra Modi"
+     ],
+     "evidence": [
+      {
+       "item_id": "yt-FCv8zKOMm2k",
+       "url": "https://www.youtube.com/watch?v=FCv8zKOMm2k",
+       "source": "CNBC-TV18"
+      }
+     ],
+     "thread": {
+      "id": "india-canada-cepa-markets",
+      "title": "India trade deals and markets",
+      "before": "15 Dec: India and US announce substantial conclusion of interim trade deal talks",
+      "today": "India-EU pact reported for signing.",
+      "next": "Signing confirmation."
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-FCv8zKOMm2k",
+   "url": "https://www.youtube.com/watch?v=FCv8zKOMm2k",
+   "channel": "CNBC-TV18",
+   "title": "India- EU's 'Mother Of All Deals' to Be Signed Today",
+   "transcript_state": "available",
+   "micro_topic": "finance.macroeconomics",
+   "points": [
+    "EU gives full tariff liberalisation on 91.4% of imports from India, about 99% with partial concessions",
+    "India makes 93% of EU import value duty-free; sensitive sectors like dairy and cereals protected",
+    "India cuts duties on EU cars from up to 110% to 10% within a 2.5 lakh annual quota"
+   ]
+  },
+  {
+   "item_id": "yt-GCmcthnCt8k",
+   "url": "https://www.youtube.com/watch?v=GCmcthnCt8k",
+   "channel": "CNBC-TV18",
+   "title": "2027 Outlook: Nifty At 29,000, India's $100 Billion FII Opportunity | JPMorgan India Top Team",
+   "transcript_state": "available",
+   "micro_topic": "finance.equities",
+   "points": [
+    "JPMorgan end-2027 Nifty target 29,000, bull 31,000, bear 22,000",
+    "Earnings growth seen accelerating to 14% in calendar 2027",
+    "Foreign investors returning to benchmark weight could bring about $100 billion of inflows"
+   ]
+  },
+  {
+   "item_id": "yt-ZQjTADp_0L0",
+   "url": "https://www.youtube.com/watch?v=ZQjTADp_0L0",
+   "channel": "Bloomberg Television",
+   "title": "Nvidia Plunges 50% From High, China Says Trump Vowed to 'Cooperate' on Chips",
+   "transcript_state": "available",
+   "micro_topic": "finance.equities",
+   "points": [
+    "WSJ reports the New York attorney general is investigating Nvidia",
+    "Trump, asked if he backed the wrong horse on Huang, said no and called him a chip genius",
+    "US 10-year yield at 4.83% versus about 5.3% in October as the yield curve nears inversion"
+   ]
+  },
+  {
+   "item_id": "yt-WSqp-j4LH_I",
+   "url": "https://www.youtube.com/watch?v=WSqp-j4LH_I",
+   "channel": "Bloomberg Television",
+   "title": "Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
+   "transcript_state": "available",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Chinese state media says Trump and Xi agreed to cooperate on chips; no US readout yet",
+    "Details on which chips and when are scant",
+    "No confirmation from either side on extending the US-China trade truce"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Bank of England rate decision, Thursday 17 Dec",
+  "US-China trade truce extension (truce reported to expire 10 January)",
+  "Signing confirmation for the India-EU FTA"
+ ]
+}

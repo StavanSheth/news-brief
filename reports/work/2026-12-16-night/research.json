@@ -1,0 +1,381 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RL post-training cost profiled across 243 Qwen3 runs",
+     "summary": "An arXiv study measures the systems cost of RL post-training over 243 Qwen3 runs (0.6B-1.7B-4B), crossing PPO, GRPO and DAPO with several rollout schedules.",
+     "what": "Profiling study of RL post-training systems cost.",
+     "why": "Reward curves alone hide compute cost of post-training.",
+     "next": "Follow-up replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "Qwen3",
+      "PPO",
+      "GRPO",
+      "DAPO"
+     ],
+     "evidence": [
+      {
+       "item_id": "0e826d44616e10f9",
+       "url": "https://arxiv.org/abs/2612.19411",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Paper finds mutually exclusive features in language-model autoencoders",
+     "summary": "An arXiv paper studies sparse-autoencoder feature co-activation graphs and a suppressive relationship it calls mutual exclusivity, across models of varying size.",
+     "what": "Interpretability study of feature relationships.",
+     "why": "Moves SAE analysis beyond isolated features.",
+     "next": "Uptake by interpretability teams.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "sparse autoencoders"
+     ],
+     "evidence": [
+      {
+       "item_id": "2bc2b0ee35beee20",
+       "url": "https://arxiv.org/abs/2612.19410",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Multi-agent planning study shows ceiling effects and safety-refusal confound",
+     "summary": "The AJuG pipeline (debate, solver verification, constraint repair) is tested on a hardened nine-task blocks-world benchmark where a single strong model otherwise scores perfectly.",
+     "what": "Evaluation of multi-agent LLM planning.",
+     "why": "Questions benchmarks used to claim multi-agent gains.",
+     "next": "Replication on other tasks.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "AJuG"
+     ],
+     "evidence": [
+      {
+       "item_id": "15cd8e78b63ec599",
+       "url": "https://arxiv.org/abs/2612.19414",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Coherent parallel drafting targets speculative decoding in looped LMs",
+     "summary": "The paper identifies a refinement-sampling mismatch that degrades parallel drafting under stochastic sampling and stresses trajectory coherence.",
+     "what": "New drafting method for looped language models.",
+     "why": "Targets inference speed.",
+     "next": "Benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "looped language models"
+     ],
+     "evidence": [
+      {
+       "item_id": "08161a27345b5c7a",
+       "url": "https://arxiv.org/abs/2612.19421",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Taiwan and Japan sign comprehensive economic framework in Tokyo",
+     "summary": "Taiwan and Japan signed a broad economic framework covering innovation, disasters and trade; Taipei called it a milestone (Nikkei, Reuters via others).",
+     "what": "Framework deal signed in Tokyo.",
+     "why": "Boosts Taiwan's trade strategy amid China tensions.",
+     "next": "Reaction from Beijing; implementation steps.",
+     "importance": 3,
+     "event_type": "POLICY_OR_AGREEMENT",
+     "entities": [
+      "Taiwan",
+      "Japan",
+      "Frank Hsieh",
+      "Shuzo Sumi"
+     ],
+     "evidence": [
+      {
+       "item_id": "525ec68ca703db1d",
+       "url": "https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions",
+       "source": "Nikkei Asia"
+      },
+      {
+       "item_id": "cc4acdd9acc5f04e",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaUNodHFsa1V1ZC01M0lKM2ZSVUFOZzk5RGNuRngxTnZxakZ1NlBnZzJKUWZNWm5vMDZEMnpoT2dJc1VlcW5QYjV0N0dOUkk2Q2FMd1otdlVQOGlrSkRLeER2M2Y1V1A2QjctMXNHcVJrUEwyVTJyX24tWE81NGpXR1lfWU80MVppT1BRNnQzTG0ySF9ZU252cUVnTlhxQm9HUThwMXVFaXoxZ05vMlJLYUhnemZoMUlEd25Uc3l0ZmFKR05tWWEtWmdLRkJBclVUX3BQUGRBUFJPb3Q1V3JhYURTcEFZWlNLVmduVFY4bWZmRmo4WHpCaQ?oc=5",
+       "source": "The Lufkin Daily News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google AI & Economy ATLAS 2.0: internet access limits AI adoption",
+     "summary": "Google's report from 60 million AI interactions says AI is spreading across the workforce, especially among young adults, and that internet access, not demand, is the biggest barrier. Vendor-authored.",
+     "what": "Google published ATLAS 2.0 findings.",
+     "why": "Quantifies uneven global AI diffusion.",
+     "next": "Independent analysis of the data.",
+     "importance": 3,
+     "event_type": "RESEARCH_REPORT",
+     "entities": [
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "c5aed2515ead2fc7",
+       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+       "source": "Google AI Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "China November data miss: investment contracts 8.9% in 11 months",
+     "summary": "Fixed-asset investment fell 8.9% year to date, worst since April 2020; retail sales grew 0.5% and industrial output 4.6%, all below forecasts.",
+     "what": "November activity data below expectations.",
+     "why": "Confirms weak domestic demand.",
+     "next": "December data and 2027 targets.",
+     "importance": 3,
+     "event_type": "ECONOMIC_DATA",
+     "entities": [
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "44d24b7e4991b6e7",
+       "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "china-nov-activity",
+      "title": "China November activity",
+      "before": "15 Dec: fixed-asset investment contracts 8.9% in 11 months",
+      "today": "CNBC details retail and output misses",
+      "next": "December data"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "G20 Doral Declaration omits climate change and Ukraine war",
+     "summary": "CNBC reports the US-hosted G20 statement prioritises growth, energy security and innovation and, per the White House, is the first post-summit communique not to mention climate change; it also omits the Ukraine war. Single source.",
+     "what": "G20 wrapped with a communique silent on climate.",
+     "why": "Marks a break with prior G20 climate language.",
+     "next": "Reactions from other members.",
+     "importance": 3,
+     "event_type": "POLICY_OR_AGREEMENT",
+     "entities": [
+      "G20",
+      "Trump administration"
+     ],
+     "evidence": [
+      {
+       "item_id": "5cc0425b973d3e64",
+       "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Guardian: Europe's protected areas now twice as likely to burn",
+     "summary": "A Guardian analysis finds nearly a third of area burned in 2020-2025 was inside protected areas, versus 13% in 2002-2006, linked to abandoned grazing land.",
+     "what": "Wildfire analysis of conservation areas.",
+     "why": "Biodiversity havens are increasingly exposed.",
+     "next": "Management responses.",
+     "importance": 3,
+     "event_type": "RESEARCH_REPORT",
+     "entities": [
+      "Guardian",
+      "Europe"
+     ],
+     "evidence": [
+      {
+       "item_id": "49779bbb09e22529",
+       "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "BOM extends marine heatwave scale for Tasmania, citing strong El Nino",
+     "summary": "The Bureau of Meteorology raised the upper limit of its degree-heating forecast scale from 4 to 7 C for Tasmania's east coast this summer.",
+     "what": "Forecast scale extended.",
+     "why": "Signals extreme ocean warming forecast.",
+     "next": "Summer marine heat observations.",
+     "importance": 2,
+     "event_type": "FORECAST",
+     "entities": [
+      "Bureau of Meteorology",
+      "Tasmania"
+     ],
+     "evidence": [
+      {
+       "item_id": "367f8fdec7d82e1a",
+       "url": "https://www.abc.net.au/news/2026-12-16/bom-adds-temperature-scale-for-tas-marine-warming-forecast/107503570",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "German agency: aviation climate damage worth EUR2.85tn a year",
+     "summary": "DW cites the German Environment Agency: aviation causes over 5% of human-induced warming; full costing would add about EUR1,400 to a Berlin-New York one-way fare.",
+     "what": "Explainer on aviation climate cost.",
+     "why": "Shows size of unpriced externality.",
+     "next": "Policy on pricing.",
+     "importance": 2,
+     "event_type": "RESEARCH_REPORT",
+     "entities": [
+      "German Environment Agency"
+     ],
+     "evidence": [
+      {
+       "item_id": "7d9eb13c330a5b5c",
+       "url": "https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": {
+      "id": "aviation-climate-cost",
+      "title": "Aviation climate cost",
+      "before": "15 Dec: German agency prices aviation climate damage at EUR2.85tn a year",
+      "today": "DW explainer adds per-ticket cost",
+      "next": "Pricing debate"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Preprint demonstrates spin readout of a levitated ferromagnet's motion",
+     "summary": "An arXiv quant-ph paper demonstrates proof-of-principle coupling of a spin ensemble to a levitated magnet for sensing mechanical motion.",
+     "what": "Proof-of-principle spin-based readout.",
+     "why": "Route to non-classical states of macroscopic oscillators.",
+     "next": "Further experiments.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "NV centers"
+     ],
+     "evidence": [
+      {
+       "item_id": "1897d434cfb2634a",
+       "url": "https://arxiv.org/abs/2612.19250",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "InfoQ runbook for privacy-aware MCP servers",
+     "summary": "The article argues privacy failures in MCP servers are design defaults and proposes a six-stage runbook: classify, scope, minimize, guard the boundary, sanitize logs, verify with canary-PII tests.",
+     "what": "Engineering guidance published.",
+     "why": "Tool results persist in model context and logs.",
+     "next": "Adoption in MCP server design.",
+     "importance": 2,
+     "event_type": "RESEARCH_REPORT",
+     "entities": [
+      "InfoQ",
+      "MCP"
+     ],
+     "evidence": [
+      {
+       "item_id": "8025552cfd2c6e89",
+       "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.medicine",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ExTENDS lets dietitians build AI proxies for asynchronous patient care",
+     "summary": "An arXiv paper presents clinician-authored AI proxies, based on a survey (N=48) and interviews (N=6) with dietitians.",
+     "what": "Design study and tool.",
+     "why": "Seeks clinical accountability in AI health agents.",
+     "next": "Clinical evaluation.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "ExTENDS"
+     ],
+     "evidence": [
+      {
+       "item_id": "22158ad688565d32",
+       "url": "https://arxiv.org/abs/2612.19399",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-h2Wq-v9WfUs",
+   "url": "https://www.youtube.com/watch?v=h2Wq-v9WfUs",
+   "channel": "Machine Learning Street Talk",
+   "title": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Neural Developmental Programs: a small shared network in each neuron decides when and where to grow new nodes",
+    "The trainable 'DNA' stays tiny while the grown network is large (per video description; transcript unavailable)"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "China December activity data and 2027 priorities",
+  "Reactions to G20 communique dropping climate language"
+ ]
+}

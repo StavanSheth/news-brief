@@ -1,0 +1,525 @@
+{
+ "domain": "government-policy",
+ "micro_topics": [
+  {
+   "micro_topic": "government-policy.regulation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UK CMA orders Meta to let rival AI agents on WhatsApp",
+     "summary": "The CMA imposed an interim measure, opened last week in an abuse-of-dominance probe, to stop Meta stifling competition to its Muse agent. Single source.",
+     "what": "UK regulator forced WhatsApp access for rival AI agents while the probe runs.",
+     "why": "Early test of competition law on AI assistants inside messaging platforms.",
+     "next": "Meta's response and probe timeline.",
+     "importance": 3,
+     "event_type": "REGULATORY_DECISION",
+     "entities": [
+      "CMA",
+      "Meta",
+      "WhatsApp"
+     ],
+     "evidence": [
+      {
+       "item_id": "b10d56de9ba57d2a",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/uk-orders-meta-to-let-rival-ai-agents-on-whatsapp/articleshow/136764161.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "European Parliament backs weakening 2035 car CO2 ban, 363-189",
+     "summary": "Politico reports Parliament approved its negotiating position to weaken the 2035 ban on new CO2-emitting cars; single source, as a web search found only the earlier committee vote and could not confirm the tally.",
+     "what": "Plenary vote on the car CO2 position ahead of talks with Council and Commission.",
+     "why": "Major win for carmakers and conservatives; reshapes the EU's flagship climate rule.",
+     "next": "Trilogue talks.",
+     "importance": 3,
+     "event_type": "LEGISLATIVE_VOTE",
+     "entities": [
+      "European Parliament",
+      "European Commission"
+     ],
+     "evidence": [
+      {
+       "item_id": "c429ea2a1d8d3349",
+       "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Western Australia regulator finds Horizon Power doubled compliance failures",
+     "summary": "ERA audit found the state-owned utility wrongly disconnected people experiencing domestic violence and using life-support equipment; Horizon accepts the findings.",
+     "what": "Regulator audit of Horizon Power.",
+     "why": "Vulnerable customers were cut off.",
+     "next": "Remediation by Horizon.",
+     "importance": 2,
+     "event_type": "REPORT",
+     "entities": [
+      "Horizon Power",
+      "Economic Regulation Authority"
+     ],
+     "evidence": [
+      {
+       "item_id": "12320fd9df6b0daf",
+       "url": "https://www.abc.net.au/news/2026-12-16/horizon-power-audit-wrongful-disconnections/107508500",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Australia's eSafety says Big Tech fails to detect AI-generated child abuse material",
+     "summary": "eSafety said many firms fail to use available detection tools; also covered by ET Tech.",
+     "what": "Regulator transparency report.",
+     "why": "Feeds the planned Digital Duty of Care laws.",
+     "next": "Legislation and enforcement.",
+     "importance": 3,
+     "event_type": "REPORT",
+     "entities": [
+      "eSafety",
+      "Meta",
+      "Google",
+      "Apple"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa9aa130a7a1e573",
+       "url": "https://economictimes.indiatimes.com/tech/technology/australia-says-big-tech-failing-to-tackle-ai-generated-child-sexual-abuse-material/articleshow/136776899.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "esafety-csam",
+      "title": "eSafety child abuse material report",
+      "before": "15 Dec: eSafety said Meta, Google and Apple lack proactive detection tools",
+      "today": "16 Dec: ET Tech reports AI-generated material is not being tackled",
+      "next": "Digital Duty of Care laws"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.ai-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Trump open to AI guardrail talks but rejects broad global regulation; Milei also refuses",
+     "summary": "KRMG reports Trump rejects establishing broad global AI regulation; Al Jazeera says Argentina's Milei rejected pre-emptive AI regulation at the G20 and backed Trump. A web search found G20 consensus on some guardrails but no direct confirmation of Trump's remark.",
+     "what": "US and Argentina line up against binding AI rules at the G20.",
+     "why": "Splits the G20 on AI governance as Europe presses for rules.",
+     "next": "Any G20 AI pact before the next summit.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Donald Trump",
+      "Javier Milei",
+      "G20"
+     ],
+     "evidence": [
+      {
+       "item_id": "8ec294995eb22141",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaG9PTzZHQ3YtQmRCRGY1TUVSdUlzRDQyUDBLZ1l2dnJ3MnI4M3lMVUFWZnhXMHVLSWtQY1ZhcENNSGp4T2VfZVZxbFJEdlRoSTh6S2xMRFpxclN6amRuQXVDdU44c28xQS1SRDNMWFlnaTJmX0FYZnhDOWI2TE1vZWl5cWd1LWlrZEVRZUhCMFBYQWROR0owb3VUYWtzdTFxNFc0UGRQbFp4Y09fNVh1V3BtYWY1Tl9aTWFF?oc=5",
+       "source": "KRMG"
+      },
+      {
+       "item_id": "ba20ccca8140841a",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "g20-ai",
+      "title": "G20 AI policy",
+      "before": "15 Dec: AI dominated the G20 in Miami, Albanese said humans must stay in control",
+      "today": "16 Dec: Trump and Milei reject broad regulation",
+      "next": "Follow-up talks"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "South Korea launches three free native AI chatbots",
+     "summary": "DW reports three Korean-built chatbots launched Tuesday.",
+     "what": "Government-backed domestic chatbots went live.",
+     "why": "Sovereign AI push.",
+     "next": "Follow-up reporting.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "South Korea"
+     ],
+     "evidence": [
+      {
+       "item_id": "b08f22ab3c6af842",
+       "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.legislation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India-US interim trade deal: Congress attacks as opaque, Rahul Gandhi says farmers at risk",
+     "summary": "Congress alleges surrender to Trump and missing pact text while Goyal says farm goods are protected; The Hindu and Indian Express both report.",
+     "what": "Opposition escalated criticism of the interim deal.",
+     "why": "Political fight over farm exposure before Parliament's winter session.",
+     "next": "Congress strategy committee meets 18 Dec.",
+     "importance": 3,
+     "event_type": "POLITICAL_DEVELOPMENT",
+     "entities": [
+      "Rahul Gandhi",
+      "Piyush Goyal",
+      "Congress"
+     ],
+     "evidence": [
+      {
+       "item_id": "e99908775601e01f",
+       "url": "https://www.thehindu.com/news/national/trump-ko-surrender-kar-diya-narendra-congress-slams-pm-on-india-us-trade-deal-talks/article71821000.ece",
+       "source": "The Hindu National"
+      },
+      {
+       "item_id": "d452f366e018c0ea",
+       "url": "https://indianexpress.com/article/india/rahul-gandhi-punjab-rally-tragets-narendra-modi-us-trade-deal-11007463/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "36ff5809ac21aa64",
+       "url": "https://www.thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "india-us-trade",
+      "title": "India-US interim trade deal",
+      "before": "15 Dec: India and US concluded interim deal; Congress called it opaque",
+      "today": "16 Dec: Congress and Rahul Gandhi sharpen attacks",
+      "next": "Parliament winter session"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Saxony-Anhalt's AfD government moves to exit public broadcaster MDR",
+     "summary": "The parliament is to debate an AfD motion for a commission on leaving the regional broadcaster; the premier also plans a remigration office.",
+     "what": "AfD state government started steps to abolish the MDR treaty.",
+     "why": "First far-right-led state government since 1945 targets public media.",
+     "next": "Parliament vote this week.",
+     "importance": 4,
+     "event_type": "LEGISLATIVE_VOTE",
+     "entities": [
+      "Ulrich Siegmund",
+      "AfD",
+      "MDR"
+     ],
+     "evidence": [
+      {
+       "item_id": "16951dfd9f6721ac",
+       "url": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "87fe5fc055bb8874",
+       "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      }
+     ],
+     "thread": {
+      "id": "saxony-anhalt-afd",
+      "title": "Saxony-Anhalt AfD government",
+      "before": "15 Dec: moves to defund MDR and set up remigration office",
+      "today": "16 Dec: Guardian and DW cover the exit motion",
+      "next": "Vote on the motion"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "EU lawmakers condemn US MATCH Act as coercion",
+     "summary": "Politico reports the House failed Tuesday to advance the chip equipment export bill; MEPs called it double standards in an emergency debate. Single source.",
+     "what": "European Parliament debate on the US chip export bill.",
+     "why": "Transatlantic friction over export controls.",
+     "next": "Whether the defense bill carries it.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "MATCH Act",
+      "European Parliament"
+     ],
+     "evidence": [
+      {
+       "item_id": "1d299817699f7696",
+       "url": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Judge dismisses James Comey leak case on time limit",
+     "summary": "NPR reports Judge McFadden dismissed the case because the 10-year limit was missed, leaving open a new indictment.",
+     "what": "Federal court ended the classified-leak case.",
+     "why": "Major blow to a politically charged prosecution.",
+     "next": "Whether prosecutors re-indict.",
+     "importance": 3,
+     "event_type": "COURT_RULING",
+     "entities": [
+      "James Comey",
+      "Trevor McFadden"
+     ],
+     "evidence": [
+      {
+       "item_id": "d488dee4670095d8",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+       "source": "NPR News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.ministries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Poland's finance ministry warns euro adoption could disrupt economy",
+     "summary": "Yahoo News Singapore reports the warning; only a headline is available.",
+     "what": "Ministry cautioned against joining the euro.",
+     "why": "Shapes Poland's euro debate.",
+     "next": "Government decision.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Poland Finance Ministry"
+     ],
+     "evidence": [
+      {
+       "item_id": "2a83533a45132795",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdURISHBXcElaVFN0aTM3Z0Nxb25Ub0luOUZ0UkFwZnM3VFlmR0NFQk1VbXo1WHhDZEhrdXdwdEJBaHN6YVZVTDJDQ1NhS0QyM3Jta0plSy1NTVBRMm1TZmVuUXN1UU1VdzdBTmZKLXRpZEFWVDh1Y3dpeFFOWTdlNjloRnNuQUE?oc=5",
+       "source": "Yahoo News Singapore"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "South Korea considers new joint operations command amid wartime control talks",
+     "summary": "Defense News reports Seoul and Washington discuss transferring wartime operational control.",
+     "what": "Seoul weighs new command.",
+     "why": "Alliance command restructuring.",
+     "next": "Talks outcome.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "South Korea"
+     ],
+     "evidence": [
+      {
+       "item_id": "8932fac58267cd11",
+       "url": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
+       "source": "Defense News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.digital-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Sri Lanka to secure US$98M ADB loan for digital economy programme",
+     "summary": "Daily Mirror and one more outlet report the loan.",
+     "what": "ADB financing for digital programme.",
+     "why": "Funds digital reforms.",
+     "next": "Loan signing.",
+     "importance": 2,
+     "event_type": "FUNDING_ROUND",
+     "entities": [
+      "Sri Lanka",
+      "ADB"
+     ],
+     "evidence": [
+      {
+       "item_id": "05978c73a755ea57",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXN3THpZVUFhR2lyZWI3b1d0SVQtdUp3d2hMZVJEa3NHWGFWbGJqSl9JMEd3ZG1sdUhzSUJDOFBieHlaOE40MXlGdzdMNjV6SnI2UG9pckg2S21Bdjc4ZHlRRzJQcnZ3akpsenZ1RTd2UlNxN1VWWF9UalB0RmNhQkxrZEVKZHdzbmFqbDl1bmZ3TkZ5b3RDMTQxRVBiQnlBdVZwN0FKXzd0d0JtblI4RjNleWtRT2JFYWk1TTFybEREZw?oc=5",
+       "source": "Daily Mirror - Sri Lanka"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.grants",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cuba to pardon 709 prisoners at Christmas",
+     "summary": "DW reports Cuba told the Vatican of presidential pardons for 709 convicted people.",
+     "what": "Mass pardon announced.",
+     "why": "Humanitarian signal.",
+     "next": "Follow-up reporting.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Cuba",
+      "Vatican"
+     ],
+     "evidence": [
+      {
+       "item_id": "e791b98af2fd1efe",
+       "url": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Venezuela grants amnesty to over 1,000 detainees",
+     "summary": "DW reports acting president Delcy Rodriguez granted the amnesty Monday.",
+     "what": "Amnesty for detainees.",
+     "why": "Political easing.",
+     "next": "Follow-up reporting.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Delcy Rodriguez"
+     ],
+     "evidence": [
+      {
+       "item_id": "c83a744450b7487f",
+       "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.tenders",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Taiwan opens NT$32.19B tender for 2,299 drone systems",
+     "summary": "Taiwan News reports the military tender.",
+     "what": "Large drone procurement.",
+     "why": "Drone build-up.",
+     "next": "Follow-up reporting.",
+     "importance": 2,
+     "event_type": "TENDER",
+     "entities": [
+      "Taiwan military"
+     ],
+     "evidence": [
+      {
+       "item_id": "4cff585daf5eb3de",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LeEh2blFCQmZfZUZQcGVnR1ZyRTJPaVItcVRqU2FxU3RJdmVVcE81UHJVWmZ5TVp0VDVxaXl5VWlzQUZaNHF3WGZzWWFjNU5OX0hCMGRjQ2w?oc=5",
+       "source": "Taiwan News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.implementation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Siddaramaiah presses Karnataka government to implement caste census",
+     "summary": "The former CM urged successor D.K. Shivakumar's government to put the Backward Classes Commission report to Cabinet.",
+     "what": "Public pressure on state government.",
+     "why": "Dominant communities oppose the report.",
+     "next": "Cabinet decision.",
+     "importance": 2,
+     "event_type": "POLITICAL_DEVELOPMENT",
+     "entities": [
+      "Siddaramaiah",
+      "D.K. Shivakumar"
+     ],
+     "evidence": [
+      {
+       "item_id": "b0fcb4395ae4fd8a",
+       "url": "https://www.thehindu.com/news/national/karnataka/former-karnataka-cm-siddaramaiah-demands-implementation-of-caste-census/article71821860.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-SwOlVESUkQc",
+   "url": "https://www.youtube.com/watch?v=SwOlVESUkQc",
+   "channel": "Sansad TV",
+   "title": "The India–US Trade Deal | #shorts",
+   "transcript_state": "available",
+   "micro_topic": "government-policy.industrial-policy",
+   "points": [
+    "Interim deal opens US market, which imports nearly $3T of goods a year, to Indian exporters",
+    "Labour-intensive sectors such as textiles, leather, gems and toys account for about $30B of exports"
+   ]
+  },
+  {
+   "item_id": "yt-rpqFZca18QU",
+   "url": "https://www.youtube.com/watch?v=rpqFZca18QU",
+   "channel": "PBS NewsHour",
+   "title": "WATCH LIVE: House meets to work on defense policy and funding bill, FISA extension",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.legislation",
+   "points": [
+    "PBS live coverage of the House working on the defense policy and funding bill and FISA extension"
+   ]
+  },
+  {
+   "item_id": "yt-lkEa5zOsO3k",
+   "url": "https://www.youtube.com/watch?v=lkEa5zOsO3k",
+   "channel": "PBS NewsHour",
+   "title": "WATCH LIVE: Senate resumes consideration of House-approved farm bill",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.legislation",
+   "points": [
+    "PBS live coverage of Senate consideration of the House-approved farm bill"
+   ]
+  },
+  {
+   "item_id": "yt-jp3k4m5i9P0",
+   "url": "https://www.youtube.com/watch?v=jp3k4m5i9P0",
+   "channel": "Sansad TV",
+   "title": "Perspective: INDIA-U.S.INTERIM TRADE DEAL | 15 December, 2026",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.industrial-policy",
+   "points": [
+    "Sansad TV Perspective on the India-US interim trade agreement, exporter benefits and sectors gaining"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Congress strategy committee meets 18 Dec",
+  "Saxony-Anhalt vote on MDR exit motion",
+  "EU trilogue on car CO2 rules"
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Huang tells House Intelligence Committee of more affairs with foreign nationals",
+     "summary": "Per CNBC, Reuters and NYT, Huang told a closed-door session last Thursday of relationships with a Taiwanese woman and a Slovenian national, not previously reported. Nvidia fell 3.6% to $119.18, about 50% below its 6 Oct high.",
+     "what": "New closed-door testimony reported.",
+     "why": "Deepens questions over leadership of the dominant AI-chip maker while chips-to-China probes continue.",
+     "next": "Lutnick Senate hearing Thursday; further congressional action.",
+     "importance": 4,
+     "event_type": "INVESTIGATION",
+     "entities": [
+      "Jensen Huang",
+      "Nvidia",
+      "House Intelligence Committee"
+     ],
+     "evidence": [
+      {
+       "item_id": "7746410a4d6d3613",
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "9fc5b4e2c7921fba",
+       "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "c49432e8b63fd6e4",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "11a21f23c0cb49ce",
+       "url": "https://www.livemint.com/market/stock-market-news/nvidia-shares-down-45-since-affair-row-how-jensen-huangs-new-revelations-china-chip-halt-will-impact-shares-future-11797415264241.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang probe",
+      "before": "15 Dec: Nvidia stock falls to lowest close since May 2025, erasing gains from Huang's return",
+      "today": "New testimony and stock near half its peak",
+      "next": "Lutnick hearing on 17 Dec"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia halts China shipments of export-permitted AI chips",
+     "summary": "Reuters sources say Nvidia paused shipments of several AI chips to China even though US rules allow them, amid probes into Huang.",
+     "what": "Shipment pause reported.",
+     "why": "Signals Nvidia ceding China sales to ease political pressure.",
+     "next": "Official Nvidia statement.",
+     "importance": 4,
+     "event_type": "EXPORT_CONTROL",
+     "entities": [
+      "Nvidia",
+      "Reuters"
+     ],
+     "evidence": [
+      {
+       "item_id": "6043eb3673f217d2",
+       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "22acc9729c2ff6f7",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZF9rYTB1dFB4ekJsWUJLcEhPT0hucDEtZVBrTjhPdW0tYnZ3cENZMVltVHBHMDF5eEs4alhpVGNtZVJtOE4zUDBxYV9tc0cyVHF2cXRlT0pJZmtrUlBCdUExNHk4S1FBZU5DVjZLQWl5UHhyVnJwUlk1TGlUUzNVc3VhbTRGQ0lCWE0wNnhvZ0g1R3haekc4azN2OUpNQzBsREl3MFNYMG92VnNzbGdNM3RPNU15b2ltT2VF?oc=5",
+       "source": "Jamaica Gleaner"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "15 Dec: Nvidia reportedly pauses China shipments of export-permitted AI GPUs",
+      "today": "Pause now carried by TechCrunch and Reuters via Gleaner",
+      "next": "Official confirmation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Trump says he spoke to Xi about Huang allegations",
+     "summary": "Trump said after the G20 he discussed the Huang allegations with Xi, said the controversy hurt the US economy and warned mistreating Huang could push him to China. Single source; web search found only earlier reports of a brief mention.",
+     "what": "Trump comments.",
+     "why": "Links the Nvidia scandal to US-China diplomacy.",
+     "next": "Trump-Xi follow-up.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Donald Trump",
+      "Xi Jinping",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "f566e9d34d4857a1",
+       "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang probe",
+      "before": "15 Dec: Nvidia stock falls to lowest close since May 2025, erasing gains from Huang's return",
+      "today": "Trump raises it with Xi",
+      "next": "Trade truce expiry 10 Jan"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia reportedly financed Oracle's $15.7B equipment facility",
+     "summary": "Semafor reports Nvidia provided the secured facility Oracle disclosed on Monday (5.5% fixed, five years). Reuters could not verify; separate FT report says Amazon got up to 364 days to pay. Single source.",
+     "what": "Vendor financing report.",
+     "why": "Circular financing of AI demand draws investor scrutiny.",
+     "next": "Confirmation from Oracle or Nvidia.",
+     "importance": 3,
+     "event_type": "REPORT",
+     "entities": [
+      "Nvidia",
+      "Oracle",
+      "Semafor"
+     ],
+     "evidence": [
+      {
+       "item_id": "9f32cfe56835d9e6",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-provided-oracles-15-7-billion-equipment-financing-semafor-reports/articleshow/136775838.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "California police recover more than $200M of stolen Nvidia chips",
+     "summary": "Fontana police announced two arrests on 15 Dec after a stolen tractor-trailer was located 9 Dec. Single source.",
+     "what": "Cargo theft recovery.",
+     "why": "Shows value and theft risk of AI-chip freight.",
+     "next": "Charges and origin of the shipment.",
+     "importance": 3,
+     "event_type": "CRIME_OR_ENFORCEMENT",
+     "entities": [
+      "Fontana Police",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "53cec877da2a80f2",
+       "url": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "EU court backs Nvidia against antitrust scrutiny of an AI startup",
+     "summary": "Reports say an EU court sided with Nvidia in its fight over EU antitrust review of an AI startup deal.",
+     "what": "Court ruling.",
+     "why": "Limits EU merger-review reach over Nvidia deals.",
+     "next": "Commission appeal.",
+     "importance": 3,
+     "event_type": "LEGAL",
+     "entities": [
+      "Nvidia",
+      "EU court"
+     ],
+     "evidence": [
+      {
+       "item_id": "122d24ba93df643b",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd18tNDZlUmdxdUR4UkN0YkFPTXVMODFXdFVUUHg1SVYwRFFVR0VuRERKUnkxMEpBTWl2cmYyRTN3SVNjd21hTjBKdXdOWjBHNkVaZUtjSTJYQ19zYXBmbHZMQ1ktb0tWRGZQM0t2dC1iYjZQNGE4SGFkN1ZZNmZLLXZBSDRoSnF4X0FEMUo1Ukp4ZjVwRzVKWXBxRkEzR3FYLVFYSHdB?oc=5",
+       "source": "The Mighty 790 KFGO"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Lutnick under Senate scrutiny over China chip record; hearing Thursday",
+     "summary": "Senators examine Lutnick's China chip decisions as he blames the Biden administration; BBC says Thursday's Senate Banking hearing will probe Commerce's role in the Nvidia scandal.",
+     "what": "Senate pressure on Commerce.",
+     "why": "Tests US export-control enforcement credibility.",
+     "next": "Hearing 17 Dec.",
+     "importance": 3,
+     "event_type": "POLICY",
+     "entities": [
+      "Howard Lutnick",
+      "Senate Banking Committee"
+     ],
+     "evidence": [
+      {
+       "item_id": "844350544c586b5c",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPREd5enlmbG1tbnFYQ3pCOHpKcGwzY0JVYlRjb3h0WlBDZUhRWFktN2NwRDhyMk52MlZVdFpnNzVXV1JaM1V4aTVLWWhBVmZqU2xaRHA0bXlueHh1bnBTR0JzSC0zaW8xN1BFQXlZdGRQY3VlTGlGdHdCcGJVdi03N3Y5WTlnNHo1aUtaMm9zN3Fxa29wWm84V0JOUUpHTUF4NEJtdHhMbGxpV3g2NC1qMUY3VThsZlpnb2V3WUZHeXlmUThRM1lDdUVha3RJay1K?oc=5",
+       "source": "Hawaii Tribune-Herald"
+      },
+      {
+       "item_id": "995c0b925577e572",
+       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "15 Dec: Trump and Xi meet for fourth time as Lutnick faces Senate probe on China chip policy",
+      "today": "Hearing set for Thursday",
+      "next": "Testimony"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Inspur-linked firms shipped $4B of servers to ByteDance after US blacklist",
+     "summary": "A Reuters analysis of shipping records says Inspur affiliates supplied about 40% of $11B in servers ByteDance imported into Southeast Asia since 2022. Single source; web search found related but not identical coverage.",
+     "what": "Records analysis.",
+     "why": "Shows gaps in export-control enforcement.",
+     "next": "US enforcement response.",
+     "importance": 3,
+     "event_type": "INVESTIGATION",
+     "entities": [
+      "Inspur",
+      "ByteDance",
+      "Megaspeed"
+     ],
+     "evidence": [
+      {
+       "item_id": "57875617dc9cce53",
+       "url": "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136781602.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang probe",
+      "before": "15 Dec: Nvidia stock falls to lowest close since May 2025, erasing gains from Huang's return",
+      "today": "Inspur network added to the diversion picture",
+      "next": "Possible blacklist action"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Chinese executive Shao resigns as Lettall chairman after Nvidia-server indictment",
+     "summary": "Shuwei Shao quit on Monday, days after US prosecutors charged him over shipping Nvidia-equipped servers to China for Megaspeed. Single source.",
+     "what": "Resignation.",
+     "why": "Corporate fallout from the Megaspeed case.",
+     "next": "Further charges.",
+     "importance": 3,
+     "event_type": "LEGAL",
+     "entities": [
+      "Shuwei Shao",
+      "Jiangsu Lettall",
+      "Megaspeed"
+     ],
+     "evidence": [
+      {
+       "item_id": "2458bc9077921496",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang probe",
+      "before": "15 Dec: Nvidia stock falls to lowest close since May 2025, erasing gains from Huang's return",
+      "today": "Shao resigns",
+      "next": "Trial steps"
+     },
+     "reclassified_from": "semiconductor-industry.gpus"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Lutnick Senate Banking hearing, Thursday 17 Dec",
+  "US-China trade truce expiry, 10 Jan",
+  "BIS backside-power rule comments due 13 Feb 2027"
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI-Hulud worm spreads via agent config files in 385 GitHub repositories",
+     "summary": "Air Security says the self-replicating Shai-Hulud variant edits files such as Agents.md and Claude.md that coding agents read each session. It has reached 385 repositories across 50 accounts so far.",
+     "what": "Malware that uses coding agents' instruction files as its propagation path.",
+     "why": "Turns agent configuration files into an attack surface for supply-chain worms.",
+     "next": "Spread beyond 50 accounts and platform countermeasures.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Air Security",
+      "Shai-Hulud",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "efb8d0597200d895",
+       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "8a995eccd09052d1",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04aGgxak55N0taaENoaV80Nm1sWUhyN3U1RlFGc3psSUVreWk5SzEzMVFVNUI1N291VExjRGdSSTV0X3J3TnJqR3Z0RC1ZYzdfT3hYZHB2Y0RuN0dXanVpWHF0ZEZzMV90MlM3T0RhT3ZrNWZfN0gwcWx5VQ?oc=5",
+       "source": "Hackread"
+      }
+     ],
+     "thread": {
+      "id": "ai-hulud-agents",
+      "title": "AI Hulud agent worm",
+      "before": "15 Dec: New Shai-Hulud variant 'AI Hulud' targets AI agents via 385 GitHub repositories",
+      "today": "TechCrunch details how it edits agent instruction files",
+      "next": "Further spread"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Cloudflare Artifacts Git hosting passes 40 million repositories after 5x growth in 90 days",
+     "summary": "Cloudflare handles about 1.5 billion operations monthly, with a median repository size of 120 KB, over 500,000 repos created and 60,000 forks daily, driven by platforms and coding agents.",
+     "what": "Engineering write-up on scaling Git for short-lived agent repositories.",
+     "why": "Agent workloads reshape Git hosting toward many tiny repositories.",
+     "next": "Further scaling details.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Cloudflare"
+     ],
+     "evidence": [
+      {
+       "item_id": "c69a5034456cb16f",
+       "url": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "GitHub adds weekly scheduled AI scans for repositories",
+     "summary": "GitHub Blog announces weekly scheduled AI scans of repositories; the item is headline-level only.",
+     "what": "Recurring AI-driven scanning feature.",
+     "why": "Moves AI code analysis from on-demand to routine.",
+     "next": "Details on scan scope and availability.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "48c6429bfb5317f3",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZUZFZTlQWF9SdVM4UnlVWUlGRFBkMWlvS1pBRmxqWVc3MVpwTm42V0RfWXBmUUNZaS05TmtHTVlWcUVNZXd0cWZSblNrMlNaSmlCcE9xZHpBZHhjdGIzaEdpUV9OYXgwUC1Qb0NOUWQtV1Q4TEpTbnEyWlJZeHF1cEhVXzJGazE2c3BmNnhBSWJQbmVEM2FtZ1g4VldhNDZNT2htVnhoc3ZzQlhzSThVQThhdlV0elE?oc=5",
+       "source": "The GitHub Blog"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "MCP Atlassian server flaw lets unauthenticated callers use operator's Jira and Confluence access",
+     "summary": "Rescana reports an SSE flaw in the MCP Atlassian server allowing unauthenticated callers to act with the operator's access; users are told to update. Single source.",
+     "what": "Authentication gap in an MCP server's SSE transport.",
+     "why": "Exposed MCP servers can hand attackers a user's SaaS credentials.",
+     "next": "Fixed version and CVE details.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "MCP Atlassian",
+      "Jira",
+      "Confluence"
+     ],
+     "evidence": [
+      {
+       "item_id": "af41311ec5929417",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRFZNQUlSV1ZkWmlHSTlBVmJrX2JhaC04RVNOY0Job0xPR0N5VTZES1NNWGY1cU1VY19JUWxDOHBrQmlMdUI3RXlNNEx6VnVxQkJVemN1UGtyR3VPMHlkclFfRTBsZzdoYk1oNGZwUm0tTXRGaC10bnFFOHAzQWtYaFJHY0JMLXF0elU2dWVJYV80ZEVlek9KSHNaX2FaQ1dBdjd5R2dybXE1YlFGUk5jZVBfcTVMYnFnVGc0YmZjWE5HRGVKVlhla3JFYw?oc=5",
+       "source": "Rescana"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "InfoQ runbook sets six-stage privacy design for MCP servers",
+     "summary": "The article argues tool results persist in context and logs, and prescribes purpose-scoped tools, per-call caps, per-session budgets, log sanitization and canary-PII tests in CI.",
+     "what": "Engineering guidance for privacy-aware MCP servers.",
+     "why": "Frames MCP privacy failures as design defaults.",
+     "next": "None specific.",
+     "importance": 2,
+     "event_type": "ARTICLE",
+     "entities": [
+      "MCP"
+     ],
+     "evidence": [
+      {
+       "item_id": "8025552cfd2c6e89",
+       "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Researcher publishes Hotd0g iOS sandbox-escape zero-day after no Apple response",
+     "summary": "A GitHub repo describes a sandbox escape affecting iOS 15.0 to 27.3 (RC) via siriactionsd's XPC interface, reading and writing mobile-owned container, media and library paths. Single source; claims unverified.",
+     "what": "Public release of an unpatched iOS exploit write-up.",
+     "why": "A zero-day spanning many iOS versions is public with no fix.",
+     "next": "Apple patch or response.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "Apple",
+      "iOS"
+     ],
+     "evidence": [
+      {
+       "item_id": "924706e51d050e78",
+       "url": "https://github.com/lostfnm/hotd0g",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "shadow-utils patched for decades-old local privilege escalation via AccountsService",
+     "summary": "Alejandro Colomar released shadow-utils 4.20.5 and backports down to 4.13.1; users of AccountsService should upgrade immediately.",
+     "what": "LPE in shadow-utils when combined with AccountsService D-Bus service.",
+     "why": "Affects most Linux desktops and the bug is decades old.",
+     "next": "Distribution advisories.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "shadow-utils",
+      "AccountsService",
+      "Alejandro Colomar"
+     ],
+     "evidence": [
+      {
+       "item_id": "8b3d587d8bb06810",
+       "url": "https://lwn.net/Articles/1114185/",
+       "source": "LWN.net"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Xanadu releases PennyLane 2.0 for fault-tolerant quantum computing",
+     "summary": "The Quantum Insider reports the PennyLane 2.0 release, aimed at fault-tolerant quantum computing. Headline-level, single source.",
+     "what": "Major version of the open-source quantum software library.",
+     "why": "Signals tooling shift toward fault-tolerant workflows.",
+     "next": "Release notes.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Xanadu",
+      "PennyLane"
+     ],
+     "evidence": [
+      {
+       "item_id": "3b20490e283fd7f6",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYzN2ZjdkRXg5NllnaU5tRnFJR2NXYlZfWmlMYjFEQkVINGpzTjdLYzRud2RUdFdEN1p5U09tSjBlbVRkbHJoNk1Oa29leVhFb3E2WEdtenIxOUJVSzZ2QUpKNThqeXdHU2lzNGZDNjFMOThVOHpLbzctT3BDNVFaOHNBQVUtUTBIYmNIMFUySlF1ZGoza1AxSC1DU19fNy1uS29RdQ?oc=5",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Kdenlive 26.12 fixes 32 crashes in stability-focused release",
+     "summary": "The video editor's release includes refactoring of action management, file handling and audio processing, plus timeline reliability fixes for grouping, ripple editing and undo/redo.",
+     "what": "Kdenlive 26.12 released.",
+     "why": "Continues the project's 2026 stability focus.",
+     "next": "None specific.",
+     "importance": 1,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Kdenlive"
+     ],
+     "evidence": [
+      {
+       "item_id": "8cf5ea97cea707ab",
+       "url": "https://lwn.net/Articles/1114207/",
+       "source": "LWN.net"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "VirtualBox activity thins: 4 commits in November and a 22-year developer gone",
+     "summary": "It's FOSS reports Oracle's VirtualBox had four commits in November and lost a 22-year developer; OMG! Ubuntu asks whether the project has a future despite a new release.",
+     "what": "Reports of reduced maintainer activity on VirtualBox.",
+     "why": "Widely used virtualization software may lack long-term upkeep.",
+     "next": "Oracle statement and fork activity.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Oracle",
+      "VirtualBox"
+     ],
+     "evidence": [
+      {
+       "item_id": "443814bdfa754b81",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SNXVBVU9yNEZwdzRvdndVSkwybFUwMHVIcGhxYm1tOF9ObFZGQWdYMUVYY2RCVDBNaG1zc1JURlBUOW50SWtEOVc0SUlraHdJZkM2d09EemstbEo4bEVQTzF2aVUzV0s2?oc=5",
+       "source": "It's FOSS"
+      },
+      {
+       "item_id": "d7fce44ff3475b20",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdUtweXdlWXBQMjZraDUxYkgyVGFTRFgzWXUxZVJNMG45SklDdjI0Y09oTHR4RVpvbFlheWZWQkY5RjJzZEhEZFhkekpBWGhadk13RG0zUVRIS0pkVEIybHJYSW85MVV1NmVKSEU2bzg2WHg2cktqX9IBfkFVX3lxTE9TUFc2V1V5dkFtNy1IM3VZYzNBYzJHN295ZkV0ZFllSWd6NmRJNUdXd2wtN3BxbXFtcW04LTBjTV9nLWg1ODZaS0EtbFZqbzNWbVRsdGZpeUtBQVZrYVFWYVNtczBhUzJ1WmtudDdVZTJSdlZwb21ZWC1HWU52Zw?oc=5",
+       "source": "OMG! Ubuntu"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Go team sets policy for LLM-assisted contributions",
+     "summary": "The Go blog says LLMs now debug and generate expert-level code but can also create toil for maintainers, and lays out how contributions are expected to be handled.",
+     "what": "Go project guidance on AI-generated contributions.",
+     "why": "A major project setting norms for AI-generated pull requests.",
+     "next": "Other projects adopting similar rules.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Go"
+     ],
+     "evidence": [
+      {
+       "item_id": "6dee9d87e9d020e0",
+       "url": "https://go.dev/blog/llm-era",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.adoption",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Coverage clarifies EU CRA: up to EUR 15M fines, key date 11 Dec 2027, no open-source mandate",
+     "summary": "shattered.io carries two pieces saying the Cyber Resilience Act does not force open source and that 11 Dec 2027 is the key date; The Register argues software must now be open source. Opinion-led.",
+     "what": "Commentary on CRA obligations for open-source.",
+     "why": "Shapes how maintainers and vendors prepare for compliance.",
+     "next": "11 Dec 2027 application date.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "EU",
+      "Cyber Resilience Act"
+     ],
+     "evidence": [
+      {
+       "item_id": "6c0ca80e20afcd06",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXdEMm5LcmxFWGNiTlgwbXAteVhqbWJ1TFotY3BpUjBHdTNpREFGU1hvQmRPOUdSWnQ1TGVVX0t0X2VnOC1FOTBwY29HNTdLRjNLQy15dEp0NVFCbzludTlqQjNXNUJvVTEwVTlMTUtDNThHYm1JNXQ0QXVVelBQa2ZMbEZhb2M?oc=5",
+       "source": "shattered.io"
+      },
+      {
+       "item_id": "8508a17baa71cad7",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORFdiSVN0MEdVcnJ4NHpHMmttTmZqRFVsVEF0bDRzbXZVWHBZMUxNSk94d3BRNUFreGVRbTVnRVM3Tzh5YXF4RWhnYXpuNVY3NVc1c1Q3M2E0NU5ZdVllRElBcVR6RnhLOUpSU2QyZzc3Zi1tdWp6VlIyem5DTWlYR1VrbDVRMTVrQ0R4NEFURQ?oc=5",
+       "source": "shattered.io"
+      },
+      {
+       "item_id": "49f1c605b6ed8f62",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWtBWW1wVVlpLU1aSEFzUVF6ODZQMkI0ZHdYalNGeVRxakNjSTJMRjlwZE1Pemo0M1BRQUNRT2dwSHdQckpKb0p4WVBCUWxPMEt3R04xeDM3NmQwTWtqT2dtMWNMREp5MGt3NVhNUHR6ZnA4SGpwUU5xM1plOExld2ZMdkRvU0ZFZGpZOUQ1eVQ1blJheE1naTdJOEM2aXpTQjQ1RTVNVWwyV2xCV0NWQlNPY1Z3M2pfc2NLQjVBVzBVMV9OOFE?oc=5",
+       "source": "The Register"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.model-tooling",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Meta FAIR posts facebookresearch/universal-brain, a shared model for brain recordings",
+     "summary": "A news aggregator lists the new facebookresearch repository for a shared model across brain recordings. Headline-level, single source.",
+     "what": "New open repository from Meta's research group.",
+     "why": "Open foundation-model tooling for neuroscience data.",
+     "next": "Model weights and benchmarks.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Meta",
+      "facebookresearch"
+     ],
+     "evidence": [
+      {
+       "item_id": "c651c0cf183dbb77",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWpxcEZFNzdIQ1I4OFdfaUhRLWNOekxQVXVhMmdubjJ2OVJXWlM3RTE2VUxfRFgzT2NfX2dKUEFaTkdsaS1xd3lkY01kSlh5YWpEUTBIYmxWR1hkeGEwMHlUdUNwRXVWQVJyX2tMbFJQTHJaZU1YazJaTnR1b0ppWmhWLVhuY2Z1TTFXaVB1d0Y1M2kzU1lpRU9hTzJ1RHByQ0tWa1lWNGRhemNh?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt--DmkC492YCU",
+   "url": "https://www.youtube.com/watch?v=-DmkC492YCU",
+   "channel": "The Linux Foundation",
+   "title": "The Role of Open Source and Networking Standards in the AI Era - Frank Brockners, Cisco",
+   "transcript_state": "available",
+   "micro_topic": "github-open-source.maintainers",
+   "points": [
+    "AI compresses implementation time but not specification time or consensus-building, which stay human.",
+    "AI-written mail rose more than 10x on some IETF lists, much from new senders.",
+    "A University of Namur study of about 10,000 repos found a sharp recent rise in PRs reviewers labelled AI slop.",
+    "Code and spec drafts have become cheap, shifting the bottleneck to review."
+   ]
+  },
+  {
+   "item_id": "yt-zWYuP93QygA",
+   "url": "https://www.youtube.com/watch?v=zWYuP93QygA",
+   "channel": "The Linux Foundation",
+   "title": "Green AI Factory: More Tokens per Watt with Multi Cluster Controller with HAMi GPU Slicing - K. Shimizu",
+   "transcript_state": "available",
+   "micro_topic": "github-open-source.inference-serving",
+   "points": [
+    "Speaker works at Midokura (Sony group) on open-source GPU virtualization and multi-cluster configuration.",
+    "Talk covers a multi-cluster controller combined with HAMi GPU slicing to raise tokens per watt."
+   ]
+  },
+  {
+   "item_id": "yt-xpZG70_sNRQ",
+   "url": "https://www.youtube.com/watch?v=xpZG70_sNRQ",
+   "channel": "The Linux Foundation",
+   "title": "Agentic AI Orchestration & Integration in Autonomous Network - Sreekanth Sasidharan & Ullas Krishnan",
+   "transcript_state": "available",
+   "micro_topic": "github-open-source.agent-frameworks",
+   "points": [
+    "Presents how orchestration should work for multi-agent autonomous networks.",
+    "Maps existing Linux Foundation projects to the orchestration challenges and what to improve."
+   ]
+  },
+  {
+   "item_id": "yt-H_2Uc-hJ1EI",
+   "url": "https://www.youtube.com/watch?v=H_2Uc-hJ1EI",
+   "channel": "GitHub",
+   "title": "Meet the rebuilt GitHub command palette",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Per description: rebuilt palette opens with Command K or Ctrl K.",
+    "Prefix shortcuts jump to issues, PRs, files, Projects or organizations.",
+    "Command mode can change themes, create repos and launch AI agent sessions; it works with assistive technology."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Apple response to the Hotd0g iOS zero-day",
+  "Spread of the AI-Hulud worm beyond 385 repositories",
+  "Oracle statement on VirtualBox maintenance"
+ ]
+}

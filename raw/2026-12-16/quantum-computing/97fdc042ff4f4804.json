@@ -3,30 +3,24 @@
  "kind": "news",
  "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
  "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
- "source_id": "hn-front",
- "source": "Hacker News front page",
+ "source_id": "hn",
+ "source": "Hacker News",
  "tier": 3,
  "published_at": "2026-12-16T03:48:24+00:00",
- "fetched_at": "2026-12-16T06:03:26+00:00",
- "summary": "Article URL: https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 Comments URL: https://news.ycombinator.com/item?id=50914594 Points: 18 # Comments: 5",
- "text": "Kaiyi Zhang · Tsinghua University 16 December 2026 · Research preprint · Version 1 · 37 pages\nPaper · TeX · Proof guide · 中文导读 · Release downloads · Citation\nGiven points $P,Q$ on a smooth elliptic curve over an explicitly presented finite field $\\mathbb F_q$, find the least $x\\ge 0$ with $[x]P=Q$, or determine that no such $x$ exists. A second output format includes the order of $P$ even when the search fails. The input supplies neither the order nor a factorization. The results cover prime and extension fields, including characteristics two and three.\nThe second algorithm isolates a solution by summing elliptic-net weights over spheres of digit vectors. It reduces these sums to lattice Gaussian sums. Once the fixed polynomials have been evaluated at an interpolation node, the head can finish the numerical work there without returning to the long coefficient arrays.\nThe earlier sphere preprint proposed the same leading constant on multiple tapes. Here we prove the time bound for a single head and retain the dense arrays. The two papers have different space bounds. Section 1.3 discusses other approaches and the scope of the comparison. All time estimates are asymptotic.\n- English proof guide and 中文导读 explain how to follow the derivation. The interactive comparison is a standalone HTML file in Chinese. Download it and open it locally.\n- Seven groups of checks compare selected algebraic and numerical calculations with independent evaluations. They do not constitute a working implementation of the full algorithm.\n- Reproduction instructions cover the paper, finite tests, Lean checks and archive generation. The standalone supplement contains the two new proofs, a comparison with the public specification, checks and logs.\n- The pdfLaTeX ZIP contains 14 files at the archive root. Its entry point is main.tex. File checksums cover this directory.\nKaiyi Zhang set the research objective. OpenAI Codex contributed substantially to the algorithm design, mathematical arguments, formalization, experiments and writing. This preprint is primarily AI-generated. As of this version, no part has been both checked and understood by a human. Independent review is welcome.\nThe paper, TeX and accompanying notes are licensed under CC BY 4.0. Code and Lean sources use the MIT license.",
- "text_kind": "full",
- "content_hash": "102a559ef3a2d347",
+ "fetched_at": "2026-12-16T13:31:27+00:00",
+ "collector": "hacker-news",
+ "source_country": null,
+ "countries": [],
+ "summary": "156 points, 50 comments",
+ "text": "",
+ "text_kind": "title_only",
+ "content_hash": "21c94a02ff4310f4",
  "classification": [
   {
    "domain": "quantum-computing",
-   "micro_topic": "quantum-computing.algorithms",
-   "score": 3,
-   "confidence": "MEDIUM"
-  },
-  {
-   "domain": "research",
-   "micro_topic": "research.preprints",
-   "score": 3,
-   "confidence": "MEDIUM"
+   "micro_topic": "quantum-computing.cryptography",
+   "score": 0,
+   "confidence": "AI"
   }
- ],
- "collector": "rss",
- "source_country": null,
- "countries": []
+ ]
 }

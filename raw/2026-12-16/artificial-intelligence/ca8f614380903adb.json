@@ -3,30 +3,30 @@
  "kind": "news",
  "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
  "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
- "source_id": "hn-front",
- "source": "Hacker News front page",
+ "source_id": "hn",
+ "source": "Hacker News",
  "tier": 3,
  "published_at": "2026-12-16T09:15:56+00:00",
- "fetched_at": "2026-12-16T11:53:46+00:00",
- "summary": "Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444 Comments URL: https://news.ycombinator.com/item?id=50916885 Points: 41 # Comments: 9",
- "text": "DeepSeek V4.1 Flash 1214 gains 12 points on the Artificial Analysis Coding Agent Index to 49, level with Kimi K3.1 Pro as the top open weights model\nResults are for max effort in DeepSeek Harness (DSH). DSH compacts long conversations, so no attempt hit the 1M token context limit.\nDeepSeek self-reports 61.1% on Terminal-Bench 4.1 using Claude Code; we measure 54% in DSH.\nDeepSeek V4.1 Flash 1214 has 552B total parameters (16B active), vs 2.8T (104B active) for Kimi K3.1 Pro. The October release of the same size, DeepSeek V4.1 Flash 1017, scored 37.\nKey results:\n➤ Terminal-Bench 4.1 drives the gain: 54%, up from 28%\n➤ On the Pareto frontier: $0.43 per task, vs $2.94 for Kimi K3.1 Pro\n➤ Token-heavy but cheap: 15.7M tokens per task, 97% of input from cache\nCongratulations to @deepseek_ai on the release! 🧵",
- "text_kind": "full",
- "content_hash": "7b000cdcfd5b763a",
+ "fetched_at": "2026-12-16T13:31:27+00:00",
+ "collector": "hacker-news",
+ "source_country": null,
+ "countries": [],
+ "summary": "77 points, 28 comments",
+ "text": "",
+ "text_kind": "title_only",
+ "content_hash": "f8c77916cad39f31",
  "classification": [
   {
    "domain": "artificial-intelligence",
    "micro_topic": "artificial-intelligence.foundation-models",
-   "score": 7,
-   "confidence": "HIGH"
+   "score": 3,
+   "confidence": "MEDIUM"
   },
   {
    "domain": "artificial-intelligence",
    "micro_topic": "artificial-intelligence.ai-agents",
-   "score": 4,
+   "score": 3,
    "confidence": "MEDIUM"
   }
- ],
- "collector": "rss",
- "source_country": null,
- "countries": []
+ ]
 }

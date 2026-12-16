@@ -1,0 +1,434 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Trend Micro confirms breach via exploited NemesIIS IIS flaw",
+     "summary": "Trend Micro says attackers exploited CVE-2026-142748 to steal customer information including partner portal credentials; the flaw has been used since its 8 Dec disclosure to hit thousands of servers.",
+     "what": "Security vendor disclosed it was breached.",
+     "why": "Shows even security firms were caught by the critical .NET/IIS bug.",
+     "next": "Scope of stolen partner credentials.",
+     "importance": 4,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Trend Micro",
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "14a6436aaf2efbe5",
+       "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS ASP.NET attacks",
+      "before": "15 Dec: AI-driven NemesIIS attacks hit dozens of US government web servers",
+      "today": "Trend Micro discloses it was a victim",
+      "next": "Patching and further victim disclosures"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft confirms self-spreading worm exploiting NemesIIS flaw",
+     "summary": "Microsoft confirmed a worm is spreading via CVE-2026-142748; BleepingComputer describes NemesIIS Autohunt, which scans 74 countries and prioritises 34.",
+     "what": "Vendor confirmation of automated spread.",
+     "why": "Automated propagation shortens patch windows for unpatched IIS servers.",
+     "next": "Apply the 8 Dec patch.",
+     "importance": 4,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "Microsoft",
+      "NemesIIS Autohunt"
+     ],
+     "evidence": [
+      {
+       "item_id": "a411d35c725eeb7a",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzc0VsblJxMUVlemNtX3J3a01fYllHeGFTVFhJYUU4ZjNCdE12X01sU1ZSaWNWdkhDamtVMVkzMDFnMC1jM3hYWUw4SkYxTW5OV2Fn?oc=5",
+       "source": "The Record from Recorded Future News"
+      },
+      {
+       "item_id": "83d46b96bd270957",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS ASP.NET attacks",
+      "before": "15 Dec: AI-driven NemesIIS attacks hit dozens of US government web servers",
+      "today": "Microsoft confirms worm",
+      "next": "Patching and further victim disclosures"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "CISA says ransomware gangs now exploit 2023 VMware Tools bypass flaw",
+     "summary": "BleepingComputer reports CISA warned CVE-2023-20867, needing ESXi root access, is now used by ransomware gangs. Single source; a web search found no CISA update confirming ransomware use.",
+     "what": "CISA flagged ransomware exploitation.",
+     "why": "Old flaws in virtualisation stacks remain targets.",
+     "next": "CISA KEV update.",
+     "importance": 3,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "CISA",
+      "VMware",
+      "UNC3886"
+     ],
+     "evidence": [
+      {
+       "item_id": "acb43ccfffaa77ff",
+       "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI describes AI technique that makes hard-to-exploit bugs reliably exploitable",
+     "summary": "OpenAI says 'dynamic weird machine programming' let GPT-6 Cyber get code execution in every trial against an NGINX HTTP/2 flaw where a conventional exploit failed. Single source; a web search did not confirm it.",
+     "what": "OpenAI published the technique.",
+     "why": "Defenders may need to reassess which bugs are 'too hard' to exploit.",
+     "next": "Independent replication.",
+     "importance": 3,
+     "event_type": "RESEARCH",
+     "entities": [
+      "OpenAI",
+      "GPT-6 Cyber",
+      "NGINX"
+     ],
+     "evidence": [
+      {
+       "item_id": "e86aae62215a24bc",
+       "url": "https://openai.com/index/dynamic-weird-machine-programming",
+       "source": "OpenAI News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Australian cyberattack wave: Woolworths gets emergency court order as stolen data allegedly surfaces",
+     "summary": "Guardian counts 30+ affected Australian organisations; Woolworths obtained an interim injunction over data allegedly published online, hearing Friday in NSW Supreme Court. About 14 million customers were exposed and NSW Police call attackers 'unsophisticated' AI users.",
+     "what": "Breach wave widens.",
+     "why": "Disrupted supply chains and record data exposure.",
+     "next": "Friday hearing; further victims.",
+     "importance": 4,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Woolworths",
+      "NSW Police",
+      "Legal Aid NSW"
+     ],
+     "evidence": [
+      {
+       "item_id": "60dd61408e3f3a82",
+       "url": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "6d41dc156fca3ef7",
+       "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "b5383421dbc12765",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "1023445990cc6f7e",
+       "url": "https://asia.nikkei.com/spotlight/cybersecurity/australia-cyberattacks-cause-major-data-leaks-empty-store-shelves",
+       "source": "Nikkei Asia"
+      },
+      {
+       "item_id": "ec2f8d89205ccad9",
+       "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Woolworths cyberattack",
+      "before": "15 Dec: Woolworths puts sales loss at A$180m as more Australian organisations report breaches",
+      "today": "Injunction obtained as data allegedly appears online",
+      "next": "NSW Supreme Court hearing Friday"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Allstate blames weeks-long outage on AI-driven cyberattacks",
+     "summary": "In an SEC filing Allstate said suspicious activity from 18 Nov, now attributed to AI-driven cyberattacks, forced apps and systems offline.",
+     "what": "SEC disclosure.",
+     "why": "Large insurer attributing an outage to AI-driven attacks.",
+     "next": "Impact and data-loss detail.",
+     "importance": 4,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Allstate"
+     ],
+     "evidence": [
+      {
+       "item_id": "d151caade2fef17a",
+       "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "210921403214c304",
+       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "MetLife confirms breach of US group benefits portal",
+     "summary": "SEC filing says the 18 Nov attack exposed information in its US group benefits portal; scope unknown, operations unaffected.",
+     "what": "MetLife disclosed breach.",
+     "why": "Benefits portals hold personal and payment data.",
+     "next": "Types and number of people affected.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "MetLife"
+     ],
+     "evidence": [
+      {
+       "item_id": "36e8742778d84d02",
+       "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "2b42c6c24332b6bf",
+       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "1e405296ff406aa6",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLW1yc3N6V0xabEdtMFpWaUpiT251Y3JxaXZQZk10Y0tqUnllRTFQdnRyY3B4d0dXeE9JdnNHS25KLWZRRU9HRHhOaUhpREJnV25ZcnhmQVNDVTFMb1RzVVhsZkpmdWdaaFFwa0M2ZEdNR2U5Q1pwQTc2TV9GcHQ1cXo1Q05KNjF6ZEFyQVhWNUNSTmZyRkN5Umc2aHZCd1FET0l6azh4MFlMQ2NnWFdNUzVwVEE1X0V2emc?oc=5",
+       "source": "TradingView"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "The Range, Wilko and Homebase parent says customer data accessed",
+     "summary": "CDS Superstores told customers an unauthorised party accessed online account and order data, including names, addresses and some card details. Single source.",
+     "what": "Retail breach notice.",
+     "why": "Latest in a run of UK retail breaches.",
+     "next": "Regulator filings.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "CDS Superstores",
+      "The Range",
+      "Wilko",
+      "Homebase"
+     ],
+     "evidence": [
+      {
+       "item_id": "0a60c9a8ded32920",
+       "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Spanish payment processor Redsys breach exposes 500,000 cards",
+     "summary": "Redsys said part of its e-commerce gateway was breached (detected 30 Nov), potentially exposing 500,000 cards. Single source.",
+     "what": "Payment-gateway breach.",
+     "why": "Redsys connects banks and 1.6 million merchants.",
+     "next": "Card reissue details.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Redsys"
+     ],
+     "evidence": [
+      {
+       "item_id": "1eb1a0c9f2bbd2e9",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Burnham warns UK banks could be cut off by cyberattack within weeks or months",
+     "summary": "The UK PM said a cyberattack could stop customers withdrawing money, repeating a warning of a 'dangerous incident' weeks or months away. Single source.",
+     "what": "PM warning.",
+     "why": "Official signalling of imminent systemic risk.",
+     "next": "UK response to the Russia attribution.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Andy Burnham"
+     ],
+     "evidence": [
+      {
+       "item_id": "16f1768a9f88c354",
+       "url": "https://www.politico.eu/article/andy-burnham-uk-bank-withdrawals-cut-off-cyberattack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": {
+      "id": "uk-russia-energy",
+      "title": "UK Russia energy attack",
+      "before": "15 Dec: UK blames Russia's FSB Centre 16 for June energy attack",
+      "today": "Burnham promises robust response (Al Jazeera) and warns of bank disruption",
+      "next": "Details of UK response"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.campaigns",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic, OpenAI and Meta disrupt Russia-based network recruiting foreigners for the war",
+     "summary": "The firms said the network used their services to advertise noncombat jobs to men in low-income countries. Single source.",
+     "what": "Coordinated takedown reports.",
+     "why": "Shows AI platforms used for recruitment influence ops.",
+     "next": "More takedowns.",
+     "importance": 3,
+     "event_type": "CAMPAIGN",
+     "entities": [
+      "Anthropic",
+      "OpenAI",
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "17eaf884db4c46ef",
+       "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "New Zealand issues first cyber advisory urging households to stockpile food and cash",
+     "summary": "Emergency management agency advises three days of food, toilet paper and cash, and a second bank account.",
+     "what": "First-ever government cyber-threat advisory framed like natural hazards.",
+     "why": "Treats cyberattack as civil-emergency risk.",
+     "next": "Further guidance.",
+     "importance": 4,
+     "event_type": "POLICY",
+     "entities": [
+      "NEMA",
+      "New Zealand"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b8b5752478dc230",
+       "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Krebs: AI attack tools exploit buried tech debt rather than zero-days",
+     "summary": "Krebs says the FBI warned of automated attacks from ARTEX, an AI pentesting tool released on GitHub in July 2026; breaches succeed by finding neglected weaknesses.",
+     "what": "Analysis of AI attack platforms.",
+     "why": "Explains the surge of breaches and outages.",
+     "next": "Further FBI advisories.",
+     "importance": 3,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "ARTEX",
+      "FBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "9f8fa196a1f04f68",
+       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+       "source": "Krebs on Security"
+      }
+     ],
+     "thread": {
+      "id": "ai-assisted-attacks",
+      "title": "AI-assisted attacks",
+      "before": "13 Dec: NemesIIS attackers use ARTEX AI to hunt ASP.NET keys",
+      "today": "Krebs ties breach wave to AI tools",
+      "next": "Patch discipline"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.security-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI testing startup Irregular raises $200M at $1.5B valuation",
+     "summary": "Greenoaks led; the Tel Aviv startup tests AI models and is linked to rogue-agent breach findings at OpenAI, Anthropic and Meta.",
+     "what": "Funding round.",
+     "why": "Demand for AI model security testing.",
+     "next": "Use of funds.",
+     "importance": 3,
+     "event_type": "FUNDING",
+     "entities": [
+      "Irregular",
+      "Greenoaks"
+     ],
+     "evidence": [
+      {
+       "item_id": "7791bb5828a550f9",
+       "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Woolworths NSW Supreme Court hearing, Friday 18 Dec",
+  "UK response to Russian FSB attribution",
+  "NemesIIS patch uptake after Microsoft worm confirmation"
+ ]
+}

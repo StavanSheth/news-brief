@@ -1,0 +1,336 @@
+{
+ "domain": "energy",
+ "micro_topics": [
+  {
+   "micro_topic": "energy.oil",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Iran says it has begun breaking US naval blockade of its ports",
+     "summary": "Iran's top security official said armed forces were ordered to challenge the US blockade, reimposed 14 July, raising fears of renewed confrontation; single source, web search found no confirmation.",
+     "what": "Iran said orders were issued to challenge the US naval blockade of its southern ports.",
+     "why": "Escalation risk for Hormuz shipping and oil prices.",
+     "next": "Any naval clash or tanker incident near Hormuz.",
+     "importance": 3,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "Iran",
+      "US Navy"
+     ],
+     "evidence": [
+      {
+       "item_id": "eb476a71e9ef6957",
+       "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "15 Dec: tankers resume Hormuz transfer hubs after pause",
+      "today": "Iran says it has begun to break the US blockade",
+      "next": "Watch for clashes and tanker traffic"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "US talks with Gulf producers on freeing sanctioned tankers",
+     "summary": "OFAC is examining mechanisms such as non-dollar payments and escrow accounts to allow sales of sanctioned tankers, per Bloomberg; single source.",
+     "what": "US held talks with firms including Middle East producers on legal hurdles to selling blacklisted vessels.",
+     "why": "Aims to boost crude flows through Hormuz.",
+     "next": "OFAC guidance on mechanisms.",
+     "importance": 3,
+     "event_type": "POLICY_OR_GOVERNANCE",
+     "entities": [
+      "OFAC",
+      "US Treasury"
+     ],
+     "evidence": [
+      {
+       "item_id": "2a7a833f65614df2",
+       "url": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Brent near $84 on 2027 surplus fears; Hormuz tankers return",
+     "summary": "Brent fell 0.81% to $84.09 and WTI to $76.97 as 2027 oversupply expectations outweighed Saudi cuts; at least four tankers resumed trips to Fujairah and Sohar.",
+     "what": "Oil slipped to lowest since early August; shuttle shipping resumed.",
+     "why": "Prices reflect surplus outlook over regional risk.",
+     "next": "Brent direction and Hormuz incidents.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Brent",
+      "WTI",
+      "Saudi Arabia"
+     ],
+     "evidence": [
+      {
+       "item_id": "42bea5dda9d5fede",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output/articleshow/136744395.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "ca4ab03ac3135037",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "15 Dec: Brent slips to $84 on 2027 surplus fears",
+      "today": "Brent holds near $84; tankers resume Hormuz hubs",
+      "next": "Watch Brent against August lows"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "OPEC+ to set quotas once security issues resolve, Saudi says",
+     "summary": "Saudi Arabia said OPEC+ will set output quotas when security issues are resolved, reported by Reuters, Breakingthenews and Business Times.",
+     "what": "Saudi signalled quota-setting is on hold.",
+     "why": "Leaves producer policy open amid Iraq quota push.",
+     "next": "Next OPEC+ meeting.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_STATEMENT",
+     "entities": [
+      "Saudi Arabia",
+      "OPEC+"
+     ],
+     "evidence": [
+      {
+       "item_id": "2959cdefb4133c68",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckFNWVJHZ0toZFNDbE54NjZVNy0wYkwtemFYZFdMNjNkQVZNdUlqOElZX0kwaHJCOExpNmQ4S0d1QXJtYUg3M2lrYTJLVG50T2RWOHJRN2wwb3FqTldaSEdMY1FDR2Y0eGFocWUwM0hiZEZhb3RiMjUtb1QtMW9aMnV1eFphRFZVek1Gb3Z0THJOV2l2QndsSGFKNENBUkZuZ2g3Zi02VWY3QmhOdjRMWDItWW5ERHV6X251TzE0SQ?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "thread": {
+      "id": "opec-iraq-quota",
+      "title": "OPEC output and Iraq quota",
+      "before": "15 Dec: Saudi says OPEC+ will set quotas once security resolves",
+      "today": "Reuters, Breakingthenews and Business Times carry the Saudi statement",
+      "next": "Iraq quota request"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.gas",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "High LNG prices keep Asia hooked on coal",
+     "summary": "Gas prices nearly double last year's after the Middle East conflict pushed India, Vietnam and Bangladesh to raise coal output.",
+     "what": "Reuters analysis via OilPrice on Asian coal switching.",
+     "why": "Delays gas-to-coal transition.",
+     "next": "Winter LNG demand.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "India",
+      "Vietnam",
+      "Bangladesh"
+     ],
+     "evidence": [
+      {
+       "item_id": "01c74e816d935b89",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/High-LNG-Prices-Keeps-Asia-Hooked-on-Coal.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "New US datacenter gas plants to emit as much as Germany, study finds",
+     "summary": "EIP counts at least 130 gas plants for datacenters, 191 GW, emitting 864m tons a year.",
+     "what": "Environmental Integrity Project analysis.",
+     "why": "Links AI buildout to emissions.",
+     "next": "Permit decisions.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Environmental Integrity Project"
+     ],
+     "evidence": [
+      {
+       "item_id": "879e498867b7e4cb",
+       "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "McDermott wins early scope for Argentina LNG NGL plant",
+     "summary": "McDermott won early activities scope for the Argentina LNG NGL plant.",
+     "what": "Contract award reported by Yahoo Finance and PR Newswire.",
+     "why": "Advances Argentine LNG.",
+     "next": "Full contract award.",
+     "importance": 2,
+     "event_type": "CONTRACT_AWARD",
+     "entities": [
+      "McDermott"
+     ],
+     "evidence": [
+      {
+       "item_id": "8458c7c77f63f992",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd3VybVVjUTR4S2JGQTNXRjd5UFlNMjk5YU9YXzVabnVfS0xTRVhsbzNWbng3TWN2ZkZrZ0RRMlhoM01udkM5TlBQRUFIbFRQLUVveEVYV1ZUc2EybnB3SnhwMmI5dDVtNjBwNzJxbFRkQWFXbXU2RXNIV2pFdER0R2ZwVjgtai1hUklj?oc=5",
+       "source": "Yahoo Finance"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.production",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Newcastle coal hits $160.65, highest since September 2023",
+     "summary": "Cold in China lifted benchmark coal; prices up almost 50% this year as Asia substituted for disrupted oil and LNG.",
+     "what": "Newcastle futures settled at $160.65/t.",
+     "why": "Energy crisis spillover to coal.",
+     "next": "Chinese output and weather.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "China",
+      "Newcastle"
+     ],
+     "evidence": [
+      {
+       "item_id": "68a5bb728ed370f3",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Coal-Prices-Hit-Three-Year-High-as-Chinas-Cold-Snap-Boosts-Demand.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.nuclear",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Kazatomprom to supply uranium for next-generation US reactors",
+     "summary": "Kazatomprom will supply uranium for next-generation US reactors, per Times of Central Asia and Kursiv; headline-level detail.",
+     "what": "Supply deal reported.",
+     "why": "Diversifies US uranium supply.",
+     "next": "Contract terms.",
+     "importance": 2,
+     "event_type": "SUPPLY_DEAL",
+     "entities": [
+      "Kazatomprom"
+     ],
+     "evidence": [
+      {
+       "item_id": "451ad8ba41e78b5a",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWVFl2bl9PTnFfNkdjeWJPd20xa19GR0pQbm9xSEwwQWl4bWZkYlhIWUlGVnBuUVBNVjVBZ1N4T3JaaHJnV0NjZGxqaVVYcmVnTUM2b08ybzA0ZlQ4UjZ5ZU02RHRkSHV6SzVaak5Bb3h0S1ZZclE?oc=5",
+       "source": "The Times Of Central Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.batteries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Canada blocks Chinese purchase of Argentina lithium mine",
+     "summary": "Ottawa rejected a Chinese property firm's bid for control of an Argentine lithium mine held by a Canadian developer after security review; single source.",
+     "what": "Canada rejected the deal after review.",
+     "why": "Critical-mineral security.",
+     "next": "Further reviews.",
+     "importance": 2,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "Canada",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "8b66fc066d9995e7",
+       "url": "https://asia.nikkei.com/business/materials/canada-blocks-chinese-deal-for-argentina-lithium-mine-after-review",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.energy-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Modi proposes clean cooking and grid supply-chain partnerships at G20",
+     "summary": "Modi urged clean cooking partnership, grid equipment supply chains and critical-mineral recycling centres, highlighting seafarers in energy security.",
+     "what": "Speech at G20 session on energy abundance.",
+     "why": "India positions on Global South energy.",
+     "next": "G20 follow-up.",
+     "importance": 2,
+     "event_type": "GOVERNMENT_STATEMENT",
+     "entities": [
+      "Narendra Modi"
+     ],
+     "evidence": [
+      {
+       "item_id": "5cf2ebad3670acdf",
+       "url": "https://indianexpress.com/article/india/pm-narendra-modi-g20-summit-energy-security-ai-proposals-11007435/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Goldman expects Hormuz-bypass pipeline capacity up 4m bpd by 2028",
+     "summary": "Goldman Sachs says bypass pipeline capacity will rise nearly 4m bpd by end-2028, reaching 80% of Gulf export volumes; Russia also found buyers for diesel the US refused.",
+     "what": "Goldman note on post-Hormuz energy investment boom.",
+     "why": "Signals structural shift in export routes.",
+     "next": "Project announcements.",
+     "importance": 3,
+     "event_type": "ANALYST_FORECAST",
+     "entities": [
+      "Goldman Sachs"
+     ],
+     "evidence": [
+      {
+       "item_id": "596b0638c719f659",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html",
+       "source": "OilPrice.com"
+      },
+      {
+       "item_id": "3840488c74e018ec",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Finds-New-Buyers-for-Diesel-Rejected-by-the-US.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "ERCOT presents data-centre demand audit to Texas PUC on 17 Dec",
+  "OFAC mechanisms for sanctioned tankers"
+ ]
+}

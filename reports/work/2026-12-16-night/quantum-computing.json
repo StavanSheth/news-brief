@@ -1,0 +1,283 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "QuantumCT signs $15M purchase of D-Wave gate-model quantum computer",
+     "summary": "QuantumCT entered a $15M purchase agreement for a D-Wave gate-model quantum computer; the deal is carried by D-Wave and The Quantum Insider.",
+     "what": "QuantumCT agreed to buy a D-Wave gate-model system for $15M.",
+     "why": "It is a priced customer order for D-Wave's gate-model line, beyond its annealing products.",
+     "next": "Delivery timing and site details.",
+     "importance": 4,
+     "event_type": "PARTNERSHIP_OR_DEAL",
+     "entities": [
+      "QuantumCT",
+      "D-Wave"
+     ],
+     "evidence": [
+      {
+       "item_id": "314b5b676304301d",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2NVM3RxcFMxMWFlMWNyOC1XX1NjMGU2SHp1anQxSl94SHp0S1RjVWMwN09zUi1iOWhWMnNfdXR5OHRNQlF3NlVIbE0wek1HRUhYN2xQUFk3MzZGbEdzY0pvTHEwRi1vOXRKWU9lcENnb01QYWYyN2hNTFBUTmhsenlHWGJwU25YMlBKbVFrcjAzSjZCNm9jdTJtXzEycW8tXzRTOGJJV1NjX09Q?oc=5",
+       "source": "D-Wave Quantum"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Quantinuum puts $40M into photonics supplier Monarch Quantum",
+     "summary": "Monarch Quantum took $40M in convertible notes from Quantinuum, with an option for $20M more, lifting total growth capital to $95M. Funds scale Quantum Light Engines production.",
+     "what": "Quantinuum invested $40M in Monarch Quantum, a US integrated-photonics maker.",
+     "why": "Ties a leading trapped-ion player to a photonics supply chain for computing, sensing and networking.",
+     "next": "Whether the $20M option is exercised.",
+     "importance": 3,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Quantinuum",
+      "Monarch Quantum"
+     ],
+     "evidence": [
+      {
+       "item_id": "8d9c5c7187668cd1",
+       "url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Thin-film lithium niobate source gives reconfigurable, high-purity photon pairs",
+     "summary": "An arXiv preprint demonstrates a Type-II SPDC photon-pair source in thin-film lithium niobate offering pure, separated photons at a chosen wavelength.",
+     "what": "Birefringence used as a resource for an integrated photon-pair source.",
+     "why": "Addresses the trade-off between purity, indistinguishability and separation in integrated photonic sources.",
+     "next": "Independent replication and scaling.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "8ea7a0927ef1a8a9",
+       "url": "https://arxiv.org/abs/2612.23429",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Classically trained quantum generative models proposed for 100-qubit spin thermometry",
+     "summary": "A preprint trains an IQP-circuit-based generative model classically via a closed-form relation, then deploys it on 100-qubit processors.",
+     "what": "Quantum generative model trained efficiently in total variation distance on spin-ensemble distributions.",
+     "why": "Avoids costly on-device training for large processors.",
+     "next": "Hardware demonstration.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "28450e82fc8551d9",
+       "url": "https://arxiv.org/abs/2612.23165",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ancilla-free log-depth circuits for mutually unbiased bases and classical shadows",
+     "summary": "Preprint builds exact Clifford circuits measuring complete n-qubit MUB sets at logarithmic depth with O(n log n) gates; depth is at most 614 on 10^6 qubits.",
+     "what": "New circuit construction using finite-field Fourier transforms.",
+     "why": "Shallow measurement circuits make classical-shadow protocols more practical.",
+     "next": "Tests under restricted connectivity.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "b40e2ae1f7e7d7ca",
+       "url": "https://arxiv.org/abs/2612.23172",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "PACS synthesizes Clifford circuits directly for a target device's connectivity",
+     "summary": "Preprint presents architecture-aware Clifford synthesis from tableaus, avoiding the extra CNOTs added by post-hoc routing.",
+     "what": "Pairwise Architecture-aware Clifford Synthesis algorithm.",
+     "why": "Fewer CNOTs reduce errors on current hardware.",
+     "next": "Benchmarks against routed baselines.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "85cd481f5523801a",
+       "url": "https://arxiv.org/abs/2612.23349",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Learning environmental memory from short simulator runs to forecast long-time dynamics",
+     "summary": "Preprint proposes learning environmental memory from short-time quantum-simulator data, then classically forecasting local dynamics to much longer times despite noise.",
+     "what": "Forecasting method for open quantum dynamics.",
+     "why": "Works around noise limits on simulator evolution time.",
+     "next": "Experimental validation.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "d3ecb9e966888f41",
+       "url": "https://arxiv.org/abs/2612.23226",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "QMill joins IQM-led FabriQ consortium building 150-qubit UK testbed",
+     "summary": "Finnish QMill set up a UK subsidiary and joined FabriQ under the ProQure programme. The 150-qubit superconducting testbed is led by IQM at Edinburgh's EPCC and will be evaluated by the NQCC.",
+     "what": "QMill will contribute quantum-safe cryptography and optimisation applications.",
+     "why": "Shows the UK government-backed testbed gaining partners and independent evaluation.",
+     "next": "Testbed build milestones and NQCC evaluation.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP_OR_DEAL",
+     "entities": [
+      "QMill",
+      "IQM",
+      "NQCC",
+      "EPCC"
+     ],
+     "evidence": [
+      {
+       "item_id": "c14f6452c93e92fd",
+       "url": "https://thequantuminsider.com/2026/12/15/qmill-joins-uk-quantum-consortium-fabriq/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Tighter phase-error bound for finite-key decoy-state BB84",
+     "summary": "Preprint jointly treats single-photon detection and error counts to tighten the phase-error bound, aimed at free-space and mobile QKD links.",
+     "what": "Joint finite-statistics approach to phase-error estimation.",
+     "why": "Less conservatism raises key rates on short, lossy links.",
+     "next": "Key-rate comparisons in field links.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "5fbf2e928675e052",
+       "url": "https://arxiv.org/abs/2612.23530",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum finite element method proposed for 3D fracture-flow Poisson problems",
+     "summary": "Preprint applies a quantum finite element method to ill-conditioned linear systems from multiscale fractured-rock discretizations.",
+     "what": "Quantum solver for the 3D heterogeneous Poisson equation.",
+     "why": "Targets geoscience problems such as leakage risk and permeability.",
+     "next": "Resource estimates versus classical solvers.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "61dbd58e64005795",
+       "url": "https://arxiv.org/abs/2612.23397",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Entanglement formation cost under restricted communication proved in infinite dimensions",
+     "summary": "Preprint proves the entanglement formation cost under local operations and negligible communication equals the regularized entanglement of purification for infinite-dimensional states with finite entropy on one side.",
+     "what": "Theoretical result extending LOCC-style formation cost.",
+     "why": "Removes the free-communication assumption for continuous-variable systems.",
+     "next": "Follow-up on operational consequences.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c3f87fdc636f885",
+       "url": "https://arxiv.org/abs/2612.23230",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "QuantumCT / D-Wave delivery details after the $15M gate-model agreement",
+  "FabriQ 150-qubit testbed progress and NQCC evaluation"
+ ]
+}

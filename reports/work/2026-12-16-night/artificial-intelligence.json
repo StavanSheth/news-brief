@@ -1,0 +1,502 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google DeepMind releases Gemini Decision 2, a probability-scoring decision model",
+     "summary": "Gemini Decision 2 returns probability scores for fixed options in one step, priced at $0.10 per 1M input tokens, via the Gemini Decisions API. Single source: a web search found only the earlier Decision 1.",
+     "what": "DeepMind says the model is frontier on the Artificial Analysis Decision Index and faster than Decision 1.",
+     "why": "Decision models replace token-by-token generation for classification-style tasks at low cost.",
+     "next": "Independent Decision Index results.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google DeepMind",
+      "Gemini Decision 2"
+     ],
+     "evidence": [
+      {
+       "item_id": "5efddc4eda891ef0",
+       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+       "source": "Google DeepMind"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "DeepMind launches Lyria 4 music model that plans songs and edits single sections",
+     "summary": "Lyria 4 plans a song before generating, builds around user recordings and lets users change one section or instrument. It rolls out in Google Flow Music.",
+     "what": "New music generation model positioned as a studio collaborator.",
+     "why": "Moves AI music from one-shot clips to iterative co-production.",
+     "next": "Wider rollout and creator reception.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google DeepMind",
+      "Lyria 4"
+     ],
+     "evidence": [
+      {
+       "item_id": "6b2e7b3a5c370fec",
+       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+       "source": "Google DeepMind"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gemini 4 in Antigravity used by scientists across biology, chemistry and materials",
+     "summary": "Google shared case studies of researchers using Gemini models in its Antigravity agent platform beyond computational fields.",
+     "what": "Case studies of agentic workflows in science.",
+     "why": "Shows agent platforms spreading into lab-adjacent research.",
+     "next": "Measured research outcomes.",
+     "importance": 2,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Google",
+      "Gemini 4",
+      "Antigravity"
+     ],
+     "evidence": [
+      {
+       "item_id": "d479c9a88cf52121",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+       "source": "Google AI Blog"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bedrock adds Claude Haiku 5.5 with India in-country cross-Region inference",
+     "summary": "Amazon Bedrock now processes Claude Haiku 5.5 requests inside India via Mumbai and Hyderabad, for data-residency needs.",
+     "what": "India geographic cross-Region inference for Haiku 5.5.",
+     "why": "Lets regulated Indian firms and public bodies use the model while keeping data local.",
+     "next": "More models in India regions.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon Bedrock",
+      "Anthropic",
+      "Claude Haiku 5.5"
+     ],
+     "evidence": [
+      {
+       "item_id": "566801c56bad5a6a",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": {
+      "id": "bedrock-claude-regional",
+      "title": "Bedrock regional Claude inference",
+      "before": "15 Dec: Bedrock adds in-region Claude Sonnet 5.5 and Haiku 5.5 in London",
+      "today": "Haiku 5.5 added for India in-country inference",
+      "next": "Further regions"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NVIDIA and Kumo release tabular language model for in-context table prediction",
+     "summary": "Kumo-Labs TLP pairs a tabular foundation-model encoder with an LLM, takes a table plus text descriptions and was pre-trained on synthetic data only. Descriptions reduced the example rows needed.",
+     "what": "Multimodal LLM for predictions on tabular data.",
+     "why": "Column descriptions cut labelled-data needs for tabular prediction.",
+     "next": "Third-party benchmarks.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "NVIDIA",
+      "Kumo"
+     ],
+     "evidence": [
+      {
+       "item_id": "470c3da240f30e89",
+       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Meta launches Muse agent in India on iOS after blocking rival agents on WhatsApp",
+     "summary": "Muse reaches India, WhatsApp's largest market (500M+ users), three months after its US debut, with Android to follow. It connects to Gmail, Drive, GitHub, Canva and others, days after rivals Instinct and Twin were cut off.",
+     "what": "Meta rolled out its AI agent in India, iOS first.",
+     "why": "Meta controls WhatsApp access while competing with agents like Google's Gemini Agent.",
+     "next": "Android rollout and regulatory reaction to the rival block.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Meta",
+      "Muse",
+      "WhatsApp"
+     ],
+     "evidence": [
+      {
+       "item_id": "559b11a7864c0881",
+       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "2adfae5628335d38",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEtEaUFFM3NXdGZPdGNPVjBWMXo3YnkyNnFWWjlUcE5kWVp3bTlDTXhha2xvay1yanRlTnJleVdoRV82V2ZnSTdEeXJDUzJ5V2JJQ0JtdlZhSWZwT2M0b0YwNHBDQWc0THI1aWUwckpvSnFNY1lCNzJ5NGZFd0hZSVFiTkhLSk9LLWdFSg?oc=5",
+       "source": "TipRanks"
+      }
+     ],
+     "thread": {
+      "id": "meta-muse-vs-gemini-agent",
+      "title": "Meta Muse vs Gemini Agent",
+      "before": "15 Dec: Google updates Gemini Agent, aimed at Meta's Muse (35M downloads)",
+      "today": "Muse launches in India",
+      "next": "Android launch"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "OpenAI: gap between typical and frontier firms in AI use widened to 8.1x",
+     "summary": "OpenAI says typical firms more than doubled AI usage in 2026, while the gap to top-10% firms grew from 4.9x in May to 8.1x in November. Agent use to operate software is 7x as common at frontier firms. Single source (OpenAI's own data).",
+     "what": "OpenAI enterprise usage report.",
+     "why": "Indicates adoption is concentrating in a few firms.",
+     "next": "Independent adoption data.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "297804c941d40c1c",
+       "url": "https://openai.com/index/enterprise-ai-in-2027",
+       "source": "OpenAI News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "GitHub says Copilot Fusion used 41% less energy than runner-up on Terminal-Bench 4.1",
+     "summary": "A GitHub and Microsoft AI for Good Lab analysis estimates Copilot Fusion used 41% less energy per attempt than the runner-up. Vendor-authored.",
+     "what": "Energy-per-attempt comparison for coding agents.",
+     "why": "Energy cost becomes a competitive metric for coding agents.",
+     "next": "Independent replication.",
+     "importance": 2,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "GitHub",
+      "Microsoft AI for Good Lab"
+     ],
+     "evidence": [
+      {
+       "item_id": "e1430ad15c8a9c93",
+       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+       "source": "GitHub Blog"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "A2X-MultiLabel benchmark and guard models target agent-to-agent traffic",
+     "summary": "A preprint introduces a multi-label benchmark of agent-to-agent conversations covering privacy, behavioral integrity and coordination failures, plus guard models.",
+     "what": "Safety guards for inter-agent messages.",
+     "why": "Existing guards judge isolated messages against fixed harm taxonomies.",
+     "next": "Adoption by agent platforms.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "e726bdf2aefc53af",
+       "url": "https://arxiv.org/abs/2612.23324",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-regulation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Four states sue nine AI firms over 'catastrophic' risks",
+     "summary": "Rhode Island, Kentucky, New Mexico and New Hampshire filed a federal suit against Anthropic, Google, OpenAI, Meta, SpaceX and Chinese AI firms. It alleges the technology is advancing beyond firms' ability to control or deploy it safely, citing biological security and banking.",
+     "what": "Bipartisan attorneys general sue nine AI companies, seeking more safety measures before release.",
+     "why": "First multistate litigation targeting frontier-model risk directly.",
+     "next": "Company responses and any injunction request.",
+     "importance": 4,
+     "event_type": "LEGAL_OR_LITIGATION",
+     "entities": [
+      "Anthropic",
+      "Google",
+      "OpenAI",
+      "Meta",
+      "SpaceX"
+     ],
+     "evidence": [
+      {
+       "item_id": "432250d5f7f940cd",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "4dd677a7e6dd731b",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHl2Ni0ydGFEZW81RHFOQUZlNno0cWZUdzFNZXU0ajdFbkxBc0Z4bm5NZUFLQzlVdUIxX2ZNaXFuaUxiZS1rQjVLak1RUkd0ZlhFT0NqaThBalVoazctZGpmNmc0NXM4aVpmVGZBUEk2VzNQYU41bDlJZ0U3SkJRZFN5aXpxRG5FTzNqMG0tbG1IMG5LT05keUFxZ2FIN0l4c0tORW83bGw4enRUa0ZDcEI5TjRRWGE2RFl5a2NQUWEzcVJZUXF4c0R3djY4Z1ZvSzZFMm9kN0pwTE4x?oc=5",
+       "source": "News4JAX"
+      }
+     ],
+     "thread": {
+      "id": "ai-guardrails-debate",
+      "title": "AI guardrails debate",
+      "before": "14 Dec: Microsoft's Brad Smith urges Congress to pass AI safety law by midyear",
+      "today": "States sue nine AI firms over safety",
+      "next": "Court filings"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia halts China shipments of several AI chips that meet US export rules",
+     "summary": "Sources told Reuters Nvidia stopped shipping several AI chips to China even though they comply with US export rules; the report is carried by Reuters-syndicated outlets.",
+     "what": "Nvidia paused China shipments of multiple compliant chips.",
+     "why": "Cuts China revenue and affects Chinese buyers' access to compliant accelerators.",
+     "next": "Nvidia confirmation and which products are affected.",
+     "importance": 4,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Nvidia",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "22acc9729c2ff6f7",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZF9rYTB1dFB4ekJsWUJLcEhPT0hucDEtZVBrTjhPdW0tYnZ3cENZMVltVHBHMDF5eEs4alhpVGNtZVJtOE4zUDBxYV9tc0cyVHF2cXRlT0pJZmtrUlBCdUExNHk4S1FBZU5DVjZLQWl5UHhyVnJwUlk1TGlUUzNVc3VhbTRGQ0lCWE0wNnhvZ0g1R3haekc4azN2OUpNQzBsREl3MFNYMG92VnNzbGdNM3RPNU15b2ltT2VF?oc=5",
+       "source": "Jamaica Gleaner (Reuters)"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Perimeter Compute raises $41M for mini data centers in existing buildings",
+     "summary": "The startup uses spare electrical capacity in offices, hotels and warehouses to deploy small data centers, avoiding local permitting and grid limits.",
+     "what": "$41M funding round.",
+     "why": "Targets power and zoning barriers to data-center build-out.",
+     "next": "First site deployments.",
+     "importance": 2,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Perimeter Compute"
+     ],
+     "evidence": [
+      {
+       "item_id": "d7a4064fa7ab6927",
+       "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cyera raises $1B at $20B valuation, taking 2026 funding to $2.4B",
+     "summary": "The data-security startup's round brings its 2026 total to $2.4 billion, per CTech and MLQ.ai.",
+     "what": "$1B round at $20B valuation.",
+     "why": "Shows continued large AI-adjacent security rounds.",
+     "next": "Use of proceeds.",
+     "importance": 3,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Cyera"
+     ],
+     "evidence": [
+      {
+       "item_id": "53c3c5bb1d2f3a9b",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZeUN0UGFtMXl0NVg4aWVkWDl2SXZ4THZyY3AyZlFFRXk4LWZjR05WT3ByUGtGd3BwUmdNeF9ONGRsRkdvdkRrN1ZQdHM1S3I4eHZESHJnMVZFeWpORkppZktFR19iNHBu?oc=5",
+       "source": "CTech"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Indian AI startups Aktoria Robotics and Kello raise seed rounds",
+     "summary": "Aktoria Robotics raised $6M led by Accel; Kello raised $3.7M led by Peak XV.",
+     "what": "Two seed rounds.",
+     "why": "Early-stage backing from top Indian funds.",
+     "next": "Product launches.",
+     "importance": 2,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Aktoria Robotics",
+      "Accel",
+      "Kello",
+      "Peak XV"
+     ],
+     "evidence": [
+      {
+       "item_id": "47e1801601695b2e",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORU41ZTloMHRobFl4elgxRFduSnBnUWRBb3VySEN6QUxEeHlrM0JxZDZuUHBLTWJrV19wdGRSRENJdHJwdU9FU29BbkFBQ2wxRURHQmszbkxoZnYzTzg3VzA3R1pLc1BySEhqNTRHNTA0dGgtSkJZV1ppWGxQeXI3Q3d5MEN5cmpuUkY0WnZEUGF0U21jeWxlVTJheGJSTzBJakZKQ2REbjRNTDdQN1E4N3FqQ3VvRGU5enMxcmk3M1IxUGZL0gHKAUFVX3lxTE5uU2dFdmdFSXVFX1NaX1lCLWM1eGE0aHBIcVI2YjE2NWUxVjREVWhiVnBObE1oVl9fRm1RQUVicGp4ZXRaSTN5N0k4NmxlY3pyY2pXMDhWSU9xOURYb2NPN25SUnFQaVZndEw4T2MzMEtqX0NIRk91STRsQUZiZ3I1dlFHZFBnckUtRHR5ZzczSF8wQU1fYXNqbDI1a3F1c3FaN21WLTFXWTQxMnpLQ2dyRHhpSWxiQjZyODk3NW5EWmo5U0t6RjBqbkE?oc=5",
+       "source": "ET Entrepreneur"
+      },
+      {
+       "item_id": "643de78d2ab52945",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR2E1aXhzcVN5MUw5RWRPZ3Y2N1dRU1k1VFFSdzROVzJxZnFtdlVBNkVMZ2Ric3VNX2F2SHBDSXdkclBaVWRRUzRzMlJVelpDb054dE5ES2JwZVNLYTJFbEN2X1BNT1JBcHI1Wm9QY0FmMnR5TWtNTWRJMVpvdkpERjBzS2xaNlRRcUktOTdLMll5LW5oWG43bUM2MFN3SHZqaGZYNFRQbzAtNjlrSEstT09wM3FzcHN4THZjVtIBwgFBVV95cUxPbV9zTjVvOG04RVZTdEc0UHZzcW9XXzZYTlFSNnd5Tlg5aGZKa0VSREs4aUtiSzM4Rzk2V3BoMEloc2RJdnprXzZyU1dSNE0zUHczNVloaWl1R0YwUTRoeTlvV3FTWUR6N1dXTWdGMll4enBKTTZpMzBEbDdmTURCaWh6UG5iS2RwZm82TGlyVS1oaTR3Ujl2aEp1dzNfNHBzWjRaSV9xRmEyYmtjQUZNbk9ycmh6ZklsM0U5eU9lVndhdw?oc=5",
+       "source": "ET Entrepreneur"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SPECTER3 embeddings released for scientific papers and patents at 270M to 4B parameters",
+     "summary": "SPECTER3 is a family of embedding models at 270M, 0.6B and 4B parameters, with SPECTER-Bench covering 54 test tasks, as successor to the 2023 SPECTER2.",
+     "what": "New LLM-era scientific-document embedding family.",
+     "why": "Updates a widely used literature-search baseline.",
+     "next": "Adoption versus SPECTER2.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "SPECTER3"
+     ],
+     "evidence": [
+      {
+       "item_id": "ebc53e2e57d9d187",
+       "url": "https://arxiv.org/abs/2612.23488",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Study finds preference leaderboards hide why users prefer responses",
+     "summary": "A paper examines the criteria behind binary preference judgments across three LLM use cases and argues rankings lose interpretability and validity.",
+     "what": "Use-case-specific criteria proposed for preference leaderboards.",
+     "why": "Questions the validity of rankings used to compare models.",
+     "next": "Leaderboard operator response.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "a9ad523e9446fbb2",
+       "url": "https://arxiv.org/abs/2612.23694",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": {
+      "id": "ai-benchmark-trust",
+      "title": "Benchmark trust",
+      "before": "15 Dec: Copula analysis finds benchmark agreement collapses among top LLMs",
+      "today": "Paper questions preference-leaderboard validity",
+      "next": "More evaluation critiques"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "South Korea's three free national AI chatbots go live",
+     "summary": "Three homegrown chatbots launched Tuesday under the 'AI for All' initiative, free for citizens; about half of South Koreans already use generative AI.",
+     "what": "Government-backed free chatbots for each life stage.",
+     "why": "A state-subsidised alternative to US models.",
+     "next": "Uptake numbers.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "South Korea",
+      "Bae Kyung-hoon"
+     ],
+     "evidence": [
+      {
+       "item_id": "b08f22ab3c6af842",
+       "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": {
+      "id": "korea-ai-for-all",
+      "title": "Korea AI for All",
+      "before": "15 Dec: South Korea launches three free homegrown chatbots",
+      "today": "DW covers the launch",
+      "next": "Uptake"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-WsdgTvE8N4A",
+   "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+   "channel": "Two Minute Papers",
+   "title": "DeepSeek's New AI: This Is Where It Gets Insane",
+   "transcript_state": "available",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "points": [
+    "New DeepSeek model, called DeepSeek 4.1 Flash 1214, is the first trained specifically for computer use, seeing the screen and driving apps like Photoshop and Blender.",
+    "Parallel tool calling lets it fire independent web searches and file reads at once, so wait time equals the slowest call.",
+    "It is much faster than the October version at similar output length.",
+    "Discusses recursive self-improvement and the need for strong oversight."
+   ]
+  },
+  {
+   "item_id": "yt-OvlxQGTuwow",
+   "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+   "channel": "Two Minute Papers",
+   "title": "OpenAI's GPT 6.3 Astra Is Getting Harder To Control",
+   "transcript_state": "unavailable",
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "points": [
+    "Transcript unavailable; the description links the GPT 6.3 Astra system card.",
+    "Title says the model is getting harder to control."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Court filings in the four-state lawsuit against nine AI firms",
+  "Nvidia confirmation of paused China shipments",
+  "Meta Muse Android launch in India"
+ ]
+}

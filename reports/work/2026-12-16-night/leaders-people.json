@@ -1,0 +1,333 @@
+{
+ "domain": "leaders-people",
+ "micro_topics": [
+  {
+   "micro_topic": "leaders-people.statements",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Woolworths says online shopping will not return until 2027",
+     "summary": "After two cyber-attacks Woolworths says websites and supplier delivery systems stay down into the new year; a court injunction was granted over potentially exposed data.",
+     "what": "Company statement of extended outage.",
+     "why": "Empty shelves and supplier disruption in Australia.",
+     "next": "Restoration progress and injunction.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Woolworths"
+     ],
+     "evidence": [
+      {
+       "item_id": "1d4bf704f89bfd59",
+       "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology"
+      },
+      {
+       "item_id": "22252b9e048a9909",
+       "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "4f2db08f3fdf0260",
+       "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Woolworths cyberattack",
+      "before": "15 Dec: cyberattack leaves shelves empty; A$180M in sales hit",
+      "today": "Online shopping delayed until 2027",
+      "next": "Restoration and legal action"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Canada and Brazil launch bilateral free trade negotiations",
+     "summary": "Canada, Mexico and Brazil also launched a new cooperation framework.",
+     "what": "Announcement.",
+     "why": "Trade diversification.",
+     "next": "Negotiation rounds.",
+     "importance": 3,
+     "event_type": "TRADE_AGREEMENT",
+     "entities": [
+      "Canada",
+      "Brazil"
+     ],
+     "evidence": [
+      {
+       "item_id": "29d395c315efd53f",
+       "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "NSW Minerals Council calls Bowdens silver mine rejection 'rogue'",
+     "summary": "Planning commission rejection criticised as a deterrent to investment.",
+     "what": "Industry statement.",
+     "why": "Investment signal.",
+     "next": "Appeal.",
+     "importance": 2,
+     "event_type": "GOVERNMENT_STATEMENT",
+     "entities": [
+      "NSW Minerals Council"
+     ],
+     "evidence": [
+      {
+       "item_id": "28f8b1c0aca0f3e1",
+       "url": "https://www.abc.net.au/news/2026-12-15/bowdens-ipc-decision-slammed-by-minerals-council/107500732",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "b09b5a84b968df3a",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.researchers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI claims it solved another million-dollar math problem (Beal's conjecture)",
+     "summary": "ET Tech says OpenAI's proof was translated into Lean but is unverified; single source, web search found no confirmation of a December claim.",
+     "what": "Claim of Beal's conjecture proof.",
+     "why": "Would be a major AI math result.",
+     "next": "Independent verification.",
+     "importance": 3,
+     "event_type": "RESEARCH_CLAIM",
+     "entities": [
+      "OpenAI",
+      "Andrew Sutherland"
+     ],
+     "evidence": [
+      {
+       "item_id": "cb8f0611b987ac59",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-it-has-solved-another-million-dollar-math-problem/articleshow/136775801.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "lean-proofs-verification",
+      "title": "AI Lean proof verification",
+      "before": "15 Dec: MIT's Sutherland verifies 15 Lean proof projects",
+      "today": "OpenAI claims another proof",
+      "next": "Verification by mathematicians"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.appointments",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Kraft Heinz CEO Steve Cahillane named Chair",
+     "summary": "Company announced the board chair appointment, carried by three outlets.",
+     "what": "Chair appointment.",
+     "why": "Combines CEO and chair roles.",
+     "next": "Board changes.",
+     "importance": 2,
+     "event_type": "EXECUTIVE_APPOINTMENT",
+     "entities": [
+      "Kraft Heinz",
+      "Steve Cahillane"
+     ],
+     "evidence": [
+      {
+       "item_id": "3fc177bdb6efee04",
+       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcG5QcVNaNkZJcUpJVkc4SjVvUnFSczNSWTlmTF9GOGJpVnlFXzJ0SFEwR092NENFeFg1MGhOTjVYZm5aNUZoRGxLZGJ2dnROTlQzWG5Zb2RybjZHeWlOY1l1M1dnaUJfdTFYb09tR19VcWtfaFAxYzh4eWlHNkFYSUNVZGNIclg0cTBORGlJX1RZdHY1V1pDQ0FmQ252ekRMcU5VSjJIVnZXdUcyMUhDeGtzUEthLWh3dDN5VkNocnRzb1dZZnlxYTlXMktjUW9GQ0hUODQwdUlmbkN5Rm5NanFEdVFhbDBKTGV5QlR2YVlUVUQ4RkM1OV8tdHh6QQ?oc=5",
+       "source": "Kraft Heinz"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "CoinDCX elevates COO Mridul Gupta to CEO",
+     "summary": "Sumit Gupta steps back but stays shareholder and board member.",
+     "what": "CEO change.",
+     "why": "Leadership at Indian crypto exchange.",
+     "next": "Strategy.",
+     "importance": 2,
+     "event_type": "EXECUTIVE_APPOINTMENT",
+     "entities": [
+      "CoinDCX",
+      "Mridul Gupta"
+     ],
+     "evidence": [
+      {
+       "item_id": "dbf6a2a9722fb1a6",
+       "url": "https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/",
+       "source": "Inc42"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Israel's new PM Eisenkot stirs regional hopes; Morocco names first ambassador to Israel",
+     "summary": "DW reports reactions to PM Gadi Eisenkot; Al Jazeera profiles Zineb Bentahila and deputy foreign minister Devorah Sharifian Bachar.",
+     "what": "Government and diplomatic appointments.",
+     "why": "Regional diplomacy.",
+     "next": "Government actions.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_APPOINTMENT",
+     "entities": [
+      "Gadi Eisenkot",
+      "Zineb Bentahila"
+     ],
+     "evidence": [
+      {
+       "item_id": "0024121e15ee7d20",
+       "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "ea05337b20d618af",
+       "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "9b22003aa7e7ec74",
+       "url": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "eisenkot-government",
+      "title": "Eisenkot government",
+      "before": "15 Dec: Israel names Iranian-born Bachar deputy foreign minister",
+      "today": "DW on regional reactions",
+      "next": "Policy moves"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.founders",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ex-Sequoia India investors raise $335M Mettle Capital fund",
+     "summary": "Former Peak XV MDs Agrawal, Mittal and Sharma launched a $335M maiden fund backing Indian founders.",
+     "what": "Fund launch.",
+     "why": "Fresh India early-stage capital.",
+     "next": "First investments.",
+     "importance": 3,
+     "event_type": "INVESTMENT_OR_FUNDING",
+     "entities": [
+      "Mettle Capital"
+     ],
+     "evidence": [
+      {
+       "item_id": "68b1db04d1b1808f",
+       "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "dc1433c03ecbc839",
+       "url": "https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/",
+       "source": "Inc42"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.executives",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Xi meets Google, Palantir and OpenAI chiefs at Trump's G20 banquet",
+     "summary": "Tech leaders attended the Mar-a-Lago banquet; SCMP report.",
+     "what": "Banquet attendance.",
+     "why": "Tech-diplomacy channel.",
+     "next": "Follow-ups.",
+     "importance": 2,
+     "event_type": "MEETING",
+     "entities": [
+      "Xi Jinping"
+     ],
+     "evidence": [
+      {
+       "item_id": "9070a52cc55245e2",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3378156/xi-mingles-witkoff-altman-and-pichai-trumps-mar-lago-g20-banquet",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": {
+      "id": "xi-trump-g20",
+      "title": "Xi at Trump G20",
+      "before": "15 Dec: Xi dines with Altman, Pichai and Palantir chief",
+      "today": "SCMP account",
+      "next": "Chip talks"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.departures",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Entire Oklahoma town police force resigns after 70-year-old tasered",
+     "summary": "Town left without local law enforcement.",
+     "what": "Mass resignation.",
+     "why": "Accountability story.",
+     "next": "Coverage by county.",
+     "importance": 2,
+     "event_type": "RESIGNATION",
+     "entities": [
+      "Howe police"
+     ],
+     "evidence": [
+      {
+       "item_id": "7976d40d7d1b3a60",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "07503753b3e8f0d8",
+       "url": "https://www.abc.net.au/news/2026-12-15/howe-oklahoma-police-force-resigns/107501076",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-07CPHWmm988",
+   "url": "https://www.youtube.com/watch?v=07CPHWmm988",
+   "channel": "Dwarkesh Patel",
+   "title": "AI Labs Will Stop Releasing Their Best Models",
+   "transcript_state": "unavailable",
+   "micro_topic": "leaders-people.strategic-decisions",
+   "points": [
+    "Transcript unavailable; only the title is known: argues AI labs will stop releasing their best models."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Independent verification of OpenAI's Beal conjecture claim",
+  "Woolworths restoration timeline"
+ ]
+}
