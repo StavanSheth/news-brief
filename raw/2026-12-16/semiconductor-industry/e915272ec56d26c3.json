@@ -1,0 +1,32 @@
+{
+ "id": "e915272ec56d26c3",
+ "kind": "news",
+ "url": "https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash/",
+ "title": "Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-16T08:01:28+00:00",
+ "fetched_at": "2026-12-16T11:53:46+00:00",
+ "summary": "Reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost. The post Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash appeared first on Semiconductor Engineering .",
+ "text": "Reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost.\nBy Sana Rachidi and Maarten Rosmeulen\nTo meet the growing demand for bit storage capacity, the memory industry continues to add oxide/word-line layers to 3D NAND flash. But higher layer counts come with greater processing complexity and cost.\nZ-pitch scaling offers a way forward: reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost.\nFig. 1: Schematic of a 3D NAND flash gate-all-around (GAA) structure with indication of the z-pitch between adjacent word-lines.\nAt the 2026 International Electron Devices Meeting (2026 IEDM), imec presented two complementary technologies that enable z-pitch scaling without compromising memory operation and reliability:\n- Charge trap layer (CTL) separation using area-selective deposition\n- Controllable airgap integration between the separated charge trap layers\nFig. 2: Schematics of (left) a continuous gate stack and (right) a gate stack with a combined charge trap layer (CTL) cut and airgap (AG) integration approach (as presented at 2026 IEDM).\nThe novel integration approach uses area selective deposition for fully separating and confining the SiN charge trap layer. The integration process relies on the local growth of the charge trap layers from within the 3D NAND memory holes: the SiN layers are selectively grown on top of a thin, conformal high-k (HfO2) or SiN seed layer deposited within recessed word-line regions. As such, the presented self-aligned charge trap layer growth scheme does not depend on critical high-aspect ratio patterning techniques, setting it apart from other approaches. In addition, it enables the co-integration of airgaps to reside locally within the Si-oxide layers, in between the interrupted charge trap layers.\nFig. 3: Structural results for charge trap layer (CTL) separation using area selective deposition (ASD): (a-b) TEM images after separation of the ASD seed liner using SiN (a) or HfO2 (b) seed materials; (c-f) TEM and ESD maps after selective SiN charge trap layer ASD using SiN (c-e) or HfO2 (d-f) seed liners (as presented at 2026 IEDM).\nFig. 4: TEM images (a) after charge trap layer (CTL) confinement and inter-gate spacing (IGS) recess; and (b) following airgap integration (as presented at 2026 IEDM).\nElectrical performance measurements confirm that the proposed charge trap layer separation delivers the anticipated benefits: reduced electrostatic cell-to-cell interference and improved retention. For example, compared to a reference structure with continuous charge trap layer, the threshold voltage (VT) loss improved with 90% after one week programmed state retention at 85°C following 100 program/erase cycles – demonstrating reduced retention loss. The results were obtained on a 5-word-line test vehicle with 30nm z-pitch, used for both confined and reference structures. Importantly, the presented approach also preserves the programming performance, a remarkable achievement that could be attributed to the enabling role of the wrap-around high-k seed liner.\nFig. 5: Experimental results from retention tests at 85°C for continuous charge trap layer (CTL) and high-k liner charge trap cut (CTC) cells (as presented at 2026 IEDM).\nIntegrating airgaps between the separated charge trap layers further reduced the electrostatic cell-to-cell interference, indicating stronger gate control than in a structure without airgaps.\nBy enabling physical separation of the charge trap layers together with airgap integration, the presented approach holds promise as a scalable solution for the z-pitch scaling challenges of future 3D NAND technologies, potentially enabling z-pitch scaling from 40nm down to ~20nm pitch.\nThe results were presented in the 2026 IEDM paper ‘Self-aligned charge-trap-layer confinement by area-selective-deposition and airgap co-integration for improved retention and cell interference in 30nm z-pitch 3D-NAND,’ by S. Rachidi et al.\nFurther reading: https://www.imec-int.com/en/articles/unlocking-z-pitch-scaling-next-generation-3d-nand-flash\nMaarten Rosmeulen is program director of the Storage Memory Program at imec. Rosmeulen received his M.Sc. degree in physics in 1993 and his M.Sc. degree in physics of micro-electronics and materials science in 1994, both from the KU Leuven, Belgium. In 2005, he received his Ph.D. in electrical engineering from the KU Leuven. Since then, he has been with imec, in Leuven, Belgium, where he has been active as an R&D engineer in process integration, semiconductor device design, and electrical device characterization for multiple internal and external projects. In 2009 he became a project leader in developing GaN-on-silicon light emitting diodes (LEDs). In 2014 he became the team leader of the pixel design and testing team and has been responsible for the development of CMOS image sensor (CIS) technologies. In 2019 he became the program director of the storage memory program, the position he holds today.",
+ "text_kind": "full",
+ "content_hash": "80ed85f245aa4c96",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.memory",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "startups-venture-capital",
+   "micro_topic": "startups-venture-capital.seed-series-rounds",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

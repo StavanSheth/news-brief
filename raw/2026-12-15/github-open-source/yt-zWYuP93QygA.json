@@ -1,0 +1,18 @@
+{
+ "id": "yt-zWYuP93QygA",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=zWYuP93QygA",
+ "title": "Green AI Factory: More Tokens per Watt with Multi Cluster Controller with HAMi GPU S... - K. Shimizu",
+ "source_id": "yt-UCfX55Sx5hEFjoC3cNs6mCUQ",
+ "source": "The Linux Foundation",
+ "tier": 3,
+ "domain": "github-open-source",
+ "published_at": "2026-12-15T22:55:00+00:00",
+ "fetched_at": "2026-12-16T11:54:33+00:00",
+ "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nGreen AI Factory: More Tokens per Watt with Multi Cluster Controller with HAMi GPU Slicing - Kenji Shimizu, Midokura Japan\n\nA Physical AI pipeline is a loop, not just a job: simulate, keep what worked, retrain, redeploy, measure success rates. The workloads inside it are wildly diverse: simulation in parallel worlds takes every GPU it can get, training queues and finishes, inference must never be interrupted. No one scheduler, accelerator, or datacenter suits them all.\n\nWe built a multi-datacenter AI workload router on existing CNCF projects. One CRD, PlacementRequest, takes fourteen workload types, scores clusters on load, carbon, power, latency and locality, sending batch to MultiKueue, services to Karmada. AI systems are increasingly judged on tokens per watt, yet nearly every multi-cluster scheduler places by utilization alone — which hardly separates one cluster from another in a busy fleet, while energy does.\n\nEfficiency also means not wasting the cards you own, and being ready for the next. HAMi slices an accelerator by memory and compute, keeping tenants that share a card inside their budget. Our upstream AMD Instinct support for HAMi — per-pod memory limits and CU partitioning — shows HAMi's extensible device architecture carries across vendors.\n\nLive demo on five clusters and a GPU.",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "2356ca016638c2ae",
+ "countries": []
+}

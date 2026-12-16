@@ -1,0 +1,34 @@
+{
+ "id": "d66242eff0e088dc",
+ "kind": "news",
+ "url": "https://thequantuminsider.com/2026/12/16/sonicium-quantum-lab-technical-paper-quantum-randomness-service/",
+ "title": "Sonicium Publishes Technical Paper on Its Cloud Quantum Randomness Service",
+ "source_id": "quantum-insider",
+ "source": "The Quantum Insider",
+ "tier": 3,
+ "published_at": "2026-12-16T09:39:22+00:00",
+ "fetched_at": "2026-12-16T11:53:46+00:00",
+ "summary": "Insider Brief Sonicium Quantum Lab has published an open arXiv preprint documenting the technical methods behind its cloud quantum randomness service, Sonicium Entropy. The paper reports entropy assessments on IBM Heron processors, including 0.853 bits per sample on ibm_marrakesh and a median of 0.839 bits per sample across 135 channels on ibm_fez. The authors report […]",
+ "text": "Sonicium Publishes Technical Paper on Its Cloud Quantum Randomness Service\nInsider Brief\n- Sonicium Quantum Lab has published an open arXiv preprint documenting the technical methods behind its cloud quantum randomness service, Sonicium Entropy.\n- The paper reports entropy assessments on IBM Heron processors, including 0.853 bits per sample on ibm_marrakesh and a median of 0.839 bits per sample across 135 channels on ibm_fez.\n- The authors report that each 384-bit seed carries at least 383.7 bits of min-entropy under the paper’s stated assumptions, alongside service tests covering more than 24,000 requests.\nPRESS RELEASE — Sonicium Quantum Lab Ltd., a quantum computing research company based in Dhaka, Bangladesh, has published the full technical account behind Sonicium Entropy, its quantum randomness service, as an open preprint on arXiv. The paper, “From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware” (arXiv:2612.06168, quant-ph), was posted on December 3, 2026.\nStrong encryption depends on unpredictable random numbers. Sonicium Entropy measures qubits on cloud quantum hardware, conditions the readout and uses it to seed standard NIST SP 800-90A random bit generators, so that organizations can draw quantum-seeded randomness through an API. The new paper follows the entropy step by step, from the qubit to the seed, and states at each stage what is measured, what is assumed and what it costs.\nKey results reported in the paper include:\n- NIST SP 800-90B entropy assessments on IBM Heron processors: 0.853 bits per sample on ibm_marrakesh, and a median of 0.839 bits per sample across 135 channels on ibm_fez in a pre-registered assessment.\n- A finding that published device calibration data does not predict the bias of individual qubits, which is why the method credits entropy per backend on held-out data.\n- A derived bound showing that each 384-bit seed carries at least 383.7 bits of min-entropy under the paper’s stated assumptions, above the 256 bits needed to seed an AES-256 CTR-DRBG.\n- Service tests across more than 24,000 requests covering reseeding and refusal behavior, with signed ledgers that reject unauthorized rewrites of the record.\n“Every encryption key is only as strong as the randomness behind it,” said Hussain Billah, Chairman and Chief Scientist of Sonicium Quantum Lab Ltd. “In this paper we show, step by step, how a qubit measurement on cloud quantum hardware becomes a seed that a standard cryptographic generator can rely on. We published the full method openly so that banks, internet providers and security teams can check the work for themselves.”\nThe 23-page paper, with 8 figures and 16 tables, is authored by Hussain Billah, Nasrullah Masud and Md Murad Hossain Sarker. It is available at https://arxiv.org/abs/2612.06168. More information on the service is available at https://soniciumentropy.com.\nYou're in. Check your inbox for a welcome email.\nKeep track of everything going on in the Quantum Technology Market. In one place.\nMohib Ur Rehman\nGet the latest research, company news, and market intelligence every week.\nMENTIONED IN THE ARTICLE\nSonicium Quantum Lab is a technology company focused on democratizing quantum computing access. It offers a quantum cloud computing platform aiming to simplify quantum workflows for users without deep quantum-mechanics expertise.\nIBM is an iconic technology pioneer founded in 1911 as the Computing-Tabulating-Recording Company and officially renamed International Business Machines Corporation in 1924. Beyond foundational computing, IBM possesses a deep legacy in aerospace and defense from building the guidance computers and Instrument Unit for NASA's historic Apollo missions to partnering with Airbus on CIMON, the first AI assistant on the ISS.",
+ "text_kind": "full",
+ "content_hash": "9b460ac7e57b75c5",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "startups-venture-capital",
+   "micro_topic": "startups-venture-capital.seed-series-rounds",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "BD"
+ ]
+}
