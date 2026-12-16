@@ -1,0 +1,26 @@
+{
+ "id": "f6e1067d0373dea2",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.23385",
+ "title": "An autoformalization of Haar measure tools in quantum information using Lean",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-16T05:00:00+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "arXiv:2612.23385v1 Announce Type: new Abstract: We present a Lean 4 library that formalizes the framework for performing integrals over Haar random unitaries. We formalize the core mathematical foundation of Schur-Weyl duality and its application to Weingarten calculus. In particular, Haar averages under conjugation by tensor powers of random unitaries admit an expansion in terms of permutation operators. These calculations involve $k!$ permutation operators acting on a tensor product space of dimension $d^k$, making higher-order calculations increasingly cumbersome to verify manually. We verify the associated trace equations for arbitrary tensor order and dimension, the standard inverse-Gram formula for $k\\leq d$, and explicit expressions for the first, second, and fourth Haar moments. We demonstrate their use in quantum machine learning, classical shadows, and random quantum circuits. More broadly, lean-haar is a step toward a community Lean codebase for quantum information theory in",
+ "text": "Quantum Physics\n  [Submitted on 14 Dec 2026]\nTitle:An autoformalization of Haar measure tools in quantum information using Lean\nView PDF HTML (experimental)\n            Abstract:We present a Lean 4 library that formalizes the framework for performing integrals over Haar random unitaries. We formalize the core mathematical foundation of Schur-Weyl duality and its application to Weingarten calculus. In particular, Haar averages under conjugation by tensor powers of random unitaries admit an expansion in terms of permutation operators. These calculations involve $k!$ permutation operators acting on a tensor product space of dimension $d^k$, making higher-order calculations increasingly cumbersome to verify manually. We verify the associated trace equations for arbitrary tensor order and dimension, the standard inverse-Gram formula for $k\\leq d$, and explicit expressions for the first, second, and fourth Haar moments. We demonstrate their use in quantum machine learning, classical shadows, and random quantum circuits. More broadly, lean-haar is a step toward a community Lean codebase for quantum information theory involving Haar averaging.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "2db341dbef3b4f97",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.research",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,29 @@
+{
+ "id": "5c98ca0221c1bb3d",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+ "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-15T22:56:00+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows. Data providers, research consortia, and sequencing partners often share large datasets in Requester Pays buckets, where the account that reads the data pays the request and data transfer charges. With this launch, HealthOmics now reads inputs directly from Requester Pays buckets, and you can now optionally enable Requester Pays when you start a run. Requester Pays is turned off by default and is set for each run, so you decide which runs can incur these charges. When data is read from a Requestor Pays bucket, standard S3 request and data transfer charges apply. There are no additional AWS HealthOmics charges t",
+ "text": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets\nAWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.\nData providers, research consortia, and sequencing partners often share large datasets in Requester Pays buckets, where the account that reads the data pays the request and data transfer charges. With this launch, HealthOmics now reads inputs directly from Requester Pays buckets, and you can now optionally enable Requester Pays when you start a run. Requester Pays is turned off by default and is set for each run, so you decide which runs can incur these charges. When data is read from a Requestor Pays bucket, standard S3 request and data transfer charges apply. There are no additional AWS HealthOmics charges to access a Requester Pays S3 bucket.\nS3 Requester Pays support for runs is now available in all AWS HealthOmics Regions: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Asia Pacific (Singapore, Seoul, Tokyo), and Israel (Tel Aviv). To learn more, visit the HealthOmics S3 Requester Pays documentation.",
+ "text_kind": "full",
+ "content_hash": "d94be9e63f6fd792",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US",
+  "IL"
+ ]
+}

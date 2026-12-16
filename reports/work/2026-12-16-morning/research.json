@@ -1,0 +1,329 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Audit finds frontier coding agents seldom improve open math problems",
+     "summary": "An arXiv audit had Claude Code with Opus 5.5 and Codex with GPT-6.1 Sol attempt randomly sampled open-problem entries to see which yield and why the rest resist. Preprint, single source.",
+     "what": "A prospective audit of public frontier coding agents on randomly sampled open math problems.",
+     "why": "Tests how often public agents, not just unreleased systems, advance open problems.",
+     "next": "Watch for replication and peer review.",
+     "importance": 3,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Claude Code",
+      "Codex",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "81de50ab6a6b5c41",
+       "url": "https://arxiv.org/abs/2612.19445",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Study profiles systems cost of RL post-training across 243 Qwen3 runs",
+     "summary": "Runs at 0.6B, 1.7B and 4B compare PPO, GRPO and DAPO under synchronous, tail-batching and SortedRL schedules to show cost hidden by reward curves.",
+     "what": "Profiling and prediction of compute cost for RL post-training.",
+     "why": "Gives a way to budget RL post-training beyond reward curves.",
+     "next": "Watch for larger-scale validation.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "Qwen3",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "0e826d44616e10f9",
+       "url": "https://arxiv.org/abs/2612.19411",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google AI & Economy ATLAS 2.0: internet access, not demand, limits AI adoption",
+     "summary": "Google's report, drawing on 60 million AI interactions, finds AI spreading steadily, especially among young adults, but unevenly. Company-authored, single source.",
+     "what": "Google published findings from its ATLAS 2.0 report.",
+     "why": "Frames connectivity as the main barrier to global AI adoption.",
+     "next": "Watch for independent data on adoption gaps.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "c5aed2515ead2fc7",
+       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+       "source": "Google AI Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "research.economics"
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Papers probe language-model internals: mutually exclusive features and speculative decoding",
+     "summary": "One paper maps suppressive co-activation between sparse autoencoder features; another proposes coherent parallel drafting for speculative decoding in looped models.",
+     "what": "Two arXiv cs.CL preprints on interpretability and decoding efficiency.",
+     "why": "Incremental advances on interpretability and inference speed.",
+     "next": "Watch for code releases and benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "2bc2b0ee35beee20",
+       "url": "https://arxiv.org/abs/2612.19410",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "08161a27345b5c7a",
+       "url": "https://arxiv.org/abs/2612.19421",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum computing preprints: 24-qubit Fermi polaron run, repeater policies, Trotter error prediction",
+     "summary": "A processor experiment with up to 24 qubits shows a parity-protected crossover in the Fermi polaron; others cover repeater swapping policies and long-time Trotter errors.",
+     "what": "A batch of quant-ph preprints from 11-12 Dec.",
+     "why": "Shows steady progress on hardware demonstrations and resource estimates.",
+     "next": "Watch for peer-reviewed versions.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "a27f93a8be1faaa4",
+       "url": "https://arxiv.org/abs/2612.19089",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "5799a5f6aa82c38c",
+       "url": "https://arxiv.org/abs/2612.19476",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "5cf26991a5ef9b3f",
+       "url": "https://arxiv.org/abs/2612.19465",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "China's fixed-asset investment contracts 8.9% in 11 months, worst since 2020",
+     "summary": "CNBC says investment fell more than the 8.3% forecast, retail sales rose 0.5% and industrial output 4.6%, both below forecasts. Single source.",
+     "what": "China's November data missed expectations.",
+     "why": "Confirms weak domestic demand and investment.",
+     "next": "Watch for policy response and December data.",
+     "importance": 3,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "China",
+      "LSEG"
+     ],
+     "evidence": [
+      {
+       "item_id": "44d24b7e4991b6e7",
+       "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "china-nov-activity",
+      "title": "China November activity",
+      "before": "15 Dec: fixed-asset investment contracts 8.9% in 11 months, worst since 2020",
+      "today": "CNBC report repeated in today's feed",
+      "next": "December data and policy response"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Guardian analysis: Europe's protected areas now far likelier to burn",
+     "summary": "Nearly a third of area burned in 2020-2025 was inside conservation areas, versus 13% in 2002-2006; experts cite abandoned grazing land. Single source.",
+     "what": "Guardian analysis of wildfire data across Europe.",
+     "why": "Shows biodiversity areas disproportionately exposed to fire.",
+     "next": "Watch for EU land-management responses.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Guardian"
+     ],
+     "evidence": [
+      {
+       "item_id": "49779bbb09e22529",
+       "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "WA mango growers face fruitless season after heatwave and two cyclones",
+     "summary": "Carnarvon yields are well below last season's bumper 228,433 crop; research trials target heat damage. Single source.",
+     "what": "Extreme weather damaged Gascoyne mango trees.",
+     "why": "Local example of climate stress on horticulture.",
+     "next": "Watch for heat-damage trial results.",
+     "importance": 2,
+     "event_type": "OTHER",
+     "entities": [
+      "Gascoyne"
+     ],
+     "evidence": [
+      {
+       "item_id": "441b00d6ec6afc9b",
+       "url": "https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "DW: aviation damage costs EUR2.85tn a year, per German Environment Agency",
+     "summary": "UBA says aircraft cause over 5% of warming; pricing damage would add about EUR1,400 to a Berlin-New York one-way fare.",
+     "what": "DW explains UBA estimates and options for greener aviation.",
+     "why": "Quantifies external climate costs of flying.",
+     "next": "Watch for EU ticket-pricing debates.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "German Environment Agency"
+     ],
+     "evidence": [
+      {
+       "item_id": "7d9eb13c330a5b5c",
+       "url": "https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": {
+      "id": "uba-aviation-damage",
+      "title": "UBA aviation climate damage",
+      "before": "15 Dec: German agency prices aviation climate damage at EUR2.85tn a year",
+      "today": "DW feature with fuller context",
+      "next": "Policy follow-up"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nepal and South Korea discuss climate and green technology cooperation",
+     "summary": "Three Nepali outlets report talks; no specifics in the excerpt.",
+     "what": "Bilateral discussion on climate cooperation.",
+     "why": "Possible technology and funding links.",
+     "next": "Watch for agreements.",
+     "importance": 1,
+     "event_type": "GOVERNMENT_ACTION",
+     "entities": [
+      "Nepal",
+      "South Korea"
+     ],
+     "evidence": [
+      {
+       "item_id": "001dbbd83591749e",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOUhSNjJnUmFPaTBaWk45RGt2WXlLWXUzb08yOXMtTzZraHU5LWR4Wksxd1d1SkZ5eWg3S0hoYmp2WFZXcU9UbG05TEY4RG56SlRRbnhhZjJUcDZLTGRzcFNuMTFUOUp4Wk16QWsyUXloMXBVOU1MSXY5cEpuOThsUU5RWWEzZDdaeFJKS0hRQ2gxampSbktlZWxxUkNVV2hYVmFGLWdpOWI2N0tWUWZHYkluUENBdzDSAVxBVV95cUxOX1IwZnFJOHJrRTM0TVdscGRxT1UzZ3p4TnhLYWZsWlZYRGZ0UjdqajZJcm9jTEE3dVY5TUpxRzFqMU9SM1RDUnV6amJieUFNS0g4Z2tJdGY1dllpYg?oc=5",
+       "source": "The Himalayan Times"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.medicine",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": []
+  },
+  {
+   "micro_topic": "research.preprints",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ExTENDS lets dietitians build AI proxies for asynchronous patient care",
+     "summary": "Design study with 48 survey respondents and 6 interviewed dietitians produced a clinician-authored proxy authoring and auditing tool.",
+     "what": "arXiv preprint on clinician-authored AI agents.",
+     "why": "Addresses accountability and trust in patient-facing AI.",
+     "next": "Watch for clinical evaluation.",
+     "importance": 2,
+     "event_type": "RESEARCH_PUBLICATION",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "22158ad688565d32",
+       "url": "https://arxiv.org/abs/2612.19399",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "research.medicine"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-h2Wq-v9WfUs",
+   "url": "https://www.youtube.com/watch?v=h2Wq-v9WfUs",
+   "channel": "Machine Learning Street Talk",
+   "title": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Sebastian Risi describes Neural Developmental Programs, a small shared network inside each neuron",
+    "It decides when and where to grow new nodes, like a neural cellular automaton on a graph",
+    "The trainable genome stays tiny while the grown network becomes large"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "EPA web archive closure on 31 Dec",
+  "Full MLST interview with Sebastian Risi (date not given)"
+ ]
+}

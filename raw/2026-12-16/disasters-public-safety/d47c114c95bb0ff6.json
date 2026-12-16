@@ -1,0 +1,32 @@
+{
+ "id": "d47c114c95bb0ff6",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.23441",
+ "title": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-16T05:00:00+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "arXiv:2612.23441v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards improves the mathematical reasoning of language models, but a reward that only checks whether the final answer is correct gives the model no reason to keep its reasoning short, even though longer reasoning costs more to run. A natural fix is to subtract a length penalty from the reward. In this work we study whether such a penalty makes reasoning shorter without hurting accuracy, and whether it matters which answers are penalized. We train Qwen2.5-0.5B-Instruct with Group Relative Policy Optimization (GRPO) on GSM8K under three rewards that differ only in their length term. The first has no length penalty, the second penalizes every answer, and the third penalizes only correct answers. On 500 GSM8K test problems that were never used in training, the model trained with the penalty on correct answers produced 26% fewer output tokens than the model trained without a penalty (137 vs. 185), and it",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 14 Dec 2026]\nTitle:Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards\nView PDF HTML (experimental)\n            Abstract:Reinforcement learning with verifiable rewards improves the mathematical reasoning of language models, but a reward that only checks whether the final answer is correct gives the model no reason to keep its reasoning short, even though longer reasoning costs more to run. A natural fix is to subtract a length penalty from the reward. In this work we study whether such a penalty makes reasoning shorter without hurting accuracy, and whether it matters which answers are penalized. We train Qwen2.5-0.5B-Instruct with Group Relative Policy Optimization (GRPO) on GSM8K under three rewards that differ only in their length term. The first has no length penalty, the second penalizes every answer, and the third penalizes only correct answers. On 500 GSM8K test problems that were never used in training, the model trained with the penalty on correct answers produced 26% fewer output tokens than the model trained without a penalty (137 vs. 185), and its accuracy was similar (43.4% vs. 42.0% under our predefined strict scoring, and 44.2% vs. 43.8% under lenient scoring). The penalty on every answer failed. Within the first ten training steps the mean completion length fell from 191 to 6 tokens, and the final model averaged only 3 tokens on the test set with no reasoning at all. It never recovered during the observed run, and its reward kept rising while its lenient accuracy fell from 37.2% for the untrained model to 3.0%. The training logs are consistent with a simple explanation based on how GRPO compares samples within a group. Early in training the correctness reward was zero for every sample, so the length term was the only part of the reward that varied. We also find that the measured gain of GRPO over the untrained model depends strongly on answer formatting, since it is 42 points under strict scoring but only 6.6 points under lenient scoring.\n    \nAdditional Features\nCurrent browse context:\ncs.CL\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "d2a31eb8e91ab3d3",
+ "classification": [
+  {
+   "domain": "disasters-public-safety",
+   "micro_topic": "disasters-public-safety.accidents-disasters",
+   "score": 4,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.training",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

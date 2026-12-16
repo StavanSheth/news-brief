@@ -1,0 +1,448 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft details Azure storage outage that grounded 287 IndiGo flights",
+     "summary": "The Azure outage disrupted storage and dependent services and forced IndiGo to cancel 287 flights; Microsoft has restored service and published details, while a separate Microsoft 365 and Teams outage was also under investigation.",
+     "what": "Post-incident detail and recovery reporting across multiple outlets.",
+     "why": "Highlights airline and enterprise dependence on a single cloud provider; commentary asks about India's reliance on global cloud giants.",
+     "next": "Formal root-cause report; Microsoft 365 outage resolution.",
+     "importance": 3,
+     "event_type": "OUTAGE",
+     "entities": [
+      "Microsoft",
+      "Azure",
+      "IndiGo"
+     ],
+     "evidence": [
+      {
+       "item_id": "3194398c2544e53d",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TWTJQZnBVM2M4MjNfTEZGMkpWaDlrSTRHSHF3TjdvbUJQQkstUDBLQmNpM",
+       "source": "Peradaban.id"
+      },
+      {
+       "item_id": "68c123ba3855b6d8",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pxU0NHRjJvVFVFbGJEblZYZEowMVZqNHNJc1VZUHlNamdZNDhUeU1ZY",
+       "source": "Daily Voice Of Asia"
+      },
+      {
+       "item_id": "0fa3e077ac234542",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40WEJwc1RIbTZMaFpEMmdCZzdlYngzalNPNGhTWnJSX3NUTkdwR1lpMXFGR",
+       "source": "Limapagi"
+      },
+      {
+       "item_id": "2fefcd8903cc34c4",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Db2JxUGtDN0ZYY1BwTmwzNFNDUnBSRXM4Wl9tTmdKY1kyMkpDeDUxcGl2e",
+       "source": "Ammon News"
+      },
+      {
+       "item_id": "4568b9577e0e3da7",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmRvWmxTUFNjcUtYQ0JiSVRfNk9CT21qS19rU1BmN2FnTFFKQ2o4WWFJR",
+       "source": "The Federal"
+      }
+     ],
+     "thread": {
+      "id": "azure-outage-dec",
+      "title": "Azure outage December",
+      "before": "15 Dec: Microsoft details Azure storage outage as IndiGo cancels 282-287 flights",
+      "today": "Cancellation count settles at 287; commentary on cloud dependence.",
+      "next": "Root-cause report."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Meta confirms cause of widespread Facebook, Instagram and WhatsApp outage",
+     "summary": "Meta has explained the outage that hit its apps worldwide before recovering.",
+     "what": "Cause confirmation reported by VietNamNet; cause not detailed in the excerpt.",
+     "why": "Second major platform outage this week.",
+     "next": "Full post-mortem.",
+     "importance": 2,
+     "event_type": "OUTAGE",
+     "entities": [
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "5cbbbc86b76f5fa3",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQclVxdGtNZDY4N0tra0t6ZlNLMWYwUFZDWlREcF9MNkJiemRMX3FuY19Kb",
+       "source": "Bao VietNamNet"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Singapore's Bridge Data Centres enters Japan with Itochu amid US chip curbs",
+     "summary": "The Bain-backed operator forms a joint venture with Itochu as US limits on AI chip exports to Southeast Asia tighten.",
+     "what": "First Japan entry.",
+     "why": "Data-centre capacity shifts toward East Asia.",
+     "next": "Site announcements.",
+     "importance": 2,
+     "event_type": "INFRASTRUCTURE_DEAL",
+     "entities": [
+      "Bridge Data Centres",
+      "Itochu"
+     ],
+     "evidence": [
+      {
+       "item_id": "b8c62e73788bd9e2",
+       "url": "https://asia.nikkei.com/business/technology/singapore-s-bridge-data-centres-enters-japan-amid-us-chip-curbs",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS adds Direct Connect site near Santiago and RDS in Istanbul and Hanoi Local Zones",
+     "summary": "A new Direct Connect location at Scala's Huechuraba campus is Chile's second; Amazon RDS is now available in Istanbul and Hanoi Local Zones; Deadline Cloud supports multi-region fleets.",
+     "what": "Regional expansion announcements.",
+     "why": "Lowers latency for regional workloads.",
+     "next": "More Local Zones.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "c165c957327503a7",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "c3ea911b36bbcd33",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "d8348d802a8ad156",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS previews Aurora PostgreSQL integration that replicates to S3 Tables in Iceberg format",
+     "summary": "The managed integration continuously replicates Aurora PostgreSQL data to S3 Tables, removing the need for developer-built pipelines. It is in preview.",
+     "what": "Fully managed zero-ETL style integration.",
+     "why": "Simplifies analytics on transactional data.",
+     "next": "General availability.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS",
+      "Aurora PostgreSQL",
+      "Apache Iceberg"
+     ],
+     "evidence": [
+      {
+       "item_id": "d2774ab14b009601",
+       "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "OpenSearch multi-region failover reaches AWS GovCloud regions",
+     "summary": "Disaster recovery between GovCloud US-East and US-West is now supported.",
+     "what": "Availability expansion.",
+     "why": "Resilience for regulated workloads.",
+     "next": "Other regions.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS",
+      "OpenSearch"
+     ],
+     "evidence": [
+      {
+       "item_id": "51336030bec9aa40",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.cloud-infrastructure"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.devops",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GitHub Copilot app adds Azure DevOps integration in public preview",
+     "summary": "Coding agents in the Copilot desktop app now work with repositories in Azure Repos.",
+     "what": "Announced on the Azure DevOps blog.",
+     "why": "Extends agent tooling beyond GitHub-hosted repos.",
+     "next": "General availability.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Microsoft",
+      "GitHub Copilot",
+      "Azure DevOps"
+     ],
+     "evidence": [
+      {
+       "item_id": "1f3c8de5cdf44ad8",
+       "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Essay proposes loop engineering for autonomous AI coding",
+     "summary": "Argues loops that let AI evaluate and correct itself need a clear goal first.",
+     "what": "Blog essay trending on Hacker News.",
+     "why": "Reflects emerging practice in agent workflows.",
+     "next": "Tooling adoption.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "3acaee064f26dab6",
+       "url": "https://jonathannen.com/principles-of-loop-engineering/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Pieces urge governing credentials as citizen developers expand the credential layer",
+     "summary": "The Hacker News and BleepingComputer pieces argue credentials can be rotated but trust cannot, and favour catching secrets as typed.",
+     "what": "Vendor-sponsored guidance.",
+     "why": "Pipeline credentials are a repeated attack target.",
+     "next": "N/A.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "dd800cac0cab5331",
+       "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "6a8be1d8e01ebc48",
+       "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Eclipse S-CORE 1.0 delivers open-source automotive software platform",
+     "summary": "The automotive industry released version 1.0 of the platform.",
+     "what": "Landmark open-source release.",
+     "why": "Shared software base for vehicles.",
+     "next": "Carmaker adoption.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Eclipse Foundation"
+     ],
+     "evidence": [
+      {
+       "item_id": "159d97b6cdedcc73",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1dMUGNGNkVzVExfN0d6ajV1UEVsQ1NVTlhHLTNzcnFFbktCT1pZMlg4O",
+       "source": "Yahoo Finance UK"
+      }
+     ],
+     "thread": {
+      "id": "s-core-open-source",
+      "title": "Eclipse S-CORE",
+      "before": "15 Dec: Eclipse S-CORE 1.0 released",
+      "today": "Second outlet carries the release.",
+      "next": "Adoption."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "VirtualBox commits fall to near zero as key Oracle developers leave",
+     "summary": "It's FOSS counts four commits in November and a 22-year developer's departure.",
+     "what": "Project activity slump.",
+     "why": "Maintenance risk for a widely used hypervisor.",
+     "next": "Oracle statement.",
+     "importance": 2,
+     "event_type": "PROJECT_HEALTH",
+     "entities": [
+      "Oracle",
+      "VirtualBox"
+     ],
+     "evidence": [
+      {
+       "item_id": "443814bdfa754b81",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SNXVBVU9yNEZwdzRvdndVSkwybFUwMHVIcGhxYm1tOF9ObFZGQWdYMUVYY",
+       "source": "It's FOSS"
+      },
+      {
+       "item_id": "84d86560f1122f84",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVgxQVR2ek9HRndXNXJNaWZELWZYUzdxOTdCS3JtZV9DMWNXcVF1eEdUM",
+       "source": "MLQ.ai"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS Private CA adds synchronous issuance; Connect gets time-off APIs",
+     "summary": "Private CA now issues certificates synchronously at higher request rates; Amazon Connect adds APIs for agent time-off requests and balances.",
+     "what": "Routine AWS API additions.",
+     "why": "Removes polling and enables HR integrations.",
+     "next": "N/A.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "6491331f1b4466f2",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "94a2cf5b91bcc081",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.observability",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FSx for Lustre and VPC Flow Logs gain new observability data",
+     "summary": "FSx for Lustre adds four CloudWatch metrics for automatic export/import; VPC Flow Logs adds Transit Gateway NAT, routing policy and firewall context.",
+     "what": "AWS monitoring updates.",
+     "why": "Easier troubleshooting.",
+     "next": "N/A.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "6f2d0927352be563",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "6bf9c9c03acc852c",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.sdks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Neurotechnology expands AI SDK with text-to-speech, real-time transcription",
+     "summary": "New languages are also added.",
+     "what": "SDK release.",
+     "why": "Minor vendor update.",
+     "next": "N/A.",
+     "importance": 1,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Neurotechnology"
+     ],
+     "evidence": [
+      {
+       "item_id": "3b308fae372888a1",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYlBXNTQ1MnlNd2gxSWpCeEpubG4xLVkzd09heC1NeDJ0bjNCZkFUX2Vhd",
+       "source": "Bergen Record"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.frontend",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "vLLM v0.36.0rc0 fixes Rust frontend handling of mid-character token-ID prompts",
+     "summary": "Release candidate fixes a tokenisation edge case.",
+     "what": "Pre-release.",
+     "why": "Inference-serving correctness.",
+     "next": "v0.36.0 final.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "vLLM"
+     ],
+     "evidence": [
+      {
+       "item_id": "3d02b4d71e00de34",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYU9zWkhaNEh4MGswSEFxOHFLbzNFdXluTWg0M0pEMUZySW9GRFV2dWxsa",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.open-source-releases"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Microsoft root-cause report for the Azure outage",
+  "Kubernetes 1.38 release",
+  "Aurora-to-S3 Tables GA"
+ ]
+}

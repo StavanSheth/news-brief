@@ -1,0 +1,26 @@
+{
+ "id": "33fe81536d164bbf",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+ "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-15T08:00:00+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a centralized gateway to manage inbound and outbound email traffic with routing, filtering, and archiving capabilities. Organizations commonly use it to replace legacy hosted SMTP relays or to simplify integration with third-party mailbox providers. Previously, SMTP relay log entries didn't identify which recipients the destination rejected or why, so customers couldn't tell which messages needed follow-up. An SMTP relay action now records a failure when the destination rejects any recipient, and the log entry lists each rejected recipient with the SMTP response the server returned, such as 550 5.1.1 user unknown. Log entries for rule actions also include an action context, such as the SMTP relay ID, the Amazon S3 bucket and object key a messag",
+ "text": "Amazon SES Mail Manager now logs SMTP relay rejections\nAmazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a centralized gateway to manage inbound and outbound email traffic with routing, filtering, and archiving capabilities. Organizations commonly use it to replace legacy hosted SMTP relays or to simplify integration with third-party mailbox providers. Previously, SMTP relay log entries didn't identify which recipients the destination rejected or why, so customers couldn't tell which messages needed follow-up.\nAn SMTP relay action now records a failure when the destination rejects any recipient, and the log entry lists each rejected recipient with the SMTP response the server returned, such as 550 5.1.1 user unknown. Log entries for rule actions also include an action context, such as the SMTP relay ID, the Amazon S3 bucket and object key a message was written to, the Amazon SNS topic it was published to, the AWS Lambda request ID and returned disposition, and the IDs of emails that SES sent. IT and messaging teams can use these logs to alert on failed deliveries, send non-delivery notices to the original sender, and trace each message to the resources it reached.\nThese enhancements are available in all AWS Regions where SES Mail Manager is available.\nTo learn more, see SES Mail Manager logging in the Amazon SES Developer Guide, or visit the Amazon SES product page.",
+ "text_kind": "full",
+ "content_hash": "65fa7fede1b83d52",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "e2ba03be271673ea",
+ "kind": "news",
+ "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+ "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+ "source_id": "dark-reading",
+ "source": "Dark Reading",
+ "tier": 3,
+ "published_at": "2026-12-15T21:06:58+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+ "text": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365\nAttackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.\nA recent phishing campaign leaned on verification blind spots in certain Microsoft 365 configurations in order to spoof authentic corporate email addresses.\nGuardio on Dec. 14 detailed a phishing campaign where attackers sent emails impersonating more than 100 different organizations, including GitHub, Cisco, Accenture, and Hilton. Emails were signed by Microsoft and appeared to come from legitimate addresses; Guardio's Shaked Biner wrote that \"every message passed SPF, DMARC and ARC.\"\nAttackers accomplished this via chaining four standard Microsoft 365 features together from a free tenant. The campaign dates back to October, and Microsoft addressed the issue on Dec. 6. No user action is required.\nHow SoftSeal Works\nAt a high level, the attacker exploits the blind trust that occurs in the handoff for certain features intended for on-premise/cloud hybrid setups, which verify a message's origin without fully checking if a sender owns the domain they're sending an email from. Guardio referred to the technique as \"SoftSeal,\" and it concerns a series of legitimate features chained together to facilitate the spoofing.\nThose features are Inbound Connectors, which enable on-premise mail to route through Microsoft 365; Enhanced Filtering for Connectors, a feature built for hybrid setups where mail passes through a security gateway before reaching 365; Authenticated Received Chain (ARC) Sealing, a cryptographic protocol that preserves email authentication results when messages pass through legitimate intermediaries; and Microsoft's shared outbound IP pools, which route emails for millions of tenants to their destination).\nFirst, the attacker created a free Microsoft 365 tenant and set up an inbound connector pointing to an external mail server. Before sending an email through the connector, the attacker injects a fake \"Received\" header containing a legitimate IP address copied from a target brand's public SPF record.\nNext, the attacker configures Enhanced Filtering for Connectors to instruct Exchange to \"ignore the actual connecting IP and run SPF against an earlier IP pulled from the message's Received: headers,\" Biner wrote. In practice, this tricks Microsoft's back end into stamping the message \"spf=pass\" and signing it with a valid ARC seal. This allows the spoofed email to pass SPF and DMARC checks when it's relayed to the victim's inbox.\nIf the aforementioned injected IP address was associated with a clean corporate identity, the email cleared Microsoft's reputation check. Moreover, the Sender Rewriting Scheme (SRS) that would normally catch something like this (and ultimately send the email from the attacker's tenant) failed to do so. As such, there's not much of a discernable paper trail, and emails reach the end user's mailbox. Guardio estimates tens of millions of emails were sent as part of this campaign, posing as 101 major brands in the process.\nNo User Action Needed, But Some Recommended\nAccording to a Microsoft security advisory dedicated to the discovery, the company responded by deploying a containment rule worldwide in Microsoft Defender that causes mail matching SoftSeal's pattern to fail authentication checks at the receiving mail system. Additionally, Microsoft took action against the attacker tenants identified in the phishing activity, and continued to monitor for variations of the technique so it can respond should new patterns appear.\n\"Microsoft is also validating an additional, longer-term safeguard. It is being introduced in a monitoring mode first so that Microsoft can measure its effect on legitimate mail before changing how mail is delivered,\" Microsoft said. \"If a future change could affect how an organization's mail flows, Microsoft will communicate it in advance through standard channels such as the Message center.\"\nThe company advises organizations to sign outbound mail with DKIM and enforce DMARC for each domain it sends mail from.\nYuval Barkan, vice president of research and innovation at Guardio, tells Dark Reading that attackers are targeting the seams between SaaS ecosystems.\n\"SoftSeal is a clear example of this, and the incentive is obvious,\" he says. \"The attackers never breached the brands they impersonated. They found a point where one major provider vouched for a message and the next took its word. One gap on a shared platform let them impersonate dozens of brands at once, including ones with the strictest anti-spoofing policies. That is far more efficient than attacking companies one by one.\"\nDark Reading reached out to Microsoft for comment.",
+ "text_kind": "full",
+ "content_hash": "a2acd13173a6583a",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 4,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.campaigns",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

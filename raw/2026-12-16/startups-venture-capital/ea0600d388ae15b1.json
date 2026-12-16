@@ -1,0 +1,32 @@
+{
+ "id": "ea0600d388ae15b1",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.23378",
+ "title": "Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-16T05:00:00+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "arXiv:2612.23378v1 Announce Type: new Abstract: Reliable cyberbullying analysis requires not only detecting harmful interactions but also identifying each participant's role. We evaluate large language models (LLMs) on these tasks by comparing model-generated annotations with human annotations of Instagram conversations under a multi-role classification scheme. Our accountability-oriented evaluation combines quantitative mismatch analysis, qualitative failure analysis, model-reported certainty, and prompting interventions. We organize recurrent errors into four mechanisms: pragmatic and social-meaning failure, surface-language interpretation failure, conversational and role-reasoning failure, and contextual decision errors. These errors indicate that toxic or negative language alone does not reliably determine interactional roles, particularly when distinguishing bullies from aggressive defenders or reasoning about multiparty and external incidents. The models also frequently express h",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 14 Dec 2026]\nTitle:Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification\nView PDF HTML (experimental)\n            Abstract:Reliable cyberbullying analysis requires not only detecting harmful interactions but also identifying each participant's role. We evaluate large language models (LLMs) on these tasks by comparing model-generated annotations with human annotations of Instagram conversations under a multi-role classification scheme. Our accountability-oriented evaluation combines quantitative mismatch analysis, qualitative failure analysis, model-reported certainty, and prompting interventions. We organize recurrent errors into four mechanisms: pragmatic and social-meaning failure, surface-language interpretation failure, conversational and role-reasoning failure, and contextual decision errors. These errors indicate that toxic or negative language alone does not reliably determine interactional roles, particularly when distinguishing bullies from aggressive defenders or reasoning about multiparty and external incidents. The models also frequently express high certainty when assigning incorrect roles, raising concerns about the reliability of self-reported confidence. Prompting interventions do not substantially improve overall performance relative to direct prompting. These findings highlight the importance of evaluating interactional context, role-specific failures, error propagation, and confidence reliability when assessing LLM accountability in cyberbullying analysis.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "2a34dbb5f14cb765",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.llms",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "startups-venture-capital",
+   "micro_topic": "startups-venture-capital.failures",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "6bf9c9c03acc852c",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
+ "title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-15T08:00:00+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT , policy-based routing , and context sharing with firewalls , VPC Flow Logs adds four new fields. Two show NAT-translated addresses. One counts packets dropped because no policy rule matched. One records the source context sent to your firewall. With these fields, you can troubleshoot connectivity issues faster. Until now, flow logs didn't show how these Transit Gateway capabilities affected your traffic. Tracing a connection through Transit Gateway and your firewall meant stitching together NAT rules, policy tables, and firewall logs, which could take hours and put business continuity at risk. With 1:1 NAT, you can now see the NAT addresses for each flow, next to the original addresses, so you can trace translated traffic back to its source. With policy-based routing, you can see how many packets were dropped beca",
+ "text": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context\nAmazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT, policy-based routing, and context sharing with firewalls, VPC Flow Logs adds four new fields. Two show NAT-translated addresses. One counts packets dropped because no policy rule matched. One records the source context sent to your firewall. With these fields, you can troubleshoot connectivity issues faster.\nUntil now, flow logs didn't show how these Transit Gateway capabilities affected your traffic. Tracing a connection through Transit Gateway and your firewall meant stitching together NAT rules, policy tables, and firewall logs, which could take hours and put business continuity at risk. With 1:1 NAT, you can now see the NAT addresses for each flow, next to the original addresses, so you can trace translated traffic back to its source. With policy-based routing, you can see how many packets were dropped because no policy rule matched, so you can find traffic your policies don't cover. With context sharing, you can see the encoded source context, such as subnet and security groups, so your firewall vendor or AWS Support can verify what the firewall received. This makes it faster to troubleshoot overlapping networks, routing policies, and firewall decisions.\nTo get started, create a flow log for your transit gateway or attachment and add the new fields to the log format. Logs go to the same destinations as before: Amazon CloudWatch Logs, Amazon S3, or Amazon Data Firehose. The new fields are available at no additional charge in all AWS Commercial, AWS GovCloud (US), and China Regions. Standard VPC Flow Logs charges for delivery and storage still apply. For more information, visit Amazon VPC Flow Logs.",
+ "text_kind": "full",
+ "content_hash": "267629a0310ac1b6",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

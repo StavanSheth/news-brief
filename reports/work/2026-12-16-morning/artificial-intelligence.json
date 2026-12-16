@@ -1,0 +1,543 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google details Gemini 4 case studies for scientists in Antigravity",
+     "summary": "Google and DeepMind describe researchers in biology, chemistry and materials science using Gemini models in the Antigravity agent platform, beyond computational fields.",
+     "what": "Google published case studies of scientists using Gemini 4 agents.",
+     "why": "Shows agentic Gemini moving into lab sciences.",
+     "next": "Whether results are independently reproduced.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Google",
+      "Gemini 4",
+      "Antigravity"
+     ],
+     "evidence": [
+      {
+       "item_id": "d479c9a88cf52121",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+       "source": "Google AI Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gemini Decision 2 launches as frontier decision model at $0.10 per 1M tokens",
+     "summary": "Google DeepMind says Gemini Decision 2 leads the Artificial Analysis Decision Index and returns option probabilities in one step. Single source; web search found only Decision 1 coverage.",
+     "what": "DeepMind released Gemini Decision 2 via the Gemini Decisions API, with faster speed and better multimodal and long-context accuracy than Decision 1.",
+     "why": "Cheap calibrated decisions can replace generative calls in agent routing.",
+     "next": "Independent benchmark confirmation.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google DeepMind",
+      "Gemini Decision 2"
+     ],
+     "evidence": [
+      {
+       "item_id": "5efddc4eda891ef0",
+       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+       "source": "Google DeepMind"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bedrock adds Claude Haiku 5.5 with India in-country cross-Region inference",
+     "summary": "Requests are processed within Mumbai and Hyderabad regions to meet data residency needs.",
+     "what": "AWS enabled India geographic cross-Region inference for Claude Haiku 5.5.",
+     "why": "Opens regulated Indian sectors to the model.",
+     "next": "Sonnet and Opus availability in India.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon Bedrock",
+      "Anthropic",
+      "Claude Haiku 5.5"
+     ],
+     "evidence": [
+      {
+       "item_id": "566801c56bad5a6a",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": {
+      "id": "bedrock-claude-regions",
+      "title": "Claude on Bedrock regional expansion",
+      "before": "15 Dec: Sonnet 5.5 and Haiku 5.5 added in London",
+      "today": "Haiku 5.5 added in India",
+      "next": "Further regions"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "IBM and Hugging Face post tabular foundation model robustness method",
+     "summary": "IBM Research describes adaptive synthetic data generation to find and fix weaknesses in tabular foundation models.",
+     "what": "IBM Research blog on RAD-TFM.",
+     "why": "Tabular FMs could replace many per-task models.",
+     "next": "Released models or code.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "IBM Research"
+     ],
+     "evidence": [
+      {
+       "item_id": "a83e276b86e03943",
+       "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NVIDIA Kumo-Labs releases tabular language model for in-context prediction",
+     "summary": "The multimodal LLM pairs a tabular foundation model encoder with text descriptions; descriptions cut the example rows needed. Pretrained on synthetic data only.",
+     "what": "NVIDIA published Kumo-Labs TLP on Hugging Face.",
+     "why": "Brings in-context learning to tables.",
+     "next": "Benchmarks against tree models.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "NVIDIA",
+      "Kumo"
+     ],
+     "evidence": [
+      {
+       "item_id": "470c3da240f30e89",
+       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Papers probe LLM confidence, leaderboards and tool-failure recovery",
+     "summary": "arXiv papers shape verbalized confidence with game-theoretic incentives, study criteria behind preference leaderboards, and train agents to recover from tool interruptions.",
+     "what": "Several new preprints on LLM calibration and robustness.",
+     "why": "Targets trust gaps in deployed LLMs.",
+     "next": "Replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "7e3569a138ea864f",
+       "url": "https://arxiv.org/abs/2612.23649",
+       "source": "arXiv"
+      },
+      {
+       "item_id": "a9ad523e9446fbb2",
+       "url": "https://arxiv.org/abs/2612.23694",
+       "source": "arXiv"
+      },
+      {
+       "item_id": "3b7eb018cd8366cd",
+       "url": "https://arxiv.org/abs/2612.23508",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Bridge-Duplex and VISTA papers target speech dialogue and visual similarity from text",
+     "summary": "One proposes a dual-stream framework for full-duplex speech-to-speech; the other a benchmark showing multimodal embeddings miss visually consequential text changes.",
+     "what": "Two multimodal preprints.",
+     "why": "Exposes embedding weaknesses.",
+     "next": "Code release.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "4d2d2c304647807e",
+       "url": "https://arxiv.org/abs/2612.23558",
+       "source": "arXiv"
+      },
+      {
+       "item_id": "8284e7e10f85e4c6",
+       "url": "https://arxiv.org/abs/2612.23330",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Meta launches Muse agent in India days after cutting rival agents off WhatsApp",
+     "summary": "Muse arrives on iOS first, for shopping, briefings, schedules and email, connecting to Gmail, Drive, GitHub and others; Instinct and Twin were just blocked from WhatsApp.",
+     "what": "TechCrunch reports Muse launching in WhatsApp's largest market.",
+     "why": "Platform control shapes the agent race.",
+     "next": "Android rollout.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Meta",
+      "Muse",
+      "WhatsApp"
+     ],
+     "evidence": [
+      {
+       "item_id": "559b11a7864c0881",
+       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "meta-muse-vs-gemini-agent",
+      "title": "Muse vs Gemini Agent",
+      "before": "15 Dec: Google launched Gemini Agent aimed at Muse",
+      "today": "Muse launches in India",
+      "next": "Android availability"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "OpenAI report: gap between frontier and typical firms widens to 8.1x",
+     "summary": "Median firms more than doubled AI use in a year, but the top-10% gap grew from 4.9x in May to 8.1x in November; agent use is 7x as common at frontier firms.",
+     "what": "OpenAI published enterprise usage data.",
+     "why": "Quantifies uneven diffusion.",
+     "next": "2027 follow-ups.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "297804c941d40c1c",
+       "url": "https://openai.com/index/enterprise-ai-in-2027",
+       "source": "OpenAI News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "GitHub says Copilot Fusion used 41% less energy than runner-up on Terminal-Bench 4.1",
+     "summary": "GitHub and Microsoft's AI for Good Lab estimate lower energy per attempt. Vendor-run analysis.",
+     "what": "GitHub blog on Copilot Fusion energy use.",
+     "why": "Efficiency now marketed alongside accuracy.",
+     "next": "Independent measurements.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "GitHub",
+      "Microsoft",
+      "Copilot Fusion"
+     ],
+     "evidence": [
+      {
+       "item_id": "e1430ad15c8a9c93",
+       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+       "source": "GitHub Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Guard models and benchmark proposed for agent-to-agent traffic; clinical-trial agent paper",
+     "summary": "A2X-MultiLabel benchmarks privacy and coordination failures between agents; another paper applies agents to Alzheimer's trial eligibility.",
+     "what": "Two agent preprints.",
+     "why": "Agent safety beyond single messages.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "e726bdf2aefc53af",
+       "url": "https://arxiv.org/abs/2612.23324",
+       "source": "arXiv"
+      },
+      {
+       "item_id": "68f5c266c981bad0",
+       "url": "https://arxiv.org/abs/2612.23428",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SPECTER3, PACE and SAFER papers advance embeddings and RL training",
+     "summary": "SPECTER3 offers 270M-4B scientific embedding models; PACE and SAFER refine agentic RL and self-distillation.",
+     "what": "Training-focused preprints.",
+     "why": "Cheaper post-training.",
+     "next": "Code releases.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "ebc53e2e57d9d187",
+       "url": "https://arxiv.org/abs/2612.23488",
+       "source": "arXiv"
+      },
+      {
+       "item_id": "4746092e5caca206",
+       "url": "https://arxiv.org/abs/2612.23090",
+       "source": "arXiv"
+      },
+      {
+       "item_id": "78d33dbc720a41aa",
+       "url": "https://arxiv.org/abs/2612.23791",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SPECTER3 embedding family released for scientific and patent search",
+     "summary": "Models at 270M, 0.6B and 4B parameters plus SPECTER-Bench with 54 test tasks.",
+     "what": "arXiv paper introducing SPECTER3.",
+     "why": "Successor to a popular 2023 model.",
+     "next": "Public weights.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "SPECTER3"
+     ],
+     "evidence": [
+      {
+       "item_id": "ebc53e2e57d9d187",
+       "url": "https://arxiv.org/abs/2612.23488",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.rag",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Romanized code-mixed queries break RAG retrieval while faithfulness metrics barely move",
+     "summary": "Tests on 421 Tamil, Telugu and Hindi queries show romanizing costs more than switching language.",
+     "what": "arXiv study.",
+     "why": "Standard monitoring misses the failure.",
+     "next": "Mitigations.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "7406321f0d1fb892",
+       "url": "https://arxiv.org/abs/2612.23682",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "South Korea's three free national chatbots go live",
+     "summary": "DW covers the AI for All launch announced by Minister Bae Kyung-hoon; about half of Koreans use generative AI.",
+     "what": "Chatbots launched Tuesday.",
+     "why": "Homegrown alternative to US models.",
+     "next": "Uptake.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "South Korea",
+      "Bae Kyung-hoon"
+     ],
+     "evidence": [
+      {
+       "item_id": "b08f22ab3c6af842",
+       "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": {
+      "id": "korea-ai-for-all",
+      "title": "Korea AI for All",
+      "before": "14 Dec: South Korea to launch free state-backed AI",
+      "today": "Launch confirmed",
+      "next": "Usage figures"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Papers question leaderboards and benchmark validity, add legal and Indic tests",
+     "summary": "Preference leaderboards hide criteria; a long-horizon legal benchmark and InDIM Indic encoders add domain evaluation.",
+     "what": "Several evaluation preprints.",
+     "why": "Benchmark trust.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "a9ad523e9446fbb2",
+       "url": "https://arxiv.org/abs/2612.23694",
+       "source": "arXiv"
+      },
+      {
+       "item_id": "02a03ea5b7fbeb6e",
+       "url": "https://arxiv.org/abs/2612.23283",
+       "source": "arXiv"
+      },
+      {
+       "item_id": "5c68d7346671c795",
+       "url": "https://arxiv.org/abs/2612.23664",
+       "source": "arXiv"
+      }
+     ],
+     "thread": {
+      "id": "ai-benchmark-trust",
+      "title": "Benchmark trust",
+      "before": "15 Dec: copula analysis found benchmark agreement collapses among top LLMs",
+      "today": "More papers on leaderboard validity",
+      "next": "Vendor responses"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FalseLead benchmark audits research records for AI self-improvement",
+     "summary": "Tests whether recursive self-improvement systems can detect incorrect conclusions in past experiment records.",
+     "what": "arXiv benchmark.",
+     "why": "Bad records could misdirect self-improving systems.",
+     "next": "Model results.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "24e046b338f30bd0",
+       "url": "https://arxiv.org/abs/2612.23467",
+       "source": "arXiv"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ex-Sequoia trio's Mettle Capital raises $335M for Indian founders",
+     "summary": "Three former Sequoia India and Peak XV partners raised the debut fund in about six months to make roughly 20 bets.",
+     "what": "TechCrunch report.",
+     "why": "Fresh India early-stage capital.",
+     "next": "First investments.",
+     "importance": 3,
+     "event_type": "FUNDING",
+     "entities": [
+      "Mettle Capital"
+     ],
+     "evidence": [
+      {
+       "item_id": "68b1db04d1b1808f",
+       "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-OvlxQGTuwow",
+   "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+   "channel": "Two Minute Papers",
+   "title": "OpenAI's GPT 6.3 Astra Is Getting Harder To Control",
+   "transcript_state": "unavailable",
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "points": [
+    "Based on the GPT 6.3 Astra system card (description only; transcript unavailable)",
+    "Cites user reports from X about control difficulty"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Meta Muse Android rollout in India",
+  "Independent benchmark of Gemini Decision 2"
+ ]
+}

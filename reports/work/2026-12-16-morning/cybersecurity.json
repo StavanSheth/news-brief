@@ -1,0 +1,572 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Trend Micro discloses breach via NemesIIS IIS flaw exploitation",
+     "summary": "Trend Micro says attackers exploiting CVE-2026-142748 stole customer information including partner portal credentials. Single source (BleepingComputer); a web search found no confirmation.",
+     "what": "Trend Micro published a Japanese-language security notice confirming it was among organisations hit by NemesIIS exploitation, with customer data and partner portal credentials stolen.",
+     "why": "A security vendor itself compromised shows how widely the critical .NET/IIS flaw is being exploited since the 8 Dec patch.",
+     "next": "Scope of affected customers and partner credential resets.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Trend Micro",
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "14a6436aaf2efbe5",
+       "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS ASP.NET attacks",
+      "before": "15 Dec: AI-driven NemesIIS attacks hit dozens of US government web servers",
+      "today": "Trend Micro confirms breach through the same flaw.",
+      "next": "More vendor disclosures."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Citrix NetScaler SVM CVE-2026-141110 exploited by suspected AI agent",
+     "summary": "Defused Cyber says an agentic actor exploited the CVSS 9.4 auth bypass, patched last week, and stole configs in six hours. Single source; earlier web search found no confirmation.",
+     "what": "The flaw lets an unauthenticated attacker bypass authentication if they reach the NetScaler SVM management interface.",
+     "why": "Shows rapid weaponisation of fresh patches by automated agents.",
+     "next": "Independent confirmation; patch uptake.",
+     "importance": 3,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "Citrix",
+      "Defused Cyber"
+     ],
+     "evidence": [
+      {
+       "item_id": "0523098e828357b0",
+       "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ledger-related flaw let researchers recover 678 Taproot private keys",
+     "summary": "Signatures from unidentified software leaked a pattern that exposed keys holding about 102.83 BTC; Ledger shipped fixes last week. Researchers did not use or publish the keys.",
+     "what": "A study showed hidden patterns in signatures allow derivation of Bitcoin Taproot keys.",
+     "why": "Each key alone can move funds, so affected users must move coins.",
+     "next": "Identification of the signing software.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Ledger"
+     ],
+     "evidence": [
+      {
+       "item_id": "53894a3d6465ef29",
+       "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "ledger-taproot",
+      "title": "Ledger key flaw",
+      "before": "13 Dec: Ledger flaw can expose private keys across eight crypto apps",
+      "today": "Study shows 678 keys recovered.",
+      "next": "Source software."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft warns of freezes on PCs without TPM 2.0 after November updates",
+     "summary": "Systems lacking TPM 2.0 may freeze or slow after the November 2026 security updates.",
+     "what": "Microsoft issued a warning on Monday.",
+     "why": "Affects unsupported Windows 11 installs that bypassed requirements.",
+     "next": "Microsoft fix or guidance.",
+     "importance": 2,
+     "event_type": "PATCH_ISSUE",
+     "entities": [
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "277fcc96c34930be",
+       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NemesIIS Autohunt worm automates exploitation of IIS servers in 74 countries",
+     "summary": "ESET found self-spreading malware that scans and exploits CVE-2026-142748 (CVSS 9.8), prioritising 34 countries. Separately, three security firms say AI-driven campaigns used the flaw against US federal, state and local agencies.",
+     "what": "The worm picks targets automatically and reports compromised servers to its operators.",
+     "why": "Automation speeds up exploitation of an already widely attacked flaw.",
+     "next": "Patching of exposed IIS servers; further agency disclosures.",
+     "importance": 4,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "ESET",
+      "Microsoft",
+      "NemesIIS Autohunt"
+     ],
+     "evidence": [
+      {
+       "item_id": "83d46b96bd270957",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "69cb2faea04d6df8",
+       "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "68e2ce8211dea154",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+       "source": "Dark Reading"
+      },
+      {
+       "item_id": "669879feff8da85d",
+       "url": "https://economictimes.indiatimes.com/tech/technology/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/articleshow/136744801.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS ASP.NET attacks",
+      "before": "15 Dec: Self-spreading NemesIIS Autohunt malware scans for vulnerable IIS servers",
+      "today": "ESET, Hacker News and Dark Reading confirm the worm.",
+      "next": "Spread and victims."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "OpenAI says GPT-6 Cyber exploited NGINX HTTP/2 flaw where conventional exploit failed",
+     "summary": "OpenAI describes dynamic weird machine programming, where a model tailors payloads to live heap contents; code execution in every trial.",
+     "what": "OpenAI published research on AI-driven exploit customisation.",
+     "why": "Bugs once judged too hard to exploit may be reliably exploitable; defenders should reassess prioritisation. First-party claim.",
+     "next": "Vendor and defender response.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "OpenAI",
+      "NGINX"
+     ],
+     "evidence": [
+      {
+       "item_id": "e86aae62215a24bc",
+       "url": "https://openai.com/index/dynamic-weird-machine-programming",
+       "source": "OpenAI News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Allstate files 8-K attributing outage to AI-driven cyberattacks",
+     "summary": "Allstate's SEC filing says suspicious activity from 18 November, now believed AI-driven, forced applications offline; it expects no material financial impact.",
+     "what": "The insurer took applications offline and suspended system access, disrupting customer service and sales.",
+     "why": "First major insurer to formally attribute a prolonged outage to AI-driven attacks.",
+     "next": "Full scope, any data theft.",
+     "importance": 4,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Allstate"
+     ],
+     "evidence": [
+      {
+       "item_id": "210921403214c304",
+       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "web-743c41063f39",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
+       "source": "SEC EDGAR"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "MetLife confirms US group benefits portal data stolen in 18 November attack",
+     "summary": "MetLife's SEC filing says hackers exposed information in its US group benefits portal; data types and count unclear.",
+     "what": "Filing says benefits provision was unaffected.",
+     "why": "Portal holds personal and payment information.",
+     "next": "Notification and scope.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "MetLife"
+     ],
+     "evidence": [
+      {
+       "item_id": "36e8742778d84d02",
+       "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "1e405296ff406aa6",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLW1yc3N6V0xabEdtMFpWaUpiT251Y3JxaXZQZk10Y0tqUnllRTFQdnRyY3B4d0dXeE9JdnNHS25KLWZRRU9HRHhOaUhpREJnV25ZcnhmQVNDVTFMb1RzVVhsZkpmdWdaaFFwa0M2ZEdNR2U5Q1pwQTc2TV9GcHQ1cXo1Q05KNjF6ZEFyQVhWNUNSTmZyRkN5Umc2aHZCd1FET0l6azh4MFlMQ2NnWFdNUzVwVEE1X0V2emc?oc=5",
+       "source": "TradingView"
+      }
+     ],
+     "thread": {
+      "id": "metlife-breach",
+      "title": "Insurer and retail breach wave",
+      "before": "15 Dec: Sainsbury's, AJ Bell and MetLife disclose data breaches",
+      "today": "SEC filing confirms stolen data.",
+      "next": "Details."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Woolworths cyberattacks cost A$180m in sales; more NSW bodies report incidents",
+     "summary": "Attacks on 4 and 8 Dec exposed about 14 million customers' records, halted online shopping and emptied shelves. NSW Police, Legal Aid, TAFE and NIB travel also report incidents; NSW Police call attackers 'unsophisticated' but AI-assisted.",
+     "what": "Woolworths isolated systems; Legal Aid NSW was breached via a phone impersonation of an IT worker.",
+     "why": "A national wave of breaches is straining Australian retail and government.",
+     "next": "Restoration timeline; regulator action.",
+     "importance": 4,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Woolworths",
+      "NSW Police",
+      "Legal Aid NSW",
+      "TAFE NSW",
+      "NIB"
+     ],
+     "evidence": [
+      {
+       "item_id": "c157087e4efda944",
+       "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "b5383421dbc12765",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "86ee426e92013099",
+       "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "ec2f8d89205ccad9",
+       "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Woolworths cyberattack",
+      "before": "15 Dec: Woolworths puts sales loss at A$180m",
+      "today": "More NSW incidents and police comment on AI use.",
+      "next": "Recovery."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Yotpo breach exposes Barnes & Noble customer data; Sainsbury's Food to Order hit",
+     "summary": "Barnes & Noble says attackers breached review provider Yotpo with no payment data exposed; Sainsbury's says Food to Order customers' names, contacts and addresses may be accessed.",
+     "what": "Third-party and niche-site compromises.",
+     "why": "Supplier breaches spread across many retailers.",
+     "next": "Other Yotpo clients.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Yotpo",
+      "Barnes & Noble",
+      "Sainsbury's"
+     ],
+     "evidence": [
+      {
+       "item_id": "c21cd2555f3203e0",
+       "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "27f4c5d68da467af",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ISmFVVTk4aVFvY1N2OHdtT25XbVlyc1F1Qy1BT3V0eXAydUNVY0NOdnc3eFJXZ2haR2lqNV8zaFZyTE1OR0k2ZDNEeEtWYUhWZTJ2a09ObDI3aHhRblp1VTBFRy0xak0?oc=5",
+       "source": "CTech"
+      },
+      {
+       "item_id": "f73a09f09b473c1a",
+       "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Redsys says payment gateway breach may expose 500,000 cards",
+     "summary": "Spanish processor Redsys says an e-commerce gateway intrusion detected 30 November is neutralised. Single source; a web search could not link it to Redsys.",
+     "what": "Possible exposure of data for 500,000 payment cards.",
+     "why": "Redsys serves 1.6 million merchants.",
+     "next": "Regulator notices and card reissue.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Redsys"
+     ],
+     "evidence": [
+      {
+       "item_id": "1eb1a0c9f2bbd2e9",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Agentic framework hijacked DEUTZ SerDia updates to push infostealer",
+     "summary": "Microsoft Threat Intelligence says over 1,000 devices at hundreds of enterprises received a credential stealer from the legitimate update channel. Single source in this run; no Microsoft advisory found by web search.",
+     "what": "An AI offensive framework breached DEUTZ's update hosting.",
+     "why": "Supply-chain compromise of industrial diagnostic software.",
+     "next": "DEUTZ and Microsoft advisories.",
+     "importance": 3,
+     "event_type": "SUPPLY_CHAIN",
+     "entities": [
+      "DEUTZ",
+      "Microsoft Threat Intelligence"
+     ],
+     "evidence": [
+      {
+       "item_id": "d7f0924d219c0d15",
+       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "19 malicious Firefox add-ons target Banco do Brasil corporate logins",
+     "summary": "Socket found add-ons on the official site stealing credentials, cookies and one-time codes; published Feb-Dec 2026 from 19 throwaway accounts.",
+     "what": "Posed as diagnostic tools.",
+     "why": "Bypasses store vetting.",
+     "next": "Removal.",
+     "importance": 2,
+     "event_type": "MALWARE_CAMPAIGN",
+     "entities": [
+      "Socket",
+      "Mozilla",
+      "Banco do Brasil"
+     ],
+     "evidence": [
+      {
+       "item_id": "00f658beba86e889",
+       "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Amnesty ties Kryptos Logic to zero-day supply for Intellexa spyware",
+     "summary": "Amnesty Security Lab says the WannaCry-mitigation firm supplied exploits such as DarkSword to Intellexa, maker of Predator.",
+     "what": "Investigation published Monday.",
+     "why": "Reveals the commercial spyware exploit supply chain.",
+     "next": "Kryptos Logic response.",
+     "importance": 3,
+     "event_type": "INVESTIGATION",
+     "entities": [
+      "Kryptos Logic",
+      "Intellexa",
+      "Amnesty International"
+     ],
+     "evidence": [
+      {
+       "item_id": "4c0c92c619fa0fe4",
+       "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.campaigns",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic, OpenAI, Meta disrupt Russia-based campaign luring foreigners to fight in Ukraine",
+     "summary": "The network used the firms' services to promote fake noncombat jobs to men in up to 20 countries, mostly in Africa; recruits were meant for the front line.",
+     "what": "Coordinated reports released Tuesday; activity spanned 60+ platforms.",
+     "why": "Shows AI services abused for deceptive recruitment.",
+     "next": "Further takedowns.",
+     "importance": 3,
+     "event_type": "INFLUENCE_OPERATION",
+     "entities": [
+      "Anthropic",
+      "OpenAI",
+      "Meta",
+      "Russia"
+     ],
+     "evidence": [
+      {
+       "item_id": "17eaf884db4c46ef",
+       "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "ed445a23fa2c0d5c",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say/articleshow/136776188.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Krebs: AI attack tools win by finding buried tech debt, not zero-days",
+     "summary": "Krebs says platforms like ARTEX, which the FBI warned about, speed intrusions by locating neglected weaknesses.",
+     "what": "Analysis of a spike in automated attacks.",
+     "why": "Frames the current breach wave.",
+     "next": "Further FBI guidance.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "ARTEX",
+      "FBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "9f8fa196a1f04f68",
+       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+       "source": "Krebs on Security"
+      }
+     ],
+     "thread": {
+      "id": "ai-assisted-attacks",
+      "title": "AI-assisted attacks",
+      "before": "13 Dec: NemesIIS attackers use ARTEX AI to hunt ASP.NET keys",
+      "today": "Krebs analyses ARTEX-driven breaches.",
+      "next": "Policy response."
+     },
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    },
+    {
+     "headline": "Irregular raises $200m at $1.5bn valuation for AI model testing",
+     "summary": "Greenoaks led the round; the startup is linked to rogue-agent breach testing for OpenAI, Anthropic and Meta.",
+     "what": "Funding announced Tuesday.",
+     "why": "Investor demand for AI security testing.",
+     "next": "Product expansion.",
+     "importance": 3,
+     "event_type": "FUNDING",
+     "entities": [
+      "Irregular",
+      "Greenoaks"
+     ],
+     "evidence": [
+      {
+       "item_id": "7791bb5828a550f9",
+       "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "New Zealand issues first cyber advisory: stock food, cash for three days",
+     "summary": "NEMA and the central bank urge households to hold three days of essentials and a second bank account.",
+     "what": "First-ever government cyber-threat advisory.",
+     "why": "Treats cyber disruption like natural hazards.",
+     "next": "Public response.",
+     "importance": 3,
+     "event_type": "REGULATORY_OR_POLICY",
+     "entities": [
+      "NEMA",
+      "New Zealand"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b8b5752478dc230",
+       "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.identity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Murli Manohar Joshi says X account hacked after post on Modi's Canada visit",
+     "summary": "The BJP veteran says he did not publish the post and will file a complaint.",
+     "what": "Post appeared Monday night.",
+     "why": "Political account compromise.",
+     "next": "Complaint outcome.",
+     "importance": 2,
+     "event_type": "ACCOUNT_COMPROMISE",
+     "entities": [
+      "Murli Manohar Joshi"
+     ],
+     "evidence": [
+      {
+       "item_id": "14b50b43da05c648",
+       "url": "https://indianexpress.com/article/india/murli-manohar-joshi-x-account-hacked-modi-canada-visit-11006734/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Further NemesIIS victim disclosures and CISA action",
+  "Allstate 8-K follow-up on data theft",
+  "Australian regulator response to Woolworths and NSW incidents"
+ ]
+}

@@ -1,0 +1,1096 @@
+{
+ "instructions": "For each item choose up to 2 micro-topic ids from `micro_topics` that the item is materially about, or [] to drop it (sport, celebrity, crime blotter, lifestyle, local trivia, duplicates). `guess` is only the source's hint. Output JSON: {\"<item id>\": [\"<micro-topic id>\", ...], ...} for every item.",
+ "micro_topics": {
+  "artificial-intelligence.foundation-models": "foundation models",
+  "artificial-intelligence.llms": "LLMs",
+  "artificial-intelligence.multimodal-ai": "multimodal AI",
+  "artificial-intelligence.reasoning-models": "reasoning models",
+  "artificial-intelligence.ai-agents": "AI agents",
+  "artificial-intelligence.agentic-workflows": "agentic workflows",
+  "artificial-intelligence.coding-models": "coding models",
+  "artificial-intelligence.rag": "RAG",
+  "artificial-intelligence.embeddings": "embeddings",
+  "artificial-intelligence.training": "training",
+  "artificial-intelligence.inference": "inference",
+  "artificial-intelligence.fine-tuning": "fine-tuning",
+  "artificial-intelligence.ai-infrastructure": "AI infrastructure",
+  "artificial-intelligence.ai-tooling": "AI tooling",
+  "artificial-intelligence.open-source-ai": "open-source AI",
+  "artificial-intelligence.enterprise-ai": "enterprise AI",
+  "artificial-intelligence.ai-applications": "AI applications",
+  "artificial-intelligence.ai-research": "AI research",
+  "artificial-intelligence.ai-safety-alignment": "AI safety / alignment",
+  "artificial-intelligence.ai-evaluation": "AI evaluation",
+  "artificial-intelligence.ai-regulation": "AI regulation",
+  "artificial-intelligence.ai-startups": "AI startups",
+  "software-engineering.programming-languages": "programming languages",
+  "software-engineering.frameworks": "frameworks",
+  "software-engineering.ide-and-developer-tools": "IDE and developer tools",
+  "software-engineering.apis": "APIs",
+  "software-engineering.sdks": "SDKs",
+  "software-engineering.backend": "backend",
+  "software-engineering.frontend": "frontend",
+  "software-engineering.databases": "databases",
+  "software-engineering.architecture": "architecture",
+  "software-engineering.devops": "DevOps",
+  "software-engineering.ci-cd": "CI/CD",
+  "software-engineering.testing": "testing",
+  "software-engineering.observability": "observability",
+  "software-engineering.cloud-infrastructure": "cloud / infrastructure",
+  "software-engineering.open-source-releases": "open-source releases",
+  "github-open-source.repositories": "repositories",
+  "github-open-source.model-tooling": "model tooling",
+  "github-open-source.agent-frameworks": "agent frameworks",
+  "github-open-source.mcp": "MCP",
+  "github-open-source.developer-tools": "developer tools",
+  "github-open-source.inference-serving": "inference / serving",
+  "github-open-source.libraries": "libraries",
+  "github-open-source.adoption": "adoption",
+  "github-open-source.high-impact-projects": "high-impact projects",
+  "github-open-source.releases": "releases",
+  "github-open-source.maintainers": "maintainers",
+  "quantum-computing.hardware": "hardware",
+  "quantum-computing.processors": "processors",
+  "quantum-computing.algorithms": "algorithms",
+  "quantum-computing.error-correction": "error correction",
+  "quantum-computing.networking": "networking",
+  "quantum-computing.cryptography": "cryptography",
+  "quantum-computing.research": "research",
+  "quantum-computing.government-programs": "government programs",
+  "quantum-computing.applications": "applications",
+  "space.launches": "launches",
+  "space.rockets": "rockets",
+  "space.spacecraft": "spacecraft",
+  "space.satellites": "satellites",
+  "space.missions": "missions",
+  "space.earth-observation": "Earth observation",
+  "space.lunar-programs": "lunar programs",
+  "space.mars-deep-space": "Mars / deep space",
+  "space.exploration": "exploration",
+  "space.commercial-space": "commercial space",
+  "space.space-infrastructure": "space infrastructure",
+  "space.space-policy": "space policy",
+  "defence.procurement": "procurement",
+  "defence.military-technology": "military technology",
+  "defence.drones": "drones",
+  "defence.missiles": "missiles",
+  "defence.air-defence": "air defence",
+  "defence.naval-systems": "naval systems",
+  "defence.electronic-warfare": "electronic warfare",
+  "defence.cyber-warfare": "cyber warfare",
+  "defence.military-ai": "military AI",
+  "defence.defence-policy": "defence policy",
+  "defence.strategic-capabilities": "strategic capabilities",
+  "cybersecurity.cves": "CVEs",
+  "cybersecurity.vulnerabilities": "vulnerabilities",
+  "cybersecurity.exploits": "exploits",
+  "cybersecurity.breaches": "breaches",
+  "cybersecurity.ransomware": "ransomware",
+  "cybersecurity.malware": "malware",
+  "cybersecurity.threat-actors": "threat actors",
+  "cybersecurity.campaigns": "campaigns",
+  "cybersecurity.identity": "identity",
+  "cybersecurity.cloud-security": "cloud security",
+  "cybersecurity.application-security": "application security",
+  "cybersecurity.ai-security": "AI security",
+  "cybersecurity.security-tools": "security tools",
+  "cybersecurity.national-cybersecurity-policy": "national cybersecurity policy",
+  "semiconductor-industry.chip-design": "chip design",
+  "semiconductor-industry.fabs": "fabs",
+  "semiconductor-industry.foundries": "foundries",
+  "semiconductor-industry.gpus": "GPUs",
+  "semiconductor-industry.cpus": "CPUs",
+  "semiconductor-industry.accelerators": "accelerators",
+  "semiconductor-industry.memory": "memory",
+  "semiconductor-industry.hbm": "HBM",
+  "semiconductor-industry.manufacturing-equipment": "manufacturing equipment",
+  "semiconductor-industry.packaging": "packaging",
+  "semiconductor-industry.process-nodes": "process nodes",
+  "semiconductor-industry.export-controls": "export controls",
+  "semiconductor-industry.supply-chains": "supply chains",
+  "semiconductor-industry.capacity": "capacity",
+  "startups-venture-capital.funding": "funding",
+  "startups-venture-capital.seed-series-rounds": "seed / Series rounds",
+  "startups-venture-capital.vc-activity": "VC activity",
+  "startups-venture-capital.acquisitions": "acquisitions",
+  "startups-venture-capital.ipos": "IPOs",
+  "startups-venture-capital.accelerators": "accelerators",
+  "startups-venture-capital.valuation": "valuation",
+  "startups-venture-capital.exits": "exits",
+  "startups-venture-capital.launches": "launches",
+  "startups-venture-capital.failures": "failures",
+  "government-policy.regulation": "regulation",
+  "government-policy.legislation": "legislation",
+  "government-policy.ministries": "ministries",
+  "government-policy.digital-policy": "digital policy",
+  "government-policy.ai-policy": "AI policy",
+  "government-policy.semiconductor-policy": "semiconductor policy",
+  "government-policy.industrial-policy": "industrial policy",
+  "government-policy.subsidies": "subsidies",
+  "government-policy.grants": "grants",
+  "government-policy.tenders": "tenders",
+  "government-policy.implementation": "implementation",
+  "regional-subnational-government.state-provincial-policy": "state/provincial policy",
+  "regional-subnational-government.incentives": "incentives",
+  "regional-subnational-government.industrial-parks": "industrial parks",
+  "regional-subnational-government.infrastructure": "infrastructure",
+  "regional-subnational-government.local-regulation": "local regulation",
+  "regional-subnational-government.regional-investment": "regional investment",
+  "regional-subnational-government.regional-technology-policy": "regional technology policy",
+  "geopolitics.bilateral-relations": "bilateral relations",
+  "geopolitics.alliances": "alliances",
+  "geopolitics.sanctions": "sanctions",
+  "geopolitics.wars-conflicts": "wars/conflicts",
+  "geopolitics.diplomacy": "diplomacy",
+  "geopolitics.trade": "trade",
+  "geopolitics.technology-restrictions": "technology restrictions",
+  "geopolitics.strategic-supply-chains": "strategic supply chains",
+  "geopolitics.strategic-competition": "strategic competition",
+  "geopolitics.regional-blocs": "regional blocs",
+  "energy.oil": "oil",
+  "energy.gas": "gas",
+  "energy.electricity": "electricity",
+  "energy.renewables": "renewables",
+  "energy.nuclear": "nuclear",
+  "energy.batteries": "batteries",
+  "energy.grids": "grids",
+  "energy.energy-companies": "energy companies",
+  "energy.energy-markets": "energy markets",
+  "energy.production": "production",
+  "energy.energy-transition": "energy transition",
+  "energy.energy-security": "energy security",
+  "shipping-logistics.ports": "ports",
+  "shipping-logistics.shipping-lines": "shipping lines",
+  "shipping-logistics.freight": "freight",
+  "shipping-logistics.logistics-infrastructure": "logistics infrastructure",
+  "shipping-logistics.chokepoints": "chokepoints",
+  "shipping-logistics.maritime-trade": "maritime trade",
+  "shipping-logistics.container-rates": "container rates",
+  "shipping-logistics.disruptions": "disruptions",
+  "shipping-logistics.resilience": "resilience",
+  "manufacturing-industrial-policy.factories": "factories",
+  "manufacturing-industrial-policy.industrial-corridors": "industrial corridors",
+  "manufacturing-industrial-policy.incentives": "incentives",
+  "manufacturing-industrial-policy.reshoring": "reshoring",
+  "manufacturing-industrial-policy.localization": "localization",
+  "manufacturing-industrial-policy.capacity": "capacity",
+  "manufacturing-industrial-policy.exports": "exports",
+  "manufacturing-industrial-policy.industrial-strategy": "industrial strategy",
+  "leaders-people.executives": "executives",
+  "leaders-people.founders": "founders",
+  "leaders-people.researchers": "researchers",
+  "leaders-people.government-leaders": "government leaders",
+  "leaders-people.appointments": "appointments",
+  "leaders-people.departures": "departures",
+  "leaders-people.statements": "statements",
+  "leaders-people.strategic-decisions": "strategic decisions",
+  "technology-companies.product-launches": "product launches",
+  "technology-companies.strategy": "strategy",
+  "technology-companies.acquisitions": "acquisitions",
+  "technology-companies.partnerships": "partnerships",
+  "technology-companies.earnings": "earnings",
+  "technology-companies.infrastructure": "infrastructure",
+  "technology-companies.platform-changes": "platform changes",
+  "technology-companies.corporate-ai-technology-strategy": "corporate AI / technology strategy",
+  "conferences.google-i-o": "Google I/O",
+  "conferences.gtc": "GTC",
+  "conferences.wwdc": "WWDC",
+  "conferences.neurips": "NeurIPS",
+  "conferences.icml": "ICML",
+  "conferences.cvpr": "CVPR",
+  "conferences.major-industry-events": "major industry events",
+  "conferences.keynotes": "keynotes",
+  "research.ai-research": "AI research",
+  "research.computer-science": "computer science",
+  "research.medicine": "medicine",
+  "research.economics": "economics",
+  "research.physics": "physics",
+  "research.climate": "climate",
+  "research.engineering": "engineering",
+  "research.breakthroughs": "breakthroughs",
+  "research.preprints": "preprints",
+  "research.peer-reviewed-papers": "peer-reviewed papers",
+  "opportunities.grants": "grants",
+  "opportunities.tenders": "tenders",
+  "opportunities.scholarships": "scholarships",
+  "opportunities.fellowships": "fellowships",
+  "opportunities.accelerators": "accelerators",
+  "opportunities.hackathons": "hackathons",
+  "opportunities.funding-programs": "funding programs",
+  "opportunities.government-schemes": "government schemes",
+  "opportunities.calls-for-participation": "calls for participation",
+  "finance.central-banks": "central banks",
+  "finance.interest-rates": "interest rates",
+  "finance.inflation": "inflation",
+  "finance.gdp": "GDP",
+  "finance.employment": "employment",
+  "finance.equities": "equities",
+  "finance.bonds": "bonds",
+  "finance.currencies": "currencies",
+  "finance.commodities": "commodities",
+  "finance.banking": "banking",
+  "finance.credit": "credit",
+  "finance.asset-managers": "asset managers",
+  "finance.macroeconomics": "macroeconomics",
+  "sports.cricket": "cricket",
+  "sports.football": "football",
+  "sports.chess": "chess",
+  "sports.tennis-golf": "tennis and golf",
+  "sports.olympics-athletics": "Olympics and athletics",
+  "sports.motorsport": "motorsport",
+  "disasters-public-safety.accidents-disasters": "accidents and disasters",
+  "disasters-public-safety.crime-justice": "crime and justice",
+  "disasters-public-safety.public-health": "public health",
+  "disasters-public-safety.weather-climate-events": "weather and climate events",
+  "national-politics.elections-campaigns": "elections and campaigns",
+  "national-politics.opposition-parties": "opposition and party politics",
+  "national-politics.prime-ministers-cabinet": "prime ministers and cabinet"
+ },
+ "items": [
+  {
+   "id": "131b57f4416c4911",
+   "title": "Detecting errors in intent-and-slot extraction by small local language models with single-pass token scores",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 15 Dec 2026] Title:Detecting errors in intent-and-slot extraction by small local language models with single-pass token scores View PDF HTML (experimental)             Abstract:Sma"
+  },
+  {
+   "id": "14c52187fe8e4eea",
+   "title": "Tractability of Multi-Scale Mereological Relations",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:Tractability of Multi-Scale Mereological Relations View PDF HTML (experimental)             Abstract:In this paper, we formalize multi-scale mereological relation"
+  },
+  {
+   "id": "18753fce0f222ef4",
+   "title": "Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions View PDF HTML (experimental)             Abstract:In this paper, we focus on"
+  },
+  {
+   "id": "24e046b338f30bd0",
+   "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:FalseLead: Auditing Research Records for Reliable AI Self-Improvement View PDF HTML (experimental)             Abstract:Imagine a recursive self-improvement (RSI)"
+  },
+  {
+   "id": "4d2d2c304647807e",
+   "title": "Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 15 Dec 2026] Title:Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue View PDF HTML (experimental)             Abstract:Full-duplex s"
+  },
+  {
+   "id": "4df6ed2270a38047",
+   "title": "VaxCC: Mapping the Evolution of Vaccine Discourse at Internet Scale",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 15 Dec 2026] Title:VaxCC: Mapping the Evolution of Vaccine Discourse at Internet Scale View PDF HTML (experimental)             Abstract:Monitoring vaccine discourse at internet sc"
+  },
+  {
+   "id": "6c4bb3d13b97b4fc",
+   "title": "How Context Shapes Linguistic Judgment by Humans and Models",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 15 Dec 2026] Title:How Context Shapes Linguistic Judgment by Humans and Models View PDF HTML (experimental)             Abstract:We examine the influence of context on sentence rel"
+  },
+  {
+   "id": "7406321f0d1fb892",
+   "title": "Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 15 Dec 2026] Title:Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move View PDF HTML (experimental)             Abstract:Hundred"
+  },
+  {
+   "id": "78d33dbc720a41aa",
+   "title": "SAFER: Saturation-Aware Supervision Allocation for Feedback-Conditioned Self-Distillation",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 15 Dec 2026] Title:SAFER: Saturation-Aware Supervision Allocation for Feedback-Conditioned Self-Distillation View PDF HTML (experimental)             Abstract:Self-distillation pol"
+  },
+  {
+   "id": "821e62ffe558136e",
+   "title": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review View PDF HTML (experimental)             Abstract:Fraud sys"
+  },
+  {
+   "id": "8284e7e10f85e4c6",
+   "title": "Seeing Between the Lines: Measuring Visual Similarity from Text Alone",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:Seeing Between the Lines: Measuring Visual Similarity from Text Alone View PDF HTML (experimental)             Abstract:Multimodal embedding models align images w"
+  },
+  {
+   "id": "8c429b6471d3940d",
+   "title": "MANTA: Medical Answers, Natively from Text And images",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:MANTA: Medical Answers, Natively from Text And images View PDF HTML (experimental)             Abstract:Medical AI systems routinely face decisions over a closed "
+  },
+  {
+   "id": "91200c677670577e",
+   "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 5 Oct 2026] Title:Chain-of-Thought Reliance does not Guarantee Monitorability View PDF HTML (experimental)             Abstract:A prevailing hypothesis in chain-of-thought (CoT) mon"
+  },
+  {
+   "id": "9b1858bb229b0e1a",
+   "title": "RealTimeTurn: An Inspectable Real-Time System for Multiparty Turn-Taking via Causal Floor Awareness and Action Selection",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 15 Dec 2026] Title:RealTimeTurn: An Inspectable Real-Time System for Multiparty Turn-Taking via Causal Floor Awareness and Action Selection View PDF HTML (experimental)            "
+  },
+  {
+   "id": "9cc2409cd3e96ecc",
+   "title": "RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 15 Dec 2026] Title:RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation View PDF HTML (experimental)             Abstract:Large language models gener"
+  },
+  {
+   "id": "9cedfd156ba4f57b",
+   "title": "Mind the Gap: A Diagnostic Study of Hybrid ICD Coding",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 14 Dec 2026] Title:Mind the Gap: A Diagnostic Study of Hybrid ICD Coding View PDF HTML (experimental)             Abstract:Automated International Classification of Diseases (ICD) "
+  },
+  {
+   "id": "b1f3190a9b1addb0",
+   "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 2 Oct 2026] Title:Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act View PDF HTML (experimental)             Abstract:Task completion and visually gro"
+  },
+  {
+   "id": "b347fd338770ca0e",
+   "title": "Where Coders Disagree: Locating the Active--Constructive Boundary in the Requested Cognitive Demand of AI Writing Feedback",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:Where Coders Disagree: Locating the Active--Constructive Boundary in the Requested Cognitive Demand of AI Writing Feedback View PDF HTML (experimental)           "
+  },
+  {
+   "id": "ba55476bde11c93e",
+   "title": "From expert elicitation to computable scientific context for connected laboratories",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:From expert elicitation to computable scientific context for connected laboratories View PDF             Abstract:Elicitation captures how experts work, why metho"
+  },
+  {
+   "id": "bf09677ffb49164b",
+   "title": "Non-Deterministic Planning with Axioms",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:Non-Deterministic Planning with Axioms View PDF HTML (experimental)             Abstract:Many extensions to modelling automated planning problems have been develo"
+  },
+  {
+   "id": "d1a3163eaec03b8f",
+   "title": "Vector length shifts MTEB classification rankings under a fixed-penalty probe",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 15 Dec 2026] Title:Vector length shifts MTEB classification rankings under a fixed-penalty probe View PDF HTML (experimental)             Abstract:Text-embedding models for routing"
+  },
+  {
+   "id": "e707af0b8b822cde",
+   "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 13 Dec 2026] Title:Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller View PDF HTML (experimental)             Abstract:Most lan"
+  },
+  {
+   "id": "e7476c4b6afc2767",
+   "title": "Semi-Privileged Critics for Real-World RL",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:Semi-Privileged Critics for Real-World RL View PDF HTML (experimental)             Abstract:We introduce RL with Semi-Privileged Critics (SPC), which uses a front"
+  },
+  {
+   "id": "ea499a78328c29fe",
+   "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 30 Sep 2026] Title:SkillRefiner: Offline Skill Refinement from Historical Agent Traces View PDF HTML (experimental)             Abstract:Skills capture procedural knowledge that hel"
+  },
+  {
+   "id": "ec0956624b0d473f",
+   "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 14 Dec 2026] Title:Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer View PDF HTML (experimental)             Abstract:Sublim"
+  },
+  {
+   "id": "fe9024c378b1a8b0",
+   "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 10 Oct 2026] Title:Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning View PDF HTML (experimental)             Abstract:Many medical decisions "
+  },
+  {
+   "id": "1dd205f2c2ce17d8",
+   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+   "source": "BBC Business",
+   "guess": [
+    "finance",
+    "energy"
+   ],
+   "snippet": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal - Published Kourtney Kardashian Barker's Lemme vitamin and supplement brand is being bought by German rival the Quality Group (TQG). The financial details of the"
+  },
+  {
+   "id": "1d4cbd2f32243406",
+   "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026, for seeking feedback from stakeholders. 2. Feedback r"
+  },
+  {
+   "id": "20327b11555aa990",
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Tenor    14-day            Notified Amount (in ₹ crore)    2,00,000            Total amount of bids received (in ₹ crore)    1,83,708            Amount allotted (in ₹ crore)    1,83,708            Cut off Rate (%)    6.01            Weighte"
+  },
+  {
+   "id": "5ff24ac6ab91c894",
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 16, 2026, as under: Sl. No.          Notified Amount  (₹ crore)          Tenor (day)         "
+  },
+  {
+   "id": "07a0a0a610ec6e76",
+   "title": "Firefighter injured, home lost in Snowy Mountains blaze",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A fire in the Goobarragandra Valley in the Snowy Mountains has burnt through nearly 400 hectares of land. The blaze has destroyed one home and several outbuildings, while a firefighter has been taken to hospital with burns. What's next? The"
+  },
+  {
+   "id": "14dcad432af93ea9",
+   "title": "Pool shut after complaints of 'chemical burns' to kids and bleached swimmers",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A Tasmanian public pool has been closed after families complained their children suffered rashes and headaches after swimming on Tuesday. The West Coast Council said the Zeehan pool would be closed to the public while the issue is investiga"
+  },
+  {
+   "id": "183dcf5b7129a917",
+   "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Deadly Russian air strikes hit Kyiv amid prisoner exchange NewsFeed Deadly Russian air strikes hit Kyiv amid prisoner exchange Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured. Ukra"
+  },
+  {
+   "id": "1b8b5752478dc230",
+   "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s c"
+  },
+  {
+   "id": "1dfa9a3d91d225a3",
+   "title": "Sydney beach warning signs branded 'problematic' and 'draconian'",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Backpackers told by Waverley Council not to gather at Bronte Beach on Christmas Day In short: Backpackers in Sydney have been warned not to plan for a Bronte Beach Christmas. Waverley Council has placed signs around the beach warding off pe"
+  },
+  {
+   "id": "21e63eac6c1789d2",
+   "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing Suspect involved in Venezuelan leader’s abduction accused of using insider knowledge to win $400,000. A United States Army Special Forces soldier has testified that he"
+  },
+  {
+   "id": "250d5bb943c9615e",
+   "title": "Barcelona team bus attacked by Zaragoza fans",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Barcelona team bus attacked by Zaragoza fans NewsFeed Barcelona team bus attacked by Zaragoza fans Real Zaragoza fans pelted FC Barcelona’s team bus with bottles and cans as it arrived at the stadium ahead of the two sides’ Copa del Rey cla"
+  },
+  {
+   "id": "2b7f1179a562f818",
+   "title": "Police investigate broken glass door at One Nation NSW leader's home",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Police investigate broken glass door at One Nation NSW leader's home NSW Police have examined the home of One Nation NSW leader Mike Newman after a glass door at his property was shattered in the early hours of this morning. Mr Newman said "
+  },
+  {
+   "id": "33d474741bd51a6f",
+   "title": "SPD: Wen macht Manuela Schwesig zum Parteichef?",
+   "source": "Politico Europe",
+   "guess": [
+    "government-policy",
+    "geopolitics"
+   ],
+   "snippet": "Listen on Die SPD steht vor der entscheidenden Personalfrage: Wer wird der Mann an der Seite der sehr wahrscheinlichen Co-Vorsitzenden Manuela Schwesig? Der bundesweit bekannteste, der Ex-Arbeitsminister Hubertus Heil, stößt auf Widerstand,"
+  },
+  {
+   "id": "448cd4dded51af3c",
+   "title": "South Korea can't shake shadow of 2024 martial law decree",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "SEOUL -- South Korea's ruling party is struggling to contain a backlash over its impeachment of the country's chief justice, with accusations of political revenge weighing heavily on public support for President Lee Jae Myung. Unprecedented"
+  },
+  {
+   "id": "4ed6eb906f57a1e4",
+   "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court Mahdawi, a Columbia University student, faces the full bench of the 2nd US Circuit Court of Appeals as he fights deportation under Trump. Rain drums against the wind"
+  },
+  {
+   "id": "530480d406a525c3",
+   "title": "Former AFL player Nicky Winmar found guilty of strangling ex-girlfriend",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Nicky Winmar found guilty of strangling ex-girlfriend in Docklands hotel room In short: Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-partner in a Melbourne hotel room last year. He was charged with strangling "
+  },
+  {
+   "id": "5f3399a12cfccef0",
+   "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province. Separatists have opened fire on vehicles on a "
+  },
+  {
+   "id": "64a90bbcefa50628",
+   "title": "IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Live updatesLive updates,  IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams Live updates on the 2027 IPL player auction, PSL player announcements, withdrawals, salaries and teams. Published On 16 Dec 2026 - The India"
+  },
+  {
+   "id": "7db2c7af46595c62",
+   "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse - Published Warning: This story contains descriptions readers may find distressing They built a $200m (£155m) empire that helped migrants get out of dete"
+  },
+  {
+   "id": "85f080a7e97ac6e0",
+   "title": "Canberra's wealth and prosperity make it a target for cyber attacks",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Security of ACT government's IT systems questioned amid cyber attacks Canberrans are being urged to take proactive steps to strengthen their digital security as cyber attacks continue to wreak havoc across Australia. Agentic AI swarms have "
+  },
+  {
+   "id": "8e01186b82f1f96d",
+   "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Trump criticises Zelenskyy, talks China AI in final G20 address NewsFeed Trump criticises Zelenskyy, talks China AI in final G20 address US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts"
+  },
+  {
+   "id": "aa485655cbce3fa0",
+   "title": "Japan's Takaichi speaks with Xi for 90 seconds at G20",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "MIAMI, Florida -- Japanese Prime Minister Sanae Takaichi approached Chinese President Xi Jinping for a brief exchange at the Group of 20 summit in Miami, Florida on Tuesday morning local time, just before the start of the event's second day"
+  },
+  {
+   "id": "b0d08bf894f4e586",
+   "title": "Tassal leaves salmon pens empty at Okehampton Bay due to warming waters",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Salmon company Tassal to leave Okehampton Bay pens unstocked over summer due to warming waters In short: Tassal says it has decided not to restock its fish pens at Okehampton Bay on Tasmania's east coast this summer due to fish health risks"
+  },
+  {
+   "id": "ca57810e3b24dc7a",
+   "title": "With AI on the table, Trump and Xi sit down for private dinner as G20 ends",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement With AI on the table, Trump and Xi sit down for private dinner as G20 ends The leaders of China and the United States cap an extraordinary year of personal diplomacy that focused on rapport rather than breakthroughs 4-MIN READ"
+  },
+  {
+   "id": "ce2cac486412c5d6",
+   "title": "Inquest hears of 12-hour drug-fuelled party before man found dead in Bali pool",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Inquest hears more details of 12-hour long drug-fuelled party before Byron Haddow's death at Bali villa In short: A woman who held on to a man's body after he was found in a Bali villa pool says she only let go after paramedics arrived 25 m"
+  },
+  {
+   "id": "cf492fd78b55f0f8",
+   "title": "Former Victorian police officer jailed for stalking dozens with AirTags",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A former Victorian police officer will spend another five months in jail after stalking dozens of victims, including by placing tracking devices on their cars. Timothy Wilson, 66, pleaded guilty to 27 stalking offences, each relating to a d"
+  },
+  {
+   "id": "dd53efd9ee8115c6",
+   "title": "Police say man referred to as 'old mate' is Canberra bikie boss who got bail",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Alleged Canberra bikie boss accused of having prohibited phone in custody gets bail In short: An accused bikie boss has been granted bail in the ACT Magistrates Court charged with having a mobile phone in custody. Matthew Byrne was on reman"
+  },
+  {
+   "id": "e84cfab85c47609f",
+   "title": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi Wary of closer US-China ties, the Japanese leader has repeatedly sought talks with the US president around his meetings with his Chinese counter"
+  },
+  {
+   "id": "e8772b102f974fb3",
+   "title": "Young Perth doctor denies manslaughter after night out ended in man's death",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A young doctor charged with the manslaughter of a 63-year-old man in Fremantle has pleaded not guilty. Christian Jack Joseph allegedly placed the man in a chokehold after a night out in July. What's next? Dr Joseph is due back in court in F"
+  },
+  {
+   "id": "eba151a9a52c4f75",
+   "title": "Apartment evictions spark violent clashes in Berlin",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Apartment evictions spark violent clashes in Berlin NewsFeed Apartment evictions spark violent clashes in Berlin German police clashed with hundreds of protesters in Berlin following a court-ordered eviction operation at Rigaer 94, a longst"
+  },
+  {
+   "id": "f1ba21c3a9499acc",
+   "title": "Brazil’s Lula shrugs off China’s support for G20 text, saying it ‘votes the way it wants’",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Brazil’s Lula shrugs off China’s support for G20 text, saying it ‘votes the way it wants’ Though Brazil was the lone holdout on the US’ G20 declaration, president says China’s differing vote was not broached at talks with Xi Jinping Brazili"
+  },
+  {
+   "id": "fad5da2015d1a9fa",
+   "title": "Flinders Island bushfire under control after burning for weeks",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Flinders Island bushfire under control after weeks of trying conditions for firefighters In short: A Flinders Island bushfire has been brought under control after weeks of burning through the island's north. Firefighters say containment lin"
+  },
+  {
+   "id": "fd3b453a2716dee3",
+   "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine NewsFeed Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submari"
+  },
+  {
+   "id": "08b53e774e8c3f3d",
+   "title": "Kidney transplant at CentraCare hospital in Belagavi",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Doctors at the CentraCare hospital at Tilakwadi in Belagavi successfully carried out a kidney transplant. This is the fourth such successful procedure in less than 10 months of launching the procedure. The recipient is a 20-year-old man fro"
+  },
+  {
+   "id": "1304bf04fa48184b",
+   "title": "Arohanam and avarohanam of a row over ragas",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Cutcheri season, now in progress in Chennai with numerous concerts of Carnatic musicians, is a period of enjoyment and reflection for the public and the cognoscenti. Also, it has the history of triggering a huge row between two great mu"
+  },
+  {
+   "id": "22e6318cffdd6eed",
+   "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+   "source": "NPR News",
+   "guess": [
+    "government-policy"
+   ],
+   "snippet": "Supreme Court denies Washington teen's request to ban trans athletes in school sports The Supreme Court on Tuesday ruled against a teenage wrestler from Washington state who asked the court to ban transgender athletes from participating in "
+  },
+  {
+   "id": "b13dbe04de48051d",
+   "title": "Bacteria can talk to each other and are multilingual, says biologist",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Bacteria can get into us, make us sick, and they can even kill us – but they give us our life too. Bonnie Bassler, renowned molecular biologist and professor of Princeton University, best known for her work in bacterial communication, descr"
+  },
+  {
+   "id": "bc8dfc1a016f8fdd",
+   "title": "Bus carrying pilgrims from T.N. to Sabarimala meets with accident in Kottayam; 17 injured",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Bus carrying pilgrims from T.N. to Sabarimala meets with accident in Kottayam; 17 injured In the visuals of the accident, the vehicle, a mini bus, can be seen veering off the road while trying to avoid another vehicle in front of it. The mi"
+  },
+  {
+   "id": "c9f5afff7ee030e2",
+   "title": "Dhami’s T.N.-inspired ritual sparks concerns over Uttarakhand’s ecology",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Uttarakhand Chief Minister Pushkar Singh Dhami on Tuesday (December 16, 2026) inaugurated the first-ever ‘Karthik Mahadeepam’ ceremony at the Kartik Swami Temple, situated atop Kraunch Parvat at an altitude of over 10,000 feet in Rudrapraya"
+  },
+  {
+   "id": "ee7b97603f872760",
+   "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Though the first uncrewed mission of the Gaganyaan (G1) is unlikely to be launched this year, the Indian Space Research Organisation (ISRO) on Tuesday (December 15, 2026) carried out the validation of new design of main parachute for Gagany"
+  },
+  {
+   "id": "f2df6adddab6e4cf",
+   "title": "Water supply from Singur, Manjeera reservoirs may halt from January first week: Hyderabad Water Board MD",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "People living in parts of Hyderabad which rely on water from Singur and Manjeera reservoirs may observe water supply depleting further in the coming weeks. Hyderabad Metropolitan Water Supply and Sewerage Board’S (HMWSSB) Managing Director "
+  },
+  {
+   "id": "2c3f87fdc636f885",
+   "title": "Entanglement formation under local operations and restricted communication in infinite dimension",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Entanglement formation under local operations and restricted communication in infinite dimension View PDF HTML (experimental)             Abstract:We prove that the entanglement formation c"
+  },
+  {
+   "id": "4e53022feda9f547",
+   "title": "Spatially enhanced superposition in a Mexican-Hat potential via the Stern-Gerlach mechanism",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Spatially enhanced superposition in a Mexican-Hat potential via the Stern-Gerlach mechanism View PDF HTML (experimental)             Abstract:In this study, we investigate using a Mexican-h"
+  },
+  {
+   "id": "5fbf2e928675e052",
+   "title": "Tighter phase-error bound from joint finite statistics in decoy-state BB84",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 15 Dec 2026] Title:Tighter phase-error bound from joint finite statistics in decoy-state BB84 View PDF HTML (experimental)             Abstract:Finite statistical fluctuations limit the performance of quantum"
+  },
+  {
+   "id": "61dbd58e64005795",
+   "title": "Quantum Finite Element Method for the 3D Heterogeneous Poisson Equation Applied to Fracture Flow",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Quantum Finite Element Method for the 3D Heterogeneous Poisson Equation Applied to Fracture Flow View PDF HTML (experimental)             Abstract:Predicting flow in fractured geologic netw"
+  },
+  {
+   "id": "79c6ba6764704b83",
+   "title": "Longitudinal coherence, photon statististics and non-classical correlation of SPDC bi-photons",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Longitudinal coherence, photon statististics and non-classical correlation of SPDC bi-photons View PDF HTML (experimental)             Abstract:I have studied coherence of SPDC bi-photons a"
+  },
+  {
+   "id": "8470ad1bbae79ca4",
+   "title": "Correlation without causation: quantum state spaces from Bayesian retrodiction",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Correlation without causation: quantum state spaces from Bayesian retrodiction View PDF HTML (experimental)             Abstract:The joint distribution of two classical variables does not d"
+  },
+  {
+   "id": "8ea7a0927ef1a8a9",
+   "title": "Spectrally reconfigurable, deterministically separated, and high-purity integrated photon-pair source",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Spectrally reconfigurable, deterministically separated, and high-purity integrated photon-pair source View PDF HTML (experimental)             Abstract:Birefringence is often treated as a n"
+  },
+  {
+   "id": "a27a9170f0b4da9e",
+   "title": "Lattice Anomalies: Magical and Nonfactorizable",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Lattice Anomalies: Magical and Nonfactorizable View PDF HTML (experimental)             Abstract:Lattice anomalies can obstruct onsiteability of symmetry operators while admitting symmetric"
+  },
+  {
+   "id": "a4f7197b471aa40f",
+   "title": "Coherence Spectrum Transformation in Nonunitary Wave Scattering",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Coherence Spectrum Transformation in Nonunitary Wave Scattering View PDF HTML (experimental)             Abstract:We establish an exact theory of coherence spectrum transformation in nonuni"
+  },
+  {
+   "id": "b40e2ae1f7e7d7ca",
+   "title": "Ancilla-Free Log-Depth Circuits for Mutually Unbiased Bases and Classical Shadows",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Ancilla-Free Log-Depth Circuits for Mutually Unbiased Bases and Classical Shadows View PDF HTML (experimental)             Abstract:Mutually unbiased bases (MUBs) are powerful tools for qua"
+  },
+  {
+   "id": "bac375f6bfd004e0",
+   "title": "Bloch oscillations and correlation revivals of high-dimensionally entangled particles",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 15 Dec 2026] Title:Bloch oscillations and correlation revivals of high-dimensionally entangled particles View PDF HTML (experimental)             Abstract:Bloch oscillations arise when waves propagating in pe"
+  },
+  {
+   "id": "bc09c9a7a1268b46",
+   "title": "Preparation Geometry and Thermal Constraints on Collective Quantum Relaxation",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Preparation Geometry and Thermal Constraints on Collective Quantum Relaxation View PDF             Abstract:Initial-state preparation can accelerate equilibration without changing the envir"
+  },
+  {
+   "id": "d3ecb9e966888f41",
+   "title": "Forecasting Local Quantum Dynamics with Quantum Simulators",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Forecasting Local Quantum Dynamics with Quantum Simulators View PDF HTML (experimental)             Abstract:Quantum systems inherently exchange energy and information with their environmen"
+  },
+  {
+   "id": "f4f552dc617e3356",
+   "title": "Q-SPARSE: Quantum Subspace Projection with Spectral Filtering for Unknown Eigenstates in Near-Field Range-Angle Estimation",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:Q-SPARSE: Quantum Subspace Projection with Spectral Filtering for Unknown Eigenstates in Near-Field Range-Angle Estimation View PDF HTML (experimental)             Abstract:Joint range and "
+  },
+  {
+   "id": "f6e1067d0373dea2",
+   "title": "An autoformalization of Haar measure tools in quantum information using Lean",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 14 Dec 2026] Title:An autoformalization of Haar measure tools in quantum information using Lean View PDF HTML (experimental)             Abstract:We present a Lean 4 library that formalizes the framework for "
+  },
+  {
+   "id": "1331141b491dc772",
+   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "source": "Hacker News",
+   "guess": [
+    "software-engineering"
+   ],
+   "snippet": "417 points, 87 comments"
+  },
+  {
+   "id": "7031f1dfb14ae7ca",
+   "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+   "source": "Hacker News",
+   "guess": [
+    "software-engineering"
+   ],
+   "snippet": "91 points, 62 comments"
+  },
+  {
+   "id": "7eb73fa0ba397c9d",
+   "title": "MacKenzie Scott donates $1B to Feeding America",
+   "source": "Hacker News",
+   "guess": [
+    "software-engineering"
+   ],
+   "snippet": "69 points, 34 comments"
+  },
+  {
+   "id": "d950c4f64ab1c15d",
+   "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+   "source": "Hacker News",
+   "guess": [
+    "software-engineering"
+   ],
+   "snippet": "82 points, 64 comments"
+  },
+  {
+   "id": "787847cf139f86b9",
+   "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+   "source": "The Guardian Technology",
+   "guess": [
+    "technology-companies"
+   ],
+   "snippet": "JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any "
+  },
+  {
+   "id": "a6ff971a36aeffdb",
+   "title": "Sky blue is the future of LG’s RGB LED TVs",
+   "source": "The Verge",
+   "guess": [
+    "technology-companies"
+   ],
+   "snippet": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it’s sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that’s a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, an"
+  }
+ ]
+}

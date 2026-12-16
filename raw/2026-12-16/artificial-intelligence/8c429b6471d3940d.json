@@ -1,0 +1,26 @@
+{
+ "id": "8c429b6471d3940d",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.23439",
+ "title": "MANTA: Medical Answers, Natively from Text And images",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-16T05:00:00+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "arXiv:2612.23439v1 Announce Type: new Abstract: Medical AI systems routinely face decisions over a closed set of answers, such as whether an abnormal finding is present or which diagnosis fits a case. Generative language models, however, answer such questions in free text that must be parsed, and they lack the calibrated confidence needed to handle uncertain cases. We address both limitations with MANTA, a family of multimodal decision models. MANTA takes a case (text, images, or both) with its structured questions and returns a calibrated probability for each answer option in one forward pass, with no text generation. MANTA is trained on 8.5 million decision requests converted from public datasets spanning most medical imaging modalities, physiological signals, and clinical text. We release two open-weight models, MANTA-27B and MANTA-4B, the latter of which runs on a single 16 GB GPU. On held-out test data of its training sources, MANTA-27B and MANTA-4B answer 87.8% and 87.3% of the m",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 14 Dec 2026]\nTitle:MANTA: Medical Answers, Natively from Text And images\nView PDF HTML (experimental)\n            Abstract:Medical AI systems routinely face decisions over a closed set of answers, such as whether an abnormal finding is present or which diagnosis fits a case. Generative language models, however, answer such questions in free text that must be parsed, and they lack the calibrated confidence needed to handle uncertain cases. We address both limitations with MANTA, a family of multimodal decision models. MANTA takes a case (text, images, or both) with its structured questions and returns a calibrated probability for each answer option in one forward pass, with no text generation. MANTA is trained on 8.5 million decision requests converted from public datasets spanning most medical imaging modalities, physiological signals, and clinical text. We release two open-weight models, MANTA-27B and MANTA-4B, the latter of which runs on a single 16 GB GPU. On held-out test data of its training sources, MANTA-27B and MANTA-4B answer 87.8% and 87.3% of the medical questions correctly, compared with 71.2% for the best general decision model, and their probabilities are well calibrated (expected calibration error 0.021 for MANTA-27B). Both also outperform the frontier language models we compared. To assess its clinical value in practice, we integrated MANTA into ten published agentic medical systems, delegating to it the discrete decisions otherwise made by the language model (such as tool selection and final-answer selection). Without any fine-tuning, MANTA improved nine of the ten systems, reducing language model usage by up to 82% and raising final-answer accuracy by 4 to 37 percentage points. With MANTA, we establish calibrated decision models as a practical enabling technology for medical AI, as standalone predictors across modalities and as decision layers in agentic systems.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "c0bc5931c04eff60",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "85cd481f5523801a",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.23349",
+ "title": "PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-16T05:00:00+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "arXiv:2612.23349v1 Announce Type: new Abstract: Clifford circuits are an important part of many quantum algorithms and quantum error correction, and making them as compact as possible is essential for reducing errors on current hardware. Most algorithms for synthesizing Clifford circuits from Clifford tableaus assume a fully connected device, so their output must be routed to the target architecture afterwards, which adds many CNOT gates. We present a new architecture-aware algorithm (Pairwise Architecture-aware Clifford Synthesis, PACS) that synthesizes a Clifford tableau directly into a circuit that uses only CNOT gates allowed by the connectivity graph of the device. The algorithm disentangles the qubits one at a time, reducing each stabilizer row and its destabilizer row simultaneously, column by column, using decision rules based on a classification of column types. We benchmarked it against six existing algorithms on square-lattice architectures with 4 to 100 qubits. Our algorith",
+ "text": "Quantum Physics\n  [Submitted on 14 Dec 2026]\nTitle:PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus\nView PDF HTML (experimental)\n            Abstract:Clifford circuits are an important part of many quantum algorithms and quantum error correction, and making them as compact as possible is essential for reducing errors on current hardware. Most algorithms for synthesizing Clifford circuits from Clifford tableaus assume a fully connected device, so their output must be routed to the target architecture afterwards, which adds many CNOT gates. We present a new architecture-aware algorithm (Pairwise Architecture-aware Clifford Synthesis, PACS) that synthesizes a Clifford tableau directly into a circuit that uses only CNOT gates allowed by the connectivity graph of the device. The algorithm disentangles the qubits one at a time, reducing each stabilizer row and its destabilizer row simultaneously, column by column, using decision rules based on a classification of column types. We benchmarked it against six existing algorithms on square-lattice architectures with 4 to 100 qubits. Our algorithm produced several times fewer CNOT gates than architecture-agnostic algorithms combined with routing, and 26-27% fewer than the previous state-of-the-art architecture-aware algorithm, while running significantly faster. The previous algorithm retained a slightly lower CNOT depth.\n    \nSubmission history\nFrom: Lauri Vuorenkoski [view email]\n[v1] Mon, 14 Dec 2026 21:40:04 UTC (3,351 KB)\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "46c51e3f717854ca",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

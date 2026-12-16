@@ -1,0 +1,18 @@
+{
+ "id": "yt-x9BzboMBxaY",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=x9BzboMBxaY",
+ "title": "When AI Becomes the Network Operator: Intent Meets Ontology - Kunihiro Ishiguro, Hash-Set",
+ "source_id": "yt-UCfX55Sx5hEFjoC3cNs6mCUQ",
+ "source": "The Linux Foundation",
+ "tier": 3,
+ "domain": "github-open-source",
+ "published_at": "2026-12-15T22:55:01+00:00",
+ "fetched_at": "2026-12-16T05:45:16+00:00",
+ "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nWhen AI Becomes the Network Operator: Intent Meets Ontology - Kunihiro Ishiguro, Hash-Set\n\nWhat if a network operator could describe policy in plain language and let an AI agent derive, deploy, and verify the routing configuration itself? This session demonstrates that workflow using zebra-rs, an open-source routing stack with a native Model Context Protocol (MCP) interface.\n\n Starting from an eleven-router IS-IS/SR-MPLS backbone with no Flexible Algorithm configuration, the operator provides only an intent: constrained traffic must never cross a trans-Pacific link. The AI reads a lightweight ontology describing router regions, inspects the live IS-IS topology and running configuration, identifies the relevant links, generates an RFC 9350 FlexAlgo policy, assigns link affinities and algorithm-specific Prefix-SIDs, commits the configuration across the network, and verifies the resulting paths.\n\n The demo https://zebra.rs/ai.html explores a practical model for intent-based networking in which topology provides connectivity, ontology provides meaning, and AI performs the reasoning that connects business intent to network configuration.",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "ff8fc0976394b0c6",
+ "countries": []
+}

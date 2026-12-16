@@ -1,0 +1,406 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia shares fall to half their record high amid Huang scrutiny",
+     "summary": "Nvidia closed down 3.6% at $119.18 on Tuesday, 50% below its all-time high, after Monday's 3.1% drop to $123.62 erased all gains since Huang's return as CEO. Huang also reportedly admitted to more relationships with foreign nationals in a closed-door House hearing (single source, CNBC).",
+     "what": "Stock slide continues as lawmakers probe Huang's China-linked relationships.",
+     "why": "Leadership scandal now weighs on the dominant AI chip supplier's valuation.",
+     "next": "Further congressional findings; any guidance cut.",
+     "importance": 4,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "c49432e8b63fd6e4",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-ling",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "35caf63a71f59965",
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "7746410a4d6d3613",
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang scandal",
+      "before": "15 Dec: Nvidia closes at $123.62, erasing gains since Huang's return",
+      "today": "Shares reach 50% below peak.",
+      "next": "More testimony."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia suspends China shipments of export-permitted AI chips, cancels RTX Pro 5500 servers",
+     "summary": "Reuters-sourced reports say Nvidia paused shipments of chips it may legally sell to China, a surprise given its push for China sales.",
+     "what": "Tom's Hardware adds that planned RTX Pro 5500 servers were cancelled.",
+     "why": "Removes a revenue channel and signals political pressure.",
+     "next": "Whether shipments resume after the Trump-Xi talks.",
+     "importance": 4,
+     "event_type": "EXPORT_POLICY",
+     "entities": [
+      "Nvidia",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "6043eb3673f217d2",
+       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "2cea6ab9ebde84bd",
+       "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "15 Dec: Nvidia reportedly pauses China shipments of export-permitted AI GPUs",
+      "today": "Tom's Hardware reports server cancellation.",
+      "next": "Resumption."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Trump says he discussed Huang allegations with Xi, claims economic harm",
+     "summary": "Speaking after the G20, Trump said the controversy hurt the US economy. Single source in this run; a web search found only earlier November coverage of a brief Trump-Xi mention.",
+     "what": "Trump comments after a private dinner with Xi.",
+     "why": "Ties the Nvidia scandal to US-China diplomacy.",
+     "next": "Any chip-trade outcome of the dinner.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Donald Trump",
+      "Xi Jinping",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "f566e9d34d4857a1",
+       "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang scandal",
+      "before": "15 Dec: Wired maps Nvidia 'Chips for China' scandal",
+      "today": "Trump says he raised it with Xi.",
+      "next": "Fallout."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia financed Oracle's $15.7bn equipment facility and gave Amazon a year to pay",
+     "summary": "Semafor reports Nvidia provided Oracle's secured facility disclosed Monday; FT says Amazon got up to a year to pay for tens of billions of dollars of chips. Reuters could not verify the Semafor report.",
+     "what": "Vendor financing underpins AI chip demand.",
+     "why": "Raises circular-financing questions about AI chip sales.",
+     "next": "Nvidia and Oracle comment.",
+     "importance": 3,
+     "event_type": "FINANCING",
+     "entities": [
+      "Nvidia",
+      "Oracle",
+      "Amazon"
+     ],
+     "evidence": [
+      {
+       "item_id": "9f32cfe56835d9e6",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-provided-oracles-15-7-billion-equipme",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "779d0f2499e0a221",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft/",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Police recover over $200m of stolen Nvidia chips in Southern California, two arrested",
+     "summary": "Fontana Police announced the arrests on 15 December after Ontario officers began investigating six days earlier.",
+     "what": "Stolen Nvidia chips worth over $200m retail recovered.",
+     "why": "Shows scale of AI chip theft.",
+     "next": "Charges.",
+     "importance": 3,
+     "event_type": "LAW_ENFORCEMENT",
+     "entities": [
+      "Nvidia",
+      "Fontana Police Department"
+     ],
+     "evidence": [
+      {
+       "item_id": "53cec877da2a80f2",
+       "url": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "DeepSeek V4.1 Flash trained partly on Huawei Ascend 950DT alongside Nvidia GPUs",
+     "summary": "DeepSeek says its model writes Ascend kernels about 3.57x faster than its predecessor and can operate a computer.",
+     "what": "Tom's Hardware reports the training disclosure.",
+     "why": "Evidence of China's domestic accelerator progress.",
+     "next": "Independent benchmarks.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "DeepSeek",
+      "Huawei"
+     ],
+     "evidence": [
+      {
+       "item_id": "5fcf4468336bbf65",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-h",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Inspur-linked firms shipped $4bn of servers to ByteDance after US blacklist",
+     "summary": "A Reuters analysis says the firms supplied about 40% of $11bn in servers ByteDance imported into Southeast Asia since 2022. Single source here; a web search found related NYT reporting on Inspur's Aivres but not this figure.",
+     "what": "Shipping records show most shipments took place after restrictions began.",
+     "why": "Shows leakage in export controls on advanced chips.",
+     "next": "Commerce enforcement.",
+     "importance": 3,
+     "event_type": "INVESTIGATION",
+     "entities": [
+      "Inspur",
+      "ByteDance"
+     ],
+     "evidence": [
+      {
+       "item_id": "6a00c4757b5e7689",
+       "url": "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-byted",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Xi and Trump discuss chip exports and Taiwan at G20 dinner; Lutnick faces Senate probe",
+     "summary": "The leaders dined privately after the summit, their fourth meeting of 2026; senators probe Lutnick's record on China chip policy while he blames Biden.",
+     "what": "Chip exports and Taiwan on the agenda.",
+     "why": "Decides whether controls ease or tighten.",
+     "next": "Any announced chip-trade terms.",
+     "importance": 4,
+     "event_type": "DIPLOMACY",
+     "entities": [
+      "Donald Trump",
+      "Xi Jinping",
+      "Howard Lutnick"
+     ],
+     "evidence": [
+      {
+       "item_id": "090f28c8b6499465",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20",
+       "source": "SCMP China"
+      },
+      {
+       "item_id": "0e4ac0c8e2abd479",
+       "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-clo",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "1b4d355b0dbdd5e7",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFBPR2h4RS03aHd3cUV2MHZ0eFlMRVhTSGdMa0gzSVVqN0czS2pQX01Id",
+       "source": "Modern Diplomacy"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "15 Dec: Trump and Xi meet for fourth time as Lutnick faces Senate probe",
+      "today": "Dinner covers chip exports and Taiwan.",
+      "next": "Outcome."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Super Micro boosts lobbying as chip smuggling scrutiny grows",
+     "summary": "NPR reports the server maker sharply raised lobbying spending as Washington examined Nvidia chip flows.",
+     "what": "Lobbying increase amid smuggling probes.",
+     "why": "Server makers are in the diversion spotlight.",
+     "next": "Indictment progress.",
+     "importance": 2,
+     "event_type": "POLICY",
+     "entities": [
+      "Super Micro",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "45df3661d0cdbadd",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-",
+       "source": "NPR News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Omdia: memory chip prices to fall from 2028 as supply outpaces demand",
+     "summary": "The research firm says prices for AI data-centre, phone and PC memory will turn down in 2028.",
+     "what": "Forecast published Tuesday.",
+     "why": "Marks a potential end to the shortage cycle.",
+     "next": "Micron and SK Hynix guidance.",
+     "importance": 3,
+     "event_type": "MARKET_FORECAST",
+     "entities": [
+      "Omdia"
+     ],
+     "evidence": [
+      {
+       "item_id": "35ce131ec7404755",
+       "url": "https://economictimes.indiatimes.com/tech/technology/memory-chip-prices-set-to-slide-from-2028-as-supply-outpa",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "memory-shortage-2026",
+      "title": "Memory shortage",
+      "before": "15 Dec: Omdia says prices fall from 2028 after worst-ever shortage in 2027",
+      "today": "Forecast carried by ET Tech.",
+      "next": "Earnings."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.packaging",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "LG Innotek to invest $2.24bn in semiconductor substrates",
+     "summary": "Korea Times reports the investment plan.",
+     "what": "Substrate capacity expansion.",
+     "why": "Advanced packaging supply is a bottleneck.",
+     "next": "Site and timeline.",
+     "importance": 3,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "LG Innotek"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b989a4e5b6b416e",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDI4cnJtZ29YYWFOeldQdUJHQUE2ZmpTX2hpb3Y2bDNRVDBPNldrTmpEZ",
+       "source": "The Korea Times"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.fabs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Rapidus turns to Nvidia-powered digital twins amid 2nm delays",
+     "summary": "Rapidus announced its DREAM platform to compress development cycles before volume production.",
+     "what": "Virtual fab simulations.",
+     "why": "Tests whether software can offset 2nm delays.",
+     "next": "Volume production date.",
+     "importance": 3,
+     "event_type": "TECHNOLOGY",
+     "entities": [
+      "Rapidus",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "3a9515585c2fcdb5",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-acce",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "rapidus-nvidia-twins",
+      "title": "Rapidus digital twins",
+      "before": "15 Dec: Rapidus turns to Nvidia digital twins amid 2nm delays",
+      "today": "Tom's Hardware detail.",
+      "next": "Production."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.capacity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Oracle says it quickly resold GPU capacity Microsoft abandoned",
+     "summary": "Oracle confirmed on its earnings call that Microsoft wound down a large cloud contract but says the GPUs were immediately sold.",
+     "what": "Contract unwind confirmed.",
+     "why": "Tests AI capacity demand depth.",
+     "next": "Oracle capex.",
+     "importance": 3,
+     "event_type": "EARNINGS",
+     "entities": [
+      "Oracle",
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "bc03beb9cef9b4da",
+       "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "semiconductor-industry.gpus"
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.hbm",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Outcome of Trump-Xi talks on chip exports",
+  "Whether Nvidia resumes China shipments",
+  "Micron results and memory pricing"
+ ]
+}

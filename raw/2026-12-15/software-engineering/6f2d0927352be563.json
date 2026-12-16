@@ -1,0 +1,32 @@
+{
+ "id": "6f2d0927352be563",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+ "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-15T08:00:00+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how many exports and imports have completed successfully, and how many failed. Amazon FSx for Lustre provides fully managed file systems built on Lustre, the world's most popular open-source high-performance file system. You can use the CompletedOperations and FailedOperations metrics alongside the existing AgeOfOldestQueuedMessage and RepositoryRenameOperations metrics to improve the observability of automatic export and import. For example, if AgeOfOldestQueuedMessage is rising for automatic export, you can check the corresponding CompletedOperations metric to confirm whether exports are actively progressing. You can also use FailedOperations to monitor the rate of errors in automatic export and import, and set up Amazon CloudWatch alarms to be notified when they occur. These metrics are avail",
+ "text": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics\nAmazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how many exports and imports have completed successfully, and how many failed.\nAmazon FSx for Lustre provides fully managed file systems built on Lustre, the world's most popular open-source high-performance file system. You can use the CompletedOperations and FailedOperations metrics alongside the existing AgeOfOldestQueuedMessage and RepositoryRenameOperations metrics to improve the observability of automatic export and import. For example, if AgeOfOldestQueuedMessage is rising for automatic export, you can check the corresponding CompletedOperations metric to confirm whether exports are actively progressing. You can also use FailedOperations to monitor the rate of errors in automatic export and import, and set up Amazon CloudWatch alarms to be notified when they occur.\nThese metrics are available at no additional cost for all FSx for Lustre file systems with automatic export or import enabled, in all AWS Regions where Amazon FSx for Lustre is available, excluding the Amazon Web Services China Regions. For complete regional availability, see the AWS Region Table. To learn more, see Monitoring automatic export and Monitoring automatic import in the Amazon FSx for Lustre User Guide.",
+ "text_kind": "full",
+ "content_hash": "dd33ec17615e69be",
+ "classification": [
+  {
+   "domain": "manufacturing-industrial-policy",
+   "micro_topic": "manufacturing-industrial-policy.exports",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.observability",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

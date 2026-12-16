@@ -1,0 +1,34 @@
+{
+ "id": "1eb1a0c9f2bbd2e9",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+ "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-15T20:53:52+00:00",
+ "fetched_at": "2026-12-16T05:38:49+00:00",
+ "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+ "text": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, potentially exposing data for 500,000 payment cards.\nAccording to the company, the incident was detected on November 30 and has been neutralized. Redsys improved its monitoring and detection systems to prevent similar incidents.\nRedsys is Spain's leading electronic payment processor, providing the backend infrastructure that connects banks, merchants, and cardholders.\nIts services cover online payment gateways, physical payment terminals, ATM transactions, payment authorization, and fraud prevention.\nAccording to its website, it is used by 1.6 million merchants and supports roughly 21.5 billion transactions annually.\nRedys says that there is no record of fraud associated with the attack, and it is coordinating with financial institutions and relevant authorities.\n500,000 payment cards impacted\nAlthough the firm did not share details about the impact of the breach, Spanish media outlets have reported that half a million cards may have been compromised.\nEl País reports that the attack occurred at the end of November. Redsys says it delayed public disclosure to prevent cybercriminals from exploiting the information for further attacks or fraud, citing Article 34(3)(b) of the GDPR, which exempts companies from notifying affected individuals when mitigation measures make a continued high risk unlikely.\nThe company said it informed Spain's financial, data protection, and cybersecurity authorities.\nA spokesperson for the payment processor told El País that the incident affected only buyers who entered their card details manually and did not impact payments at physical stores, through dataphones, Bizum’s transfer system, or online purchases using previously saved cards.\nAlthough early reports citing internal banking sources said 3 million payment cards were exposed, Redsys clarified for EuropaPress that about 500,000 could have been compromised, representing .34% of all the payment instruments the company operates.\nAccording to the same outlet, the exposed data includes payment card numbers, expiration dates, and CVV security codes. Reports conflict on whether cardholder names were also exposed.\nBleepingComputer has contacted Redsys for clarification about the incident, but we have not received a response by publication time.\nDuring the holiday shopping period, consumers should be extra cautious about their payments as hackers increase their attacks on processors and online shops.\nIf possible, consumers should use disposable payment cards, or virtual ones that allow them to be frozen or terminated immediately from their banking app.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "337a2cfffd8314da",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 8,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.processors",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "ES"
+ ]
+}

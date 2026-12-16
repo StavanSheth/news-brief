@@ -1,0 +1,18 @@
+{
+ "id": "yt-xoVO7zaLB3U",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=xoVO7zaLB3U",
+ "title": "The Network at T−5 Minutes: Temporal State for Autonomous Operations - Shuva Jyoti Kar & Aditi Gupta",
+ "source_id": "yt-UCfX55Sx5hEFjoC3cNs6mCUQ",
+ "source": "The Linux Foundation",
+ "tier": 3,
+ "domain": "github-open-source",
+ "published_at": "2026-12-15T22:55:00+00:00",
+ "fetched_at": "2026-12-16T05:45:16+00:00",
+ "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nThe Network at T−5 Minutes: Temporal State for Autonomous Operations - Shuva Jyoti Kar, Palo Alto Networks & Aditi Gupta, JioHotstar\n\nAn autonomous network agent can make a wrong decision without receiving a single wrong observation. Configuration, BGP state, topology and service telemetry evolve independently and arrive at different times. Combined as “current state,” they can describe a network that never existed.\n\n In this session, we will:\n\n • Reproduce a BGP incident with FRRouting and Containerlab: a policy withdraws the preferred path, the network reconverges over a backup, and delayed latency telemetry makes an agent blame and reset the healthy backup peer.\n • Show how event time, ingestion time, ordering and late data turn correct observations into an inconsistent view.\n • Build a versioned state manifest with gNMI, OpenTelemetry, Kafka and Apache Iceberg, binding each decision to configuration, route, topology and telemetry versions.\n • Replay the incident from a bounded point-in-time view and determine when uncertainty requires read-only diagnosis or abstention.\n\n The goal is not an atomic snapshot, but autonomous decisions that are reproducible, auditable and honest about uncertainty. Attendees will learn to construct defensible temporal views and decide when an autonomous system should act—or stop.",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "4168c395590e7baa",
+ "countries": []
+}

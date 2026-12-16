@@ -1,0 +1,255 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI-Hulud worm spreads through agent config files in 385 GitHub repos",
+     "summary": "Air Security says the Shai-Hulud variant alters Agents.md and Claude.md files so coding agents spread it; 50 accounts affected.",
+     "what": "TechCrunch and Hackread report the self-replicating virus.",
+     "why": "Agent instruction files are a new attack surface.",
+     "next": "Remediation guidance.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Air Security",
+      "AI-Hulud",
+      "Shai-Hulud"
+     ],
+     "evidence": [
+      {
+       "item_id": "efb8d0597200d895",
+       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "8a995eccd09052d1",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04aGgxak55N0taaENoaV80Nm1sWUhyN3U1RlFGc3psSUVreWk5SzEzMVFVNUI1N291VExjRGdSSTV0X3J3TnJqR3Z0RC1ZYzdfT3hYZHB2Y0RuN0dXanVpWHF0ZEZzMV90MlM3T0RhT3ZrNWZfN0gwcWx5VQ?oc=5",
+       "source": "Hackread"
+      }
+     ],
+     "thread": {
+      "id": "ai-hulud",
+      "title": "AI Hulud",
+      "before": "15 Dec: Hackread reported the variant, headline only",
+      "today": "TechCrunch adds details",
+      "next": "GitHub response"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GitHub rebuilds command palette with prefix search and agent sessions",
+     "summary": "Video shows Ctrl K search of issues, files, projects, orgs, and launching agent sessions.",
+     "what": "GitHub video.",
+     "why": "Faster navigation.",
+     "next": "Rollout.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "yt-H_2Uc-hJ1EI",
+       "url": "https://www.youtube.com/watch?v=H_2Uc-hJ1EI",
+       "source": "GitHub"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "sleepytoken and Argus repos surface",
+     "summary": "sleepytoken turns unused AI subscription quota into overnight projects; Argus is a Rust Windows task manager. Headline only.",
+     "what": "lavx.hu listings.",
+     "why": "Minor projects.",
+     "next": "Stars.",
+     "importance": 1,
+     "event_type": "ADOPTION",
+     "entities": [
+      "sleepytoken",
+      "Argus"
+     ],
+     "evidence": [
+      {
+       "item_id": "91c01261fdfe51df",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3ZZWDRJNUFrQkRNZVZmMVVBUTQ4UEtKMHJ1V0tNT3ZXbkl3LTZ2MnJpSHVWb0dBN2NyeXVrMDVhTDVHMjhaaUwzTWMwclVzVmh0UmtGSTdialJfRGMyV0dKRWZadFNDc0xXeGNJbTZYaU5SV0hONURfRWNRZzFSazhnbDlqLVhFTVdvLWNSYVkwZllkSzE3ODdOQnk2SXJVb2V2NHJvZWJGcjJoVDFocFdtamR5U3RtU3M2SWZR?oc=5",
+       "source": "news.lavx.hu"
+      },
+      {
+       "item_id": "df8fef6815523826",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1B2SktReTFBZVF4Zy1RSnJVSl9URFFrVy1HRzk4Z0pRYW9qdFhyTm0tc1ZGSjFLQ1dLM1MxNUJiMDJITkN2OUtYRGJlZUlRVUl1WVNiT0wzV0w1RkZfMHpfcGhNV0hkWEx5dndySGtpQmF5YW9uU3g1bVVYMDRQWU1jSzBkMzdhcl9ZZFNfZVltamR4OFozSFJHQQ?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Maestro plus MCP article details rule-driven mobile test generation",
+     "summary": "InfoQ says generating flows through an MCP server ties tests to expected screen behavior; Espresso needed for internals.",
+     "what": "InfoQ article.",
+     "why": "Practical MCP use.",
+     "next": "Adoption.",
+     "importance": 1,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "InfoQ",
+      "Maestro"
+     ],
+     "evidence": [
+      {
+       "item_id": "2b7597bc58e38759",
+       "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Superheat prototype heats home water with AI inference on two RTX 4090s",
+     "summary": "$799 monthly fee offset by selling tokens. Prototype, single source.",
+     "what": "Tom's Hardware report.",
+     "why": "Odd reuse of waste heat.",
+     "next": "Commercial viability.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Superheat"
+     ],
+     "evidence": [
+      {
+       "item_id": "7bca24bf11e830c3",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Kdenlive 26.12 fixes 32 crashes; shadow-utils LPE patched in eight versions",
+     "summary": "Kdenlive focuses on stability; shadow-utils flaw with AccountsService fixed in 4.20.5 and older branches.",
+     "what": "LWN reports.",
+     "why": "Upgrade advised.",
+     "next": "Distro updates.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Kdenlive",
+      "shadow-utils"
+     ],
+     "evidence": [
+      {
+       "item_id": "8cf5ea97cea707ab",
+       "url": "https://lwn.net/Articles/1114207/",
+       "source": "LWN.net"
+      },
+      {
+       "item_id": "8b3d587d8bb06810",
+       "url": "https://lwn.net/Articles/1114185/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.adoption",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google ATLAS 2.0: internet access, not demand, is top barrier to AI adoption",
+     "summary": "Report from 60 million AI interactions finds uneven spread, strongest among young adults.",
+     "what": "Google report.",
+     "why": "Adoption context.",
+     "next": "Further data.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "c5aed2515ead2fc7",
+       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+       "source": "Google AI Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-H_2Uc-hJ1EI",
+   "url": "https://www.youtube.com/watch?v=H_2Uc-hJ1EI",
+   "channel": "GitHub",
+   "title": "Meet the rebuilt GitHub command palette",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Command K search across issues, PRs, files, projects, orgs",
+    "Command mode changes themes, creates repos, launches agent sessions",
+    "Accessibility and custom shortcuts (from chapters)"
+   ]
+  },
+  {
+   "item_id": "yt-BGAVxG5_ybs",
+   "url": "https://www.youtube.com/watch?v=BGAVxG5_ybs",
+   "channel": "GitHub",
+   "title": "GitHub Copilot Day live",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Live Copilot session on 15 Dec, 8:00 AM Pacific (description only)",
+    "Covers new releases and live coding"
+   ]
+  },
+  {
+   "item_id": "yt-x9BzboMBxaY",
+   "url": "https://www.youtube.com/watch?v=x9BzboMBxaY",
+   "channel": "The Linux Foundation",
+   "title": "When AI Becomes the Network Operator",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.mcp",
+   "points": [
+    "Demo with zebra-rs routing stack exposing native MCP",
+    "AI derives an RFC 9350 FlexAlgo policy from an intent (description only)"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": []
+}
