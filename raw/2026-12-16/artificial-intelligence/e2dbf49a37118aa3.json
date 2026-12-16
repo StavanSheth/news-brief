@@ -1,0 +1,32 @@
+{
+ "id": "e2dbf49a37118aa3",
+ "kind": "news",
+ "url": "https://github.com/kaicianflone/LoomNano",
+ "title": "LoomNano: Three tiny transformers you can train from scratch",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-16T17:40:07+00:00",
+ "fetched_at": "2026-12-16T21:19:04+00:00",
+ "summary": "Article URL: https://github.com/kaicianflone/LoomNano Comments URL: https://news.ycombinator.com/item?id=50922922 Points: 53 # Comments: 6",
+ "text": "Training guide · Model ZIPs · Benchmarks · Website · Hugging Face\nGive LoomNano-100K the prompt S40138491= and it sorts the digits into 01134489. Change the first character to + and it adds 4013 and 8491 to get 12504. You can try both in a browser with no internet connection.\nLoomNano also includes two small transformers that predict English one character at a time. We trained all three models from scratch. They use standard Llama layers, FP32 weights and the Transformers library. A CPU is enough to run them.\nVersion 1.1 adds the code we used to generate digit problems, prepare the books, train the models and run the comparisons. The three v1.0 models are unchanged.\nStart with the training guide or get the training code ZIP. To try a run without preparing any books, open the training directory in a fresh Python 3.12 environment and run the following commands.\npython -m pip install -r requirements.txt\npython -m unittest -v test_checks\npython train_model.py 100K --out digits\npython evaluate_digits.py digits/model --out digit-results.json\nFor the text models, supply local copies of the listed books. The preparation script checks the editions against the training hashes. See Training methodology for the data splits and how we selected each model.\nChoose Code → Download ZIP on GitHub, extract the archive and open index.html in a browser. Click Try the demo, leave the eight digits in place and switch from sorting to addition. The page runs the 100K model locally. Keep the downloads folder beside it to use the model links.\nEach download includes the checkpoint, tokenizer and model card.\nDigits. The 100K model got all 114,597 test prompts right, including when to stop. The suite includes long carries, borrows and difficult sorts. It covers a sample of the possible inputs. Other training runs made mistakes.\nText. We tested each model on two sets of 53,030 target characters each. One covers “The Copper Beeches,” a Sherlock Holmes story we held out of training. The other samples 415 excerpts from the WikiText-2 test set. We reset the context after at most 128 target characters. A lower score in bits per character (BPC) means the model gave the observed text more probability.\nThe recurrent model (GRU) scored best on Holmes. The GPT-style transformer edged out LoomNano on WikiText by about 0.004 BPC. We ran each model once, so we don’t know whether that small gap would persist with another seed.\nWe trained all four from scratch on the same nine Doyle works. They saw the same batches in the same order for 5,200 updates, with the same learning rate schedule. We chose each checkpoint on a separate validation story. The architectures can use different amounts of compute per update.\nWith ten stories and 2,200 updates, the 10M model scored slightly worse than the 1M model on Holmes. The 10M model we released trained longer on more text. That run improved the score to 1.6283. The experiment leaves open how much the extra text and extra training each helped.\nThe original runs used one RTX 3060 Ti. Times cover the full training loop through the last validation check, including earlier checkpoint saves. They exclude setup, final testing and export. The 1M and 10M runs used different learning rates.\nGRU-1M beat LoomNano-1M on both tests with the same ten stories and update count. The GRU trained in FP32 and the transformer used BF16 autocast.\nThe three larger models use different tokenizers and may have seen these passages during pretraining. Their scores give context for these short tests. Open Benchmarks in the offline demo for the original six-model comparison and a CSV with model revisions. Neither LoomNano text model is tuned for conversation.\nExtract the 100K ZIP into its own folder. In a Python 3.12 virtual environment, run python -m pip install -r requirements.txt from that folder. Then run the example there. Once the dependencies are installed, inference works offline.\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\ntokenizer = AutoTokenizer.from_pretrained(\".\", trust_remote_code=False)\nmodel = AutoModelForCausalLM.from_pretrained(\".\", trust_remote_code=False).eval()\ninputs = tokenizer(\"S40138491=\", return_tensors=\"pt\")\ntokens = model.generate(**inputs, do_sample=False, max_new_tokens=9)\nprint(tokenizer.decode(tokens[0, inputs.input_ids.shape[1]:], skip_special_tokens=True))\nThe output should be 01134489. Each ZIP contains a model card with more examples, training sources and limitations. To check a download, compare its SHA-256 with the value in the model details on the offline page. The SHA256SUMS file inside each ZIP lists the hashes of the extracted files.\nCompare the models online. Open a model’s details to visit its Hugging Face page, or switch between Sherlock Holmes and WikiText-2 to see how the rankings change.\nLoomNano-100K · LoomNano-1M · LoomNano-10M\nEach model page includes a Python example, training sources and test results. The files match the v1.0 ZIPs.\nThe text model cards link to the Project Gutenberg editions used for training. We used WikiText-2 only for evaluation. The downloads exclude the source books, evaluation passages and third-party models.\nThe original training and evaluation code, LoomNano weights, tokenizers, browser demo and documentation are available under the Apache License 2.0. Separately supplied datasets, external models and dependencies retain their own terms. See credits and license details.",
+ "text_kind": "full",
+ "content_hash": "22fb1b636276dc4e",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.training",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

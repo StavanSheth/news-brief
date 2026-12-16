@@ -1,0 +1,32 @@
+{
+ "id": "066f79af961a4047",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+ "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-16T19:04:36+00:00",
+ "fetched_at": "2026-12-16T21:19:04+00:00",
+ "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+ "text": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices.\nTracked as CVE-2026-131524, the vulnerability has a CVSS score of 10.0 and stems from improper handling of an internal buffer in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software.\nRemote, unauthenticated attackers can exploit the vulnerability by sending specially crafted HTTP requests to an affected device.\n\"A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device,\" reads a Cisco security advisory published today.\nCisco says the vulnerability affects devices running vulnerable software releases with either IKEv2 Remote Access VPN with client services or SSL VPN enabled.\nAdministrators can check for potentially vulnerable configurations by running the 'show running-config' command in the CLI and looking for the following configuration settings:\nIKEv2 Remote Access VPN (with client services):\ncrypto ikev2 enable <interface name> client-services port <port_numbers>\nSSL VPN:\nwebvpn\n enable <interface_name>\nCisco confirmed that its Secure Firewall Management Center (FMC) software is not affected by the vulnerability.\nActively exploited in attacks\nCisco says it discovered the vulnerability while resolving a Technical Assistance Center (TAC) support case and learned it was actively exploited in November 2026.\nHowever, Cisco says CVE-2026-131524 is already addressed in software releases in its September 2026 security hardening advisory, despite publicly disclosing the vulnerability only today.\nHowever, it is unclear when Cisco first discovered the vulnerability or whether the September security hardening updates intentionally addressed the flaw.\nCisco has also not shared any details about the attacks exploiting the vulnerability, including when they began, who is behind them, or whether the attackers successfully compromised affected firewalls.\nWhile the software releases listed in the September advisory address CVE-2026-131524, Cisco warns that they do not include fixes for other SSL VPN vulnerabilities disclosed in a separate security advisory.\nTherefore, Cisco recommends upgrading to the fixed software releases listed in the SSL VPN vulnerabilities advisory for the most complete protection.\nAdministrators can also use the Cisco Software Checker to determine whether their devices are running vulnerable software releases and which security updates need to be installed.\nThere are no workarounds for CVE-2026-131524, and Cisco strongly recommends that customers upgrade to a fixed software release.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "c5ae2a12275b2e2b",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 11,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 11,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

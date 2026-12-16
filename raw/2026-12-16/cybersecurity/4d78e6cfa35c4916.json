@@ -1,0 +1,32 @@
+{
+ "id": "4d78e6cfa35c4916",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+ "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-16T18:15:05+00:00",
+ "fetched_at": "2026-12-16T21:19:04+00:00",
+ "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+ "text": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.\nDubbed “Oracle24Shell” and tracked as CVE-2026-127507, the flaw was reported to Oracle through ZDI on October 28 and fixed yesterday.\nEarlier today, security researchers at vulnerability discovery platform Xint published a technical analysis on Oracle24Shell, warning that it can be exploited without authentication.\nOracle24Shell details\nCVE-2026-127507, with a severity score of 9.8, resides in Oracle XML DB (XDB), a database component that handles HTTP and WebDAV requests.\nRemote unauthenticated attackers sending a specially crafted request with malformed HTTP Authorization headers could trigger an integer underflow due to improper parsing at the endpoint level, resulting in an out-of-bounds memory write.\nThe issue was introduced in Oracle Database 9.2.0.1, released in 2002, and persisted through Oracle Database Free 23.26.3.0.\nXint researcher Taisic Yun demonstrated that the memory corruption could be leveraged on the latest release of Oracle Database Free for Linux to execute arbitrary operating system commands as the ‘oracle’ account, without requiring database credentials.\nThe oracle account is an operating system service account, typically created on Linux or Unix systems to install, own, and run Oracle Database software.\nAlthough the Oracle account does not have root privileges on Linux or provide full administrative control over the underlying operating system, it still has extensive permissions.\nThese include reading and modifying database files, accessing configuration files, disrupting database operations, and executing OS commands with the privileges of the Oracle Database software owner.\nThe vulnerable component is accessible in Oracle Database’s default configurations over TCP ports 8080 or 1521.\nHowever, Yun says that an attacker needs to know the target’s XDB service name, but notes that Oracle Database Free uses a predictable default.\nOracle itself characterizes the vulnerability as “easily exploitable.”\nIn its summary, Previdian also highlighted the low complexity of exploiting Oracle24Shell. The company also noted that there is currently no working proof-of-concept (PoC) exploit in circulation, and that Xint’s demonstration was limited to a single release branch, albeit the latest.\nOracle’s security advisory states that successful exploitation of CVE-2026-127507 can result in a takeover of the XML Database.\nThe vendor advises that system administrators upgrade to versions 19.33 or 23.26.4 or later, or apply the December 2026 security update for the 21.x branch.\nIf applying available security updates immediately is not possible, the recommendation is to restrict access to TCP port 1521 to trusted clients only, and disable or block unused XDB HTTP access.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "433898da985d6a24",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 12,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

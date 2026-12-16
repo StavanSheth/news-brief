@@ -1,0 +1,32 @@
+{
+ "id": "a2844275b4dcf547",
+ "kind": "news",
+ "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+ "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+ "source_id": "spacenews",
+ "source": "SpaceNews",
+ "tier": 2,
+ "published_at": "2026-12-16T19:02:39+00:00",
+ "fetched_at": "2026-12-16T21:19:04+00:00",
+ "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centralized Power Conditioning Unit appeared first on SpaceNews .",
+ "text": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a new standard for onboard energy conditioning and distribution. By generating both a high-voltage 100 V payload bus and fully regulated secondary low-voltage rails directly from a single centralized unit, the MVPCU eliminates the traditional trade-offs between high-power payload performance, overall platform cost competitiveness, and system integration complexity.\nThe MVPCU represents a fundamental architectural evolution in spacecraft electrical power systems. It is a high-power, digitally controlled modular power conditioning system engineered to centralize spacecraft power conditioning, storage management, and distribution into a single, high-efficiency assembly. Unlike legacy power architectures that rely on distributed secondary converter boxes scattered throughout the platform, the MVPCU seamlessly integrates solar array power conditioning, battery charge and discharge management, and multi-rail secondary voltage regulation within a single standardized enclosure.\nA core driver of the MVPCU design is its reliance on Selected COTS (Commercial Off-The-Shelf) components. The unit leverages selected automotive parts screened and tested specifically to operate reliably in the harsh space environment. This approach combines the advantages of high-volume production, mature supply chains, and cost efficiencies from the automotive sector with Airbus Crisa’s decades of deep expertise in high-reliability spaceflight screening and qualification.\nIn a few words:\n- The MVPCU leverages wide-bandgap semiconductors, multi-rail topologies, modular slice design, and digital loop control to redefine next-generation power hub performance.\n- By integrating state-of-the-art Gallium Nitride (GaN) semiconductor switches within a Direct Energy Transfer (DET) architecture, the MVPCU achieves solar array conversion efficiencies exceeding 98%, drastically reducing thermal dissipation and mass requirements compared to traditional silicon-based systems.\n- The MVPCU’s triple-rail multivoltage architecture enables the concurrent powering of heterogeneous spacecraft loads, eliminating the need for external intermediate power converters.\n  - The MVPCU’s fully regulated 100 V High Power Bus (HPB) optimizes performance for electric propulsion and high-demand communication payloads by significantly reducing current levels, thereby minimizing system power losses and spacecraft harness mass.\n  - The MVPCU provides up to two independent, fully regulated secondary buses—configurable to 28 V or 70 V—that directly power critical avionics, actuators, and science instrumentation, eliminating the need for external DC/DC conversion hardware.\n- The MVPCU’s scalable slice design utilizes reconfigurable Reversible Power Modules (RPMs) to perform solar regulation, battery management, or secondary rail regulation, providing a standardized, modular architecture that adapts seamlessly from SmallGEO to heavy BigGEO platforms without requiring fundamental redesigns.\n- The MVPCU utilizes high-performance digital loop control algorithms to deliver rapid dynamic response, precise voltage regulation, and robust stability under transient load conditions, ensuring mission-critical power integrity. Key telemetry and control features include:\n  - Integrated Battery Cell Sensing (BCS)\n  - Programmable Multi-Step Battery Charging\n  - Data Bus Communication MIL-1553 and CANBus\nCurrently flight-qualified at Technology Readiness Level 8 (TRL 8), the MVPCU provides a production-ready solution that eliminates non-recurring development risks for platform integrators. Its flexible efficiency profile and high-power density allow satellite manufacturers to maximize payload capacity and optimize overall power mass fractions across diverse mission profiles.\nAirbus CRISA | Power Conditioning & Distribution Units\nContact your Airbus Space Products USA representative: mike.sleet@astro-neo.com",
+ "text_kind": "full",
+ "content_hash": "fa82c7b427edfa72",
+ "classification": [
+  {
+   "domain": "energy",
+   "micro_topic": "energy.batteries",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "space",
+   "micro_topic": "space.satellites",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

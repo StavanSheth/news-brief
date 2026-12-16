@@ -1,0 +1,26 @@
+{
+ "id": "895249308a912a52",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1114418/",
+ "title": "A Gentle Introduction to Xenomai (Sigma Star)",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-16T15:07:32+00:00",
+ "fetched_at": "2026-12-16T21:19:04+00:00",
+ "summary": "The Sigma Star blog is carrying an article by Richard Weinberger about the Xenomai realtime system. Xenomai doesn't try to make Linux a realtime kernel. It tames Linux instead. From an application's point of view, it still feels like programming for Linux. Xenomai places its own realtime kernel, called Cobalt, inside the Linux kernel and lets it run side by side with Linux. Both kernels share the same hardware, so somebody has to decide who gets to handle an interrupt first. That's the job of the interrupt pipeline. It's what makes realtime happen on a Xenomai system.",
+ "text": "A Gentle Introduction to Xenomai (Sigma Star)\n\tXenomai doesn't try to make Linux a realtime kernel. It tames Linux\n\tinstead. From an application's point of view, it still feels like\n\tprogramming for Linux.\nXenomai places its own realtime kernel, called Cobalt, inside the Linux kernel and lets it run side by side with Linux.\nBoth kernels share the same hardware, so somebody has to decide who gets to handle an interrupt first. That's the job of the interrupt pipeline. It's what makes realtime happen on a Xenomai system.",
+ "text_kind": "full",
+ "content_hash": "4e4870b19650a046",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

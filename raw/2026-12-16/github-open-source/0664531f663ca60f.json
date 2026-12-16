@@ -1,0 +1,26 @@
+{
+ "id": "0664531f663ca60f",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1112333/",
+ "title": "[$] Late-bound argument defaults for Python",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-16T15:53:02+00:00",
+ "fetched_at": "2026-12-16T21:19:04+00:00",
+ "summary": "Argument defaults for Python functions are calculated when the function is defined, which can lead to some unexpected behavior at times. Five years ago, Chris Angelico proposed a way to generate those default values at run time, when the function is called, in PEP 671 (\"Syntax for late-bound function argument defaults\"). There was a lot of discussion at the time, along with efforts to turn it into a more general deferred-computation scheme, which seemed to derail the PEP. Now, Angelico is back with an updated PEP that he posted for discussion at the end of November.",
+ "text": "Argument defaults for Python functions are calculated when the function is defined, which can lead to some unexpected behavior at times. Five years ago, Chris Angelico proposed a way to generate those default values at run time, when the function is called, in PEP 671 (\"Syntax for late-bound function argument defaults\"). There was a lot of discussion at the time, along with efforts to turn it into a more general deferred-computation scheme, which seemed to derail the PEP. Now, Angelico is back with an updated PEP that he posted for discussion at the end of November.",
+ "text_kind": "summary",
+ "content_hash": "7cc46cfa92425df4",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
