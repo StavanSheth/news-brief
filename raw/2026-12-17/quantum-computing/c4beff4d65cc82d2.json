@@ -1,0 +1,32 @@
+{
+ "id": "c4beff4d65cc82d2",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.25266",
+ "title": "Quantum Query Complexity of Weighted Triangle Problems",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-17T05:00:00+00:00",
+ "fetched_at": "2026-12-17T06:26:23+00:00",
+ "summary": "arXiv:2612.25266v1 Announce Type: new Abstract: We study triangle problems on $n$-vertex graphs whose edge weights are read by quantum queries to the adjacency matrix. For unweighted triangle detection the best algorithm uses $O(n^{5/4})$ quantum queries, while for weighted problems the learning graph of Lee, Magniez and Santha gives $O(n^{9/7})$. We show that deciding whether some triangle has weight at most $t$ costs $O(n^{5/4})$ quantum queries for every finite set of real weights and every $t$. Hence a minimum weight triangle with weights in $\\{1,\\dots,M\\}$ can be found with $O(n^{5/4}\\log M)$ queries and a negative triangle with $O(n^{5/4})$. The proof runs the analyses of Le Gall and of Carette, Lauri\\`ere and Magniez with an apex keeping a pair only if it closes the pair more cheaply than every sampled vertex, and it proves the parts of the second analysis that it uses over every finite alphabet. The same construction handles every triangle predicate at a cost $w^{1/4}$ in the w",
+ "text": "Quantum Physics\n  [Submitted on 15 Dec 2026]\nTitle:Quantum Query Complexity of Weighted Triangle Problems\nView PDF HTML (experimental)\n            Abstract:We study triangle problems on $n$-vertex graphs whose edge weights are read by quantum queries to the adjacency matrix. For unweighted triangle detection the best algorithm uses $O(n^{5/4})$ quantum queries, while for weighted problems the learning graph of Lee, Magniez and Santha gives $O(n^{9/7})$. We show that deciding whether some triangle has weight at most $t$ costs $O(n^{5/4})$ quantum queries for every finite set of real weights and every $t$. Hence a minimum weight triangle with weights in $\\{1,\\dots,M\\}$ can be found with $O(n^{5/4}\\log M)$ queries and a negative triangle with $O(n^{5/4})$. The proof runs the analyses of Le Gall and of Carette, Laurière and Magniez with an apex keeping a pair only if it closes the pair more cheaply than every sampled vertex, and it proves the parts of the second analysis that it uses over every finite alphabet. The same construction handles every triangle predicate at a cost $w^{1/4}$ in the width $w$ of its slices: a triangle of weight exactly $s$ with weights in $\\{1,\\dots,M\\}$, $M\\le n^{1/3}$, can be found with $O(n^{5/4}M^{1/4})$ queries, while over large alphabets some exact sums need $n^{9/7-o(1)}$ queries, by a result of Belovs and Rosmanis. We also show that $1$-local reductions to unweighted detection need oracle graphs with about $nM^{2/3}$ vertices in total, and that under the Quantum APSP Conjecture negative triangle has a polynomial gap between quantum queries and quantum time.\n    \nCurrent browse context:\nquant-ph\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "67028d20e49331a6",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

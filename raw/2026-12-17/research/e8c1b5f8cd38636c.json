@@ -1,0 +1,32 @@
+{
+ "id": "e8c1b5f8cd38636c",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.25279",
+ "title": "Quantum Query Complexity of Minimum Weight Cycles",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-17T05:00:00+00:00",
+ "fetched_at": "2026-12-17T06:26:23+00:00",
+ "summary": "arXiv:2612.25279v1 Announce Type: new Abstract: We study the minimum weight cycle problem on undirected $n$-vertex graphs with integer edge weights in $\\{1,\\dots,M\\}$, given by quantum queries to the adjacency matrix. Classical algorithms need $\\Theta(n^2)$ queries, already for unit weights, and the best lower bound is $\\Omega(n^{3/2})$, from the acyclicity bound of Childs and Kothari. Known tools give $\\tilde O(n^{7/4})$ queries: learn the lightest edges, so that the Moore bound leaves at most three heavier edges on a lightest cycle, and search for them. We give a quantum algorithm that finds a minimum weight cycle with $n^{833/528}\\,\\mathrm{polylog}(nM)$ queries for every $M$, where $833/528\\approx1.578$. Most of the gain comes from one idea, counting the heavier weight classes instead of learning them, which alone gives $n^{19/12}$. Minimum weight triangles cost $\\tilde O(n^{9/7})$ queries by the learning graphs of Lee, Magniez and Santha, so the two problems are polynomially separa",
+ "text": "Quantum Physics\n  [Submitted on 15 Dec 2026]\nTitle:Quantum Query Complexity of Minimum Weight Cycles\nView PDF HTML (experimental)\n            Abstract:We study the minimum weight cycle problem on undirected $n$-vertex graphs with integer edge weights in $\\{1,\\dots,M\\}$, given by quantum queries to the adjacency matrix. Classical algorithms need $\\Theta(n^2)$ queries, already for unit weights, and the best lower bound is $\\Omega(n^{3/2})$, from the acyclicity bound of Childs and Kothari. Known tools give $\\tilde O(n^{7/4})$ queries: learn the lightest edges, so that the Moore bound leaves at most three heavier edges on a lightest cycle, and search for them. We give a quantum algorithm that finds a minimum weight cycle with $n^{833/528}\\,\\mathrm{polylog}(nM)$ queries for every $M$, where $833/528\\approx1.578$. Most of the gain comes from one idea, counting the heavier weight classes instead of learning them, which alone gives $n^{19/12}$. Minimum weight triangles cost $\\tilde O(n^{9/7})$ queries by the learning graphs of Lee, Magniez and Santha, so the two problems are polynomially separated in this model, although they are equivalent for classical running time. For directed graphs, where the Moore bound fails, we extend the lower-bound method of Belovs and Rosmanis from triangles to cycles of a prescribed total weight.\n    \nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "d4e1a78948c82252",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

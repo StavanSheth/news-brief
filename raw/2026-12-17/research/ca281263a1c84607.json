@@ -1,0 +1,32 @@
+{
+ "id": "ca281263a1c84607",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.25409",
+ "title": "The power of fractional IQP circuits",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-17T05:00:00+00:00",
+ "fetched_at": "2026-12-17T06:26:23+00:00",
+ "summary": "arXiv:2612.25409v1 Announce Type: new Abstract: Instantaneous quantum polynomial-time (IQP) circuits are a well-understood family of non-universal quantum circuits built from commuting gates. While sampling from them is believed to be hard, their expectation values can be estimated efficiently classically, which enables applications such as generative modeling and the validation of devices. In this work, we study how a continuous generalization of the IQP circuit class affects its most important properties. Namely, we replace the simple Hadamard transform by its fractional counterpart, whose orders interpolate between trivial and ordinary IQP circuits, opening up a natural resource-theoretic perspective. We show that the hardness of computing output probabilities carries over to every fixed nonzero order, and that for circuits of $Z$ and $CZ$ gates, which are classically simulable at the IQP order, approximating output probabilities becomes $\\#\\mathsf P$-hard. Consequently, these circu",
+ "text": "Quantum Physics\n  [Submitted on 15 Dec 2026]\nTitle:The power of fractional IQP circuits\nView PDF HTML (experimental)\n            Abstract:Instantaneous quantum polynomial-time (IQP) circuits are a well-understood family of non-universal quantum circuits built from commuting gates. While sampling from them is believed to be hard, their expectation values can be estimated efficiently classically, which enables applications such as generative modeling and the validation of devices. In this work, we study how a continuous generalization of the IQP circuit class affects its most important properties. Namely, we replace the simple Hadamard transform by its fractional counterpart, whose orders interpolate between trivial and ordinary IQP circuits, opening up a natural resource-theoretic perspective. We show that the hardness of computing output probabilities carries over to every fixed nonzero order, and that for circuits of $Z$ and $CZ$ gates, which are classically simulable at the IQP order, approximating output probabilities becomes $\\#\\mathsf P$-hard. Consequently, these circuits admit no efficient classical sampler with constant multiplicative error, unless the polynomial hierarchy collapses. Fractional orders also make the circuits strictly more expressive, a separation that persists for one- and two-qubit gates with any number of hidden qubits. This comes at a cost in classical estimation: at generic orders, the natural generalization of the IQP estimator for the Fourier coefficients of the output distribution requires a number of samples that grows exponentially with the support of the observable, and thus remains efficient only for observables of logarithmic support. Marginal probabilities, however, can be estimated as efficiently as for ordinary IQP circuits at every order, which gives polynomial-time classical estimates of the squared maximum mean discrepancy with a Gaussian kernel, and thereby enables the classical training of the associated generative models and the validation of imperfect devices.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "6a95e7a91a54604f",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "d38d2f47fd9f96cb",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.25371",
+ "title": "Constraint preserving quantum circuits for credit line optimization",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-17T05:00:00+00:00",
+ "fetched_at": "2026-12-17T06:26:23+00:00",
+ "summary": "arXiv:2612.25371v1 Announce Type: new Abstract: In the banking sector, credit line optimization can be formulated as a constrained combinatorial optimization problem. Here, customers are assigned credit levels subject to budget, risk, and return constraints. The resulting models are typically solved with classical optimization solvers, such as CPLEX. However, as the number of customers grows, classical solvers can struggle to find optimal credit level assignments. Here, we show a full end-to-end pipeline to tackle these constrained optimization problems with quantum computers. In particular, we combine multiple constraint encoding strategies, such as one-hot encodings with iterative XY-mixers, and unbalanced penalization to handle each constraint in a hardware-friendly fashion. We show on quantum hardware with up to 120 qubits that our unbalanced penalization, supporting multiple penalty factors, beats a hinge-loss encoding. Our results show that credit line optimization may be an inte",
+ "text": "Quantum Physics\n  [Submitted on 15 Dec 2026]\nTitle:Constraint preserving quantum circuits for credit line optimization\nView PDF HTML (experimental)\n            Abstract:In the banking sector, credit line optimization can be formulated as a constrained combinatorial optimization problem. Here, customers are assigned credit levels subject to budget, risk, and return constraints. The resulting models are typically solved with classical optimization solvers, such as CPLEX. However, as the number of customers grows, classical solvers can struggle to find optimal credit level assignments. Here, we show a full end-to-end pipeline to tackle these constrained optimization problems with quantum computers. In particular, we combine multiple constraint encoding strategies, such as one-hot encodings with iterative XY-mixers, and unbalanced penalization to handle each constraint in a hardware-friendly fashion. We show on quantum hardware with up to 120 qubits that our unbalanced penalization, supporting multiple penalty factors, beats a hinge-loss encoding. Our results show that credit line optimization may be an interesting problem to investigate further to seek a practical quantum advantage.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "bf200b20bb011120",
+ "classification": [
+  {
+   "domain": "finance",
+   "micro_topic": "finance.credit",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

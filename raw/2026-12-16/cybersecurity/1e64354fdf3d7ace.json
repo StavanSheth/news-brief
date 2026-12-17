@@ -1,0 +1,32 @@
+{
+ "id": "1e64354fdf3d7ace",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+ "title": "Hostelworld data breach exposes guest bookings, contact details",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-16T21:37:40+00:00",
+ "fetched_at": "2026-12-17T06:26:23+00:00",
+ "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+ "text": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information.\nThe breach occurred on December 10, and the company notified impacted properties of the incident in an email sent yesterday.\nSigns of compromise, including phishing emails containing private booking information, had emerged since at least December 12.\nHostelworld is an online travel booking platform listing approximately 16,500 hostels across more than 180 countries. It is one of the world’s largest online travel agencies specializing in hostels and budget accommodation and catering primarily to younger travelers and backpackers.\nAccording to notifications published online by security researcher Joshua Rogers as well as several users on Reddit, the following data may have been exposed:\n- Full names\n- Email addresses\n- Phone numbers\n- Booking dates\n- Booked properties\nHostelworld said that no passwords, profile photographs, activity data, payment details, or banking information were exposed in the incident.\nAccording to the company's notification, the vulnerability was resolved within hours of being identified.\nHostelworld notified affected guests about the breach, reported it to Ireland's data protection authority, and implemented additional security measures and enhanced monitoring.\nHowever, the company did not share any information about the total number of affected guests, the date range of exposed bookings, or the exploited issue.\nBleepingComputer has contacted Hostelworld with questions, and we will update this post once we receive a response.\nSuspicious WhatsApp messages\nSince December 12, users have been reporting suspicious WhatsApp messages containing information about upcoming trips and asking them to confirm their bookings by clicking embedded links.\nThe threat actors also requested recipients to enter their payment information. Users who contacted hostels to check on the received confirmation learned that the messages were scam attempts.\nGuests who received WhatsApp messages asking for card or bank information should report and block them, while those who already entered their data should contact their bank immediately and cancel their payment cards.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "491b766562cab32c",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 12,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

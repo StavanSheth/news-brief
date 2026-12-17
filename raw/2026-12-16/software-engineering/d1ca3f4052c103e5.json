@@ -1,0 +1,26 @@
+{
+ "id": "d1ca3f4052c103e5",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+ "title": "Amazon Aurora DSQL now supports savepoints",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-16T21:55:00+00:00",
+ "fetched_at": "2026-12-17T06:26:23+00:00",
+ "summary": "Amazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction. A savepoint marks a point inside a transaction. If a later statement fails, for example with a unique key violation, ROLLBACK TO SAVEPOINT undoes the statements that ran after the savepoint, and the transaction continues from there. You can define multiple savepoints in one transaction, release a savepoint to keep its changes, and roll back to the same savepoint more than once. Savepoints are available in all AWS Regions where Aurora DSQL is available, at no additional cost. To learn more, see SAVEPOINT , RELEASE SAVEPOINT , and ROLLBACK TO SAVEPOINT in the Aurora DSQL User Guide.",
+ "text": "Amazon Aurora DSQL now supports savepoints\nAmazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction.\nA savepoint marks a point inside a transaction. If a later statement fails, for example with a unique key violation, ROLLBACK TO SAVEPOINT undoes the statements that ran after the savepoint, and the transaction continues from there. You can define multiple savepoints in one transaction, release a savepoint to keep its changes, and roll back to the same savepoint more than once.\nSavepoints are available in all AWS Regions where Aurora DSQL is available, at no additional cost. To learn more, see SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT in the Aurora DSQL User Guide.",
+ "text_kind": "full",
+ "content_hash": "d5a2d42d62279c7e",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

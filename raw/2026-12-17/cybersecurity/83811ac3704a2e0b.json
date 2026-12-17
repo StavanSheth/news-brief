@@ -1,0 +1,32 @@
+{
+ "id": "83811ac3704a2e0b",
+ "kind": "news",
+ "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms",
+ "title": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+ "source_id": "et-tech",
+ "source": "ET Tech",
+ "tier": 2,
+ "published_at": "2026-12-17T06:00:24+00:00",
+ "fetched_at": "2026-12-17T06:26:23+00:00",
+ "summary": "Google has rolled out Gemini Titanium, a specialised artificial intelligence model for cybersecurity, as concerns grow over the potential use of advanced AI tools to automate cyberattacks and exploit software vulnerabilities.",
+ "text": "The model is designed to help cybersecurity teams identify software weaknesses, test whether they can be exploited and develop fixes before attackers can use them.\nDuring an early testing programme, external researchers using Titanium identified and reported more than 100 previously unknown vulnerabilities in critical systems across the internet within 48 hours, the company said in a blog post.\nGoogle said access to the model would initially be restricted to approved partners through a new, more tightly controlled tier of its Fairwind cyber defence programme.\nCalled Fairwind Beacon, the new tier will be available to approved critical infrastructure operators, allied governments and authorised cybersecurity researchers and testing providers, subject to additional checks and security safeguards.\nGoogle DeepMind Distinguished Research Scientist Raluca Ada Popa said the model was developed in response to the growing use of artificial intelligence by attackers to automate cyber operations.\n\"As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,\" Google said in its blog post.\nFive cybersecurity researchers and research groups participated in the early testing programme, with their findings now undergoing responsible disclosure, the company said.\nGoogle also said its Chrome security team used Titanium to identify 140 previously unknown vulnerabilities in Chromium. The model generated higher-quality security patches than other leading models tested in more than 97 per cent of cases, according to the company.\nTitanium is designed to support seven areas of cybersecurity, including vulnerability discovery, penetration testing, security patching, malware analysis, enterprise security operations and testing the safety of AI systems.\nThe launch comes amid growing concerns across the technology industry that advances in artificial intelligence could make cyberattacks faster, more sophisticated and easier to execute.\nIn August, Google, OpenAI, Microsoft, Amazon and more than 100 other companies called for stronger cybersecurity measures to protect critical infrastructure against AI-enabled threats.\nMore recently, OpenAI and Anthropic, on December 5, flagged weaknesses in existing cryptographic systems identified during testing of advanced AI models and called for faster adoption of post-quantum cryptography. Both companies said they had shared their findings with the US government.\nAnthropic also tightened safeguards on December 8, prohibiting the use of its Claude models to develop new methods to break widely used encryption systems.\nGoogle said it would gradually expand Titanium's availability through its cybersecurity partners, with access through CodeMender and its API being extended to additional approved organisations as the rollout progresses.",
+ "text_kind": "full",
+ "content_hash": "25b45ad86ff323af",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 7,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
