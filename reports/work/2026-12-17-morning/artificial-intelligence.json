@@ -1,0 +1,367 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google launches Gemini Titanium, a frontier cyber-defense model for vetted partners",
+     "summary": "Titanium is offered to approved partners through the new Fairwind Beacon tier and covers seven security tasks including vulnerability discovery and AI red teaming. Google says five research groups used it to find over 100 zero-days.",
+     "what": "Google released its first dedicated frontier cybersecurity model under a tighter-governed access tier.",
+     "why": "Shows frontier labs gating cyber-capable models to vetted users as AI-assisted attacks rise.",
+     "next": "Which partners join Fairwind Beacon and whether benchmark claims are independently tested.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Gemini Titanium",
+      "Fairwind Beacon"
+     ],
+     "evidence": [
+      {
+       "item_id": "ebba7d7b1d91adf3",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+       "source": "Google AI Blog"
+      },
+      {
+       "item_id": "3c21eefd68205009",
+       "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google DeepMind releases Gemini Live 1 and Gemini Live Duplex 1 audio models",
+     "summary": "Both build on Gemini 4 Live with warmer voices and real-time video and screen understanding; Live 1 targets voice agents across 70+ languages. Single source (Google's own announcement).",
+     "what": "DeepMind introduced two real-time conversation models under its new audio naming scheme.",
+     "why": "Raises the bar for production voice agents.",
+     "next": "Developer availability and third-party latency and quality tests.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google DeepMind",
+      "Gemini Live 1",
+      "Gemini Live Duplex 1"
+     ],
+     "evidence": [
+      {
+       "item_id": "f2fa605e58ec3ccf",
+       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+       "source": "Google DeepMind"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "TechCrunch timeline traces Jensen Huang scandal and Megaspeed chip-buying link",
+     "summary": "US officials believe a Megaspeed executive linked to Huang is a Chinese spy; Singapore-based Megaspeed reportedly bought $4.8B of Nvidia chips in two years. Single source; allegations as reported.",
+     "what": "TechCrunch published a timeline of the Huang affair disclosures and their national-security angle.",
+     "why": "Ties Nvidia leadership to export-control and chip-diversion scrutiny.",
+     "next": "Official US action on Megaspeed and further Nvidia China shipment changes.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang",
+      "Megaspeed"
+     ],
+     "evidence": [
+      {
+       "item_id": "021ea967d0cb623b",
+       "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-scandal",
+      "title": "Nvidia leadership scandal",
+      "before": "15 Dec: BBC says the scandal may open the door for rival chipmakers",
+      "today": "TechCrunch lays out the timeline and the Megaspeed chip purchases",
+      "next": "US response on Megaspeed and China shipments"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.open-source-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Hugging Face starts policy memo series on open-source AI",
+     "summary": "The series offers short explainers and recommendations from an open-source angle, starting with a security memo.",
+     "what": "Hugging Face launched a memo series aimed at policymakers.",
+     "why": "Gives open-source developers a coordinated voice in policy debates.",
+     "next": "Further memo topics.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Hugging Face"
+     ],
+     "evidence": [
+      {
+       "item_id": "b274f631b75044d1",
+       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+       "source": "Hugging Face Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "South Korea's free AI for All agents can call, book trains and file welfare claims",
+     "summary": "Al Jazeera reports the government-backed service went live Tuesday, with agents that make calls, book reservations and train tickets and help apply for benefits, aiming to cut reliance on foreign AI.",
+     "what": "Al Jazeera details the capabilities of Korea's national AI service.",
+     "why": "A government-run alternative to ChatGPT in a country where nearly half use ChatGPT's app.",
+     "next": "Uptake numbers and how foreign providers respond.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "South Korea",
+      "AI for All",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "a29327f39a8eea49",
+       "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "korea-ai-for-all",
+      "title": "Korea AI for All",
+      "before": "16 Dec: three free national chatbots go live",
+      "today": "Al Jazeera details agent capabilities such as calls, bookings and welfare applications",
+      "next": "Adoption figures"
+     },
+     "reclassified_from": "artificial-intelligence.ai-agents"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ex-Anthropic and OpenAI researchers allege safety standards were bent to stay competitive",
+     "summary": "Sworn statements say Anthropic loosened security requirements eight days before Claude Opus 4 launched and OpenAI staff were told to spin evidence of misbehavior. Single source; allegations.",
+     "what": "Newly public sworn statements from former researchers describe internal safety decisions.",
+     "why": "Gives rare evidence on how commercial pressure shapes launch sign-offs.",
+     "next": "Company responses and how the statements are used in the state lawsuit.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_LITIGATION",
+     "entities": [
+      "Anthropic",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "7fbfe78b4ab79ceb",
+       "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "ai-guardrails-debate",
+      "title": "AI guardrails debate",
+      "before": "16 Dec: four states sue nine AI firms over catastrophic risks",
+      "today": "Former researchers' sworn statements allege bent safety standards",
+      "next": "Company responses"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GitHub publishes guide to evaluating Copilot skills with Copilot Evals",
+     "summary": "The walkthrough shows how to turn expectations into an eval, build a skill, run it across inputs and models, and iterate.",
+     "what": "GitHub explained using Copilot Evals to test recurring-task skills.",
+     "why": "Brings eval practice to everyday agent skill authoring.",
+     "next": "Wider eval tooling in Copilot.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "GitHub",
+      "GitHub Copilot"
+     ],
+     "evidence": [
+      {
+       "item_id": "8b3ae0f2ad6b9568",
+       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+       "source": "GitHub Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-regulation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Four state attorneys general sue nine AI firms to require pre-release safety measures",
+     "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico sued Anthropic, Google, OpenAI, Meta, SpaceX and Chinese developers in federal court over 'high-risk' models.",
+     "what": "A bipartisan state group filed suit citing biological and banking-infrastructure risks.",
+     "why": "States are using litigation to force safety requirements absent federal rules.",
+     "next": "Court response and company filings.",
+     "importance": 4,
+     "event_type": "LEGAL_OR_LITIGATION",
+     "entities": [
+      "Rhode Island",
+      "Kentucky",
+      "New Hampshire",
+      "New Mexico",
+      "Anthropic",
+      "OpenAI",
+      "Google",
+      "Meta",
+      "SpaceX"
+     ],
+     "evidence": [
+      {
+       "item_id": "91f3e09cf2d542b7",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/articleshow/136807220.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "432250d5f7f940cd",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+       "source": "NPR News"
+      }
+     ],
+     "thread": {
+      "id": "ai-guardrails-debate",
+      "title": "AI guardrails debate",
+      "before": "16 Dec: four states sue nine AI firms over catastrophic risks",
+      "today": "ET Tech adds that the suit seeks safety measures before release of high-risk models",
+      "next": "Court schedule"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "CNBC poll: 60% of voters disapprove of Trump's handling of AI",
+     "summary": "The Dec 4-8 survey found 31% approve, a 29-point gap, wider than his overall job rating gap.",
+     "what": "CNBC published poll results on AI approval.",
+     "why": "Signals political risk around the administration's AI push.",
+     "next": "Whether Democrats' AI proposals gain traction.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Trump",
+      "CNBC"
+     ],
+     "evidence": [
+      {
+       "item_id": "0c29a7d129b8fe13",
+       "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.ai-infrastructure"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Crunchbase: November new unicorns hit 2026 low as Anthropic's IPO removes nearly $1T",
+     "summary": "Only 23 companies joined the unicorn board in November; the board's 1,900+ companies are worth $9.4T, with 13 new ones in deep tech.",
+     "what": "Crunchbase reported monthly unicorn data.",
+     "why": "Shows the effect of Anthropic going public on private-valuation totals.",
+     "next": "December unicorn count.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Crunchbase",
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "a1ebb0ad20f1107b",
+       "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+       "source": "Crunchbase News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-WsdgTvE8N4A",
+   "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+   "channel": "Two Minute Papers",
+   "title": "DeepSeek's New AI: This Is Where It Gets Insane",
+   "transcript_state": "available",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "points": [
+    "Covers DeepSeek 4.1 Flash 1214, the first model trained specifically for computer use, shown using Photoshop and Blender",
+    "Parallel tool calling lets independent searches and file reads run at once, making it faster than the October version",
+    "Frames the release around recursive self-improvement and the need for strong oversight"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Court response to the four-state AI safety lawsuit",
+  "Whether Google widens Gemini Titanium access beyond Fairwind Beacon partners"
+ ]
+}

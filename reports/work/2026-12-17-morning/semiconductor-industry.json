@@ -1,0 +1,355 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Huang admits to more affairs with foreign nationals; Nvidia stock down about 50% from peak",
+     "summary": "Huang told a closed House intelligence session last Thursday of more encounters, including a Taiwanese and a Slovenian woman; shares fell roughly 45-50% from the October high, wiping about $2.9tn.",
+     "what": "Fresh disclosures deepened the scandal; Trump said he spoke to Xi about the allegations and that it hurt the economy.",
+     "why": "Governance and China-policy risk for the largest chipmaker.",
+     "next": "Further congressional action and Lutnick's Thursday testimony.",
+     "importance": 4,
+     "event_type": "CORPORATE_GOVERNANCE",
+     "entities": [
+      "Jensen Huang",
+      "Nvidia",
+      "Donald Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "7746410a4d6d3613",
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "6e68675eb90e6328",
+       "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "9fc5b4e2c7921fba",
+       "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "021ea967d0cb623b",
+       "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "c49432e8b63fd6e4",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "f566e9d34d4857a1",
+       "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "11a21f23c0cb49ce",
+       "url": "https://www.livemint.com/market/stock-market-news/nvidia-shares-down-45-since-affair-row-how-jensen-huangs-new-revelations-china-chip-halt-will-impact-shares-future-11797415264241.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang scandal",
+      "before": "16 Dec: Huang tells House Intelligence Committee of more affairs",
+      "today": "BBC, CNBC and Guardian report the admissions; stock down about 50%",
+      "next": "Lutnick hearing Thursday"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "California police recover over $200M of stolen Nvidia chips after freeway chase",
+     "summary": "Police stopped stolen trucks and seized chips worth over $200M; they are checking whether other Nvidia thefts in California are linked.",
+     "what": "Large theft recovered.",
+     "why": "Shows scale of GPU diversion risk.",
+     "next": "Investigation of links.",
+     "importance": 3,
+     "event_type": "CRIME",
+     "entities": [
+      "Nvidia",
+      "California police"
+     ],
+     "evidence": [
+      {
+       "item_id": "786199712a074f50",
+       "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "a794acb2f466562d",
+       "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia reportedly financed Oracle's $15.7B equipment facility",
+     "summary": "Semafor reports Nvidia provided the financing; Reuters could not verify and Oracle declined comment.",
+     "what": "Vendor financing of a customer.",
+     "why": "Circular financing concern.",
+     "next": "Confirmation.",
+     "importance": 3,
+     "event_type": "FINANCING",
+     "entities": [
+      "Nvidia",
+      "Oracle"
+     ],
+     "evidence": [
+      {
+       "item_id": "9f32cfe56835d9e6",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-provided-oracles-15-7-billion-equipment-financing-semafor-reports/articleshow/136775838.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "EU court backs Nvidia against EU antitrust scrutiny of AI startup",
+     "summary": "Headline only: a court ruling favoured Nvidia in the dispute.",
+     "what": "Court ruling.",
+     "why": "Limits EU merger scrutiny route.",
+     "next": "Commission response.",
+     "importance": 2,
+     "event_type": "LEGAL",
+     "entities": [
+      "Nvidia",
+      "EU"
+     ],
+     "evidence": [
+      {
+       "item_id": "122d24ba93df643b",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd18tNDZlUmdxdUR4UkN0YkFPTXVMODFXdFVUUHg1SVYwRFFVR0VuRERKUnkxMEpBTWl2cmYyRTN3SVNjd21hTjBKdXdOWjBHNkVaZUtjSTJYQ19zYXBmbHZMQ1ktb0tWRGZQM0t2dC1iYjZQNGE4SGFkN1ZZNmZLLXZBSDRoSnF4X0FEMUo1Ukp4ZjVwRzVKWXBxRkEzR3FYLVFYSHdB?oc=5",
+       "source": "The Mighty 790 KFGO"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Trump tells Xi US willing to export more chips to China as Lutnick faces testimony",
+     "summary": "Reports from the G20 dinner say Trump expressed willingness to export more chips; Lutnick testifies Thursday on export-control handling and Nvidia.",
+     "what": "Chip exports and Taiwan discussed at dinner; China says US does not support Taiwan's leadership actions.",
+     "why": "Shifts export policy while Nvidia scandal unfolds.",
+     "next": "Lutnick hearing Thursday.",
+     "importance": 4,
+     "event_type": "POLICY",
+     "entities": [
+      "Donald Trump",
+      "Xi Jinping",
+      "Howard Lutnick"
+     ],
+     "evidence": [
+      {
+       "item_id": "090f28c8b6499465",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways",
+       "source": "SCMP China"
+      },
+      {
+       "item_id": "4b0404fc2e2f0c5e",
+       "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "3307b62fb4e57a56",
+       "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "995c0b925577e572",
+       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "16 Dec: Lutnick under Senate scrutiny; Nvidia halts China shipments",
+      "today": "Trump signals more chip exports; Lutnick testifies Thursday",
+      "next": "Hearing outcome"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Reuters: Inspur-linked firms shipped $4B of servers to ByteDance after US blacklist",
+     "summary": "About 40% of $11bn in servers ByteDance imported into Southeast Asia since 2022.",
+     "what": "Reuters analysis of shipping records.",
+     "why": "Shows control circumvention.",
+     "next": "US response.",
+     "importance": 3,
+     "event_type": "INVESTIGATION",
+     "entities": [
+      "Inspur",
+      "ByteDance"
+     ],
+     "evidence": [
+      {
+       "item_id": "57875617dc9cce53",
+       "url": "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136781602.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang scandal",
+      "before": "16 Dec: Inspur-linked firms shipped $4B of servers to ByteDance",
+      "today": "Reuters analysis carried by ET Tech",
+      "next": "US enforcement"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Lettall chairman resigns after US Nvidia chip indictment",
+     "summary": "Shuwei Shao retains 37.45% of Shanghai-listed Jiangsu Lettall; US said on 8 Dec he conspired to ship export-controlled chips.",
+     "what": "Resignation following indictment.",
+     "why": "Enforcement consequence.",
+     "next": "Court proceedings.",
+     "importance": 3,
+     "event_type": "ENFORCEMENT",
+     "entities": [
+      "Shuwei Shao",
+      "Lettall"
+     ],
+     "evidence": [
+      {
+       "item_id": "2458bc9077921496",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "US House vote against NDAA package carrying MATCH Act",
+     "summary": "Politico (German edition) says the House voted 216-212 against the defence budget bill containing the MATCH Act. Single source.",
+     "what": "Chip-equipment export package stalled.",
+     "why": "Delays equipment controls.",
+     "next": "Next vote.",
+     "importance": 3,
+     "event_type": "LEGISLATION",
+     "entities": [
+      "MATCH Act",
+      "US Congress"
+     ],
+     "evidence": [
+      {
+       "item_id": "85d41b225133ce1f",
+       "url": "https://www.politico.eu/article/us-kongress-bremst-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.accelerators",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Hygon unveils 290-billion-transistor AI accelerator",
+     "summary": "Hygon claims up to 70% of GB300 performance at lower efficiency; Nvidia keeps a 6.49x FP4 performance-per-watt lead.",
+     "what": "New Chinese accelerator.",
+     "why": "Domestic alternative to restricted GPUs.",
+     "next": "Independent benchmarks.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Hygon",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "68da20e156c11d26",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.packaging",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SK Hynix eyes up to $3.1B for first Japanese packaging plant and R&D hub",
+     "summary": "It passed on a full fab over tech-transfer concerns; a similar $4B back-end site is planned in the US.",
+     "what": "Investment plan reported.",
+     "why": "Back-end capacity for HBM.",
+     "next": "Final decision and site.",
+     "importance": 3,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "SK Hynix",
+      "Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "93de02d5d20f61a3",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "semiconductor-industry.fabs"
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Micron jumps 7.9% on Apple deal as chip stocks rally",
+     "summary": "Mint says AMD rose 9.3%, Arm about 9% and Nvidia up to 3.4%.",
+     "what": "Rally led by memory and chip names.",
+     "why": "Rebound after recent selloffs.",
+     "next": "Apple deal details.",
+     "importance": 3,
+     "event_type": "MARKETS",
+     "entities": [
+      "Micron",
+      "Apple",
+      "AMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "d8d348976559fad2",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-micron-shares-rise-on-apple-deal-nvidia-micron-other-ai-stocks-rise-following-wall-street-rebound-11797473040776.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "semiconductor-industry.gpus"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Lutnick testimony on export controls and Nvidia, Thursday 17 Dec",
+  "Nvidia China shipment halt and Huang fallout",
+  "Micron-Apple deal details"
+ ]
+}

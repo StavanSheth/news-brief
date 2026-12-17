@@ -1,0 +1,583 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cisco warns of CVSS 10 ASA/FTD VPN flaw exploited in attacks",
+     "summary": "BleepingComputer reports CVE-2026-131524, an unauthenticated RCE in the ASA/FTD VPN web server, is being exploited. Single source; a web search found no confirmation.",
+     "what": "Cisco warned of a max-severity buffer-handling flaw in the VPN web server of Secure Firewall ASA and FTD, exploited via crafted HTTP requests.",
+     "why": "Perimeter firewalls give full device takeover without authentication.",
+     "next": "Cisco patches and a CISA KEV listing.",
+     "importance": 3,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "Cisco",
+      "CVE-2026-131524"
+     ],
+     "evidence": [
+      {
+       "item_id": "066f79af961a4047",
+       "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "CISA warns VMware vCenter auth bypass CVE-2026-123903 exploited",
+     "summary": "CISA warned that CVE-2026-123903 (CVSS 9.8, vmdir SSO bypass) and an ONLYOFFICE Workspace flaw are exploited; Broadcom patched on 24 Nov with no workaround.",
+     "what": "Attackers exploit the unauthenticated vCenter flaw to run commands.",
+     "why": "vCenter controls whole virtualisation estates and is a ransomware favourite.",
+     "next": "Federal remediation deadline reportedly 18 Dec.",
+     "importance": 4,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "CISA",
+      "Broadcom",
+      "VMware"
+     ],
+     "evidence": [
+      {
+       "item_id": "3e6b682001d0a82b",
+       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-981d124eaee7",
+       "url": "https://origami.sa/en/blog/vmware-vcenter-cve-2026-123903-exploited/",
+       "source": "Origami"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Oracle24Shell: 24-year-old Oracle Database flaw allows pre-auth RCE",
+     "summary": "Oracle fixed CVE-2026-127507 (CVSS 9.8) in the XML DB component; Xint published a technical analysis the same day.",
+     "what": "Unauthenticated attackers can run commands with system privileges via XDB HTTP/WebDAV handling in a default configuration.",
+     "why": "Public analysis makes quick exploitation likely.",
+     "next": "Exploitation reports and PoCs.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Oracle",
+      "Xint",
+      "ZDI"
+     ],
+     "evidence": [
+      {
+       "item_id": "4d78e6cfa35c4916",
+       "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "FortiWeb CVE-2026-142383 reportedly exploited to create rogue admins",
+     "summary": "BleepingComputer says the 9.8 path-confusion flaw (patched 9 Dec, found with Claude Mythos) is exploited for backdoor admin accounts. Single source; a web search found no exploitation confirmation.",
+     "what": "Attackers create admin accounts, steal configs and reach internal apps.",
+     "why": "WAF compromise exposes protected applications.",
+     "next": "Fortinet or CISA confirmation.",
+     "importance": 3,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "Fortinet",
+      "FortiWeb"
+     ],
+     "evidence": [
+      {
+       "item_id": "f01c21f5df2ef604",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "DOJ confirms breach of emergency comms system via NemesIIS in AI-driven attack",
+     "summary": "BleepingComputer, citing Forbes, says hackers compromised a DOJ emergency communications system via CVE-2026-142748; Gambit found it. Single source; a web search found no confirmation.",
+     "what": "DOJ is investigating after attackers exploited the IIS flaw.",
+     "why": "Shows the NemesIIS campaign reaching federal law enforcement.",
+     "next": "DOJ disclosure of scope.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "DOJ",
+      "Gambit Security",
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "9fa8a75a384ef94d",
+       "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS ASP.NET attacks",
+      "before": "16 Dec: Microsoft confirms self-spreading worm using CVE-2026-142748",
+      "today": "DOJ emergency comms system reported compromised",
+      "next": "Scope of federal impact"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Woolworths loses A$7bn market value; online shopping out until 2027 peak",
+     "summary": "CEO Amanda Bardwell says restoring systems will take weeks; minister Tony Burke says supply lines run manually. Woolworths has an interim injunction over leaked data, hearing Friday.",
+     "what": "Woolworths shares fell over A$7bn after attacks exposed millions of records and crippled systems.",
+     "why": "Most disruptive of 30+ Australian incidents.",
+     "next": "NSW Supreme Court hearing Friday; Albanese's leaders' meeting next week.",
+     "importance": 5,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Woolworths",
+      "Amanda Bardwell",
+      "Tony Burke"
+     ],
+     "evidence": [
+      {
+       "item_id": "3f85a719e84b693b",
+       "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+       "source": "The Guardian"
+      },
+      {
+       "item_id": "f60684537abbcc68",
+       "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+       "source": "The Guardian"
+      },
+      {
+       "item_id": "60dd61408e3f3a82",
+       "url": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "6d41dc156fca3ef7",
+       "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+       "source": "The Guardian"
+      },
+      {
+       "item_id": "1023445990cc6f7e",
+       "url": "https://asia.nikkei.com/spotlight/cybersecurity/australia-cyberattacks-cause-major-data-leaks-empty-store-shelves",
+       "source": "Nikkei Asia"
+      },
+      {
+       "item_id": "ec2f8d89205ccad9",
+       "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Woolworths cyberattack",
+      "before": "16 Dec: Woolworths obtains injunction as data allegedly surfaces",
+      "today": "A$7bn value lost; online store dark through Christmas",
+      "next": "Friday court hearing"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Albanese calls leaders' meeting on cyberattack wave, urges AI safeguards",
+     "summary": "Australia is investigating whether criminal groups are behind the attacks; a virtual meeting of state and federal leaders is set for next week.",
+     "what": "PM Anthony Albanese said attacks disrupted business in the Christmas period.",
+     "why": "Government response to 30+ incidents.",
+     "next": "Leaders' meeting next week.",
+     "importance": 3,
+     "event_type": "POLICY",
+     "entities": [
+      "Anthony Albanese"
+     ],
+     "evidence": [
+      {
+       "item_id": "7a6214e98df140e8",
+       "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Woolworths cyberattack",
+      "before": "16 Dec: Guardian counts 30+ affected Australian organisations",
+      "today": "Albanese calls national leaders' meeting",
+      "next": "Meeting next week"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Principal CEO says AI was involved in 12-day outage cyberattack",
+     "summary": "Chair Deanna Strable told CNBC the Dec 2 attack on the 401(k) provider showed signs of AI use; accounts are secure and no money left.",
+     "what": "Principal took back-end systems offline after suspicious activity on 2 Dec.",
+     "why": "Adds to US financial firms blaming AI-driven attacks.",
+     "next": "Allstate, MetLife and Principal disclosures.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Principal Financial Group",
+      "Deanna Strable"
+     ],
+     "evidence": [
+      {
+       "item_id": "fed20dc922361269",
+       "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+       "source": "CNBC"
+      }
+     ],
+     "thread": {
+      "id": "ai-assisted-attacks",
+      "title": "AI-assisted attacks",
+      "before": "16 Dec: Allstate blames outage on AI-driven attacks",
+      "today": "Principal CEO cites signs of AI involvement",
+      "next": "Further SEC filings"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Trend Micro, Hostelworld, OMEGA, CDS and MetLife disclose data breaches",
+     "summary": "Hostelworld (exploited flaw, 10 Dec), OMEGA (third-party payment module, 2017-21 orders), CDS Superstores (The Range, Wilko, Homebase) and MetLife (group benefits portals) disclosed incidents.",
+     "what": "Several firms notified customers of exposed contact and order data.",
+     "why": "Continuing wave of retail and insurer breaches.",
+     "next": "Scope updates.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Hostelworld",
+      "OMEGA",
+      "CDS Superstores",
+      "MetLife",
+      "Trend Micro"
+     ],
+     "evidence": [
+      {
+       "item_id": "1e64354fdf3d7ace",
+       "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "a054b7191c860068",
+       "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "0a60c9a8ded32920",
+       "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "2b42c6c24332b6bf",
+       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "24eb01bbc8390773",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWS1XeE9vWTE4YzdOUktDZnNsX0Y4dldoZ2toSWc4YXhQWEtnTzJxbVY1SlBEc3BLZGl6cm55ZkhsTFVaSGxqODV2SlJIMmVxc1hOTmFkc0U3dkVjZXJPb3FUQ3FPM3VCYkVjZ25FbUR6TFcxQkRnaTFxWll3aTVpRmU0VnJoZzlCZG9aWEpRVkx4OXJ6MWN1aEVkcTJrcVU4dEQyUQ?oc=5",
+       "source": "Techzine Global"
+      }
+     ],
+     "thread": {
+      "id": "metlife-breach",
+      "title": "Insurer and retail breach wave",
+      "before": "16 Dec: MetLife confirms group benefits portal breach",
+      "today": "Hostelworld, OMEGA and CDS Superstores join the list",
+      "next": "Notification counts"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "UK blames Russia for energy attack; Burnham warns UK banks could be cut off",
+     "summary": "Burnham is 'almost certain' Russia carried out the June energy attack and promises a robust response; he also warned a cyberattack could stop bank withdrawals within weeks or months. Moscow calls it baseless.",
+     "what": "Burnham gave interviews after the G20 in Miami.",
+     "why": "Heightened UK warnings.",
+     "next": "UK response measures.",
+     "importance": 4,
+     "event_type": "ATTRIBUTION",
+     "entities": [
+      "Andy Burnham",
+      "Russia",
+      "Kremlin"
+     ],
+     "evidence": [
+      {
+       "item_id": "dd5e98694d9836ba",
+       "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "16f1768a9f88c354",
+       "url": "https://www.politico.eu/article/andy-burnham-uk-bank-withdrawals-cut-off-cyberattack/",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": {
+      "id": "uk-russia-energy",
+      "title": "UK Russia energy attack",
+      "before": "15 Dec: UK blames FSB Centre 16 and sanctions it",
+      "today": "Burnham promises robust response and warns of bank risk",
+      "next": "UK countermeasures"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CISA says ransomware gangs exploit 2023 VMware Tools bypass CVE-2023-20867",
+     "summary": "BleepingComputer reports CISA's warning; the flaw needs ESXi root access. Single source; an earlier search found no CISA confirmation.",
+     "what": "UNC3886 chained it in earlier zero-day attacks; ransomware use now reported.",
+     "why": "ESXi hosts are core ransomware targets.",
+     "next": "CISA KEV update.",
+     "importance": 3,
+     "event_type": "EXPLOITATION",
+     "entities": [
+      "CISA",
+      "VMware",
+      "UNC3886"
+     ],
+     "evidence": [
+      {
+       "item_id": "acb43ccfffaa77ff",
+       "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.campaigns",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic, OpenAI, Meta disrupt Russia-based war recruitment network",
+     "summary": "The firms said the network used their services to advertise noncombat jobs to men in low-income countries.",
+     "what": "Coordinated reports on Tuesday.",
+     "why": "Platform abuse for military recruitment.",
+     "next": "Further takedowns.",
+     "importance": 3,
+     "event_type": "INFLUENCE_OPERATION",
+     "entities": [
+      "Anthropic",
+      "OpenAI",
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "17eaf884db4c46ef",
+       "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "New Zealand issues first cyber advisory urging stockpiles of food and cash",
+     "summary": "NEMA advises three days of food, toilet paper and cash, and the central bank urges a second bank account.",
+     "what": "First-ever government advisory on cyber threats.",
+     "why": "Signals national cyber preparedness shift.",
+     "next": "Further advisories.",
+     "importance": 3,
+     "event_type": "POLICY",
+     "entities": [
+      "NEMA",
+      "New Zealand"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b8b5752478dc230",
+       "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google launches Gemini Titanium cyber model for vetted partners",
+     "summary": "Titanium covers vulnerability discovery, exploitation, pentesting, patching, malware RE, SecOps and AI red teaming via the Fairwind Beacon tier; Google says partners found over 100 zero-days.",
+     "what": "Google released its first dedicated frontier cyber model to approved partners.",
+     "why": "Frontier cyber models are tightly gated.",
+     "next": "Benchmarks and wider access.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Gemini Titanium"
+     ],
+     "evidence": [
+      {
+       "item_id": "ebba7d7b1d91adf3",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+       "source": "Google AI Blog"
+      },
+      {
+       "item_id": "3c21eefd68205009",
+       "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    },
+    {
+     "headline": "Krebs: AI attack tools expose buried tech debt",
+     "summary": "FBI warned of ARTEX automated attacks; Krebs says breaches succeed by finding neglected weaknesses, not zero-days.",
+     "what": "Analysis of AI attack platforms.",
+     "why": "Explains the breach wave.",
+     "next": "FBI guidance.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "ARTEX",
+      "FBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "9f8fa196a1f04f68",
+       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+       "source": "Krebs on Security"
+      }
+     ],
+     "thread": {
+      "id": "ai-assisted-attacks",
+      "title": "AI-assisted attacks",
+      "before": "16 Dec: Krebs on AI attack tools and tech debt",
+      "today": "Krebs piece now carried in the wave coverage",
+      "next": "Further FBI warnings"
+     },
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.identity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS IAM Identity Center supports up to three external IdPs",
+     "summary": "Each SAML 2.0 IdP provisions its own users and groups.",
+     "what": "Previously one external IdP per instance.",
+     "why": "Removes need for brokers.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "53063e295bc67573",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS IAM launches Cross Organization Delegation and Access (CODA)",
+     "summary": "Providers request access once; customers approve scope and duration.",
+     "what": "New IAM feature for MSPs.",
+     "why": "Simpler multi-account management.",
+     "next": "Rollout.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "f092093d3294fb54",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-1Wr-ofTIT8s",
+   "url": "https://www.youtube.com/watch?v=1Wr-ofTIT8s",
+   "channel": "John Hammond",
+   "title": "NemesIIS added to CISA KEV live on stream",
+   "transcript_state": "available",
+   "micro_topic": "cybersecurity.exploits",
+   "points": [
+    "NemesIIS appeared on the CISA KEV during the stream",
+    "About 5.5 hours from patch to first probe",
+    "Defender window is under about a day in the agentic era"
+   ]
+  },
+  {
+   "item_id": "yt-UOmlck8Q148",
+   "url": "https://www.youtube.com/watch?v=UOmlck8Q148",
+   "channel": "John Hammond",
+   "title": "AI Copilot is Leaking Data",
+   "transcript_state": "available",
+   "micro_topic": "cybersecurity.ai-security",
+   "points": [
+    "Varonis's CoSnatch is a one-click Copilot Personal flaw (CVE-2026-24301)",
+    "Copilot revealed its own weaknesses, dubbed meta hacking",
+    "Exfiltrates data without obvious alerts"
+   ]
+  },
+  {
+   "item_id": "yt-Z7rI-vjfLvo",
+   "url": "https://www.youtube.com/watch?v=Z7rI-vjfLvo",
+   "channel": "John Hammond",
+   "title": "Stripe as C2?",
+   "transcript_state": "available",
+   "micro_topic": "cybersecurity.malware",
+   "points": [
+    "Malware uses api.stripe.com as command and control",
+    "Detections: event 4698 scheduled tasks, Defender 5007 exclusions",
+    "Chaining signals gives high-fidelity detection"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "NSW Supreme Court hearing on Woolworths injunction, Friday 18 Dec",
+  "Australian leaders' virtual cyber meeting next week",
+  "CISA KEV deadline 18 Dec for vCenter CVE-2026-123903"
+ ]
+}

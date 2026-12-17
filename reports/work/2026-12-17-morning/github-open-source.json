@@ -1,0 +1,191 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Redis engineers' GitHub accounts hijacked to push secret-dumping workflows to nine repos",
+     "summary": "Workflows reached the build system holding the Linux package-signing key; Redis says the attacker also took backups from 26 customer databases and found no confirmed tampering.",
+     "what": "Two security firms and Redis detail the attack of Monday.",
+     "why": "Shows GitHub account takeover leading to signing-key exposure.",
+     "next": "Redis forensics and re-signed packages.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Redis",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "25fccf9df3fabbff",
+       "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "bae759d1b1362378",
+       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+       "source": "Redis"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "MIT's Sutherland checks 62 further Lean theorems from the Alpoge-Anonymous-Claude repository",
+     "summary": "With Claude Code, he verified statements beyond the 41 published ones over Mathlib; the authors did not announce them as results.",
+     "what": "Verification page updated 16 Dec.",
+     "why": "Independent checking of AI-assisted formal proofs.",
+     "next": "Authors' response.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Andrew Sutherland",
+      "Claude"
+     ],
+     "evidence": [
+      {
+       "item_id": "75ff4be922ef8944",
+       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Orderful launches MCP server connecting Claude, ChatGPT and Gemini to EDI data",
+     "summary": "Customers Hirschbach and Dude Wipes use it to spot EDI problems earlier.",
+     "what": "Orderful released an MCP server.",
+     "why": "Example of enterprise data going agent-accessible via MCP.",
+     "next": "Further logistics vendors.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Orderful"
+     ],
+     "evidence": [
+      {
+       "item_id": "ac7cdf39e3c1210f",
+       "url": "https://www.freightwaves.com/news/orderful-mcp-server-ai-assistants-edi",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "PHP announces critical security releases for all supported versions on 17 December",
+     "summary": "Releases are scheduled 14:00-14:30 UTC; the top severity is critical, requiring non-default or uncommon setups. Single source.",
+     "what": "PHP's security team pre-announced a release.",
+     "why": "Operators should prepare to patch quickly.",
+     "next": "Fixed versions published with the release.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "PHP"
+     ],
+     "evidence": [
+      {
+       "item_id": "c8c26da0c20664a3",
+       "url": "https://www.php.net/archive/2026.php",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Xorg-Server 26.1.0 released",
+     "summary": "Covers Xorg, Xephyr, Xnest, Xvfb, Xwin and Xquartz.",
+     "what": "Alan Coopersmith announced the release.",
+     "why": "Updates the legacy X server.",
+     "next": "Distribution packaging.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "X.Org"
+     ],
+     "evidence": [
+      {
+       "item_id": "e4f290e6fb9bf3c4",
+       "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anna's Archive says it is likely over after being locked out of servers",
+     "summary": "The volunteers cite an apparent enforcement action; most data is backed up. Single source, own statement.",
+     "what": "The project posted an end notice.",
+     "why": "Large shadow-library infrastructure going offline.",
+     "next": "Preservation plans.",
+     "importance": 3,
+     "event_type": "PROJECT_GOVERNANCE",
+     "entities": [
+      "Anna's Archive"
+     ],
+     "evidence": [
+      {
+       "item_id": "ce029cb48018689e",
+       "url": "https://annas-archive.gl/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.adoption",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.model-tooling",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-e3_-m9HbDVA",
+   "url": "https://www.youtube.com/watch?v=e3_-m9HbDVA",
+   "channel": "GitHub",
+   "title": "Stop picking AI models manually: how GitHub Copilot Fusion works",
+   "transcript_state": "available",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Fusion automates drafting with one model and review with another",
+    "It grew out of Copilot Auto, launched early this year to pick a model per task",
+    "Distinguishes the best model from the right model for a task"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "PHP security releases 17 Dec 14:00 UTC"
+ ]
+}

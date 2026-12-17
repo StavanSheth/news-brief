@@ -1,0 +1,1365 @@
+{
+ "instructions": "For each item choose up to 2 micro-topic ids from `micro_topics` that the item is materially about, or [] to drop it (sport, celebrity, crime blotter, lifestyle, local trivia, duplicates). `guess` is only the source's hint. Output JSON: {\"<item id>\": [\"<micro-topic id>\", ...], ...} for every item.",
+ "micro_topics": {
+  "artificial-intelligence.foundation-models": "foundation models",
+  "artificial-intelligence.llms": "LLMs",
+  "artificial-intelligence.multimodal-ai": "multimodal AI",
+  "artificial-intelligence.reasoning-models": "reasoning models",
+  "artificial-intelligence.ai-agents": "AI agents",
+  "artificial-intelligence.agentic-workflows": "agentic workflows",
+  "artificial-intelligence.coding-models": "coding models",
+  "artificial-intelligence.rag": "RAG",
+  "artificial-intelligence.embeddings": "embeddings",
+  "artificial-intelligence.training": "training",
+  "artificial-intelligence.inference": "inference",
+  "artificial-intelligence.fine-tuning": "fine-tuning",
+  "artificial-intelligence.ai-infrastructure": "AI infrastructure",
+  "artificial-intelligence.ai-tooling": "AI tooling",
+  "artificial-intelligence.open-source-ai": "open-source AI",
+  "artificial-intelligence.enterprise-ai": "enterprise AI",
+  "artificial-intelligence.ai-applications": "AI applications",
+  "artificial-intelligence.ai-research": "AI research",
+  "artificial-intelligence.ai-safety-alignment": "AI safety / alignment",
+  "artificial-intelligence.ai-evaluation": "AI evaluation",
+  "artificial-intelligence.ai-regulation": "AI regulation",
+  "artificial-intelligence.ai-startups": "AI startups",
+  "software-engineering.programming-languages": "programming languages",
+  "software-engineering.frameworks": "frameworks",
+  "software-engineering.ide-and-developer-tools": "IDE and developer tools",
+  "software-engineering.apis": "APIs",
+  "software-engineering.sdks": "SDKs",
+  "software-engineering.backend": "backend",
+  "software-engineering.frontend": "frontend",
+  "software-engineering.databases": "databases",
+  "software-engineering.architecture": "architecture",
+  "software-engineering.devops": "DevOps",
+  "software-engineering.ci-cd": "CI/CD",
+  "software-engineering.testing": "testing",
+  "software-engineering.observability": "observability",
+  "software-engineering.cloud-infrastructure": "cloud / infrastructure",
+  "software-engineering.open-source-releases": "open-source releases",
+  "github-open-source.repositories": "repositories",
+  "github-open-source.model-tooling": "model tooling",
+  "github-open-source.agent-frameworks": "agent frameworks",
+  "github-open-source.mcp": "MCP",
+  "github-open-source.developer-tools": "developer tools",
+  "github-open-source.inference-serving": "inference / serving",
+  "github-open-source.libraries": "libraries",
+  "github-open-source.adoption": "adoption",
+  "github-open-source.high-impact-projects": "high-impact projects",
+  "github-open-source.releases": "releases",
+  "github-open-source.maintainers": "maintainers",
+  "quantum-computing.hardware": "hardware",
+  "quantum-computing.processors": "processors",
+  "quantum-computing.algorithms": "algorithms",
+  "quantum-computing.error-correction": "error correction",
+  "quantum-computing.networking": "networking",
+  "quantum-computing.cryptography": "cryptography",
+  "quantum-computing.research": "research",
+  "quantum-computing.government-programs": "government programs",
+  "quantum-computing.applications": "applications",
+  "space.launches": "launches",
+  "space.rockets": "rockets",
+  "space.spacecraft": "spacecraft",
+  "space.satellites": "satellites",
+  "space.missions": "missions",
+  "space.earth-observation": "Earth observation",
+  "space.lunar-programs": "lunar programs",
+  "space.mars-deep-space": "Mars / deep space",
+  "space.exploration": "exploration",
+  "space.commercial-space": "commercial space",
+  "space.space-infrastructure": "space infrastructure",
+  "space.space-policy": "space policy",
+  "defence.procurement": "procurement",
+  "defence.military-technology": "military technology",
+  "defence.drones": "drones",
+  "defence.missiles": "missiles",
+  "defence.air-defence": "air defence",
+  "defence.naval-systems": "naval systems",
+  "defence.electronic-warfare": "electronic warfare",
+  "defence.cyber-warfare": "cyber warfare",
+  "defence.military-ai": "military AI",
+  "defence.defence-policy": "defence policy",
+  "defence.strategic-capabilities": "strategic capabilities",
+  "cybersecurity.cves": "CVEs",
+  "cybersecurity.vulnerabilities": "vulnerabilities",
+  "cybersecurity.exploits": "exploits",
+  "cybersecurity.breaches": "breaches",
+  "cybersecurity.ransomware": "ransomware",
+  "cybersecurity.malware": "malware",
+  "cybersecurity.threat-actors": "threat actors",
+  "cybersecurity.campaigns": "campaigns",
+  "cybersecurity.identity": "identity",
+  "cybersecurity.cloud-security": "cloud security",
+  "cybersecurity.application-security": "application security",
+  "cybersecurity.ai-security": "AI security",
+  "cybersecurity.security-tools": "security tools",
+  "cybersecurity.national-cybersecurity-policy": "national cybersecurity policy",
+  "semiconductor-industry.chip-design": "chip design",
+  "semiconductor-industry.fabs": "fabs",
+  "semiconductor-industry.foundries": "foundries",
+  "semiconductor-industry.gpus": "GPUs",
+  "semiconductor-industry.cpus": "CPUs",
+  "semiconductor-industry.accelerators": "accelerators",
+  "semiconductor-industry.memory": "memory",
+  "semiconductor-industry.hbm": "HBM",
+  "semiconductor-industry.manufacturing-equipment": "manufacturing equipment",
+  "semiconductor-industry.packaging": "packaging",
+  "semiconductor-industry.process-nodes": "process nodes",
+  "semiconductor-industry.export-controls": "export controls",
+  "semiconductor-industry.supply-chains": "supply chains",
+  "semiconductor-industry.capacity": "capacity",
+  "startups-venture-capital.funding": "funding",
+  "startups-venture-capital.seed-series-rounds": "seed / Series rounds",
+  "startups-venture-capital.vc-activity": "VC activity",
+  "startups-venture-capital.acquisitions": "acquisitions",
+  "startups-venture-capital.ipos": "IPOs",
+  "startups-venture-capital.accelerators": "accelerators",
+  "startups-venture-capital.valuation": "valuation",
+  "startups-venture-capital.exits": "exits",
+  "startups-venture-capital.launches": "launches",
+  "startups-venture-capital.failures": "failures",
+  "government-policy.regulation": "regulation",
+  "government-policy.legislation": "legislation",
+  "government-policy.ministries": "ministries",
+  "government-policy.digital-policy": "digital policy",
+  "government-policy.ai-policy": "AI policy",
+  "government-policy.semiconductor-policy": "semiconductor policy",
+  "government-policy.industrial-policy": "industrial policy",
+  "government-policy.subsidies": "subsidies",
+  "government-policy.grants": "grants",
+  "government-policy.tenders": "tenders",
+  "government-policy.implementation": "implementation",
+  "regional-subnational-government.state-provincial-policy": "state/provincial policy",
+  "regional-subnational-government.incentives": "incentives",
+  "regional-subnational-government.industrial-parks": "industrial parks",
+  "regional-subnational-government.infrastructure": "infrastructure",
+  "regional-subnational-government.local-regulation": "local regulation",
+  "regional-subnational-government.regional-investment": "regional investment",
+  "regional-subnational-government.regional-technology-policy": "regional technology policy",
+  "geopolitics.bilateral-relations": "bilateral relations",
+  "geopolitics.alliances": "alliances",
+  "geopolitics.sanctions": "sanctions",
+  "geopolitics.wars-conflicts": "wars/conflicts",
+  "geopolitics.diplomacy": "diplomacy",
+  "geopolitics.trade": "trade",
+  "geopolitics.technology-restrictions": "technology restrictions",
+  "geopolitics.strategic-supply-chains": "strategic supply chains",
+  "geopolitics.strategic-competition": "strategic competition",
+  "geopolitics.regional-blocs": "regional blocs",
+  "energy.oil": "oil",
+  "energy.gas": "gas",
+  "energy.electricity": "electricity",
+  "energy.renewables": "renewables",
+  "energy.nuclear": "nuclear",
+  "energy.batteries": "batteries",
+  "energy.grids": "grids",
+  "energy.energy-companies": "energy companies",
+  "energy.energy-markets": "energy markets",
+  "energy.production": "production",
+  "energy.energy-transition": "energy transition",
+  "energy.energy-security": "energy security",
+  "shipping-logistics.ports": "ports",
+  "shipping-logistics.shipping-lines": "shipping lines",
+  "shipping-logistics.freight": "freight",
+  "shipping-logistics.logistics-infrastructure": "logistics infrastructure",
+  "shipping-logistics.chokepoints": "chokepoints",
+  "shipping-logistics.maritime-trade": "maritime trade",
+  "shipping-logistics.container-rates": "container rates",
+  "shipping-logistics.disruptions": "disruptions",
+  "shipping-logistics.resilience": "resilience",
+  "manufacturing-industrial-policy.factories": "factories",
+  "manufacturing-industrial-policy.industrial-corridors": "industrial corridors",
+  "manufacturing-industrial-policy.incentives": "incentives",
+  "manufacturing-industrial-policy.reshoring": "reshoring",
+  "manufacturing-industrial-policy.localization": "localization",
+  "manufacturing-industrial-policy.capacity": "capacity",
+  "manufacturing-industrial-policy.exports": "exports",
+  "manufacturing-industrial-policy.industrial-strategy": "industrial strategy",
+  "leaders-people.executives": "executives",
+  "leaders-people.founders": "founders",
+  "leaders-people.researchers": "researchers",
+  "leaders-people.government-leaders": "government leaders",
+  "leaders-people.appointments": "appointments",
+  "leaders-people.departures": "departures",
+  "leaders-people.statements": "statements",
+  "leaders-people.strategic-decisions": "strategic decisions",
+  "technology-companies.product-launches": "product launches",
+  "technology-companies.strategy": "strategy",
+  "technology-companies.acquisitions": "acquisitions",
+  "technology-companies.partnerships": "partnerships",
+  "technology-companies.earnings": "earnings",
+  "technology-companies.infrastructure": "infrastructure",
+  "technology-companies.platform-changes": "platform changes",
+  "technology-companies.corporate-ai-technology-strategy": "corporate AI / technology strategy",
+  "conferences.google-i-o": "Google I/O",
+  "conferences.gtc": "GTC",
+  "conferences.wwdc": "WWDC",
+  "conferences.neurips": "NeurIPS",
+  "conferences.icml": "ICML",
+  "conferences.cvpr": "CVPR",
+  "conferences.major-industry-events": "major industry events",
+  "conferences.keynotes": "keynotes",
+  "research.ai-research": "AI research",
+  "research.computer-science": "computer science",
+  "research.medicine": "medicine",
+  "research.economics": "economics",
+  "research.physics": "physics",
+  "research.climate": "climate",
+  "research.engineering": "engineering",
+  "research.breakthroughs": "breakthroughs",
+  "research.preprints": "preprints",
+  "research.peer-reviewed-papers": "peer-reviewed papers",
+  "opportunities.grants": "grants",
+  "opportunities.tenders": "tenders",
+  "opportunities.scholarships": "scholarships",
+  "opportunities.fellowships": "fellowships",
+  "opportunities.accelerators": "accelerators",
+  "opportunities.hackathons": "hackathons",
+  "opportunities.funding-programs": "funding programs",
+  "opportunities.government-schemes": "government schemes",
+  "opportunities.calls-for-participation": "calls for participation",
+  "finance.central-banks": "central banks",
+  "finance.interest-rates": "interest rates",
+  "finance.inflation": "inflation",
+  "finance.gdp": "GDP",
+  "finance.employment": "employment",
+  "finance.equities": "equities",
+  "finance.bonds": "bonds",
+  "finance.currencies": "currencies",
+  "finance.commodities": "commodities",
+  "finance.banking": "banking",
+  "finance.credit": "credit",
+  "finance.asset-managers": "asset managers",
+  "finance.macroeconomics": "macroeconomics",
+  "sports.cricket": "cricket",
+  "sports.football": "football",
+  "sports.chess": "chess",
+  "sports.tennis-golf": "tennis and golf",
+  "sports.olympics-athletics": "Olympics and athletics",
+  "sports.motorsport": "motorsport",
+  "disasters-public-safety.accidents-disasters": "accidents and disasters",
+  "disasters-public-safety.crime-justice": "crime and justice",
+  "disasters-public-safety.public-health": "public health",
+  "disasters-public-safety.weather-climate-events": "weather and climate events",
+  "national-politics.elections-campaigns": "elections and campaigns",
+  "national-politics.opposition-parties": "opposition and party politics",
+  "national-politics.prime-ministers-cabinet": "prime ministers and cabinet"
+ },
+ "items": [
+  {
+   "id": "1cdfb4124e4e0681",
+   "title": "Senators prepared to work through weekend as NDAA remains unresolved",
+   "source": "Defense News",
+   "guess": [
+    "defence"
+   ],
+   "snippet": "Passage of the annual defense budget bill hinges on language that limits funding for the Iran war, Hill staffers said."
+  },
+  {
+   "id": "6af62bd09577b5bc",
+   "title": "Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
+   "source": "Defense News",
+   "guess": [
+    "defence"
+   ],
+   "snippet": "Veteran Sen. Thom Tillis, R-N.C., said lawmakers will extend their session to talk through major bills, including the National Defense Authorization Act."
+  },
+  {
+   "id": "1422d5a7ff15202f",
+   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "source": "BBC Business",
+   "guess": [
+    "finance",
+    "energy"
+   ],
+   "snippet": "My £83 a year pension forecast was a shock - it's never too late to start saving - Published Emma Sibbles got a stark wake-up call when she opened her annual work pension statement. The value of her pot at the time, back in 2020, was little"
+  },
+  {
+   "id": "8c65bfef756ae0a9",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "source": "BBC Business",
+   "guess": [
+    "finance",
+    "energy"
+   ],
+   "snippet": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - Published Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI which could hurt humans. "
+  },
+  {
+   "id": "c123b6bcf7af0340",
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "source": "BBC Business",
+   "guess": [
+    "finance",
+    "energy"
+   ],
+   "snippet": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks - Published Microsoft and Amazon have become the latest technology giants to sign up to US President Donald Trump's artificial intelligence (AI) safety a"
+  },
+  {
+   "id": "01e08761ff65a237",
+   "title": "Money Market Operations as on December 16, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,22,002.23 6.02 4.80-6.50 I. Call Money 16,684.68 6.02 4.80-6.15 II. Triparty Repo 5,"
+  },
+  {
+   "id": "1d8456af8585cfb2",
+   "title": "India Tech’s Widest Lead in Asia Since 2000 Faces Accenture Test",
+   "source": "Mint Markets",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Indian technology stocks are headed for their biggest quarterly outperformance against Asian peers since 2000, with global IT major Accenture Plc’s earnings this week set to give an early signal on whether clients are spending enough to kee"
+  },
+  {
+   "id": "2d4dc9fdcb6f2bbd",
+   "title": "Interim dividend: Canara Bank is the promoter! Company to announce first cash reward of FY27 next week",
+   "source": "Mint Markets",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Dividend stock: Can Fin Homes will announce the first interim dividend of FY27 next week. Canara Bank is the promoter of Can Fin Homes, holding 30 per cent stake."
+  },
+  {
+   "id": "7552b8cba1dc9370",
+   "title": "Money Market Operations as on December 15, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,42,939.55 6.07 4.75-6.75 I. Call Money 15,626.87 6.04 4.80-6.35 II. Triparty Repo 5,"
+  },
+  {
+   "id": "8030ab90827e1c8b",
+   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "source": "CNBC Top News",
+   "guess": [
+    "finance",
+    "technology-companies"
+   ],
+   "snippet": "It's not quite the Skynet moment, but the robotic revolution is gaining ground in Asia. Singapore plans to roll out a fleet of more than 50 robots, including humanoids, to work in its Punggol Digital District starting early 2027, testing wh"
+  },
+  {
+   "id": "9cb7758ab592a2c7",
+   "title": "Asiana Airlines merges with Korean Air after taking its final flight.",
+   "source": "Yonhap (via Wikipedia Current events)",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Asiana Airlines merges with Korean Air after taking its final flight."
+  },
+  {
+   "id": "a13c9b5fc031729a",
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 17, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Revers"
+  },
+  {
+   "id": "ad8b40231ee28269",
+   "title": "Volatility may persist amid lack of triggers for markets",
+   "source": "Mint Markets",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Options sellers see the Nifty trading between 25,300 and 26,000, with an initial bias towards the lower end of the range, according to exchange data. Crucial support around 25,500 could be tested soon."
+  },
+  {
+   "id": "b050cf7737d41014",
+   "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+   "source": "CNBC Top News",
+   "guess": [
+    "finance",
+    "technology-companies"
+   ],
+   "snippet": "Kalshi traders give a 46% chance bitcoin will hit $25,000 before it climbs to $100,000 following several volatile months for the cryptocurrency. This comes after bitcoin slipped to $40,907 on Dec. 5, according to Coin Metrics, the lowest si"
+  },
+  {
+   "id": "fc36a28e6d199a11",
+   "title": "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say",
+   "source": "Mint Markets",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "The Australian dollar is likely to resume its decline as a surprise drop in unemployment is unlikely to drive a sustained rally in the face of a weakening economy and a resurgent greenback, market watchers say."
+  },
+  {
+   "id": "1862aeb808c73eaa",
+   "title": "Young man jailed for distributing encrypted devices to bikies",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Apostle Alexi Broikos, the youngest offender arrested as part of Operation Ironside, has been jailed for distributing encrypted devices to Comanchero members."
+  },
+  {
+   "id": "196d926af7a05a70",
+   "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "Former Bachelor Australia star pleads guilty to strangling wife - Published Former Bachelor Australia star and fitness coach Sam Wood has pleaded guilty to assaulting and strangling his wife during a family holiday in October. Wood, 46, was"
+  },
+  {
+   "id": "2121ecfda0b15d86",
+   "title": "US jet avoided icy weather but flew into turbulence before explosive crash",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A private jet that nosedived into a Florida road in a crash that killed nine people had flown into severe turbulence and icy weather moments before plummeting from the sky, a safety report shows."
+  },
+  {
+   "id": "286e8651acbe0a59",
+   "title": "Prawn prices rise as trawlers face challenging year",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "East coast prawn trawlers have had a challenging year with mixed catch rates and high fuel prices, but demand remains high despite the Christmas favourite fetching a premium."
+  },
+  {
+   "id": "28808816c5038794",
+   "title": "The shockingly cheap scam machine fuelled by Australian data",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Researchers asked what it would cost scammers to monetise the stolen Woolworths database. The answer? Just $7,500."
+  },
+  {
+   "id": "28de37885d21e634",
+   "title": "Chinese chef Jacky Liang's killing revives anti-Asian violence fears in US",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "2a9407f1e94923ed",
+   "title": "DV survivor says ex-partner's attack was 'act of extreme violence'",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Dannielle Pickford asked the public to \"consider the impact of your words on the women, children and families who have experienced domestic violence\"."
+  },
+  {
+   "id": "2b0bbac59e5cba4c",
+   "title": "Schwesig und das Heil-Dilemma der SPD",
+   "source": "Politico Europe",
+   "guess": [
+    "government-policy",
+    "geopolitics"
+   ],
+   "snippet": "Die designierte SPD-Doppelspitze aus Manuela Schwesig und Hubertus Heil soll ab Januar für Stabilität sorgen, doch hinter den Kulissen läuft weiter ein Machtkampf. Der mächtige Landesverband Nordrhein-Westfalen ist gegen Heil, der in der ne"
+  },
+  {
+   "id": "2dd50f8a43fce04a",
+   "title": "How was Xi seen off in Miami after his private dinner with Trump?",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Chinese President Xi Jinping left Miami on Wednesday morning aboard a special aircraft bound for Beijing, after attending a private dinner with US President Donald Trump and spending his final night in the US following the Group of 20 summi"
+  },
+  {
+   "id": "2eb518ab234490d1",
+   "title": "Consumers see red as power networks get green light for 'EV charger tax'",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A key energy regulator has ruled in favour of letting poles-and-wires companies charge all households for EV chargers whether they drive one or not."
+  },
+  {
+   "id": "31166a97d360ed6d",
+   "title": "EU’s summit-lite leaves all the tough stuff for next year",
+   "source": "Politico Europe",
+   "guess": [
+    "government-policy",
+    "geopolitics"
+   ],
+   "snippet": "Funding for Ukraine and getting a deal on the EU's seven-year budget have been booted to 2027. But Kyiv got a positive signal on membership talks."
+  },
+  {
+   "id": "339e10c8989ad064",
+   "title": "Korean Air absorbs Asiana to form Asia-Pacific aviation giant",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "3c965a68722650e8",
+   "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Outrage after Israeli strike on UN facility in Syria kills four NewsFeed Outrage after Israeli strike on UN facility in Syria kills four An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers. I"
+  },
+  {
+   "id": "3f85a719e84b693b",
+   "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Woolworths has shed more than $7bn in market value after cyber-attacks compromised millions of customer records and crippled its internal systems, forcing online shopping offline until 2027 and leaving shelves bare. The operational upheaval"
+  },
+  {
+   "id": "4a13632c7ab985f4",
+   "title": "Another miserable night in Gaza",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Another miserable night in Gaza NewsFeed Another miserable night in Gaza Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse for many of the more than one million Palestinians living in ten"
+  },
+  {
+   "id": "5a898d267bf8ee16",
+   "title": "Nidec won't be delisted solely over lack of clean audit: Tokyo bourse",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "5e209b14db4594d8",
+   "title": "Breaking: David Jones's receivers to close more Australian stores",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia."
+  },
+  {
+   "id": "683f6e174393eabc",
+   "title": "Hold the cola: How Aussie-made craft rum is coming for whisky's crown",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Rum producer Ryan Aitchison is on a mission to reintroduce people to rum as a complex sipping spirit that can target whisky's market share."
+  },
+  {
+   "id": "6a225129b314ef10",
+   "title": "Kava to be legalised in remote NT region for 12-month trial",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Kava was banned from sale in East Arnhem Land in 1998 and since then, a black market trade has thrived. Now Aboriginal leaders are taking back control."
+  },
+  {
+   "id": "6b4d0663cdcc21f1",
+   "title": "PSG beat Sundowns to retain Intercontinental Cup title",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "PSG beat Sundowns to retain Intercontinental Cup title NewsFeed PSG beat Sundowns to retain Intercontinental Cup title Paris Saint Germain have defended their FIFA Intercontinental Cup title with a comfortable 2-0 win against South African "
+  },
+  {
+   "id": "7061059b33238552",
+   "title": "China seeks stability in North Korea after Kim Jong-il’s death in 2011 – SCMP archive",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "This article was first published on December 20, 2011. NORTH KOREA CAN STAY UNITED – BEIJING Following the death of Kim Jong-il from a heart attack, unconfirmed reports say President Hu Jintao will attend the funeral in Pyongyang on Decembe"
+  },
+  {
+   "id": "8102423fdb302000",
+   "title": "Analysis: Xi Jinping revives 'common prosperity' slogan feared by markets",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "83e499eaf90066e2",
+   "title": "Apartment owners in 'stand-off' with Canberra Strata liquidators over funds access",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The owners of Canberra apartment complexes have been blocked from accessing bank accounts after a major strata manager collapsed, leaving them unable to pay gardeners, cleaners and other subcontractors."
+  },
+  {
+   "id": "8ede2bc2f1c22ca7",
+   "title": "Early Anthropic investor bets on Japan as physical AI hub",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "92f7d3533b42255b",
+   "title": "Philippine Senate set to hand Sara Duterte impeachment verdict",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "9a41b41812ba50de",
+   "title": "Former Home and Away actor refused bail on rape and torture charges",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Daniel Alan Ewing appeared before Brisbane Magistrates Court on Thursday morning in prison greens after being arrested on Wednesday night."
+  },
+  {
+   "id": "9bc5f26f905612c8",
+   "title": "Liaoning sets record for China’s longest aircraft carrier deployment",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The Liaoning has set a record for the longest deployment by a Chinese aircraft carrier, spending at least two months at sea since mid-October. Military analysts said the deployment was mainly designed to test the psychological limits of the"
+  },
+  {
+   "id": "9bd1fa68b3c3d6b8",
+   "title": "Far-right Tommy Robinson avoids jail for harassing journalists",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Far-right Tommy Robinson avoids jail for harassing journalists NewsFeed Far-right Tommy Robinson avoids jail for harassing journalists British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two jou"
+  },
+  {
+   "id": "9f98cfee611f5ea5",
+   "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down in July. The United States Supreme Court has agree"
+  },
+  {
+   "id": "a354d9aa5a80c02a",
+   "title": "Two catchy songs, one familiar tune and a $10m dispute",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "Two catchy songs, one familiar tune and a $10m dispute Rapper Doechii has responded to the latest on the copyright infringement lawsuit that accuses her of using a sample without paying for it on her mega-hit Anxiety. Gotye alleges he hasn'"
+  },
+  {
+   "id": "a5b563e108a02cdd",
+   "title": "Chinese rig tests new depths. Could it be the first to drill in the Mariana Trench?",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Chinese scientists have completed offshore sea trials for the world’s first full-ocean-depth seabed core drilling rig system, which could one day operate in the deepest part of the ocean, according to a report from Science and Technology Da"
+  },
+  {
+   "id": "acb059bbb41d93e2",
+   "title": "The man who could spoil Le Pen’s presidential dream",
+   "source": "Politico Europe",
+   "guess": [
+    "government-policy",
+    "geopolitics"
+   ],
+   "snippet": "After being snubbed by U.S. President Donald Trump at the G20 summit in Miami, Ukrainian President Volodymyr Zelenskyy is in Brussels in search of friendlier faces. Zelenskyy will speak with both European Commission President Ursula von der"
+  },
+  {
+   "id": "c47e966b4255eba5",
+   "title": "Come together, right now: Asia's fintech patchwork must unify",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "c48cc9e4db738529",
+   "title": "US congressional report flags Labubu in push for broader China forced-labour crackdown",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A US congressional report released on Thursday renews familiar criticisms of Beijing’s human rights record while warning that forced labour may be linked to viral consumer goods such as Labubu dolls. It also calls for sweeping restrictions "
+  },
+  {
+   "id": "c6a850dc141f0eaa",
+   "title": "China's cement overcapacity drives expansion from Asia to South America",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "c7b9b5232ff12ac7",
+   "title": "Queensland health service apologises after wrong body buried due to hospital mix-up",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A Queensland health service has apologised and the state government has ordered an urgent investigation after it was discovered the wrong body had been buried in a Brisbane cemetery after a mix-up in a south-east Queensland hospital. Metro "
+  },
+  {
+   "id": "ca41258b33b8f928",
+   "title": "Fault prompts CFA, Ambulance Victoria to disable phone alert system",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The communications fault was discovered as three Victorian districts experience total fire bans."
+  },
+  {
+   "id": "cae2d0273a8e9cec",
+   "title": "Saifiti to leave Knights as Bostock firms to join Newcastle in 2028",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Newcastle are set to lose Jacob Saifiti in free agency but the Knights are also set to sign a major name with Jack Bostock all but certain to head to the Hunter in 2028."
+  },
+  {
+   "id": "d3af3761585098e8",
+   "title": "Shop workers stunned as thieves walk out with $1k worth of perfume",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The pair could be seen openly filling up bags of perfume right in front of staff."
+  },
+  {
+   "id": "db78c1f835e0b193",
+   "title": "East Timor offers 'blue ocean' in Southeast Asia for Japan companies",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "e05a77e07e5d5461",
+   "title": "J-20 designers win legal battle over vertical take-off aircraft at China’s supreme court",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The institute behind China’s backbone J-20 stealth fighter has won a patent battle at the country’s highest court over a vertical take-off and landing aircraft design, after an inventor challenged the technology’s originality through a seri"
+  },
+  {
+   "id": "e121cb534dbeb0c2",
+   "title": "Council reveals 'high levels' of pool chlorine faded bathers, caused rashes",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Multiple people had complained on social media, saying the water in the Zeehan pool had caused skin rashes and even faded the colour of bathers."
+  },
+  {
+   "id": "e709cab5d571d598",
+   "title": "Arabs bear the brunt of anti-govt protests in Israel",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Arabs bear the brunt of anti-govt protests in Israel NewsFeed Arabs bear the brunt of anti-govt protests in Israel Arab citizens in Israel are increasingly facing attacks, threats and racist abuse amid ongoing right-wing demonstrations agai"
+  },
+  {
+   "id": "e973cbe34dd97f57",
+   "title": "Beijing ‘not ready’ for AI guard rails talks: analysts",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Beijing is not ready to discuss frontier AI governance because it has not yet made up its mind on key aspects of the fast-moving technology and does not want to limit its options, analysts said Wednesday, after President Xi Jinping showed l"
+  },
+  {
+   "id": "ef541b103dfa3565",
+   "title": "Breaking: Police shoot man in Toowoomba who allegedly confronted officers with knife",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Officers went to the East Toowoomba address after reports of a disturbance."
+  },
+  {
+   "id": "f2b219e6764384c2",
+   "title": "Man completes three-year Hobart-Sydney odyssey in boat made from debris",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The Tasmanian sailor spent years building the boat from cast-off pieces of local aquaculture farms before setting off on his years-long voyage."
+  },
+  {
+   "id": "fe2f3907dd9fccdc",
+   "title": "Trump vetoes Epstein Bill",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Trump vetoes Epstein Bill US President Donald Trump has vetoed legislation that would require the Justice Department ‌to force the release of more records related to convicted sex offender Jeffrey Epstein. Trump said the bill is “patently u"
+  },
+  {
+   "id": "fea051ed8750e4f8",
+   "title": "Woman bitten by crocodile at Fitzroy Island off Cairns",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A woman is being taken to hospital after being bitten by a crocodile just before 1pm today."
+  },
+  {
+   "id": "ffb605d984ef1810",
+   "title": "Marubeni bets on seaweed to cut 90% of methane from cow burps",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "d4cdb73a69b98581",
+   "title": "[$] LWN.net Weekly Edition for December 17, 2026",
+   "source": "LWN.net",
+   "guess": [
+    "github-open-source"
+   ],
+   "snippet": "Inside this week's LWN.net Weekly Edition: Front : openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems. Briefs : shadow-utils security; Home Assistant securit"
+  },
+  {
+   "id": "05cdb90015901259",
+   "title": "Karnataka committed to strengthening minority residential schools, says KKRDB chairperson",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The government of Karnataka is accord­ing high priority to the development of minority educational institutions and hostels, according to Raichur Rural MLA"
+  },
+  {
+   "id": "0a406cd9cad556d5",
+   "title": "केंद्रीय जल शक्ति मंत्री श्री सी.आर. पाटिल ने नई दिल्ली में NWDA सोसाइटी की 40वीं वार्षिक आम बैठक और नदियों को आपस में जोड़ने (इंटरलिंकिंग) के लिए बनी विशेष समिति (SCILR) की 26वीं बैठक की अध्यक्षता की",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "0b0d2c1d37097b21",
+   "title": "पूर्वोत्तर क्षेत्र विकास मंत्रालय ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "124b400102d35fec",
+   "title": "प्रधानमंत्री ने श्री ए.एम. नाइक जी के निधन पर शोक व्यक्त किया",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "23f942e7dea1b62f",
+   "title": "नीति आयोग ने ‘समुद्री बुनियादी ढांचे के विकास में ड्रेजिंग की भूमिका और भविष्य’ शीर्षक से रिपोर्ट जारी की",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "27cc0a093dadcd1e",
+   "title": "Asansol coal mine blast and rescue: Day-by-day update",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Death toll climbs to 18 on Day 4 as rescue efforts continue at Chinakuri No. 3 coal mine in Asansol after a methane explosion, with teams from multiple agencies and growing family distress"
+  },
+  {
+   "id": "2ea6a4a2b3850f59",
+   "title": "लगभग 50 करोड़ नागरिकों के गरीबी से बाहर आने की ऐतिहासिक उपलब्धि का जश्न मनाने के लिए सामाजिक न्याय और अधिकारिता मंत्रालय आयोजित करेगा एक दिवसीय कार्यक्रम",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "379cf7e02c7fdcd8",
+   "title": "प्रधानमंत्री की बेल्जियम साम्राज्य के प्रधानमंत्री के साथ बैठक",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "38ded9c1eec867c4",
+   "title": "Hyderabad accounts for 30% of India’s office space absorption, 47% of GCC leasing",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "City records 6.6 million sq ft of quarterly demand and adds 11 million sq ft of Grade A office space in Q3 2026"
+  },
+  {
+   "id": "41b222d8f2063810",
+   "title": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Union government plans to scale up addiction treatment facilities by more than five-fold over the next three years"
+  },
+  {
+   "id": "48305a85cfa8d835",
+   "title": "Four FIRs registered over violence during tribal protest, vandalism at Chhattisgarh Assembly",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The police, however, have not disclosed the number or identities of those named in the four FIRs"
+  },
+  {
+   "id": "4adbea59dfe42a55",
+   "title": "Hotels need separate copyright licence to play music on cable TV in rooms, SC says",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A Bench of Justices K.V. Viswanathan and Arun Palli upheld an order of the Calcutta High Court restraining a Siliguri hotel from making available to its guests, without a licence, the works of the Indian Performing Right Society"
+  },
+  {
+   "id": "5762bd7a19ecd830",
+   "title": "Supreme Court to hear Umar Khalid, Sharjeel Imam’s bail pleas on January 11; declines interim relief",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "On January 5, a Bench of Justices Aravind Kumar and P.B. Varale refused bail to Mr. Khalid and Mr. Imam, holding that their roles stood on a “qualitatively different footing” from those of the co-accused who were granted bail"
+  },
+  {
+   "id": "57f4bc70ef5a29db",
+   "title": "प्रधानमंत्री ने यूरोपीय संसद की अध्यक्ष से मुलाकात की",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "5c9401f307684178",
+   "title": "प्रधानमंत्री ने पश्चिम बंगाल के आसनसोल में हुई दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "66ad65ef041aad0f",
+   "title": "Delhi wakes up to thick blanket of fog as visibility dips",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The IMD issued a 'yellow' alert, warning of moderate fog over various parts of Delhi. The alert was issued for moderate fog in 11 districts of Delhi, while shallow fog was expected over the remaining areas"
+  },
+  {
+   "id": "68433619bd2c6b34",
+   "title": "प्रधानमंत्री कार्यालय (पीएमओ) में उच्चस्तरीय बैठक में ईसी की चिनाकुरी नंबर 3 खदान में बचाव एवं राहत कार्यों की समीक्षा की गई",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "692b60ad3605ff04",
+   "title": "India News Live Updates, 17 December 2026: Vijay to distribute SUVs to 123 Tamil Nadu MLAs, DMK and Left parties opt out",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "733e2cda10b09ca4",
+   "title": "भारत-यूरोपीय संघ नेताओं की बैठक के बाद संयुक्त प्रेस विज्ञप्ति",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "76a1930935e67bc0",
+   "title": "प्रधानमंत्री श्री नरेन्द्र मोदी और यूरोपीय आयोग की अध्यक्ष महामहिम उर्सुला वॉन डेर लेयेन ब्रसेल्स में भारत-यूरोपीय संघ व्यापार गोलमेज सम्मेलन में शामिल हुए",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "76a9b2d1c46b3603",
+   "title": "सीएसआईआर-सीआरआरआई को ईकोफिक्स (ECOFIX) के लिए राष्ट्रीय परियोजना उत्कृष्टता पुरस्कार 2026 मिला: इस्पात उद्योग के कचरे को देशभर में सड़क मरम्मत के समाधान में बदलने की पहल",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "776663f267e12456",
+   "title": "From home-cooked Cafreal to tandoori chicken: How Goa’s shacks have changed",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "790b4c3803260ff4",
+   "title": "वरिष्ठ नागरिकों के समग्र कल्याण को बढ़ावा देने के लिए सामाजिक न्याय और अधिकारिता मंत्रालय संत निरंकारी मिशन और पतंजलि योगपीठ के साथ समझौता ज्ञापनों पर हस्ताक्षर करेगा",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "7fcb1c7b71aeec7d",
+   "title": "Odisha nurse ‘poisoned’ her mother-in-law. A sodium nitrate order gave her away",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "90b85fc9a1d3d554",
+   "title": "The hero act: How gangsters sell Bollywood attacks as a cause",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "a6ed298c35db2622",
+   "title": "Road rage: Three held in Bengaluru for attacking techie with stones and rod",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A video of the incident has gone viral on social media"
+  },
+  {
+   "id": "ae67b67564b5bc9c",
+   "title": "Not to be disheartened, discouraged; resolve all differences through dialogue: Tej Pratap to Tejashwi Yadav",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Tej Pratap Yadav wrote a long social media post to his younger brother after Bihar Congress leaders passed a resolution to end ties with Rashtriya Janata Dal in Bihar"
+  },
+  {
+   "id": "ae701a78b89bd23f",
+   "title": "‘I am very proud to be a Dimagi Naxal’: Rahul Gandhi slams Chhattisgarh CM",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Leader of the Opposition in the Lok Sabha said the rights of Adivasis were being attacked in different parts of the country to benefit people such as businessman Gautam Adani"
+  },
+  {
+   "id": "aee8d2685121b553",
+   "title": "औषध विभाग ने चिकित्सा उपकरण क्षेत्र के लिए पीएलआई 2.0 के संबंध में उद्योग जागरूकता सत्र का आयोजन किया",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "b2c9076a9968d802",
+   "title": "मजबूत लोकतांत्रिक संस्थाएँ, स्थिर नीतियाँ और निरंतर संवाद भारत की निवेश क्षमता को सुदृढ़ करते हैं: लोक सभा अध्यक्ष",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "bd5c788b107c90ca",
+   "title": "केंद्रीय पर्यावरण मंत्री ने भारत द्वारा 50 करोड़ लोगों को गरीबी से बाहर निकालने की उपलब्धि में अधिकारियों व हितधारकों के योगदान की सराहना की",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "c0a09e4952b11668",
+   "title": "Videos show right-wing groups confronting migrants in Assam, prompting a police warning",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "c769ed14916dbfd6",
+   "title": "Two Kashmiri migrants, another displaced from PoK among those nominated to J&K Assembly",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Nominated member Rechata Tikko is a Kashmiri migrant living in Jammu after her mother was abducted and killed by militants in 1990 in Bandipora"
+  },
+  {
+   "id": "c97a045aac085c7c",
+   "title": "BJP urges Karnataka government to implement Madhusudan Naik Commission report",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "BJP State president B.Y. Vijayendra accused the Congress of using the report to its political gain"
+  },
+  {
+   "id": "cf6650235b066b74",
+   "title": "Messi visit row: ED raids nine locations in Keralam in money-laundering case",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Searches underway at office of Reporter Broadcasting Company Private Limited in Kalamassery, ancestral house of Augustine brothers in Wayanad, residences of former Sports Minister Abdurahiman and former State Sports Council president U. Sha"
+  },
+  {
+   "id": "d73eda4a29f794c3",
+   "title": "भारत के प्रधानमंत्री की बेल्जियम यात्रा पर भारत-बेल्जियम संयुक्त बयान",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "dd2b4555971832fe",
+   "title": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने इंस्टीट्यूट ऑफ मेंटल हेल्थ, किलपॉक, चेन्नई के दौरे के दौरान 'नशा मुक्त भारत' के लिए सरकार की प्रतिबद्धता को दोहराया",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "e22aa807cc3fcb2d",
+   "title": "Keralam CPI(M) leader Mohamed Riyas questions Islamophobia charge against critics of IUML, Jamaat",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Riyas said attempts were being made to portray CPI(M) Politbureau member A. Vijayaraghavan as an Islamophobe. He said the party had resisted attacks on people wearing skullcaps, including children, when Sangh Parivar activists ‘targeted the"
+  },
+  {
+   "id": "e4a528940187bd39",
+   "title": "Acid attack survivors and those with dwarfism, cerebral palsy can now aspire to become civil judges in Keralam",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Kerala High Court invites applications from persons with benchmark disabilities to the posts of junior civil judges for filling up backlog vacancies from 1996 to 2023"
+  },
+  {
+   "id": "e56b667fbf6a9998",
+   "title": "यूरोपीय परिषद के प्रेसीडेंट और यूरोपीय आयोग के प्रेसीडेंट के साथ संयुक्त प्रेस वक्तव्य के दौरान प्रधान मंत्री का प्रेस वक्तव्य",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "e83dfb48b3daa702",
+   "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की ब्रुसेल्स (यूरोपीय संघ) दौरे के परिणामों की सूची",
+   "source": "PIB India",
+   "guess": [
+    "government-policy",
+    "opportunities"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "f3fe7e8cc5fb5c55",
+   "title": "Dry spell of sporting ties ends as Bangladesh cricketers set to return to IPL",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Four Bangladesh cricketers — Taskin Ahmed, Nahid Rana, Hasan Mahmud and Shamim Hossein — were added to the IPL 2027 auction shortlist"
+  },
+  {
+   "id": "f75266b1e12e07c5",
+   "title": "How J&K Lieutenant Governor’s nomination of five members impacts balance of seats in Assembly? | Explained",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "J&K Chief Minister Omar Abdullah pledged to take the fight to the Supreme Court, if need arises. He termed the L-G’s move as an attempt to distort the structure of the House and undermine the 2024 election verdict"
+  },
+  {
+   "id": "2259ce7a52d018df",
+   "title": "Physical Intelligence launches new model after raising $1.5 billion in new round",
+   "source": "ET Tech",
+   "guess": [
+    "technology-companies",
+    "startups-venture-capital"
+   ],
+   "snippet": "Physical Intelligence has raised over $1.5 billion in funding led by Avenir and Lux Capital at a $20.6 billion valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesday that improves rob"
+  },
+  {
+   "id": "2cace30a7aa73689",
+   "title": "Fibe Parent Social Worth Technologies Lists At 2.18% Discount On BSE",
+   "source": "Inc42",
+   "guess": [
+    "startups-venture-capital"
+   ],
+   "snippet": "Social Worth Technologies, the parent of lending tech company Fibe, made a muted stock market debut today, listing at ₹175.10…"
+  },
+  {
+   "id": "87719f499643a1ea",
+   "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+   "source": "ET Tech",
+   "guess": [
+    "technology-companies",
+    "startups-venture-capital"
+   ],
+   "snippet": "US President Donald Trump said on Wednesday that Amazon and Microsoft will sign the White House Accord on Super Intelligence."
+  },
+  {
+   "id": "91f3e09cf2d542b7",
+   "title": "US states sue AI companies to require safety measures before release of 'high-risk' models",
+   "source": "ET Tech",
+   "guess": [
+    "technology-companies",
+    "startups-venture-capital"
+   ],
+   "snippet": "The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico said in the lawsuit that they're not against AI but want to protect their states from the risks posed by the leading-edge artificial intelligence models under dev"
+  },
+  {
+   "id": "a5d28ba22ae362ea",
+   "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+   "source": "TechCrunch",
+   "guess": [
+    "startups-venture-capital",
+    "technology-companies"
+   ],
+   "snippet": "Apple’s Vision Pro was supposed to be the next iPhone, but it became clear pretty quickly that was never going to happen, and now Apple is quietly letting the hefty headset fade away, according to Bloomberg News. Apple unveiled the Vision P"
+  },
+  {
+   "id": "cde4124590239b2e",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "source": "TechCrunch",
+   "guess": [
+    "startups-venture-capital",
+    "technology-companies"
+   ],
+   "snippet": "Meta has announced new image and video generation capabilities for its popular consumer agent Muse. Founder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound med"
+  },
+  {
+   "id": "d60a0cb1f4a0b1b3",
+   "title": "Meta bringing AI token budgets in January to rein in costs",
+   "source": "ET Tech",
+   "guess": [
+    "technology-companies",
+    "startups-venture-capital"
+   ],
+   "snippet": "Meta Platforms is introducing monthly AI token budgets for full-time employees in January, joining a host of tech firms that are rushing to rein in spending, the Information reported on Wednesday, citing an internal memo it reviewed."
+  },
+  {
+   "id": "d836aba95fb7b85f",
+   "title": "Character.AI gets court approval to sell its business for $25 million",
+   "source": "ET Tech",
+   "guess": [
+    "technology-companies",
+    "startups-venture-capital"
+   ],
+   "snippet": "A US bankruptcy judge on Wednesday allowed Character.AI to sell its app and chatbot business for $24.7 million, overruling an objection from a bidder that offered more money but was disqualified from the company's bankruptcy auction."
+  }
+ ]
+}

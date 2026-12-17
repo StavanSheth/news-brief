@@ -1,0 +1,18 @@
+{
+ "id": "yt-Oow5X6ppubI",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=Oow5X6ppubI",
+ "title": "We Measured Server-Side Post-Quantum Readiness Across Cloud Native Data Planes. One Was... - S. Jung",
+ "source_id": "yt-UCfX55Sx5hEFjoC3cNs6mCUQ",
+ "source": "The Linux Foundation",
+ "tier": 3,
+ "domain": "github-open-source",
+ "published_at": "2026-12-15T22:54:57+00:00",
+ "fetched_at": "2026-12-17T07:08:44+00:00",
+ "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nWe Measured Server-Side Post-Quantum Readiness Across Cloud Native Data Planes. One Was Missing - Sea Jung, Kakaopay Insurance\n\nHarvest now, decrypt later is no longer hypothetical. Chrome, Go 1.24, and OpenSSL 3.5 have switched their client defaults to PQ hybrid key exchange, so the server default now decides whether a connection is quantum-resistant. The clients are ready. The Kubernetes data plane has to catch up.\n\n I set up identical TLS listeners on the official images of nginx, HAProxy, Caddy, Traefik, Envoy, and agentgateway, then recorded negotiation results across four client configurations.\n\n Five of the six negotiated X25519MLKEM768 with no configuration, inherited from OpenSSL, Go, and aws-lc-rs library defaults. The exception was Envoy: a PQ-first client is downgraded to X25519, and a PQ-only client fails the handshake. BoringSSL supports PQ, so one ecdh_curves line turns it on, but it is absent from the defaults. Istio, Envoy Gateway, and Contour all sit on that data plane, so the widest deployment footprint in the ecosystem runs the furthest-behind default.\n\n Attendees leave with a 15-minute procedure to check server-side PQ negotiation on their own stack using only openssl s_client and containers, plus the config to enable it. Harness, traces, and upstream issues are public.",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "c46d105386d690a2",
+ "countries": []
+}

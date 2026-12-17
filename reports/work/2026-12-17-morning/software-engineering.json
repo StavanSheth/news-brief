@@ -1,0 +1,336 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Attackers steal AWS keys and PyPI tokens from Julia language CI systems",
+     "summary": "Four AWS keys and two PyPI publishing tokens were taken; no tampered artifacts found but logging gaps leave log theft possible. It is the second CI secrets compromise this year. Single source.",
+     "what": "Julia maintainers disclosed theft of live secrets from CI.",
+     "why": "Another supply-chain hit on a language ecosystem's build pipeline.",
+     "next": "Maintainer postmortem and any rotated-credential fallout.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Julia",
+      "AWS",
+      "PyPI"
+     ],
+     "evidence": [
+      {
+       "item_id": "af2ba41796a23379",
+       "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Redis confirms breach: backups from 26 customer databases taken",
+     "summary": "After attackers used hijacked engineer GitHub accounts to push secret-dumping workflows, Redis says 8.4 MB of backups were taken, replaced its package signing key and moved signing to AWS KMS. No tampered release found; client libraries unaffected.",
+     "what": "Redis published an incident update on its development systems.",
+     "why": "Open-source package signing keys were within reach of CI compromise.",
+     "next": "Evidence of tampering and customer notifications.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Redis",
+      "GitHub",
+      "AWS KMS"
+     ],
+     "evidence": [
+      {
+       "item_id": "bae759d1b1362378",
+       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "25fccf9df3fabbff",
+       "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Amazon RDS lets you change encryption when restoring snapshots",
+     "summary": "Pass KmsKeyId when restoring, point-in-time restoring or creating a replica to encrypt or re-key, and restore directly from shared encrypted snapshots.",
+     "what": "AWS removed the snapshot-copy detour for changing encryption.",
+     "why": "Simplifies encryption remediation.",
+     "next": "Rollout across engines.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon RDS"
+     ],
+     "evidence": [
+      {
+       "item_id": "13d6031c04798851",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Aurora DSQL adds PostgreSQL savepoints",
+     "summary": "SAVEPOINT, RELEASE and ROLLBACK TO commands let transactions recover from errors without restarting.",
+     "what": "DSQL gained savepoint support in all regions.",
+     "why": "Closes a PostgreSQL compatibility gap.",
+     "next": "More compatibility features.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon Aurora DSQL"
+     ],
+     "evidence": [
+      {
+       "item_id": "d1ca3f4052c103e5",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.observability",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CloudWatch Logs subscription filters can deliver to OTLP endpoints",
+     "summary": "Logs and traces can be sent over HTTP to OpenTelemetry backends without a custom collector.",
+     "what": "AWS added OTLP delivery.",
+     "why": "Eases use of third-party OTel backends.",
+     "next": "Regional availability.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon CloudWatch",
+      "OpenTelemetry"
+     ],
+     "evidence": [
+      {
+       "item_id": "fcbef28c044732d0",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS Security Hub core capabilities become free",
+     "summary": "Security Hub no longer requires the Essentials plan; it aggregates findings from GuardDuty, Inspector, Macie in OCSF format at no charge.",
+     "what": "AWS removed the paid-plan requirement for core features.",
+     "why": "Lowers the barrier to central security findings.",
+     "next": "Uptake and Essentials add-on pricing.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS Security Hub"
+     ],
+     "evidence": [
+      {
+       "item_id": "733d7594aaf08c1d",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft probes new cloud outages in Europe and India; M365 outage cost UK firms 42,000 pounds each",
+     "summary": "Israel Defense reports fresh investigations while ChannelLife puts the earlier Microsoft 365 outage cost at GBP 42,000 per UK firm. Headline-level, single-outlet each.",
+     "what": "Further Microsoft disruption and cost coverage.",
+     "why": "Shows the business cost of concentrated cloud dependency.",
+     "next": "Microsoft's cause report.",
+     "importance": 3,
+     "event_type": "OUTAGE_OR_INCIDENT",
+     "entities": [
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "69c5c7dce5a1038c",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BZDFZWXl5NmxKa2NXTXFoaFlEOTByeVBqVkVGTzdKZ0hxSklBZWhibGYxMGVmOTR3SzRJanN5UGt4TmZhSXdFQjBHZjU2WUY1eThPdGk1YXQ?oc=5",
+       "source": "Israel Defense"
+      },
+      {
+       "item_id": "7c9dd073a0f45192",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPREV2Mkg2ZVhUS3p4MDF6OVJDTmtTYXItUXl3aHoyTGJRSUZBNkt2Zm13bV9mVkNKYzJ0RnVrTFZzVnFrWmZXYnZqQXBfcTdMVGRVYzZuSkgwUzZlM0dOOHlfbHllWk9rZGVnSEtMVHY4Tkc1V2hYZGNEaDJFb3FUMjQ3ekZoaHpkRWc?oc=5",
+       "source": "ChannelLife UK"
+      }
+     ],
+     "thread": {
+      "id": "azure-outage-dec",
+      "title": "Microsoft cloud outages",
+      "before": "15 Dec: Azure storage outage cancels 282-287 IndiGo flights",
+      "today": "New investigations in Europe and India plus UK cost estimate",
+      "next": "Root-cause report"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sovereign cloud offers launch: Thales in Germany, Sopra Steria with OVHcloud in the Netherlands, BT with ServiceNow",
+     "summary": "Three vendors announced sovereign-cloud platforms for Germany, the Netherlands and the UK. Single-outlet headline reports.",
+     "what": "European sovereign-cloud launches continued.",
+     "why": "Reflects demand for non-US cloud control.",
+     "next": "Customer signings.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Thales",
+      "Sopra Steria",
+      "OVHcloud",
+      "BT",
+      "ServiceNow"
+     ],
+     "evidence": [
+      {
+       "item_id": "599980b1371bf68f",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVVV2Wmt3cFkxMlhYZmg0LWhfVVJ1Y2lJRk5PbFNOUDU4ci1OVkRVTkg0TzlxZmVSVHdFNUJzTXA4NHFuU1ZnazFybVB3bkxzUlE0LWduaUhreC12X1dmc1J4cjBaVXBLR0pVMy1hTVhoRDJkUUpZMnFIUEg0eG9iOHcyMmd1clhlcjlWWQ?oc=5",
+       "source": "WSAU"
+      },
+      {
+       "item_id": "a37660127a73ef52",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkRNTmRESWFyRnpaMWE4bjlMSDdEREtxb2FRd05NTURaLVpiYWliQ0pwNGMwLWtZVF96UkRoNmNhakt6WWpPeDRZUHU4aC1DaDVyWVB5eGI0YWJXdGFYbUttbzZ1UHEydVYwRlh6RWlXeWJFUm9CQXhraHhlR1IwRlg1WFNFRmxQQmRld1ViSEhVZGZlUFF2VFY1anhGTEZkbFJla2ZNbTVtZzdtRW14SmNJaFctcmM?oc=5",
+       "source": "Techzine Global"
+      },
+      {
+       "item_id": "06932e33b9247133",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOck1UOTZDcF9DeTFERDFJRHFwQ2tpRVV0THdlQkdJdHdlV0ZLcER5bmJzMXhtaTVUS1pjMkhHVzZsVDI1MGhMY1dLbFptNzJkZTBrWWxUckhNSGZQbDFtRXF6ZkZCLTZDREF6aWRCUHJLb0p5S3FNN3JLODROZ0tSYU9GOVdvX05TYkEtdG5yQmFMRFE5VFZfUF9WSzJtNU5mWFJnZWpZYm1mN3pFVkRVQnEwQ0hkQ3A2UGlUeFlWUDA3cDFDa1VGNA?oc=5",
+       "source": "TradingView"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Pixel brings pixel-graphics React apps to the terminal",
+     "summary": "zenbu-labs' open-source toolkit uses a TypeScript React API over a Rust engine targeting the kitty graphics protocol, with an embedded Chromium WebView.",
+     "what": "Pixel was released on npm.",
+     "why": "Pushes terminals beyond character cells.",
+     "next": "Terminal support beyond kitty-protocol emulators.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_PROJECT",
+     "entities": [
+      "zenbu-labs",
+      "Pixel"
+     ],
+     "evidence": [
+      {
+       "item_id": "ad659a5fc29f89bb",
+       "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Zcash quantum-resistant upgrade arrives with mandatory Zebra 8.0.0",
+     "summary": "Node operators must upgrade to Zebra 8.0.0 for the quantum-resistant change. Headline-level, single source.",
+     "what": "Zebra 8.0.0 released as a required upgrade.",
+     "why": "Mandatory node upgrades affect network participation.",
+     "next": "Activation timing.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Zcash",
+      "Zebra"
+     ],
+     "evidence": [
+      {
+       "item_id": "b1cece81041c7f86",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmt3TkxKV3h6bjUyMWx4ODRUTG5TSjBSVHRKRlhGdVF2VXBnRGVmMEpsSGlwcGZldExvNElYcmU0dTktQWpzSkQ2UWdXa2ZoLTVoNGJyYW1WcWlQamszSnBfRTVudUljQjYyNy1LRHZkNzBtMG1XTF9XRmJIZjhIaHpnRXRkNF9VWXRBanM3OEpLOF94UTdSbER0R19Rck5xdFhWMdIBqgFBVV95cUxNMVIwVkIyeHBIalg0ajlGZzhXc0pPeU83ZlY0ZVU2X1puaU1qcmNTR3I3WWk3UjBZTFFKTEY2V2NnWnRoTV8xMTdmR2JIbi1WdnQtZTdEM1d6dHljd2s1d3hJcVlVXzA3NWg3VmI4T1Y4WnB0WEpMTUhva2ZxZnZCZkVXQlFTb1FFX3ZTTDVsQkRZU2FqR1ZEZmNrZEJOd1FlR2xGQ3hvSjhsUQ?oc=5",
+       "source": "Coinpedia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "software-engineering.sdks",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "software-engineering.frontend",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-aoTei-siXM4",
+   "url": "https://www.youtube.com/watch?v=aoTei-siXM4",
+   "channel": "ThePrimeTime",
+   "title": "Lets SkyDive - Update from Go?? - Using OpenAIs new Computer Use",
+   "transcript_state": "available",
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "points": [
+    "Tries OpenAI's new computer-use tool, 'Skydive', on a live stream",
+    "Controls his streamer dashboard and chat by voice with a trigger phrase",
+    "Notes it is macOS-only, not Linux, and complains about Wayland"
+   ]
+  },
+  {
+   "item_id": "yt-gDui2Yjezmo",
+   "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+   "channel": "Fireship",
+   "title": "Jensen's worst month just got even worse...",
+   "transcript_state": "available",
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "points": [
+    "Cites Reuters that Nvidia is pausing legal chip shipments to China",
+    "Says DeepSeek quietly shipped a minor update to its cheapest model",
+    "Recounts Huawei-chip training trouble caused by the CUDA software gap"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Redis forensic findings on package tampering",
+  "Julia maintainers' CI postmortem"
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.preprints",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Tsinghua preprint claims elliptic-curve discrete logs in L[1/2] time",
+     "summary": "Kaiyi Zhang's 37-page preprint (16 Dec) claims algorithms for ECDLP over prime and extension fields via elliptic-net sums reduced to lattice problems; single source, unreviewed, and a web search found related but different subexponential claims only.",
+     "what": "A 37-page preprint posted on GitHub asserts subexponential ECDLP algorithms.",
+     "why": "If correct it would undermine elliptic-curve cryptography; claims of this kind need expert verification.",
+     "next": "Cryptographer scrutiny and any ePrint posting.",
+     "importance": 3,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "Kaiyi Zhang",
+      "Tsinghua University"
+     ],
+     "evidence": [
+      {
+       "item_id": "97fdc042ff4f4804",
+       "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI says it solved Beal's conjecture, proof still unverified",
+     "summary": "Straits Times and ET Tech carry the claim that a Lean-checked proof solves the $1M Beal prize problem; two earlier Millennium Prize claims also remain unverified.",
+     "what": "OpenAI's third claimed million-dollar math result.",
+     "why": "A verified result would be a landmark for AI-driven mathematics.",
+     "next": "Independent verification of the Lean proofs and AMS review.",
+     "importance": 3,
+     "event_type": "RESEARCH_CLAIM",
+     "entities": [
+      "OpenAI",
+      "Andrew Beal",
+      "AMS"
+     ],
+     "evidence": [
+      {
+       "item_id": "1265b479514b5f97",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPakNETjVLcHgyb2s5TjczeGE5bFdRdHNqZ2lpVDItTm5MSGNPRUtYOXBHSDBWVE9GY2MxTU9xNUlEMUN3WnBNejA1RnR2ZlI2c2ZhZldjQUY4WktiZW5vWFp6NXVBbGlvNnIyd2VJbFVjeXdTYjhyM3ZhaFBnaVluU3lYaDhndlc3c2QwbTZmc3UyTWswOHZZcWhTb2I?oc=5",
+       "source": "The Straits Times"
+      }
+     ],
+     "thread": {
+      "id": "lean-proofs-verification",
+      "title": "AI Lean proof verification",
+      "before": "16 Dec: claim reported unverified",
+      "today": "Straits Times repeats; still unverified",
+      "next": "Independent checks"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.breakthroughs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ice Age woman buried in France carried Siberian DNA",
+     "summary": "The Conversation describes a 23,000-year-old burial whose genome shows long-distance contacts during the last glacial maximum, distinct from the Franco-Iberian and Balko-Italian refugia populations.",
+     "what": "Ancient DNA reveals Siberian ancestry in a southern French burial.",
+     "why": "Shows hunter-gatherer networks spanning Eurasia at the glacial peak.",
+     "next": "Further ancient genomes from the region.",
+     "importance": 3,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "The Conversation"
+     ],
+     "evidence": [
+      {
+       "item_id": "3b48c37547b596cb",
+       "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "research.climate"
+    },
+    {
+     "headline": "Genomes published for 29 Australian plants",
+     "summary": "Lab + Life Scientist reports reference genomes for 29 Australian plant species; headline-level item.",
+     "what": "New plant genome resources released.",
+     "why": "Supports biodiversity and crop research.",
+     "next": "Details of species and data access.",
+     "importance": 2,
+     "event_type": "DATA_RELEASE",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "12916bf9fff40bc1",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzhxU1dmM283cTdST2Q0M2FVRm1YNmNITlI2YnVwYlR0S1VTa2JfR2gwNk5UMm9FRmJxVW53X25UUFNjZ2JIRENjU2lESGRLOGg1QVdmdVZaWVFOOHhtWmNrQnB3MXd6NFl0RW1ieEdTSmN2b21tbmZHVHEtZUtYeVYzbnNnRE1GVl9lVEdGVGRGS05LSW9WdzRRbVQydFYtMWtUOU94eHNZZlVJNEtJUDFn?oc=5",
+       "source": "Lab + Life Scientist"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Chinese full-ocean-depth core drilling rig passes sea trials past 7,700 m",
+     "summary": "SCMP, citing Science and Technology Daily, says the rig took samples at over 7,700 m, beating Japan's Chikyu record of 7,608 m, with Mariana Trench drilling as a goal.",
+     "what": "Offshore trials of the first full-ocean-depth seabed core drilling system finished.",
+     "why": "Opens deep-trench geoscience sampling.",
+     "next": "Trench deployment.",
+     "importance": 3,
+     "event_type": "ENGINEERING_MILESTONE",
+     "entities": [
+      "China",
+      "Chikyu"
+     ],
+     "evidence": [
+      {
+       "item_id": "a5b563e108a02cdd",
+       "url": "https://www.scmp.com/news/china/science/article/3378344/chinese-rig-tests-new-depths-could-it-be-first-drill-mariana-trench",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Taiwan and Japan sign comprehensive economic framework in Tokyo",
+     "summary": "Nikkei, Reuters and others report the broad deal covering innovation, disasters and trade; Taipei calls it a milestone.",
+     "what": "Frank Hsieh and Shuzo Sumi signed the framework on Wednesday.",
+     "why": "Deepens Taiwan-Japan ties amid China tensions.",
+     "next": "Implementation steps and Chinese response.",
+     "importance": 3,
+     "event_type": "POLICY_OR_AGREEMENT",
+     "entities": [
+      "Taiwan",
+      "Japan",
+      "Frank Hsieh",
+      "Shuzo Sumi"
+     ],
+     "evidence": [
+      {
+       "item_id": "525ec68ca703db1d",
+       "url": "https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions",
+       "source": "Nikkei Asia"
+      },
+      {
+       "item_id": "cc4acdd9acc5f04e",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaUNodHFsa1V1ZC01M0lKM2ZSVUFOZzk5RGNuRngxTnZxakZ1NlBnZzJKUWZNWm5vMDZEMnpoT2dJc1VlcW5QYjV0N0dOUkk2Q2FMd1otdlVQOGlrSkRLeER2M2Y1V1A2QjctMXNHcVJrUEwyVTJyX24tWE81NGpXR1lfWU80MVppT1BRNnQzTG0ySF9ZU252cUVnTlhxQm9HUThwMXVFaXoxZ05vMlJLYUhnemZoMUlEd25Uc3l0ZmFKR05tWWEtWmdLRkJBclVUX3BQUGRBUFJPb3Q1V3JhYURTcEFZWlNLVmduVFY4bWZmRmo4WHpCaQ?oc=5",
+       "source": "The Lufkin Daily News"
+      }
+     ],
+     "thread": {
+      "id": "taiwan-japan-framework",
+      "title": "Taiwan-Japan framework",
+      "before": "16 Dec: framework signed in Tokyo",
+      "today": "Further outlets confirm",
+      "next": "Implementation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Hospital closures cut mortality by moving patients to better hospitals, AER study finds",
+     "summary": "American Economic Review paper using 20 years of Medicare claims for over 30 million patients finds quality indicators overstate hospital impact on mortality by under 10% but on cost and length of stay by much more.",
+     "what": "Peer-reviewed validation of hospital quality indicators using closures as natural experiments.",
+     "why": "Informs how hospital quality is measured and paid for.",
+     "next": "Policy uptake.",
+     "importance": 3,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "American Economic Review",
+      "Medicare"
+     ],
+     "evidence": [
+      {
+       "item_id": "d950c4f64ab1c15d",
+       "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Hernandez de Cos formally appointed ECB president, takes over in February",
+     "summary": "DW reports EU leaders confirmed the Spanish economist as Lagarde's successor, the final formal step after Parliament's backing.",
+     "what": "European Council confirmed the appointment on Wednesday.",
+     "why": "Sets the leadership of euro-area monetary policy from 2027.",
+     "next": "Takeover in February and Executive Board seats for Boone and Brunnermeier.",
+     "importance": 4,
+     "event_type": "APPOINTMENT",
+     "entities": [
+      "Pablo Hernandez de Cos",
+      "Christine Lagarde",
+      "António Costa"
+     ],
+     "evidence": [
+      {
+       "item_id": "6999a10fc07588df",
+       "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": {
+      "id": "ecb-de-cos",
+      "title": "ECB presidency",
+      "before": "15 Dec: ECB Governing Council raised no objection; final decision due 17-18 Dec",
+      "today": "Formally appointed at the Brussels summit",
+      "next": "February handover"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "G20 Doral Declaration omits climate change and the Ukraine war",
+     "summary": "CNBC reports the White House says it is the first post-summit G20 communique without climate change, and the first since 2022 not to mention Ukraine.",
+     "what": "US-hosted summit statement prioritises growth, energy security and innovation, with Trump's AI terminology included.",
+     "why": "Marks a break in G20 climate and security language.",
+     "next": "Reaction from other members.",
+     "importance": 3,
+     "event_type": "POLICY_OR_AGREEMENT",
+     "entities": [
+      "G20",
+      "Trump administration"
+     ],
+     "evidence": [
+      {
+       "item_id": "5cc0425b973d3e64",
+       "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "g20-doral-declaration",
+      "title": "G20 Doral Declaration",
+      "before": "16 Dec: declaration omits climate and Ukraine",
+      "today": "Same report resurfaces",
+      "next": "Reaction"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Peruvians file climate damages claim against RWE in Essen over glacial lake risk",
+     "summary": "Four Huaraz residents below swollen Lake Palcacocha are filing at a court in Essen, building on a landmark precedent.",
+     "what": "Latest in a series of climate damages claims against RWE.",
+     "why": "Extends climate-liability litigation to glacier-flood risk.",
+     "next": "Court admissibility ruling.",
+     "importance": 3,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "RWE",
+      "Lake Palcacocha"
+     ],
+     "evidence": [
+      {
+       "item_id": "d436b562e74086b1",
+       "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Europe's protected areas twice as likely to burn as 20 years ago",
+     "summary": "A Guardian analysis finds nearly a third of area burned in 2020-2025 lay inside protected areas versus 13% in 2002-2006, tied to abandoned grazing land.",
+     "what": "Analysis of European wildfire data.",
+     "why": "Land abandonment is raising fire risk in conservation zones.",
+     "next": "Policy responses on land management.",
+     "importance": 3,
+     "event_type": "RESEARCH_REPORT",
+     "entities": [
+      "Guardian"
+     ],
+     "evidence": [
+      {
+       "item_id": "49779bbb09e22529",
+       "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.medicine",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Stanford study suggests hidden bias inflates psychedelic therapy results",
+     "summary": "PsyPost reports a Stanford analysis arguing an unreported bias makes psychedelic therapies look more effective than they are; headline-level, single source.",
+     "what": "Methodological critique of psychedelic trials.",
+     "why": "Affects how regulators and investors read trial results.",
+     "next": "Details of the bias and peer response.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "Stanford"
+     ],
+     "evidence": [
+      {
+       "item_id": "1baa48cd21f44c47",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSXEyYmp1UXU3VFNhMmxSTXRMY0NfR1gwUGNzV1ZlY2lKbEV6M3ZTcVNCdE1KTk1ISWVwbFNyVkUwZU1iZTRWZ2d4ejl0cUR2eTl6NjBfLUI5Mkcwdm11U0djZkJ2YWNvMmdVUWxPLXhVTFFwTW8xdmI5eWxJQ0VIZ2VNVGZzV19KV2o3SXQyR3lxWHVvQVlfbm8xZW9rQ0NpY0dGUmZzNDlFaGg1QWh5bFZfMTN6a2FPOGxDbmdyQ1p3eVdkYmJPSXFrV1kxVnc?oc=5",
+       "source": "PsyPost"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [
+  {
+   "text": "Call for Papers: SEiGS 2027 (Software Engineering in the Global South) at ICSE, Dublin; deadline not stated in item",
+   "evidence": [
+    {
+     "item_id": "1fdd141074e92b1d",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zTF8zaDU4dUxRZTNZRUFtcnNOMWFjc3lsT2YtdGtvTkFhUll2UmdZWWhsSUVlQjVLemMxTVlHX2J6UjJGVWpuSmZWeTVLU0t2LU44TURTOXdORFE2LV9ENWU0cFU2ZHl3UGppMVpDUGk?oc=5",
+     "source": "Global South Opportunities"
+    }
+   ]
+  },
+  {
+   "text": "University of Saskatchewan Coastal Climate and Nature Fellowship 2027, fully funded; deadline not stated",
+   "evidence": [
+    {
+     "item_id": "87fb362762bbefbb",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhb2g1U0FzaEdOWTFiUWM1b0haMFhqRVB5Yk5KVS1SVkFUMEpPdzkwRE9tbS1mS25Wb091TTk3YjR2MkJoOTRzQms4cWIwWWhiUWJJc0N1SEJzMkNmU2FrZWdleTRlUTBMMzJySExBNA?oc=5",
+     "source": "Global South Opportunities"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  "Independent verification of OpenAI's Lean proofs",
+  "Cryptographer response to the ECDLP L[1/2] preprint",
+  "Hernandez de Cos takes over ECB in February"
+ ]
+}

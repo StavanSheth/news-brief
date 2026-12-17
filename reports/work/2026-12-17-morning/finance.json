@@ -1,0 +1,399 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "EU leaders formally appoint Hernandez de Cos as next ECB president",
+     "summary": "EU leaders confirmed Pablo Hernandez de Cos at a Brussels summit, the final formal step before he succeeds Christine Lagarde in February. Earlier endorsements by the Parliament and ECB Governing Council are confirmed by other outlets.",
+     "what": "De Cos appointed ECB president at EU summit on Wednesday.",
+     "why": "Settles the ECB succession just as the bank faces an inflation-driven tightening cycle.",
+     "next": "Takes over in February 2027.",
+     "importance": 4,
+     "event_type": "APPOINTMENT",
+     "entities": [
+      "Pablo Hernandez de Cos",
+      "ECB",
+      "Christine Lagarde",
+      "Antonio Costa"
+     ],
+     "evidence": [
+      {
+       "item_id": "6999a10fc07588df",
+       "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "web-867be56d20a5",
+       "url": "https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bank Indonesia surprises with rate hike to defend rupiah",
+     "summary": "Bank Indonesia raised rates unexpectedly to support a rupiah Reuters called 'too cheap'; WSJ cites Fed rates and dollar pressure.",
+     "what": "Surprise hike by Bank Indonesia.",
+     "why": "Shows emerging-market central banks tightening under a strong dollar near a 21-month high.",
+     "next": "ECB, BoE and BoJ decisions follow.",
+     "importance": 3,
+     "event_type": "CENTRAL_BANK_DECISION",
+     "entities": [
+      "Bank Indonesia",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "70f489dae46aa80d",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "item_id": "33221a7903742105",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPendXdmpEN3NveTdrUkh0ZlFlZTlIa0hybms3aFZSbzVfMjFsN3RkMkwzckZ2QnNUYkpFaHI2bXMxaE5QMC1lUWE1QXFCVTFaeUQtTzRfREpzajliaWV5Y0dwN012eDgzNGhIWmpLUHI1bU1ITXM4ekduM1h6UkRFaHlrSjRpT0IyUGhNR1RxdUcxQ0V3MnFnbmdmRFJUYVd0cVdxazVJRTZQaUR6ekNnOEZTc1Z3RWRIbmc?oc=5",
+       "source": "WSJ"
+      }
+     ],
+     "thread": {
+      "id": "global-central-bank-hikes",
+      "title": "Global central bank hikes",
+      "before": "16 Dec: Dollar steady at 21-month high as traders await ECB, BoE, BoJ tightening",
+      "today": "Bank Indonesia hiked; BoE and ECB decisions due.",
+      "next": "BoE and ECB decisions on Thursday."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "BoE and ECB expected to follow Fed with year-end rate hikes",
+     "summary": "CNBC says markets price about 80% odds of a 25bp BoE hike to 4.25% at midday Thursday, with the ECB also expected to tighten as energy costs keep inflation high. BBC calls the BoE vote a knife-edge.",
+     "what": "Both banks decide Thursday after the Fed's hike.",
+     "why": "Sets the tone for sterling, euro and gilt markets into year end.",
+     "next": "BoE decision at midday UK time; ECB 8.15 a.m. ET Thursday.",
+     "importance": 4,
+     "event_type": "CENTRAL_BANK_PREVIEW",
+     "entities": [
+      "Bank of England",
+      "ECB",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "9d74c2b479eb9b7d",
+       "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "4f21fcb6ccbf1a8d",
+       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "global-central-bank-hikes",
+      "title": "Global central bank hikes",
+      "before": "16 Dec: Dollar steady at 21-month high as traders await ECB, BoE, BoJ tightening",
+      "today": "Decisions due Thursday; BoE split expected.",
+      "next": "Outcome of both votes."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UK inflation holds at 3.6% as cheaper fuel offsets food costs",
+     "summary": "ONS showed inflation unchanged at 3.6% in the year to November, ending four months of rises; BBC notes it is expected to rise again in January.",
+     "what": "CPI steady at 3.6%.",
+     "why": "Above the 2% target, it complicates the BoE decision.",
+     "next": "BoE decision Thursday; January CPI.",
+     "importance": 3,
+     "event_type": "ECONOMIC_DATA",
+     "entities": [
+      "ONS",
+      "Bank of England"
+     ],
+     "evidence": [
+      {
+       "item_id": "bd9ab6075ca301a7",
+       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "428c317337fd4a77",
+       "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "uk-pay-inflation",
+      "title": "UK pay and inflation",
+      "before": "16 Dec: UK real pay growth stalls as unemployment rises to 4.7%",
+      "today": "Inflation steady at 3.6%.",
+      "next": "BoE vote."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia down about 45% since affair row as Huang revelations deepen",
+     "summary": "Mint says Nvidia shares closed at $119.22 on 15 Dec after Huang reportedly admitted more relationships with foreign nationals in a closed-door hearing, with China chip shipments also suspended.",
+     "what": "Fresh scrutiny of Nvidia's CEO and China exposure.",
+     "why": "Weighs on the AI trade and the world's most valuable chipmaker.",
+     "next": "Congressional follow-up and China chip policy.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "11a21f23c0cb49ce",
+       "url": "https://www.livemint.com/market/stock-market-news/nvidia-shares-down-45-since-affair-row-how-jensen-huangs-new-revelations-china-chip-halt-will-impact-shares-future-11797415264241.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "9fc5b4e2c7921fba",
+       "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": {
+      "id": "ai-tech-selloff",
+      "title": "AI tech selloff",
+      "before": "16 Dec: Nvidia falls 50% from high on fresh Huang revelations",
+      "today": "Stock about 45% below pre-row level.",
+      "next": "Chip hearing and China decisions."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ramp raises $3B at $78B valuation, nearly double in six months",
+     "summary": "TechCrunch reports Ramp is raising a $3B primary round at a $78B valuation, with an employee tender planned this month. Single source.",
+     "what": "Ramp primary round.",
+     "why": "Shows continued appetite for AI-linked fintech.",
+     "next": "Employee tender this month.",
+     "importance": 4,
+     "event_type": "FUNDING_ROUND",
+     "entities": [
+      "Ramp"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b15cdfebb47abed",
+       "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Tata Motors PV signs MoU for Rs 4,000 crore Sanand plant",
+     "summary": "The company signed an MoU with Gujarat for a new vehicle unit at Sanand starting operations in 2028; the stock is down 30% in 2026.",
+     "what": "Gujarat MoU, Rs 4,000 crore.",
+     "why": "Capacity expansion despite a weak share price.",
+     "next": "Stock reaction Thursday.",
+     "importance": 2,
+     "event_type": "CORPORATE_INVESTMENT",
+     "entities": [
+      "Tata Motors Passenger Vehicles",
+      "Gujarat"
+     ],
+     "evidence": [
+      {
+       "item_id": "df369b39e3b8d904",
+       "url": "https://www.livemint.com/market/tata-motors-pv-shares-in-focus-as-company-to-invest-rs-4-000-crore-in-new-plant-stock-down-30-in-2026-11797416100664.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gold slips on bets of further Fed hikes",
+     "summary": "Spot gold fell 0.5% to $3,686.46 as the dollar held near a 21-month high.",
+     "what": "Gold lower on hawkish Fed expectations.",
+     "why": "Rate path remains the main driver for bullion.",
+     "next": "US data and central bank decisions.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Gold",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "3e47eb6c3097873d",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed hikes",
+      "before": "16 Dec: Gold slips on bets the Fed keeps raising rates",
+      "today": "Gold down 0.5%.",
+      "next": "Further Fed signals."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Poland finance ministry warns euro adoption could disrupt economy",
+     "summary": "Poland's finance ministry cautioned that adopting the euro could disrupt the economy; carried by Yahoo, Euronews.",
+     "what": "Ministry warning on euro adoption.",
+     "why": "Signals no near-term euro push.",
+     "next": "Government stance.",
+     "importance": 2,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Poland finance ministry"
+     ],
+     "evidence": [
+      {
+       "item_id": "2a83533a45132795",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdURISHBXcElaVFN0aTM3Z0Nxb25Ub0luOUZ0UkFwZnM3VFlmR0NFQk1VbXo1WHhDZEhrdXdwdEJBaHN6YVZVTDJDQ1NhS0QyM3Jta0plSy1NTVBRMm1TZmVuUXN1UU1VdzdBTmZKLXRpZEFWVDh1Y3dpeFFOWTdlNjloRnNuQUE?oc=5",
+       "source": "Yahoo News Singapore"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RBI issues final Branch Authorisation amendment directions",
+     "summary": "RBI finalised amendments after reviewing the Business Correspondent framework.",
+     "what": "Final directions issued.",
+     "why": "Changes how banks authorise branches and BC outlets.",
+     "next": "Compliance timelines.",
+     "importance": 2,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "Reserve Bank of India"
+     ],
+     "evidence": [
+      {
+       "item_id": "1d4cbd2f32243406",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.macroeconomics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India and EU seal free trade deal",
+     "summary": "CNBC-TV18 coverage says India and the EU sealed a landmark trade pact with the EU cutting duties on 99% of tariff lines. Single source.",
+     "what": "India-EU FTA sealed.",
+     "why": "Major trade opening alongside the US-India deal.",
+     "next": "Ratification and tariff schedule.",
+     "importance": 3,
+     "event_type": "TRADE_DEAL",
+     "entities": [
+      "India",
+      "European Union"
+     ],
+     "evidence": [
+      {
+       "item_id": "yt-AhxPhbjtXao",
+       "url": "https://www.youtube.com/watch?v=AhxPhbjtXao",
+       "source": "CNBC-TV18"
+      }
+     ],
+     "thread": {
+      "id": "india-canada-cepa-markets",
+      "title": "India trade deals",
+      "before": "16 Dec: India-EU pact reported due for signing in Brussels",
+      "today": "Deal sealed.",
+      "next": "Details and ratification."
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-dv7oK8RjZio",
+   "url": "https://www.youtube.com/watch?v=dv7oK8RjZio",
+   "channel": "CNBC-TV18",
+   "title": "India-EU Free Trade Deal | India-EU Deal Looks Far More Substantial Than US-India CETA: DBS Group",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.macroeconomics",
+   "points": [
+    "DBS's Taimur Baig calls the India-EU deal far more substantial than US-India CETA",
+    "EU to cut duties on 99% of tariff lines"
+   ]
+  },
+  {
+   "item_id": "yt-WSqp-j4LH_I",
+   "url": "https://www.youtube.com/watch?v=WSqp-j4LH_I",
+   "channel": "Bloomberg Television",
+   "title": "Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Fresh Huang revelations deepen Nvidia scrutiny",
+    "Stock down about 50% from its high"
+   ]
+  },
+  {
+   "item_id": "yt-iHszAFL7jtI",
+   "url": "https://www.youtube.com/watch?v=iHszAFL7jtI",
+   "channel": "CNBC-TV18",
+   "title": "EU Backs Ukraine With 22nd Sanctions Package On Russia & Fresh €45 Billion Loan Proposal | N18G",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.macroeconomics",
+   "points": [
+    "Von der Leyen says a 22nd Russia sanctions package is in preparation",
+    "Proposes a further EUR45bn loan for Ukraine"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "BoE and ECB rate decisions, 17 Dec",
+  "Fed follow-through and dollar near 21-month high",
+  "Svatantra Microfin IPO"
+ ]
+}

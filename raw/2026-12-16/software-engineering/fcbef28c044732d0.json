@@ -1,0 +1,26 @@
+{
+ "id": "fcbef28c044732d0",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
+ "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-16T08:00:00+00:00",
+ "fetched_at": "2026-12-17T05:33:03+00:00",
+ "summary": "Amazon CloudWatch Logs subscription filters can now deliver logs and traces directly to OpenTelemetry Protocol (OTLP) endpoints over HTTP. Subscription filters give you near real-time delivery of log and trace events from CloudWatch to destinations such as Amazon Kinesis Data Streams, Amazon Data Firehose, and AWS Lambda. Teams that standardize on OpenTelemetry send telemetry to their chosen backend over OTLP. Getting CloudWatch data into these tools meant building and operating custom solutions, or converting streamed data to OTLP using an OpenTelemetry Collector. Now you can point a subscription filter at an OTLP endpoint, and CloudWatch delivers logs and traces in native OTLP format within seconds. Logs that are not ingested in OpenTelemetry format are converted to OTLP log records and enriched with their source log group and stream, so you can follow a trace to its associated logs in any tool that supports OTel. OTLP delivery for subscription filters is available in all AWS commerc",
+ "text": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery\nAmazon CloudWatch Logs subscription filters can now deliver logs and traces directly to OpenTelemetry Protocol (OTLP) endpoints over HTTP. Subscription filters give you near real-time delivery of log and trace events from CloudWatch to destinations such as Amazon Kinesis Data Streams, Amazon Data Firehose, and AWS Lambda.\nTeams that standardize on OpenTelemetry send telemetry to their chosen backend over OTLP. Getting CloudWatch data into these tools meant building and operating custom solutions, or converting streamed data to OTLP using an OpenTelemetry Collector. Now you can point a subscription filter at an OTLP endpoint, and CloudWatch delivers logs and traces in native OTLP format within seconds. Logs that are not ingested in OpenTelemetry format are converted to OTLP log records and enriched with their source log group and stream, so you can follow a trace to its associated logs in any tool that supports OTel.\nOTLP delivery for subscription filters is available in all AWS commercial Regions except Middle East (Bahrain) and Middle East (UAE). You can create a subscription filter using the Amazon CloudWatch console, AWS CLI, or AWS SDKs. To get started, see the CloudWatch Logs subscription filters documentation.",
+ "text_kind": "full",
+ "content_hash": "a5e033422ea10ca5",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
