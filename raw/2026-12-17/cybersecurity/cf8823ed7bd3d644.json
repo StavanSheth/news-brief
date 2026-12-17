@@ -1,0 +1,26 @@
+{
+ "id": "cf8823ed7bd3d644",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1112005/",
+ "title": "[$] The trouble with FUSE mounts in user namespaces",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-17T15:27:30+00:00",
+ "fetched_at": "2026-12-17T17:59:52+00:00",
+ "summary": "Many security vulnerabilities are the result of race conditions, usually stemming from incompletely controlled concurrent access to resources. Exploiting race conditions can be difficult, requiring the creation of multiple events, in the correct order, within a tight time window. Life gets easier for attackers, though, if that time window can be widened. Over the years, various kernel features have proved to be useful for attackers in this way, leading to efforts to lock them down. Most recently, according to this patch series from Christian Brauner, the FUSE subsystem has been favored by those who would compromise systems. Brauner is proposing a change to give administrators a bit more control over where FUSE can be used.",
+ "text": "Many security vulnerabilities are the result of race conditions, usually stemming from incompletely controlled concurrent access to resources. Exploiting race conditions can be difficult, requiring the creation of multiple events, in the correct order, within a tight time window. Life gets easier for attackers, though, if that time window can be widened. Over the years, various kernel features have proved to be useful for attackers in this way, leading to efforts to lock them down. Most recently, according to this patch series from Christian Brauner, the FUSE subsystem has been favored by those who would compromise systems. Brauner is proposing a change to give administrators a bit more control over where FUSE can be used.",
+ "text_kind": "summary",
+ "content_hash": "8fb2e66e20c06c4b",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

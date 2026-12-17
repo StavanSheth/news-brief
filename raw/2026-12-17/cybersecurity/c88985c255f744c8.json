@@ -1,0 +1,32 @@
+{
+ "id": "c88985c255f744c8",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+ "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-17T14:27:54+00:00",
+ "fetched_at": "2026-12-17T17:59:52+00:00",
+ "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+ "text": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.\nTracked as CVE-2026-120017, this missing-authentication security flaw was found in the SAML 2.0 Service Provider, the built-in authentication module for SAP's NetWeaver AS ABAP and ABAP Platform.\nRemote attackers without privileges on the targeted systems can exploit it to log on as built-in privileged accounts by taking advantage of the module's failure to properly verify the cryptographic signature of incoming SAML responses.\nSAP patched the vulnerability last month as part of its November 2026 security updates, together with 34 other security issues. Cybersecurity firm Onapsis found and reported two of them (collectively tracked as ICM2SHELL) and a third one it dubbed PROXYGATE.\nOn Tuesday, Onapsis reported that attackers have started exploiting the CVE-2026-120017 auth bypass \"about one month after the patch release.\"\n\"The observed requests were automated and carried purpose-built user agents, which points to tooling written for this vulnerability rather than a generic scanner,\" it said.\n\"Organizations running SAP NetWeaver AS ABAP with SAML 2.0 single sign-on should apply SAP Security Note #3849308 now, keep SAML endpoints off the Internet where they are not needed, and check exposed systems for signs of compromise.\"\nThe US Cybersecurity and Infrastructure Security Agency (CISA) also added CVE-2026-120017 to its catalog of actively exploited flaws on Wednesday and ordered government agencies to secure their systems against attacks by Saturday, as mandated by Binding Operational Directive (BOD) 26-04.\n\"These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise,\" CISA warned.\n\"While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities.\"\nOver the last few years, CISA has tagged 16 SAP security flaws as exploited in the wild, three of them also abused in ransomware attacks.\nSAP is Europe's most valuable company and the world's largest enterprise software vendor, serving 99 of the 100 largest companies worldwide.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "6e88b7c959de0c60",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 14,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 7,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

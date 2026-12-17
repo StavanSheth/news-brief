@@ -1,0 +1,28 @@
+{
+ "id": "3ca778241461d5be",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+ "title": "Germany sends Android device alerts to Keenadu malware victims",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-17T17:32:37+00:00",
+ "fetched_at": "2026-12-17T17:59:52+00:00",
+ "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+ "text": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.\nAlthough the notifications do not remove the malware from affected devices, they alert users to the compromise and help them initiate the disinfection process.\nBSI's disruption of Keenadu's command-and-control infrastructure prevents the attacker from controlling the malware, updating it, or using it to deliver additional malicious payloads.\nKeenadu is an Android malware strain documented by Kaspersky at the beginning of the year. At the time, the cybersecurity company identified 13,000 infections in its telemetry.\nThe researchers reported that Keenadu was circulating in the Android ecosystem via firmware images, system applications, and even Google Play apps that amassed 300,000 downloads.\nIts most powerful variant gives attackers unrestricted control over infected devices, although the operators primarily focused on advertising fraud at the time.\nKeenadu is predominantly found on inexpensive tablets from lesser-known manufacturers, typically Chinese, and is pre-installed either at the factory or at a shipping point.\nThe BSI said this direct notification action is being taken for the first time, and it does not affect device data or breach people’s privacy, as it involves no remote access to the device.\nThe operation is being conducted with the agreement of Germany's federal data protection commissioner and the support of Deutsche Telekom Security GmbH.\nThe agency warned that common virus cleanup methods cannot remove Keenadu malware, as it is embedded in the device's firmware.\nThe only disinfection method is to install a clean firmware image sourced from the device manufacturer, if trusted, or Google, if available.\nIt should be noted that generic system images may not work correctly on specific devices, and manufacturer-specific firmware components might lose some or all of their functionality.\nAnother option is third-party Android distributions, provided they support the specific device.\nIf the manufacturer is untrustworthy and no independently verified clean firmware is available, returning or replacing the device is the safest option.\nBSI advises users who received the alerts to stop using their devices until they find a solution, explore product return options, and change passwords for accounts entered on the device using a different, safe device.\nThe BSI has previous experience disrupting Android malware in the country.\nTwo years ago, it disrupted the BadBox malware operation, which was estimated to have infected over 30,000 Android devices sold in Germany.\nBleepingComputer has contacted BSI to learn how many devices were affected by Keenadu, and how many received the alert from the agency.\nA spokesperson told us that the pop-ups have been displayed on 4,000 devices so far.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "f6276e29aec72491",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.malware",
+   "score": 7,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "DE"
+ ]
+}

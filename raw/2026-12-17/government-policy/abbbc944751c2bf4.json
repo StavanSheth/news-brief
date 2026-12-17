@@ -1,0 +1,35 @@
+{
+ "id": "abbbc944751c2bf4",
+ "kind": "news",
+ "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+ "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-17T14:45:10+00:00",
+ "fetched_at": "2026-12-17T17:59:52+00:00",
+ "summary": "Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id=50936494 Points: 151 # Comments: 14",
+ "text": "Bill C-22 received Royal Assent on Wednesday, with Public Safety Minister Gary Anandasangaree celebrating that after decades of law enforcement demands, “Canada will now have a lawful access framework.” The same day, Windscribe, the Toronto-based VPN provider with millions of users, announced it will move its headquarters out of Canada rather than risk a secret order requiring it to retain up to six months of user metadata. The company says it has received 671 law enforcement requests since 2018 and had no user data to hand over in any of them. Given the risks of the new Canadian legislation, Windscribe is likely the first of many companies to either exit Canada altogether or withdraw privacy-protective services.\nWhen asked earlier this week about the risk that metadata would become a target for attackers, Anandasangaree dismissed it, saying the risk of not having a lawful access regime “far exceeds any marginal risk that may exist.” The comments come amid a dizzying 48 hours in which the government touted lawful access rules that create a data-rich target for foreign state actors while warning in the Canadian Centre for Cyber Security’s National Cyber Threat Assessment that those actors target exactly that kind of data.\nBoth the celebration and the dismissal of the risks present a false choice, since the alternative to Bill C-22 was never the complete rejection of lawful access. The recent Toronto criminal-for-hire investigation, in which police say they recovered a Signal chat from a cellphone, shows police often obtain digital evidence using existing law, including search warrants, preservation demands, and production orders. The issue is whether the bill’s new powers, led by a surveillance time machine that would allow the government to require providers to retain up to six months of metadata on millions of Canadians, create risks that outweigh their benefits. Despite Anandasangaree’s blithe dismissal of the risks, the national cyber threat assessment offers plenty of reason to pause.\nIn its discussion of the Salt Typhoon hack, which it links to Chinese state-sponsored activity targeting Canadian telecommunications companies, the Cyber Centre notes that state actors very likely rely on telecom networks as a source of foreign intelligence because providers “collect and store large amounts of customer data that have intelligence value.” The assessment cites a more specific 2025 Cyber Centre bulletin that identifies communication, location, and device data and describes how state-sponsored actors have used telecom data to geolocate and track individuals, with government officials among the high-value targets. This is the same kind of data that Bill C-22 would allow the government to require providers to retain for up to six months, including data they do not collect today. In fact, when the Senate national security committee considered an amendment from Senator Colin Deacon to limit mandatory retention to metadata providers already collect, Fenton Ho, Public Safety’s director of national security strategic policy, opposed it, pointing to police interest in the signalling between phones and cell towers and acknowledging that the information “flows across the network. It’s not collected.”\nAs I’ve argued, the effect is a surveillance time machine covering millions of Canadians and a ripe target for foreign state actors who have no regard for judicial oversight. In the U.S., the FBI and the Cybersecurity and Infrastructure Security Agency confirmed that hackers affiliated with China stole customer call records and copied information that was subject to court-authorized law enforcement requests. Even if Bill C-22 does nothing to increase the likelihood of a breach, it could significantly increase the damage a breach causes. The bill still requires regulations for the metadata retention system, but the government just rejected the Senate’s requirement that those regulations be necessary and proportionate.\nThe problems with Bill C-22 extend to encryption, notwithstanding Anandasangaree’s assurances that “encryption is fully protected under the bill.” Those assurances are undercut by his own admission that there is a “minor opening” on encryption and by the bill’s definition of a systemic vulnerability, which excludes risks confined to the information of people subject to a warrant or other lawful authority. Moreover, Anandasangaree signalled that Bill C-22 is not the end of the lawful access story, noting that law enforcement’s needs have yet to be fully met and concluding that more work remains, before adding that “as is” Bill C-22 does not breach encryption. While he did not say what he has in mind, he also said during the exchange that the government has not “gone as far as we could have.” Those comments are consistent with the debate on the bill in April, when Conservative MP Glen Motz asked Secretary of State for Combatting Crime Ruby Sahota whether police had identified powers they want that are not in the bill and she responded that law enforcement would likely support a broader scope and described Bill C-22 as a first step.\nPublic Safety says it will develop an approach to metadata retention that “reflects our threat environment.” But the incongruity of warning about cyber threats while celebrating a law that puts encryption at risk and paves the way for a massive trove of Canadians’ location data will not escape security experts, companies, and privacy advocates. Anandasangaree says the government has conducted its own risk analysis of the bill and, with the retention regulations still to be written, should make that analysis public to explain how it reconciles legislation that purports to make Canadians safer with the risks identified in its own cyber threat assessment.",
+ "text_kind": "full",
+ "content_hash": "a4db4fe1cfd727c0",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "government-policy",
+   "micro_topic": "government-policy.regulation",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "CA",
+  "CN"
+ ]
+}

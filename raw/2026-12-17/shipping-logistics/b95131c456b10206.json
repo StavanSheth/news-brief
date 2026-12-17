@@ -1,0 +1,28 @@
+{
+ "id": "b95131c456b10206",
+ "kind": "news",
+ "url": "https://inc42.com/buzz/microsoft-365-sees-another-global-outage-third-within-a-week/",
+ "title": "Microsoft 365 Sees Another Global Outage, Third Within A Week",
+ "source_id": "inc42",
+ "source": "Inc42",
+ "tier": 3,
+ "published_at": "2026-12-17T12:36:30+00:00",
+ "fetched_at": "2026-12-17T17:59:52+00:00",
+ "summary": "Microsoft faced another service disruption today, with users globally reporting sign-in issues across multiple Microsoft 365 applications today. Affected users…",
+ "text": "Microsoft faced another service disruption today, with users globally reporting sign-in issues across multiple Microsoft 365 applications today. Affected users encountered repeated login prompts and HTTP 503 errors, which indicate that a service is temporarily unavailable. Geographies impacted included India, the US and European countries. Downdetector recorded a rise in outage reports during the afternoon, with complaints coming in from Delhi, Mumbai, Bengaluru, Hyderabad, Chennai, and Kolkata. Users faced challenges accessing Microsoft 365 apps like Teams and OneDrive, receiving repeated login prompts or HTTP 503 errors. In an update on X, Microsoft 365 said that it had begun investigating the issue that was preventing users from accessing multiple of its applications. Within a couple of hours, the company updated that it had fixed the issue. \"We've determined auto-retry mechanisms are operating as intended, which may be providing some relief from impact. Previously affected users may no longer be experiencing repeated log in prompts, or HTTP 503 errors when attempting to sign-in to multiple Microsoft 365 applications. We're conducting further analysis to ensure service functionality is fully restored,\" Microsoft 365 said. A Week Of Disruptions Across Microsoft's Cloud Infrastructure The latest disruption follows a series of separate incidents affecting Microsoft's cloud and productivity services over the past week. On December 12, Microsoft 365 users faced sign-in issues across desktop applications, including Word and Excel. The incident, tracked under OP1589375, prevented some users from accessing the sign-in page due to an issue with the Office Discovery service. Microsoft subsequently resolved the disruption. On December 14, two separate infrastructure incidents affected Microsoft's services. The first was an Azure Storage outage, which began on December 13 and affected storage infrastructure across multiple regions. The disruption also affected services dependent on Azure's infrastructure and contributed to technology-related issues at IndiGo, which cancelled 287 flights. In its preliminary post-incident review published on December 16, Microsoft attributed the Azure Storage outage to an internal security scan that triggered a dormant software defect in the Host Agent, causing affected storage servers to stop serving requests. The company said it would gradually roll out future security scans and expected to deploy a permanent fix by April 2027. Separately, an Azure DNS disruption on December 14 primarily affected the West Europe region, causing intermittent DNS resolution failures. The incident had knock-on effects on several services, including Azure Front Door, Microsoft Entra ID and Microsoft 365 applications such as Teams, SharePoint Online, OneDrive for Business and Office for the web. The incidents also follow a major Microsoft 365 outage on November 12–13, which affected Exchange Online and dependent services, including Outlook, Teams, SharePoint, OneDrive, Copilot and Defender. Microsoft attributed the outage to a latent software defect in its networking gateway infrastructure, compounded by changes in traffic patterns and reduced server capacity. The disruption lasted approximately 24 hours before services were restored.",
+ "text_kind": "full",
+ "content_hash": "602d154622cfee1c",
+ "classification": [
+  {
+   "domain": "shipping-logistics",
+   "micro_topic": "shipping-logistics.disruptions",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "IN"
+ ]
+}

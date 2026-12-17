@@ -1,0 +1,32 @@
+{
+ "id": "ca265c59c926456f",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+ "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-17T15:01:11+00:00",
+ "fetched_at": "2026-12-17T17:59:52+00:00",
+ "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+ "text": "Roughly 22 hours passed between the first signs of NemesIIS exploitation on an IIS server and an attempt to encrypt it. The researchers did not see encryption spread to the wider network in that case. It didn’t have to. If that server runs a customer portal or a critical internal application, an attack on a single machine can still interrupt business.\nWhen ThreatLocker published its first technical report on December 9, much of the activity we saw in customer environments was reconnaissance. Ransomware is now a documented outcome.\nFor IT teams, that makes this more than an urgent patching job. You also need to establish what happened while the server was exposed and whether it’s safe to put back into service.\nWhat changed after the first NemesIIS reports\nNemesIIS (CVE-2026-142748) is a critical remote code execution vulnerability in classic ASP.NET on the .NET Framework when hosted on Microsoft Internet Information Services (IIS).\nIt allows an attacker to run code on an affected server without signing in. Microsoft released the fix on December 8.\nIn our early response, we saw attackers checking what they could reach or do on exposed servers. Later reports documented activity that went well beyond those checks. In addition to ransomware, researchers reported attempts to steal ASP.NET machine keys and other secrets.\nASP.NET uses those keys to protect application data. Stolen keys can give an attacker a way back in even after the server is patched.\nHuntress reported on December 12 that it had seen ransomware follow exploitation in a limited number of cases on Windows Server 2012 R2.\nThe affected hosts had been isolated and later returned to service before the ransomware was deployed. Those systems no longer receive security updates and did not have a NemesIIS fix.\nIf you can’t patch a server, putting it back on the internet restores the exposure that isolation removed.\nA patched server isn’t necessarily a clean server\n“If you’re exploitable now, you may not see immediate damage,” ThreatLocker CEO Danny Jenkins told The Register.\nHis point was that an attacker can leave behind a way to return without disrupting the service right away. A site that loads normally after an update isn’t proof that nobody got in.\nDon’t close the incident just because the patch shows as installed. Use IIS logs, endpoint telemetry, and network records to look for unexpected activity during the exposure window. Check for changes the application shouldn’t have made, processes the web server doesn’t normally start, and signs that credentials or application secrets were accessed.\nIf you suspect compromise, keep the host isolated, preserve evidence, and follow your incident response process. Microsoft’s guidance calls for replacing ASP.NET machine keys when compromise is suspected.\nDetection Alone Can't Keep Up With AI-Powered Attacks\nVisibility and control are what counter the speed of AI-driven threats.\nSee how Zero Trust AI Control, together with Allowlisting, keeps you in command from the first AI app to the last agent action.\nLearn More\nWhat to verify before restoring public access\nStart with internet-facing IIS servers running classic ASP.NET, including older applications that don’t appear in your public website inventory. Ask hosting providers and managed service partners to confirm what they’ve updated rather than assuming their maintenance window covered your application.\nInstall the applicable December 8 .NET Framework security update for NemesIIS and, where applicable, the separate December 10 emergency Windows update for another IIS vulnerability, CVE-2026-105519. Then reboot the server and verify that the updates took effect.\nAt the software company Sophos investigated, seven IIS servers had the NemesIIS update installed but hadn’t restarted, so the fix wasn’t yet active. Restarting IIS alone is not enough.\nWhere no fix is available, keep the affected service off the public internet while you move it to a supported platform.\nIf the service is essential, provide an alternate way for people to reach it rather than returning an unpatched server to its previous role. Apply the same checks to machines restored from backups or older images.\nLimit what an approved web server can do\nIIS needs permission to run the application it hosts. It doesn’t need permission to launch every tool installed on the server or connect to every system on the network. Application allowlisting can block unapproved software from running.\nThreatLocker Ringfencing™ can also limit what an approved application such as IIS can launch and where it can connect, based on what the application actually needs to do.\nThose controls don’t fix NemesIIS or replace an investigation. They reduce what an attacker can do if a trusted application is compromised. Patch the entry point, investigate the time it was open, and put limits on what the application is allowed to do when it comes back online.\nSponsored and written by ThreatLocker.",
+ "text_kind": "full",
+ "content_hash": "e1ff05c2d9762107",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 9,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.ransomware",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

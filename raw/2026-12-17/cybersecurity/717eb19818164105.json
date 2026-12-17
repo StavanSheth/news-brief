@@ -1,0 +1,32 @@
+{
+ "id": "717eb19818164105",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+ "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-17T12:21:42+00:00",
+ "fetched_at": "2026-12-17T17:59:52+00:00",
+ "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+ "text": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.\nMicrosoft acknowledged the bug on Friday, after widespread user reports of failures to install the KB5135566 Windows 11 cumulative update with error code 0x800f081f.\nAs the company said in a service alert seen by BleepingComputer, this issue affects systems running Windows 11 24H2 and later, even after the December update downloads successfully.\n\"Some devices fail to install this update and show error 0x800f081f. This update might download successfully but the installation fails, sometimes after reaching 99%,\" Microsoft noted. \"This issue might occur on devices after a Windows update released on or after October 28, 2026 (such as KB5127936) has been installed.\"\nIn a Wednesday update to the Windows release health dashboard, Microsoft said affected devices can now install the security update successfully after initiating an automatic repair through Windows Update.\nHowever, it also said some users may have to reinstall Windows on devices where the issue isn't resolved automatically.\n\"If your device is not repaired automatically, you can manually resolve the issue by using the Fix problems using Windows Update recovery option to repair Windows,\" Microsoft said. \"This option reinstalls your current version of Windows, repairing system files and components while preserving your apps, files, and settings. To do this, select Start > Settings > System > Recovery. Under Fix problems using Windows Update, select Reinstall now.\"\nThose who can't find the \"Reinstall now\" option should follow the steps detailed in this support document.\nMicrosoft has also announced plans to resolve this known issue in a future Windows update, but has not provided a timeline for when the fix will be available.\nThis is not the first time Microsoft has had to resolve Windows update installation issues since the start of the year. In March, it pulled a Windows 11 non-security preview update (KB5079391) because of 0x80073712 errors during installation and, in May, it fixed installation failures and 0x800f0922 errors when deploying the May 2026 Windows 11 security update (KB5089549).\nOne month later, Microsoft warned customers about problems installing the latest monthly updates (including 0x80073712 or 0x800f0993 errors) on some Windows devices upgraded to Windows 11 24H2 or 25H2.\nMore recently, last month, it confirmed reports that the November 2026 Windows 11 security updates were failing to install on systems with the October preview update.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "c767a5e1d241eff9",
+ "classification": [
+  {
+   "domain": "startups-venture-capital",
+   "micro_topic": "startups-venture-capital.failures",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "59ce545bb0144cb7",
+ "kind": "news",
+ "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
+ "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-17T08:03:18+00:00",
+ "fetched_at": "2026-12-17T17:59:52+00:00",
+ "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
+ "text": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck.\nFor decades, computing performance advanced by shrinking transistor dimensions, packing more computing power onto a single chip while improving speed and energy efficiency. Now, AI workloads are challenging this model. The performance gains are increasingly driven by the entire system, where memory access plays a critical role.\nTraditional data centers were built for workloads like cloud computing and enterprise applications where memory capacity was prioritized, ensuring large datasets could be stored and accessed efficiently.\nAI workloads introduce unique challenges for computing systems, as training and operating large AI models require massive amounts of data to move quickly between processors and memory.\nIf memory cannot deliver data to the parallel compute engines fast enough, the operation collapses. The widening gap between compute capability and memory bandwidth is the memory wall.\nThe memory wall is the growing performance gap between how quickly processors can compute and how quickly memory can supply the data they need. In AI data centers, this bottleneck can prevent powerful GPUs from operating at full capacity, making memory bandwidth increasingly critical to system performance.\nTraining a large AI model such as ChatGPT-4 using GPUs and high‑bandwidth memory (HBM) takes months (typically 4 to 6 months), but replacing HBM with traditional DDR memory—even with the same GPUs—would stretch training times into decades (on the order of 10 to 20 years)!\nIn AI data centers, these challenges are addressed through a new generation of memory architectures.\nTogether, these innovations enable AI data centers to overcome the memory wall and sustain high-performance AI workloads.\nScaling these advanced memory architectures introduces significant manufacturing complexity. Achieving reliable production of complex memory stacks and dense interconnects demands high-precision processing, advanced materials engineering, and tightly controlled process management.\nDesigning for manufacturability must begin early in the development cycle, with coordinated optimization across design, process, and tool capabilities to ensure successful, scalable production.\nLam Research supports these efforts across the entire technology stack—from advanced logic and memory to heterogeneous integration and specialty technologies—bringing velocity to solutions and continuous innovation.\nBy accelerating the entire manufacturing process through early collaboration with memory manufacturers, Lam’s expertise helps to turn breakthrough memory architectures into scalable infrastructure, powering the next generation of AI data centers.",
+ "text_kind": "full",
+ "content_hash": "9e57ae459a1bd1c5",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.memory",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

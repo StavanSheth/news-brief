@@ -1,0 +1,32 @@
+{
+ "id": "53ccede5130ce8b5",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+ "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-17T16:38:25+00:00",
+ "fetched_at": "2026-12-17T17:59:52+00:00",
+ "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+ "text": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.\nHowever, the critical vulnerabilities only affect servers running PHP as an Apache module (mod_php) under specific configurations. Servers using PHP-FPM or PHP-CGI are not affected by the two flaws.\nIn a pre-announcement published yesterday, the PHP security team warned that it was addressing vulnerabilities in all supported versions of the scripting language.\n\"The issues rated CRITICAL require either non-default configuration or uncommon setups,\" reads the PHP announcement.\nThe first critical vulnerability, tracked as CVE-2026-151113, is a use-after-free flaw that occurs when Apache internally redirects a request to another PHP handler while an existing PHP request is still being processed.\nOne example attack targets Apache servers configured to use PHP scripts to generate custom HTTP 400 error pages using the ErrorDocument directive. A malformed HTTP request can trigger memory corruption, allowing an unauthenticated attacker to crash the Apache worker process or potentially execute arbitrary code.\nThe vulnerability can also be triggered on servers configured with PHP-based HTTP 500 error pages if an application adds attacker-controlled data to a response header that Apache then rejects.\nWhile command execution has been demonstrated using the HTTP 400 error handling mechanism, the attack still requires bypassing address space layout randomization (ASLR).\nAs a temporary workaround, administrators can configure Apache to use its built-in or static error pages instead of PHP scripts. However, this does not protect against all potential exploitation paths.\nThe second critical vulnerability, tracked as CVE-2026-150630, is a memory corruption flaw affecting applications that use PHP's virtual() function or Apache Server Side Includes (SSI) to execute another PHP script while one is already running.\nIf an attacker can prematurely terminate the included script, the original script may continue executing with corrupted memory, potentially leading to crashes, memory disclosure, or code execution.\nCommand execution has also been demonstrated for this vulnerability, although exploitation depends on the application's behavior and knowledge of the deployed binaries.\nBoth vulnerabilities received a critical CVSS severity score of 9.2 and can be exploited without authentication.\nAccording to the advisories, the underlying flaws have existed for more than two decades: CVE-2026-151113 dates back to PHP 4.4.1 and PHP 5.0.5, and CVE-2026-150630 dates back to PHP 4.3.4.\nThe updates also fix other security vulnerabilities, including SQL injection, command injection, cross-site scripting (XSS), information disclosure, and denial-of-service flaws.\nAdministrators are urged to upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1, depending on their installed version.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "570f9b9013e8d075",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 13,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
