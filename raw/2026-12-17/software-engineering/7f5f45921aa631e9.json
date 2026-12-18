@@ -1,0 +1,26 @@
+{
+ "id": "7f5f45921aa631e9",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+ "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-17T16:00:00+00:00",
+ "fetched_at": "2026-12-18T05:47:37+00:00",
+ "summary": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming URL retained their storage authentication across multiple sessions, which could pose security risks in shared workstation scenarios or environments with strict compliance requirements. With the new StorageConnectorAuthentication setting, customers can now control authentication behavior through the WorkSpaces Applications APIs or Console. This feature helps organizations maintain tighter control over access to external cloud storage resources and reduces the risk of unauthorized access. Development teams that regularly access design files stored in Google Drive or documentation in OneDrive can ensure that each connection is explicitly authorized, resulting in reduced security exposure. Enterp",
+ "text": "Amazon WorkSpaces Applications adds storage connector re-authentication\nAmazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming URL retained their storage authentication across multiple sessions, which could pose security risks in shared workstation scenarios or environments with strict compliance requirements. With the new StorageConnectorAuthentication setting, customers can now control authentication behavior through the WorkSpaces Applications APIs or Console.\nThis feature helps organizations maintain tighter control over access to external cloud storage resources and reduces the risk of unauthorized access. Development teams that regularly access design files stored in Google Drive or documentation in OneDrive can ensure that each connection is explicitly authorized, resulting in reduced security exposure. Enterprises with strict compliance requirements or those handling sensitive data across multiple cloud platforms can now self-service this security control per stack.\nRe-authentication is turned off by default. Existing stacks keep their current behavior until you turn the setting on.\nThis feature is available in all AWS Regions where WorkSpaces Applications is available.\nTo learn more, see Enabling Re-authentication for Storage Connectors in the WorkSpaces Applications documentation.",
+ "text_kind": "full",
+ "content_hash": "488dd8f6b961bca8",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

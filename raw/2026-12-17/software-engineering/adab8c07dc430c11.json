@@ -1,0 +1,26 @@
+{
+ "id": "adab8c07dc430c11",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+ "title": "Amazon CloudWatch now supports AWS Config configuration items",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-17T18:00:00+00:00",
+ "fetched_at": "2026-12-18T05:47:37+00:00",
+ "summary": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured. AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni, Logs Insights, or set up alarms on specific changes, such as an opened security group rule. In CloudWatch Omni, CIs sit alongside your logs, metrics, and traces, so you can ask the Omni agent what changed before an incident started. Central security teams can use CloudWatch telemetry enablement rules to consistently collect CIs and centralization rules to aggregate data across their AWS Organization into a single account and region. Delivery of AWS Config CIs to CloudWatch Logs is available in",
+ "text": "Amazon CloudWatch now supports AWS Config configuration items\nAmazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni. AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured.\nAWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni, Logs Insights, or set up alarms on specific changes, such as an opened security group rule. In CloudWatch Omni, CIs sit alongside your logs, metrics, and traces, so you can ask the Omni agent what changed before an incident started. Central security teams can use CloudWatch telemetry enablement rules to consistently collect CIs and centralization rules to aggregate data across their AWS Organization into a single account and region.\nDelivery of AWS Config CIs to CloudWatch Logs is available in all AWS commercial Regions except Middle East (Bahrain). Delivery works with customer managed configuration recorders, and CIs are charged at standard CloudWatch Logs vended log rates.\nTo learn more, see Delivering configuration items to Amazon CloudWatch Logs in the AWS Config Developer Guide and Telemetry enablement rules in the Amazon CloudWatch User Guide. For pricing, see the Amazon CloudWatch pricing page.",
+ "text_kind": "full",
+ "content_hash": "9d9788323d9e1f53",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.ci-cd",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "94e75e4dc3971ae8",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+ "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-17T22:56:00+00:00",
+ "fetched_at": "2026-12-18T05:47:37+00:00",
+ "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceberg materialized view ran a representative analytics suite more than 9x faster than querying the underlying tables directly. Data teams that once stitched pipeline stages together with orchestration code and full table rebuilds can now define each stage, from raw to cleaned to served, as a governed materialized view that stays incrementally current. With Iceberg materialized views, you declare what each table in your pipeline should contain, and the service handles the dependencies, refresh and compute. Incremental refresh now covers projections, filters and inner joins, not only aggregations. Each stage refreshes by merging only the rows that changed, so the cost of keeping your pipeline curr",
+ "text": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster\nAWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceberg materialized view ran a representative analytics suite more than 9x faster than querying the underlying tables directly. Data teams that once stitched pipeline stages together with orchestration code and full table rebuilds can now define each stage, from raw to cleaned to served, as a governed materialized view that stays incrementally current.\nWith Iceberg materialized views, you declare what each table in your pipeline should contain, and the service handles the dependencies, refresh and compute. Incremental refresh now covers projections, filters and inner joins, not only aggregations. Each stage refreshes by merging only the rows that changed, so the cost of keeping your pipeline current tracks the size of the change, not the size of your data.\nYou can also build materialized views on tables governed by AWS Lake Formation. The materialized view contains only the rows and columns its creator is allowed to read, and you can add access policies on the materialized view itself to control who reads it. To change a materialized view, restate its definition in place with CREATE OR REPLACE MATERIALIZED VIEW, without dropping it or interrupting readers. If you use Spark Declarative Pipelines, you can route its materialized views to Iceberg materialized views so they refresh incrementally with the same pipeline code.\nIceberg materialized views are available in AWS Glue 6.1 and Amazon EMR 8.2 in all regions where these versions are supported. To get started, see Using materialized views with AWS Glue and Using materialized views with Amazon EMR.",
+ "text_kind": "full",
+ "content_hash": "5aab4f660a6e2ec8",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

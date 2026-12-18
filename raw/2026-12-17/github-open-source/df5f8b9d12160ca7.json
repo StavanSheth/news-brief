@@ -1,0 +1,32 @@
+{
+ "id": "df5f8b9d12160ca7",
+ "kind": "news",
+ "url": "https://whiteboard.build/",
+ "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-17T19:35:30+00:00",
+ "fetched_at": "2026-12-18T05:47:37+00:00",
+ "summary": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard.build . We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's \"whiteboard test\": could you sit down, whiteboard out your system, and defend its design decisions [2]? To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less tech",
+ "text": "whiteboard(1)[beta] code review for the 10,000-line PR\nWhiteboard turns pull requests into visual, interactive RFCs. Click a diagram to zoom down to the diff, like on a map.\nFEATURES\nHover to preview\n- Start with videos and architecture diagrams. Click to view the code underneath.\n- Read the agent traces behind a pull request. Requirements and design decisions link to their evidence, like the prompt you gave.\n- Comment on a diagram, page or line of code, then approve. Tag @devbot for an answer. Install the GitHub App to sync threads with the pull request.\n- \n                  Uses our AST-based diff library written in Rust. Unchanged code folds away. Filter the diff to one part of the change, and jump to definitions.\nHOW IT WORKS\n                Your agent pushes its traces and evidence alongside the code,\n                with the wb CLI or MCP. Then watch it sketch the\n                walkthrough, or have our hosted agent build it.\n              \nEvery diagram must link to the code underneath. Every claim about a requirement or decision must link to its source.\nUSE IT TO\n- \n                  Connect user impact to code\n                  Scrub through a video of your app and follow the code paths, from frontend to backend.\n- \n                  Review work from anyone\n                  See what a change from an FDE or PM does before you read its diff.\n- \n                  Keep up with your codebase\n                  Use boards as living documentation, or as a digest of everything that changed since you last looked.\nGET STARTED\nSign in with GitHub. Connect the GitHub App, or use your own token if your team isn’t on Whiteboard yet.\nPRICING\nAlways free for open source and for organizations with fewer than 5 people. Team is free until January 31, then $20 per user per month. See pricing\nCOMING SOON\nWe’ll open Whiteboard’s source code after security hardening. Self-hosting is in alpha.\nInterested? Get in touch\nSEE ALSO\n- \n                  docs.whiteboard.build\n                  Read the docs.\n- \n                  github.com/devdotfast/whiteboard\n                  Whiteboard Desktop, open source.\n- \n                  discord.gg/wYvd2cpMQg\n                  Talk to us.",
+ "text_kind": "full",
+ "content_hash": "af0e8bcd52bddd53",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
