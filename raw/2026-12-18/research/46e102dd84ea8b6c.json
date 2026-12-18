@@ -1,0 +1,32 @@
+{
+ "id": "46e102dd84ea8b6c",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.27779",
+ "title": "Interactive Quantum Machine Learning with Recurrence-Regulated Entanglement",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-18T05:00:00+00:00",
+ "fetched_at": "2026-12-18T17:47:57+00:00",
+ "summary": "arXiv:2612.27779v1 Announce Type: new Abstract: Quantum machine learning offers a route to learning models that exploit quantum superposition and entanglement, but its practical scalability is hindered by barren plateaus, limited coherence times, and the high training cost of parameterized quantum circuits. Here we introduce an interactive quantum machine learning framework that couples recurrent neural networks with parameterized quantum circuits through data encoding, circuit control, and objective design. Multimodal classical inputs are serialized and processed by recurrent networks to generate latent control variables, which are then mapped to the parameters of consecutive quantum layers. This recurrent control transfers temporal memory correlations into the quantum circuit and regulates entanglement growth without imposing a predefined control rule. We quantify this mechanism using two physical diagnostics: the adjacent-layer parameter correlation approaches unity under recurrent ",
+ "text": "Quantum Physics\n  [Submitted on 17 Dec 2026]\nTitle:Interactive Quantum Machine Learning with Recurrence-Regulated Entanglement\nView PDF HTML (experimental)\n            Abstract:Quantum machine learning offers a route to learning models that exploit quantum superposition and entanglement, but its practical scalability is hindered by barren plateaus, limited coherence times, and the high training cost of parameterized quantum circuits. Here we introduce an interactive quantum machine learning framework that couples recurrent neural networks with parameterized quantum circuits through data encoding, circuit control, and objective design. Multimodal classical inputs are serialized and processed by recurrent networks to generate latent control variables, which are then mapped to the parameters of consecutive quantum layers. This recurrent control transfers temporal memory correlations into the quantum circuit and regulates entanglement growth without imposing a predefined control rule. We quantify this mechanism using two physical diagnostics: the adjacent-layer parameter correlation approaches unity under recurrent control, while the half-chain entanglement entropy grows in a regulated rather than saturated manner. The framework supports both classical data and quantum-state inputs, and we demonstrate its applicability to nonlinear forecasting, sequence-to-sequence translation, and quantum groundstate estimation. These results establish recurrent quantum control as a trainability-aware route to programmable quantum feature maps for hybrid learning.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "14cc7f0a8053bd21",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

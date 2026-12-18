@@ -1,0 +1,26 @@
+{
+ "id": "c1e1dcbdae539b0d",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.27501",
+ "title": "Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-18T05:00:00+00:00",
+ "fetched_at": "2026-12-18T17:47:57+00:00",
+ "summary": "arXiv:2612.27501v1 Announce Type: new Abstract: Routed memory lets a sequence layer decide, token by token, whether to keep a token in an exact key-value cache or fold it into a fixed-size recurrent state. We test it in speech recognition with five CTC encoders of about 29M parameters, trained identically for 12,000 steps on 100 hours of speaker-filtered Kazakh: a bidirectional Transformer and Conformer, a causal Conformer, and the causal Conformer with its attention replaced by Ark routed memory or by Mamba-2. All are far from converged: the models that trained have roughly three to four times the 15.6% word error rate (WER) published for this corpus. We registered the protocol before training, but the registered accuracy test gave no usable answer, so the comparison we report is post hoc. Against the causal Conformer it replaces, the tested routed-memory configuration raised KSC2 Test WER from 65.8% to 68.7% at 12,000 steps (paired bootstrap 95% intervals of the difference, one per s",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 16 Dec 2026]\nTitle:Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons\nView PDF HTML (experimental)\n            Abstract:Routed memory lets a sequence layer decide, token by token, whether to keep a token in an exact key-value cache or fold it into a fixed-size recurrent state. We test it in speech recognition with five CTC encoders of about 29M parameters, trained identically for 12,000 steps on 100 hours of speaker-filtered Kazakh: a bidirectional Transformer and Conformer, a causal Conformer, and the causal Conformer with its attention replaced by Ark routed memory or by Mamba-2. All are far from converged: the models that trained have roughly three to four times the 15.6% word error rate (WER) published for this corpus. We registered the protocol before training, but the registered accuracy test gave no usable answer, so the comparison we report is post hoc. Against the causal Conformer it replaces, the tested routed-memory configuration raised KSC2 Test WER from 65.8% to 68.7% at 12,000 steps (paired bootstrap 95% intervals of the difference, one per seed: 2.3-2.9 and 3.0-3.6 points). At approximately matched logged compute (seed 0: its checkpoint at 0.315 GPU-hours against the Conformer's final 0.319) it was at 80.8% against 65.7%. The registered efficiency test also failed in both modes: each memory or throughput gain came with a loss on the other measure. We ran no fixed-ratio control, so the gap may come from folding 90% of frames rather than from learned routing. We report two pitfalls of small comparisons, one with a fix: a speaker filter that removes 99.998% of training data through multiple comparisons, repaired by a pseudo-speaker centroid test, and a seed-spread tie margin that stops discriminating when one run fails.\n    \n    Ancillary-file links:\n    Ancillary files (details):\nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "b8fe57c557d9b932",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.memory",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

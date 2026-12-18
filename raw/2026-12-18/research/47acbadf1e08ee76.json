@@ -1,0 +1,32 @@
+{
+ "id": "47acbadf1e08ee76",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.27455",
+ "title": "Graybox-Based Model Identification and Control of a Two-Qubit System",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-18T05:00:00+00:00",
+ "fetched_at": "2026-12-18T17:47:57+00:00",
+ "summary": "arXiv:2612.27455v1 Announce Type: new Abstract: Correlated noise is a significant source of error in contemporary quantum devices and remains a fundamental challenge for both characterization and control. In this work, we develop a graybox machine-learning approach for modeling and suppressing noisy dynamics in a two-qubit system. The method combines a physics-based whitebox description of controlled evolution with a neural-network blackbox that learns control-dependent noise operators directly from measurement data. Using datasets generated from dynamical decoupling sequences, the model is trained to predict expectation values for a tomographically complete set of two-qubit observables and initial states. We demonstrate that it accurately reconstructs key temporal and static noise features, including noise power spectra for spatiotemporally correlated noise, unwanted quantum crosstalk strengths, and coherent over-rotation errors due to gate imperfections. The resulting model is then e",
+ "text": "Quantum Physics\n  [Submitted on 16 Dec 2026]\nTitle:Graybox-Based Model Identification and Control of a Two-Qubit System\nView PDF HTML (experimental)\n            Abstract:Correlated noise is a significant source of error in contemporary quantum devices and remains a fundamental challenge for both characterization and control. In this work, we develop a graybox machine-learning approach for modeling and suppressing noisy dynamics in a two-qubit system. The method combines a physics-based whitebox description of controlled evolution with a neural-network blackbox that learns control-dependent noise operators directly from measurement data. Using datasets generated from dynamical decoupling sequences, the model is trained to predict expectation values for a tomographically complete set of two-qubit observables and initial states. We demonstrate that it accurately reconstructs key temporal and static noise features, including noise power spectra for spatiotemporally correlated noise, unwanted quantum crosstalk strengths, and coherent over-rotation errors due to gate imperfections. The resulting model is then employed as a surrogate for model-based quantum control, where it is coupled to a genetic algorithm to discover noise-tailored dynamical decoupling sequences. Filter-function analysis confirms that the optimized sequences reduce overlap with both temporal and static noise contributions. Together, these results demonstrate that graybox modeling provides an interpretable framework for two-qubit noise characterization and control, and suggest a path toward larger multi-qubit settings.\n    \nSubmission history\nFrom: Abhiram Nallamalli [view email]\n[v1] Wed, 16 Dec 2026 19:34:17 UTC (795 KB)\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "1fa6b39aa2c8f69d",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
