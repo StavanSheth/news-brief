@@ -1,0 +1,264 @@
+{
+ "domain": "space",
+ "micro_topics": [
+  {
+   "micro_topic": "space.lunar-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NASA aligns Moon Base architecture documents with National Space Policy",
+     "summary": "NASA released technical architecture documents on Thursday signalling research, technology and capability needs to industry, partners and academia for an enduring lunar presence. Single source (NASA release); web search found no independent confirmation.",
+     "what": "NASA published updated exploration architecture documents aimed at a technical audience.",
+     "why": "Sets the roadmap from short Moon visits to a lasting foothold and the first crewed Mars mission, guiding industry investment.",
+     "next": "Industry and partner responses to the documents.",
+     "importance": 3,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "NASA",
+      "Nujoud Merancy"
+     ],
+     "evidence": [
+      {
+       "item_id": "8815a4d0bb401a5f",
+       "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+       "source": "NASA News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "NASA to hold Moon Base mission control fireside chat with Gene Kranz on 21 Dec",
+     "summary": "NASA will discuss future Moon Base and Artemis mission operations at 10:30 a.m. EST on 21 Dec from Johnson Space Center with Administrator Jared Isaacman and Apollo flight director Gene Kranz.",
+     "what": "NASA announced a live event on the future of mission control.",
+     "why": "Shows how Earth-side support for a permanent lunar outpost is being planned.",
+     "next": "Event on Monday 21 Dec.",
+     "importance": 2,
+     "event_type": "EVENT_ANNOUNCEMENT",
+     "entities": [
+      "NASA",
+      "Jared Isaacman",
+      "Gene Kranz"
+     ],
+     "evidence": [
+      {
+       "item_id": "eda05bd59225acbd",
+       "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+       "source": "NASA News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.space-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ESA Council adopts EUR7.9 billion 2027 budgets after Rome ministerial",
+     "summary": "The 353rd ESA Council, 16-17 Dec at ESRIN, reviewed the IMM26 outcome, adopted the agency's EUR7.9 billion budgets for 2027 and advanced international cooperation agreements. Single source (ESA).",
+     "what": "ESA member states approved 2027 budgets and cooperation agreements.",
+     "why": "Locks in funding after the ministerial that backed European exploration ambitions.",
+     "next": "Implementation of IMM26 decisions; the larger exploration plan decision in about two years.",
+     "importance": 3,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "ESA"
+     ],
+     "evidence": [
+      {
+       "item_id": "1f683012ac180988",
+       "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+       "source": "ESA Top News"
+      }
+     ],
+     "thread": {
+      "id": "esa-crew-launch-funds",
+      "title": "ESA crew launch funding",
+      "before": "16 Dec: ESA states backed EUR260m first step of EUR10bn crew and Moon plan at Rome ministerial",
+      "today": "Council adopted EUR7.9bn 2027 budgets",
+      "next": "Further exploration decisions in about two years"
+     },
+     "reclassified_from": "space.satellites"
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.satellites",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "China sets up national centres to track space junk and handle emergencies",
+     "summary": "CCTV reported two new national centres: one for space safety emergency response and control, one for space object surveillance. Single source (SCMP).",
+     "what": "China created two national bodies to monitor orbital objects and respond to incidents.",
+     "why": "Rising satellite launches raise collision risk; formalises Chinese space traffic oversight.",
+     "next": "How the centres share data or coordinate internationally.",
+     "importance": 3,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "China",
+      "CCTV"
+     ],
+     "evidence": [
+      {
+       "item_id": "c8dc14e27b2bc92f",
+       "url": "https://www.scmp.com/news/china/military/article/3378462/china-launches-space-centres-track-junk-and-avoid-collisions-orbit",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "NASA's Terra satellite takes final Earth image after nearly 27 years",
+     "summary": "Terra stopped collecting science data on 1 Dec; NASA compared its final MODIS Gulf Coast image (30 Nov 2026) with a February 2000 first-light scene.",
+     "what": "NASA marked the end of Terra's mission with a before-and-after image pair.",
+     "why": "Ends a long-running Earth-observing record.",
+     "next": "Legacy data use.",
+     "importance": 2,
+     "event_type": "MISSION_MILESTONE",
+     "entities": [
+      "NASA",
+      "Terra",
+      "MODIS"
+     ],
+     "evidence": [
+      {
+       "item_id": "ca8660b6b6671a12",
+       "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+       "source": "NASA News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.spacecraft",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Hera images Didymos and Dimorphos from 17 km",
+     "summary": "ESA's Hera, about 17 km away on 13 Dec, returned its most detailed view yet of the asteroids at roughly 1.7 m per pixel; Didymos spins once every 2.2 hours. Single source (ESA).",
+     "what": "Hera moved closer to the Didymos system and released a new image.",
+     "why": "Detailed look at DART-impacted target for planetary defence.",
+     "next": "Further close approach imaging.",
+     "importance": 3,
+     "event_type": "SCIENCE_RESULT",
+     "entities": [
+      "ESA",
+      "Hera",
+      "Didymos",
+      "Dimorphos"
+     ],
+     "evidence": [
+      {
+       "item_id": "824648dbcaf78b79",
+       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+       "source": "ESA Top News"
+      }
+     ],
+     "thread": {
+      "id": "hera-dimorphos",
+      "title": "Hera at Dimorphos",
+      "before": "15 Dec: Hera images from 25-30 km showed Dimorphos shadowing Didymos",
+      "today": "Closer 17 km view on 13 Dec at 1.7 m per pixel",
+      "next": "Further approach images"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.mars-deep-space",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Moog to supply cruise stage thrusters for NASA JPL's SkyFall Mars mission",
+     "summary": "JPL selected Moog to deliver eight chemical RCS thrusters for SkyFall, which will deploy three aerial scouts to map ice and weather. Single source (company release via SpaceNews).",
+     "what": "Moog won a propulsion contract for SkyFall's cruise stage.",
+     "why": "Advances Ingenuity-derived helicopter fleet to support future human Mars landings.",
+     "next": "Further SkyFall supplier awards.",
+     "importance": 2,
+     "event_type": "CONTRACT_AWARD",
+     "entities": [
+      "Moog",
+      "NASA JPL",
+      "SkyFall"
+     ],
+     "evidence": [
+      {
+       "item_id": "ea36ab589d9c5540",
+       "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+       "source": "SpaceNews"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Curiosity team says goodbye to Mars Odyssey as a data relay",
+     "summary": "The Curiosity blog for sols 5097-5103 notes Odyssey, after 25 years, has ended its relay role; its neutron spectrometer helped map subsurface hydrogen.",
+     "what": "Odyssey retired from relaying Curiosity data.",
+     "why": "Reduces relay capacity and ends a long science record.",
+     "next": "Remaining orbiters carry relay load.",
+     "importance": 2,
+     "event_type": "MISSION_MILESTONE",
+     "entities": [
+      "NASA",
+      "Curiosity",
+      "Mars Odyssey"
+     ],
+     "evidence": [
+      {
+       "item_id": "1f88abb01cf2a491",
+       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+       "source": "NASA News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.commercial-space",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Carney fined C$100 for undisclosed friendship with Telesat CEO",
+     "summary": "Canada's ethics commissioner fined the PM over his friendship with Telesat CEO Dan Goldberg; Telesat has government deals including an Arctic satellite contract worth up to C$2.7bn over 15 years. Single source (Guardian).",
+     "what": "Ethics commissioner levied a C$100 penalty.",
+     "why": "Scrutiny of government contracts with a satellite operator.",
+     "next": "Opposition reaction and contract oversight.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Mark Carney",
+      "Telesat",
+      "Dan Goldberg"
+     ],
+     "evidence": [
+      {
+       "item_id": "1ebfb561c4b70e10",
+       "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "space.satellites"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "NASA Moon Base mission control event, 21 Dec",
+  "Crew-13 Dragon port relocation, 21 Dec",
+  "MetOp-SG-B1 Ariane 6 launch, 18 Dec 01:36 CET"
+ ]
+}

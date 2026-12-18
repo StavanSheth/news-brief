@@ -1,0 +1,366 @@
+{
+ "domain": "technology-companies",
+ "micro_topics": [
+  {
+   "micro_topic": "technology-companies.earnings",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Micron beats with $63.6B revenue, stock slides 7% after hours; Apple deal expanded",
+     "summary": "Micron reported adjusted EPS $39.93 vs $38.34 expected and revenue of $63.61B vs $62.12B, more than quadrupling year on year, yet fell over 7% in extended trading. A day earlier shares rallied on an expanded Apple deal worth about $8.5B in direct commitments for memory for Apple's in-house 5G modems.",
+     "what": "Micron's fiscal Q1 results beat consensus; the stock is up about 200% this year.",
+     "why": "Memory demand remains a key AI-cycle indicator, and high expectations punished the beat.",
+     "next": "Guidance details and reaction in chip peers.",
+     "importance": 4,
+     "event_type": "EARNINGS_REPORT",
+     "entities": [
+      "Micron",
+      "Apple"
+     ],
+     "evidence": [
+      {
+       "item_id": "d9267e0b73446090",
+       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "92aef45d914c8b0e",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "oracle-micron-earnings",
+      "title": "Oracle and Micron earnings",
+      "before": "16 Dec: Oracle Q2 revenue up 38% to $22.1bn; Micron due to report 17 Dec",
+      "today": "Micron beat estimates but shares fell after hours",
+      "next": "Next-quarter guidance"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Accenture beats Q1 revenue estimates at $19.44B on AI and legacy overhaul demand",
+     "summary": "Accenture reported $19.44B quarterly revenue, beating estimates, with shares up over 7% premarket after falling more than 17% this year. Indian IT stocks had been testing their widest Asian lead since 2000 into the result.",
+     "what": "Consulting demand from clients modernising legacy systems and deploying AI lifted results.",
+     "why": "A read-through for Indian IT services names.",
+     "next": "Indian IT stock reaction and Infosys Q3 results.",
+     "importance": 3,
+     "event_type": "EARNINGS_REPORT",
+     "entities": [
+      "Accenture"
+     ],
+     "evidence": [
+      {
+       "item_id": "3e33929044566501",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/accenture-reports-19-44-billion-quarterly-revenue-beats-estimates-on-consulting-demand/articleshow/136820568.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "BlackBerry beats Q3 but shares fall after hours",
+     "summary": "BlackBerry's revenue rose 15% to $163.7M, adjusted EBITDA jumped 81% to $52.6M and adjusted EPS was 9 cents, above estimates; the stock still fell after hours.",
+     "what": "Seventh straight quarter of positive GAAP net income.",
+     "why": "Beat-and-fall pattern repeats from Micron.",
+     "next": "Guidance and stock reaction.",
+     "importance": 3,
+     "event_type": "EARNINGS_REPORT",
+     "entities": [
+      "BlackBerry"
+     ],
+     "evidence": [
+      {
+       "item_id": "4e091f16ae9962d5",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-did-blackberry-stock-fall-in-after-hours-trading-despite-earnings-beat/slideshow/136839963.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.product-launches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Meta plans Muse for Enterprise in first half of 2027; opens Muse Realtime Voice API",
+     "summary": "The Information, via ET Tech, reports an internal Cox memo planning an enterprise Muse assistant for H1 2027. TechCrunch says Meta also added the Muse Realtime Voice speech-to-speech model to its API for developers.",
+     "what": "Meta extends Muse to corporate customers and developer voice agents.",
+     "why": "Meta seeks new AI revenue to offset heavy data-center spending.",
+     "next": "Muse for Enterprise pricing and launch date.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Meta",
+      "Chris Cox"
+     ],
+     "evidence": [
+      {
+       "item_id": "60c306efca7136af",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027/articleshow/136838526.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "96e93181cf895db7",
+       "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "meta-muse-rollout",
+      "title": "Meta Muse rollout",
+      "before": "17 Dec: Meta's Muse agent expands to India, glasses and image/video generation",
+      "today": "Enterprise edition planned for H1 2027; voice model offered via API",
+      "next": "Enterprise launch"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Cisco and OpenAI launch open-source Shirudo runtime protection for Linux",
+     "summary": "Shirudo delivers small signed 'Shields' that block or detect behaviour a vulnerability needs on a live system until a patch lands. Single source.",
+     "what": "Open-source runtime security aimed at the gap between AI-driven exploit discovery and patch rollout.",
+     "why": "Responds to AI speeding vulnerability discovery.",
+     "next": "Adoption and Shield coverage.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Cisco",
+      "OpenAI",
+      "Shirudo"
+     ],
+     "evidence": [
+      {
+       "item_id": "146b63cca5ccfc6b",
+       "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Physical Intelligence releases Pi 1 robot model after $1.5B raise",
+     "summary": "The startup says Pi 1 lets robots do lengthy multi-step tasks needing planning and precise movement; the round adds to over $2B raised earlier. Single source.",
+     "what": "New robot foundation model launched alongside financing.",
+     "why": "Robotics AI funding keeps rising.",
+     "next": "Independent evaluations.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Physical Intelligence"
+     ],
+     "evidence": [
+      {
+       "item_id": "2259ce7a52d018df",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google Finance iOS app and Googlebooks Apps Lab arrive",
+     "summary": "Google launched a dedicated AI-powered Google Finance iPhone app, and Googlebooks got an early Apps Lab preview running Linux apps in own windows with GPU acceleration.",
+     "what": "Two smaller Google releases on 17 Dec.",
+     "why": "Extends Google's AI finance tool to iOS and improves Linux on Googlebooks.",
+     "next": "Wider rollout.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "529411201c6e6ae1",
+       "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "638de0d7619431d1",
+       "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+       "source": "The Verge"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.platform-changes",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "EU fines TikTok record EUR1.91B under DSA, orders end of addictive features",
+     "summary": "The Commission found TikTok failed to assess serious risks from its design to its 189 million EU users and demanded changes such as removing infinite scroll and autoplay. It is the largest fine yet under the Digital Services Act.",
+     "what": "Record DSA penalty over addictive design.",
+     "why": "First major test of DSA enforcement on engagement design.",
+     "next": "TikTok's appeal and compliance changes.",
+     "importance": 4,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "TikTok",
+      "European Commission",
+      "Henna Virkkunen"
+     ],
+     "evidence": [
+      {
+       "item_id": "1f48d1b778860cc7",
+       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology"
+      },
+      {
+       "item_id": "548700330c1973f0",
+       "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+       "source": "Wired"
+      },
+      {
+       "item_id": "23b04b6e13d6d22e",
+       "url": "https://economictimes.indiatimes.com/tech/technology/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling/articleshow/136827251.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "NYC passes Delivery Protection Act limiting Amazon's last-mile practices",
+     "summary": "The Council approved the first US city law regulating last-mile deliveries by Amazon and others; Amazon said it would add up to $5 per order. Mayor Mamdani is expected to sign.",
+     "what": "Amazon opposed the bill for weeks.",
+     "why": "Precedent for city-level regulation of delivery platforms.",
+     "next": "Mayoral signature and Amazon response.",
+     "importance": 3,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "Amazon",
+      "New York City Council"
+     ],
+     "evidence": [
+      {
+       "item_id": "91969b34ea7fca89",
+       "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+       "source": "The Verge"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.strategy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Apple Vision Pro 'feels like a dead product' to retail staff",
+     "summary": "Bloomberg store checks found only three of 269 US Apple stores let customers order the $3,699 headset online for pickup. Single source.",
+     "what": "Apple is letting the headset fade.",
+     "why": "Signals Apple's retreat from the first spatial product.",
+     "next": "Apple statement or successor plans.",
+     "importance": 2,
+     "event_type": "STRATEGY_SHIFT",
+     "entities": [
+      "Apple",
+      "Vision Pro"
+     ],
+     "evidence": [
+      {
+       "item_id": "a5d28ba22ae362ea",
+       "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "vision-pro-fade",
+      "title": "Vision Pro fading",
+      "before": "17 Dec: Apple quietly lets Vision Pro fade, Bloomberg store checks show",
+      "today": "TechCrunch adds detail on store-level stock",
+      "next": "Apple response"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Trump says Amazon and Microsoft may sign White House AI accord",
+     "summary": "The non-binding accord, already signed by Nvidia and OpenAI, is called 'morally binding' by Trump.",
+     "what": "Follows earlier reports that Microsoft and Amazon would join.",
+     "why": "Broadens big-tech participation in the White House AI framework.",
+     "next": "Formal signing.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_ACTION",
+     "entities": [
+      "Trump",
+      "Amazon",
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "87719f499643a1ea",
+       "url": "https://economictimes.indiatimes.com/tech/technology/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord/articleshow/136807121.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "white-house-ai-accord",
+      "title": "White House AI accord",
+      "before": "17 Dec: Microsoft and Amazon reportedly join Trump's AI safety accord",
+      "today": "Trump says they will be allowed to sign",
+      "next": "Signing"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Mercor confirms customers paused projects after security incident",
+     "summary": "CEO Brendan Foody said the incident affected 'limited parts' of its infrastructure and some customers temporarily paused work.",
+     "what": "AI data-labeling firm acknowledges fallout.",
+     "why": "Exposes AI-lab supplier risk.",
+     "next": "Customer resumption and incident details.",
+     "importance": 2,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Mercor"
+     ],
+     "evidence": [
+      {
+       "item_id": "6336f4b7be6d8b1f",
+       "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+       "source": "TechCrunch"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Appeals court overturns $525M patent verdict against AWS",
+     "summary": "The Federal Circuit sent Kove v AWS back for reconsideration of patent validity and a new damages trial.",
+     "what": "Overturns a 2024 jury award.",
+     "why": "Removes a large liability for AWS for now.",
+     "next": "New trial schedule.",
+     "importance": 2,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "Amazon Web Services",
+      "Kove"
+     ],
+     "evidence": [
+      {
+       "item_id": "a18bde9096ea6bb1",
+       "url": "https://economictimes.indiatimes.com/tech/technology/us-appeals-court-overturns-525-million-patent-verdict-against-amazon/articleshow/136828889.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Micron guidance reaction and Indian IT stocks after Accenture",
+  "Meta Muse for Enterprise, H1 2027",
+  "CES 2027 6-9 Jan (Dreame pulled out)"
+ ]
+}

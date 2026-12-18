@@ -1,0 +1,32 @@
+{
+ "id": "36ea79f4de34e297",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+ "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-17T08:00:00+00:00",
+ "fetched_at": "2026-12-18T05:40:23+00:00",
+ "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their own. Many organizations run machine learning across multiple AWS accounts, with separate accounts for each team, project, or environment. With cross-account sharing, a central team can buy training plans once and give them to the teams that need it. This raises utilization of reserved capacity while keeping each team's workloads in its own account. To share a training plan, add it to an AWS RAM resource share and choose who can use it: specific AWS accounts, organizational units (OUs), or your entire organization in AWS Organizations. You can share a plan from the AWS RAM console or the AWS CLI. Cross-account sharing is available in all AWS Regions where SageMaker Flexible Training Plans are",
+ "text": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM\nAmazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their own.\nMany organizations run machine learning across multiple AWS accounts, with separate accounts for each team, project, or environment. With cross-account sharing, a central team can buy training plans once and give them to the teams that need it. This raises utilization of reserved capacity while keeping each team's workloads in its own account.\nTo share a training plan, add it to an AWS RAM resource share and choose who can use it: specific AWS accounts, organizational units (OUs), or your entire organization in AWS Organizations. You can share a plan from the AWS RAM console or the AWS CLI.\nCross-account sharing is available in all AWS Regions where SageMaker Flexible Training Plans are available. Training plans are shared in the AWS Region where they were created. To get started, see Setting up cross-account sharing for SageMaker training plans in the Amazon SageMaker AI Developer Guide.",
+ "text_kind": "full",
+ "content_hash": "01db8aa9c2610441",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.training",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.capacity",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

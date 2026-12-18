@@ -1,0 +1,549 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft says IIS2Bleed HTTP.sys flaw CVE-2026-145705 is now exploited",
+     "summary": "Microsoft warned the out-of-bounds read in HTTP.sys can crash or give remote code execution on IIS servers. Single source (BleepingComputer).",
+     "what": "Microsoft confirmed active exploitation of a patched flaw.",
+     "why": "Internet-facing IIS servers remain exposed if unpatched.",
+     "next": "Patch uptake and public exploit code.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Microsoft",
+      "IIS2Bleed"
+     ],
+     "evidence": [
+      {
+       "item_id": "16149837b78154fc",
+       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Broadcom patches 13 VMware flaws, four critical enabling VM escape",
+     "summary": "Updates cover ESX, vCenter, Workstation, Fusion and Remote Console; top issue CVE-2026-149556 (CVSS 9.3) is an SVGA heap out-of-bounds access. Single source.",
+     "what": "Broadcom released fixes on Thursday.",
+     "why": "VM escape risks host takeover.",
+     "next": "Exploitation reports.",
+     "importance": 3,
+     "event_type": "PATCH_RELEASE",
+     "entities": [
+      "Broadcom",
+      "VMware"
+     ],
+     "evidence": [
+      {
+       "item_id": "892bd56fb5533e90",
+       "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "PHP fixes two critical unauthenticated RCE flaws in Apache mod_php",
+     "summary": "Only servers running PHP as an Apache module under specific configurations are affected; PHP-FPM and CGI are not. Single source.",
+     "what": "PHP released security updates.",
+     "why": "Unauthenticated remote code execution on web servers.",
+     "next": "Patching of mod_php hosts.",
+     "importance": 3,
+     "event_type": "PATCH_RELEASE",
+     "entities": [
+      "PHP",
+      "Apache"
+     ],
+     "evidence": [
+      {
+       "item_id": "53ccede5130ce8b5",
+       "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Citizen Lab: WeChat friend requests could zero-click hack Android accounts",
+     "summary": "Researchers found weaponised friend requests could remotely access WeChat/Weixin on Android, affecting hundreds of millions of users. Single source (Wired).",
+     "what": "Citizen Lab disclosed a zero-click flaw.",
+     "why": "Massive user base exposed to spyware.",
+     "next": "Tencent fix and attribution.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Citizen Lab",
+      "WeChat",
+      "Tencent"
+     ],
+     "evidence": [
+      {
+       "item_id": "c17a2243a6df78e1",
+       "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+       "source": "Wired"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "DOJ emergency alert system breached via NemesIIS in AI-assisted attack",
+     "summary": "Hackers copied databases with employee phone numbers and texts from a legacy DOJ system; DOJ took it offline saying it was being retired. NemesIIS is CVE-2026-142748, unauthenticated ASP.NET IIS RCE.",
+     "what": "DOJ confirmed the intrusion.",
+     "why": "Federal agency hit by the same flaw behind a wider wave.",
+     "next": "DOJ investigation findings.",
+     "importance": 4,
+     "event_type": "BREACH",
+     "entities": [
+      "US Department of Justice",
+      "NemesIIS"
+     ],
+     "evidence": [
+      {
+       "item_id": "9fa8a75a384ef94d",
+       "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "02cc7869213cb1c6",
+       "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS IIS exploitation",
+      "before": "17 Dec: DOJ confirmed breach of emergency comms system via NemesIIS",
+      "today": "Further reporting on stolen data and offline legacy system",
+      "next": "DOJ investigation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Attackers now exploit max-severity SAP NetWeaver auth bypass CVE-2026-120017",
+     "summary": "SAML 2.0 Service Provider flaw lets unprivileged remote attackers log in as other users. Single source.",
+     "what": "Active exploitation reported.",
+     "why": "Enterprise ERP identity impersonation.",
+     "next": "Patching and CISA action.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "SAP"
+     ],
+     "evidence": [
+      {
+       "item_id": "c88985c255f744c8",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "ServiceNow AI Platform critical sandbox escape CVE-2026-138442 exploited",
+     "summary": "ServiceNow detected limited exploitation of an unauthenticated code-execution flaw (CVSS 9.3) and shipped fixes for three flaws. Single source.",
+     "what": "Vendor patched exploited bug.",
+     "why": "Unauthenticated RCE on enterprise instances.",
+     "next": "Wider exploitation.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "ServiceNow"
+     ],
+     "evidence": [
+      {
+       "item_id": "c2b894121577beff",
+       "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "SonicWall warns of exploitation attempts on SMA 1000 auth bypass CVE-2026-152654",
+     "summary": "CVSS 9.8 management API authentication bypass; fixes released. Single source.",
+     "what": "SonicWall issued fixes and warning.",
+     "why": "Edge access appliances are frequent ransomware entry points.",
+     "next": "Confirmed exploitation.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "SonicWall"
+     ],
+     "evidence": [
+      {
+       "item_id": "725df4eb37f79e50",
+       "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NemesIIS exploitation reached ransomware attempt about 22 hours after first signs",
+     "summary": "ThreatLocker's analysis shows roughly 22 hours from first exploitation signs on an IIS server to an encryption attempt; no lateral spread seen in that case. Single source.",
+     "what": "Researchers detailed the attack timeline.",
+     "why": "Short dwell time leaves little patch window.",
+     "next": "More incident reports.",
+     "importance": 3,
+     "event_type": "THREAT_RESEARCH",
+     "entities": [
+      "ThreatLocker",
+      "NemesIIS"
+     ],
+     "evidence": [
+      {
+       "item_id": "ca265c59c926456f",
+       "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "nemesiis",
+      "title": "NemesIIS IIS exploitation",
+      "before": "16 Dec: Microsoft confirmed self-spreading worm exploiting NemesIIS",
+      "today": "Ransomware attempt seen about 22 hours after first exploitation",
+      "next": "More victims disclosed"
+     },
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Redis breach: attackers stole customer database backups via release infrastructure",
+     "summary": "Initial compromise on 13 Dec; next day GitHub tokens were used to add malicious workflows to Redis repositories; credentials exposed. Single source.",
+     "what": "Redis disclosed the incident.",
+     "why": "Supply-chain risk for a widely used database vendor.",
+     "next": "Customer notifications and repo audits.",
+     "importance": 3,
+     "event_type": "BREACH",
+     "entities": [
+      "Redis",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "e4ecb6da9d95a112",
+       "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Poland's Orlen hit by cyberattack, Plock refinery isolated and gas trading halted",
+     "summary": "Spokesperson said the attack was 'likely from the East'; refinery ran in island mode. Single source (Reuters via ET Tech).",
+     "what": "Cyberattack disrupted IT and trading.",
+     "why": "Energy infrastructure targeted amid Russia accusations.",
+     "next": "Attribution, restart timing.",
+     "importance": 3,
+     "event_type": "BREACH",
+     "entities": [
+      "Orlen",
+      "Poland"
+     ],
+     "evidence": [
+      {
+       "item_id": "a45a1796549bb7df",
+       "url": "https://economictimes.indiatimes.com/tech/technology/polands-orlen-hit-by-cyberattack-halts-gas-trading/articleshow/136823019.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Mercor confirms late-November cyberattack; Anthropic and Google paused work",
+     "summary": "Mercor CEO confirmed the second breach this year; Forbes reported Anthropic suspended work and Google paused, with OpenAI affected.",
+     "what": "Mercor acknowledged the incident.",
+     "why": "AI training-data vendor exposure.",
+     "next": "Scope of exposed data.",
+     "importance": 3,
+     "event_type": "BREACH",
+     "entities": [
+      "Mercor",
+      "Anthropic",
+      "Google",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "fc73e1eb666b759d",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/articleshow/136837596.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "f8089d79ea2a6b98",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack/articleshow/136807995.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Australia attack wave: Woolworths disruption continues; Yotpo hits retailers, 10 Victorian health providers breached",
+     "summary": "Guardian tracks Woolworths' online outage and Coles Christmas capacity; ABC reports Yotpo breach hitting Kathmandu, Rip Curl and LSKD, and theft from at least 10 Victorian health providers in two weeks.",
+     "what": "Multiple Australian incidents reported.",
+     "why": "Retail and health sectors under sustained attack.",
+     "next": "Woolworths restoration, regulator response.",
+     "importance": 3,
+     "event_type": "BREACH",
+     "entities": [
+      "Woolworths",
+      "Yotpo",
+      "Coles"
+     ],
+     "evidence": [
+      {
+       "item_id": "96316d26c7ef943e",
+       "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "4c5e9cca601aae8a",
+       "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "ec8c2307df1a630d",
+       "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Woolworths cyberattack",
+      "before": "17 Dec: Woolworths lost A$7bn market value; online shopping out until 2027 peak",
+      "today": "Coles capacity questions, more retailers and health bodies affected",
+      "next": "Recovery timeline"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Germany's BSI sinkholes Keenadu Android backdoor and warns infected users",
+     "summary": "BSI disrupted C2 and uses the malware to show pop-up alerts; alerts do not remove the malware. Single source.",
+     "what": "German agency began victim notification.",
+     "why": "Rare state-run notification of infected devices.",
+     "next": "Disinfection uptake.",
+     "importance": 3,
+     "event_type": "TAKEDOWN",
+     "entities": [
+      "BSI",
+      "Keenadu"
+     ],
+     "evidence": [
+      {
+       "item_id": "3ca778241461d5be",
+       "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Belgian intelligence: mobile spyware targeted two POLITICO journalists",
+     "summary": "A call between a journalist and an EU official was intercepted in March; officials suspect a nondemocratic state or wealthy figure. Single source.",
+     "what": "Belgian officials disclosed the spyware use.",
+     "why": "Targeting of those with EU decision-making knowledge.",
+     "next": "Attribution.",
+     "importance": 3,
+     "event_type": "SPYWARE",
+     "entities": [
+      "Politico",
+      "Belgian intelligence"
+     ],
+     "evidence": [
+      {
+       "item_id": "e4045c4f663db181",
+       "url": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "GhostBroker Android malware carries 133 root exploits via fake investment platform",
+     "summary": "AuroraEx romance-bait scam also spreads iOS malware DarkSwordBroker stealing Keychain and wallet data. Single source.",
+     "what": "New malware strain reported.",
+     "why": "Mass-rooting capability aimed at crypto theft.",
+     "next": "Distribution scale.",
+     "importance": 2,
+     "event_type": "MALWARE",
+     "entities": [
+      "AuroraEx",
+      "GhostBroker"
+     ],
+     "evidence": [
+      {
+       "item_id": "e49371dcb3dae8ba",
+       "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.exploits"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.identity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Booking.com warns third-party ID verification breach exposed identity document data",
+     "summary": "Notifications say unauthorised parties may have accessed personal data submitted in ID verification. Single source.",
+     "what": "Booking.com notified customers.",
+     "why": "Identity documents enable fraud.",
+     "next": "Provider named.",
+     "importance": 3,
+     "event_type": "BREACH",
+     "entities": [
+      "Booking.com"
+     ],
+     "evidence": [
+      {
+       "item_id": "bcd2b6e5002fddf8",
+       "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "BBC: unprecedented hacking surge since November, AI tool supercharging attacks",
+     "summary": "BBC says organisations including UK DWP have been hit since early November in an unprecedented global surge. Single source.",
+     "what": "BBC feature on AI-driven hacking wave.",
+     "why": "Frames the cluster of incidents.",
+     "next": "More victims.",
+     "importance": 3,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "BBC",
+      "DWP"
+     ],
+     "evidence": [
+      {
+       "item_id": "e53cf84bf1adf7cd",
+       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.security-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cisco and OpenAI launch open-source Shirudo runtime protection for Linux",
+     "summary": "Signed 'Shields' block behaviour a vulnerability needs until patch is applied. Single source.",
+     "what": "Launch of Shirudo.",
+     "why": "Narrows gap between AI-speed exploitation and patch rollout.",
+     "next": "Adoption.",
+     "importance": 3,
+     "event_type": "PRODUCT_LAUNCH",
+     "entities": [
+      "Cisco",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "146b63cca5ccfc6b",
+       "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Carney urges Canadians to prepare for AI cyberattacks as government issues disruption guidance",
+     "summary": "Carney warned urban centres could be shut off and defended public guidance on preparing for digital disruptions. Single source.",
+     "what": "PM comments after guidance release.",
+     "why": "Governments normalising preparedness advice.",
+     "next": "Guidance details.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Mark Carney",
+      "Canada"
+     ],
+     "evidence": [
+      {
+       "item_id": "1948868cf74f5787",
+       "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "cyber-preparedness-advisories",
+      "title": "Household cyber preparedness advisories",
+      "before": "17 Dec: New Zealand issued first cyber advisory urging stockpiles of food and cash",
+      "today": "Canada's PM urges preparedness for AI cyberattacks",
+      "next": "Other governments' guidance"
+     },
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "DOJ investigation into NemesIIS breach",
+  "Woolworths online recovery before Christmas"
+ ]
+}

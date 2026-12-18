@@ -1,0 +1,357 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI-written elliptic-curve attack algorithm published; author says it is impractical",
+     "summary": "Tsinghua's Kaiyi Zhang released an algorithm he says is mostly AI-generated and unchecked; by his estimate it cannot beat existing attacks on real keys. Single source; a web search did not confirm it.",
+     "what": "Paper on breaking ECC went public this week.",
+     "why": "Ethereum Foundation has already put post-quantum security first on its roadmap.",
+     "next": "Human verification of the claims.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Kaiyi Zhang",
+      "Tsinghua University",
+      "Ethereum Foundation"
+     ],
+     "evidence": [
+      {
+       "item_id": "4c187f11e1840e05",
+       "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Crypto and quantum risk",
+      "before": "14 Dec: DWF Labs invested $2.5m in QMS Network, a hybrid post-quantum blockchain",
+      "today": "AI-generated ECC attack goes public but stays impractical; Ethereum prioritises post-quantum work",
+      "next": "Expert checking of the algorithm"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Peter Shor joins QuSecure advisory board as NSA CNSA 2.0 deadline nears",
+     "summary": "QuSecure appointed Shor to advise on cryptanalysis and error correction; CNSA 2.0 requirements for new national security system acquisitions apply from 1 January 2027.",
+     "what": "Press-release appointment.",
+     "why": "Signals PQC migration pressure ahead of the January date.",
+     "next": "CNSA 2.0 start on 1 Jan 2027.",
+     "importance": 2,
+     "event_type": "PERSONNEL_OR_ORGANIZATION",
+     "entities": [
+      "Peter Shor",
+      "QuSecure",
+      "NSA"
+     ],
+     "evidence": [
+      {
+       "item_id": "2954dd6c6a172bcd",
+       "url": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "quantum-computing.algorithms"
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "3+1D Z2 lattice gauge theory simulated on 96 link qubits of Quantinuum Helios",
+     "summary": "Preprint simulates real-time dynamics on a 4x4x2 periodic lattice, advancing beyond 1+1D and 2+1D simulations.",
+     "what": "arXiv preprint.",
+     "why": "Largest-dimension lattice gauge dynamics on trapped-ion hardware reported here.",
+     "next": "Peer review and follow-on experiments.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Quantinuum",
+      "Helios"
+     ],
+     "evidence": [
+      {
+       "item_id": "1c0b0afd4b29211f",
+       "url": "https://arxiv.org/abs/2612.25299",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ground states of the transverse-field Ising model prepared in L/2 VQCS layers",
+     "summary": "Proves the weak form of a conjecture by Ho and Hsieh using quantum signal processing.",
+     "what": "arXiv theory result.",
+     "why": "Bounds ansatz depth.",
+     "next": "Peer review.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Ho",
+      "Hsieh"
+     ],
+     "evidence": [
+      {
+       "item_id": "0c004f31b9158978",
+       "url": "https://arxiv.org/abs/2612.25459",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "quantum-computing.algorithms"
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Framework learns and mitigates non-Markovian noise in quantum processors",
+     "summary": "Extends a generalized Pauli-Lindblad model with quasistatic fluctuators such as two-level systems and leakage.",
+     "what": "arXiv preprint.",
+     "why": "Markovian assumptions limit benchmarking and mitigation.",
+     "next": "Hardware validation.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "0c39b40387fe96b3",
+       "url": "https://arxiv.org/abs/2612.25327",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum query complexity advances for weighted triangles and minimum-weight cycles",
+     "summary": "One paper gets O(n^5/4) queries for deciding whether a triangle has weight at most t; the other improves on the known O~(n^7/4) for minimum-weight cycles.",
+     "what": "Two arXiv preprints.",
+     "why": "Tightens quantum graph-algorithm bounds.",
+     "next": "Lower-bound work.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "c4beff4d65cc82d2",
+       "url": "https://arxiv.org/abs/2612.25266",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "e8c1b5f8cd38636c",
+       "url": "https://arxiv.org/abs/2612.25279",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Fractional IQP circuits studied as a continuous generalization",
+     "summary": "Replaces the Hadamard transform with fractional orders and examines hardness and classical estimation properties.",
+     "what": "arXiv preprint.",
+     "why": "Tests the limits of IQP sampling hardness.",
+     "next": "Follow-ups.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "IQP"
+     ],
+     "evidence": [
+      {
+       "item_id": "ca281263a1c84607",
+       "url": "https://arxiv.org/abs/2612.25409",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Shuttling compiler supports dynamic programs on QCCD trapped-ion architectures",
+     "summary": "Existing compilers target static circuits; this work handles branches and loops needed for fault tolerance.",
+     "what": "arXiv preprint.",
+     "why": "Mid-circuit control flow decides ion transport.",
+     "next": "Benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "QCCD"
+     ],
+     "evidence": [
+      {
+       "item_id": "387dc826f1a89039",
+       "url": "https://arxiv.org/abs/2612.25317",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Integrated PPLN micro-ring source makes telecom entangled photon pairs",
+     "summary": "Thin-film lithium niobate racetrack resonator interfaced with fibre aimed at field-deployable quantum networks.",
+     "what": "arXiv preprint.",
+     "why": "Robust integrated sources are needed for real networks.",
+     "next": "Deployment tests.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "PPLN"
+     ],
+     "evidence": [
+      {
+       "item_id": "d888d328443433e5",
+       "url": "https://arxiv.org/abs/2612.25427",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Moth runs quantum-assisted Go on Quantinuum Helios and IBM Nighthawk r2",
+     "summary": "On 81 qubits and 2,464 two-qubit operations Helios reproduced a classical board-influence map within 2.5 percentage points per position; Tom's Hardware also covered the MothGo web game.",
+     "what": "Moth launched a public quantum-powered Go experience.",
+     "why": "Aims for an accessible public benchmark ten years after AlphaGo.",
+     "next": "Public uptake.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Moth",
+      "Quantinuum",
+      "IBM"
+     ],
+     "evidence": [
+      {
+       "item_id": "702ee6dde4d8531b",
+       "url": "https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/",
+       "source": "The Quantum Insider"
+      },
+      {
+       "item_id": "359c5aaf03b2ce7e",
+       "url": "https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "quantum-computing.research"
+    },
+    {
+     "headline": "Quantum FinOps defined using billing data from 250 jobs on IBM Fez, IQM Garnet and others",
+     "summary": "Paper tests whether cloud FinOps assumptions hold for usage-priced quantum access.",
+     "what": "arXiv preprint.",
+     "why": "Cost governance for quantum cloud use.",
+     "next": "Industry uptake.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "IBM",
+      "IQM"
+     ],
+     "evidence": [
+      {
+       "item_id": "bb928d68653a85e1",
+       "url": "https://arxiv.org/abs/2612.25351",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "ATHENA algorithm computes UV/Vis spectra from short quantum circuits",
+     "summary": "Dual-measurement scheme gets excitation energies and transition dipoles together.",
+     "what": "arXiv preprint.",
+     "why": "Targets strongly correlated molecules.",
+     "next": "Hardware demos.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "ATHENA"
+     ],
+     "evidence": [
+      {
+       "item_id": "f3b848bbd42bf1ea",
+       "url": "https://arxiv.org/abs/2612.25298",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.government-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Megazone Cloud and Singularity Quantum plan quantum test infrastructure in South Korea",
+     "summary": "MoU covers QPUs, emulators, pilots in manufacturing, finance and pharma, and government demonstration programmes.",
+     "what": "Memorandum signed.",
+     "why": "Early Korean quantum test bed.",
+     "next": "Pilot projects.",
+     "importance": 2,
+     "event_type": "PARTNERSHIP_OR_DEAL",
+     "entities": [
+      "Megazone Cloud",
+      "Singularity Quantum"
+     ],
+     "evidence": [
+      {
+       "item_id": "c486eec0e3a7d426",
+       "url": "https://thequantuminsider.com/2026/12/17/megazone-cloud-singularity-quantum-computing-mou/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "quantum-computing.algorithms"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "CNSA 2.0 requirements take effect 1 Jan 2027"
+ ]
+}

@@ -1,0 +1,760 @@
+{
+ "instructions": "For each item choose up to 2 micro-topic ids from `micro_topics` that the item is materially about, or [] to drop it (sport, celebrity, crime blotter, lifestyle, local trivia, duplicates). `guess` is only the source's hint. Output JSON: {\"<item id>\": [\"<micro-topic id>\", ...], ...} for every item.",
+ "micro_topics": {
+  "artificial-intelligence.foundation-models": "foundation models",
+  "artificial-intelligence.llms": "LLMs",
+  "artificial-intelligence.multimodal-ai": "multimodal AI",
+  "artificial-intelligence.reasoning-models": "reasoning models",
+  "artificial-intelligence.ai-agents": "AI agents",
+  "artificial-intelligence.agentic-workflows": "agentic workflows",
+  "artificial-intelligence.coding-models": "coding models",
+  "artificial-intelligence.rag": "RAG",
+  "artificial-intelligence.embeddings": "embeddings",
+  "artificial-intelligence.training": "training",
+  "artificial-intelligence.inference": "inference",
+  "artificial-intelligence.fine-tuning": "fine-tuning",
+  "artificial-intelligence.ai-infrastructure": "AI infrastructure",
+  "artificial-intelligence.ai-tooling": "AI tooling",
+  "artificial-intelligence.open-source-ai": "open-source AI",
+  "artificial-intelligence.enterprise-ai": "enterprise AI",
+  "artificial-intelligence.ai-applications": "AI applications",
+  "artificial-intelligence.ai-research": "AI research",
+  "artificial-intelligence.ai-safety-alignment": "AI safety / alignment",
+  "artificial-intelligence.ai-evaluation": "AI evaluation",
+  "artificial-intelligence.ai-regulation": "AI regulation",
+  "artificial-intelligence.ai-startups": "AI startups",
+  "software-engineering.programming-languages": "programming languages",
+  "software-engineering.frameworks": "frameworks",
+  "software-engineering.ide-and-developer-tools": "IDE and developer tools",
+  "software-engineering.apis": "APIs",
+  "software-engineering.sdks": "SDKs",
+  "software-engineering.backend": "backend",
+  "software-engineering.frontend": "frontend",
+  "software-engineering.databases": "databases",
+  "software-engineering.architecture": "architecture",
+  "software-engineering.devops": "DevOps",
+  "software-engineering.ci-cd": "CI/CD",
+  "software-engineering.testing": "testing",
+  "software-engineering.observability": "observability",
+  "software-engineering.cloud-infrastructure": "cloud / infrastructure",
+  "software-engineering.open-source-releases": "open-source releases",
+  "github-open-source.repositories": "repositories",
+  "github-open-source.model-tooling": "model tooling",
+  "github-open-source.agent-frameworks": "agent frameworks",
+  "github-open-source.mcp": "MCP",
+  "github-open-source.developer-tools": "developer tools",
+  "github-open-source.inference-serving": "inference / serving",
+  "github-open-source.libraries": "libraries",
+  "github-open-source.adoption": "adoption",
+  "github-open-source.high-impact-projects": "high-impact projects",
+  "github-open-source.releases": "releases",
+  "github-open-source.maintainers": "maintainers",
+  "quantum-computing.hardware": "hardware",
+  "quantum-computing.processors": "processors",
+  "quantum-computing.algorithms": "algorithms",
+  "quantum-computing.error-correction": "error correction",
+  "quantum-computing.networking": "networking",
+  "quantum-computing.cryptography": "cryptography",
+  "quantum-computing.research": "research",
+  "quantum-computing.government-programs": "government programs",
+  "quantum-computing.applications": "applications",
+  "space.launches": "launches",
+  "space.rockets": "rockets",
+  "space.spacecraft": "spacecraft",
+  "space.satellites": "satellites",
+  "space.missions": "missions",
+  "space.earth-observation": "Earth observation",
+  "space.lunar-programs": "lunar programs",
+  "space.mars-deep-space": "Mars / deep space",
+  "space.exploration": "exploration",
+  "space.commercial-space": "commercial space",
+  "space.space-infrastructure": "space infrastructure",
+  "space.space-policy": "space policy",
+  "defence.procurement": "procurement",
+  "defence.military-technology": "military technology",
+  "defence.drones": "drones",
+  "defence.missiles": "missiles",
+  "defence.air-defence": "air defence",
+  "defence.naval-systems": "naval systems",
+  "defence.electronic-warfare": "electronic warfare",
+  "defence.cyber-warfare": "cyber warfare",
+  "defence.military-ai": "military AI",
+  "defence.defence-policy": "defence policy",
+  "defence.strategic-capabilities": "strategic capabilities",
+  "cybersecurity.cves": "CVEs",
+  "cybersecurity.vulnerabilities": "vulnerabilities",
+  "cybersecurity.exploits": "exploits",
+  "cybersecurity.breaches": "breaches",
+  "cybersecurity.ransomware": "ransomware",
+  "cybersecurity.malware": "malware",
+  "cybersecurity.threat-actors": "threat actors",
+  "cybersecurity.campaigns": "campaigns",
+  "cybersecurity.identity": "identity",
+  "cybersecurity.cloud-security": "cloud security",
+  "cybersecurity.application-security": "application security",
+  "cybersecurity.ai-security": "AI security",
+  "cybersecurity.security-tools": "security tools",
+  "cybersecurity.national-cybersecurity-policy": "national cybersecurity policy",
+  "semiconductor-industry.chip-design": "chip design",
+  "semiconductor-industry.fabs": "fabs",
+  "semiconductor-industry.foundries": "foundries",
+  "semiconductor-industry.gpus": "GPUs",
+  "semiconductor-industry.cpus": "CPUs",
+  "semiconductor-industry.accelerators": "accelerators",
+  "semiconductor-industry.memory": "memory",
+  "semiconductor-industry.hbm": "HBM",
+  "semiconductor-industry.manufacturing-equipment": "manufacturing equipment",
+  "semiconductor-industry.packaging": "packaging",
+  "semiconductor-industry.process-nodes": "process nodes",
+  "semiconductor-industry.export-controls": "export controls",
+  "semiconductor-industry.supply-chains": "supply chains",
+  "semiconductor-industry.capacity": "capacity",
+  "startups-venture-capital.funding": "funding",
+  "startups-venture-capital.seed-series-rounds": "seed / Series rounds",
+  "startups-venture-capital.vc-activity": "VC activity",
+  "startups-venture-capital.acquisitions": "acquisitions",
+  "startups-venture-capital.ipos": "IPOs",
+  "startups-venture-capital.accelerators": "accelerators",
+  "startups-venture-capital.valuation": "valuation",
+  "startups-venture-capital.exits": "exits",
+  "startups-venture-capital.launches": "launches",
+  "startups-venture-capital.failures": "failures",
+  "government-policy.regulation": "regulation",
+  "government-policy.legislation": "legislation",
+  "government-policy.ministries": "ministries",
+  "government-policy.digital-policy": "digital policy",
+  "government-policy.ai-policy": "AI policy",
+  "government-policy.semiconductor-policy": "semiconductor policy",
+  "government-policy.industrial-policy": "industrial policy",
+  "government-policy.subsidies": "subsidies",
+  "government-policy.grants": "grants",
+  "government-policy.tenders": "tenders",
+  "government-policy.implementation": "implementation",
+  "regional-subnational-government.state-provincial-policy": "state/provincial policy",
+  "regional-subnational-government.incentives": "incentives",
+  "regional-subnational-government.industrial-parks": "industrial parks",
+  "regional-subnational-government.infrastructure": "infrastructure",
+  "regional-subnational-government.local-regulation": "local regulation",
+  "regional-subnational-government.regional-investment": "regional investment",
+  "regional-subnational-government.regional-technology-policy": "regional technology policy",
+  "geopolitics.bilateral-relations": "bilateral relations",
+  "geopolitics.alliances": "alliances",
+  "geopolitics.sanctions": "sanctions",
+  "geopolitics.wars-conflicts": "wars/conflicts",
+  "geopolitics.diplomacy": "diplomacy",
+  "geopolitics.trade": "trade",
+  "geopolitics.technology-restrictions": "technology restrictions",
+  "geopolitics.strategic-supply-chains": "strategic supply chains",
+  "geopolitics.strategic-competition": "strategic competition",
+  "geopolitics.regional-blocs": "regional blocs",
+  "energy.oil": "oil",
+  "energy.gas": "gas",
+  "energy.electricity": "electricity",
+  "energy.renewables": "renewables",
+  "energy.nuclear": "nuclear",
+  "energy.batteries": "batteries",
+  "energy.grids": "grids",
+  "energy.energy-companies": "energy companies",
+  "energy.energy-markets": "energy markets",
+  "energy.production": "production",
+  "energy.energy-transition": "energy transition",
+  "energy.energy-security": "energy security",
+  "shipping-logistics.ports": "ports",
+  "shipping-logistics.shipping-lines": "shipping lines",
+  "shipping-logistics.freight": "freight",
+  "shipping-logistics.logistics-infrastructure": "logistics infrastructure",
+  "shipping-logistics.chokepoints": "chokepoints",
+  "shipping-logistics.maritime-trade": "maritime trade",
+  "shipping-logistics.container-rates": "container rates",
+  "shipping-logistics.disruptions": "disruptions",
+  "shipping-logistics.resilience": "resilience",
+  "manufacturing-industrial-policy.factories": "factories",
+  "manufacturing-industrial-policy.industrial-corridors": "industrial corridors",
+  "manufacturing-industrial-policy.incentives": "incentives",
+  "manufacturing-industrial-policy.reshoring": "reshoring",
+  "manufacturing-industrial-policy.localization": "localization",
+  "manufacturing-industrial-policy.capacity": "capacity",
+  "manufacturing-industrial-policy.exports": "exports",
+  "manufacturing-industrial-policy.industrial-strategy": "industrial strategy",
+  "leaders-people.executives": "executives",
+  "leaders-people.founders": "founders",
+  "leaders-people.researchers": "researchers",
+  "leaders-people.government-leaders": "government leaders",
+  "leaders-people.appointments": "appointments",
+  "leaders-people.departures": "departures",
+  "leaders-people.statements": "statements",
+  "leaders-people.strategic-decisions": "strategic decisions",
+  "technology-companies.product-launches": "product launches",
+  "technology-companies.strategy": "strategy",
+  "technology-companies.acquisitions": "acquisitions",
+  "technology-companies.partnerships": "partnerships",
+  "technology-companies.earnings": "earnings",
+  "technology-companies.infrastructure": "infrastructure",
+  "technology-companies.platform-changes": "platform changes",
+  "technology-companies.corporate-ai-technology-strategy": "corporate AI / technology strategy",
+  "conferences.google-i-o": "Google I/O",
+  "conferences.gtc": "GTC",
+  "conferences.wwdc": "WWDC",
+  "conferences.neurips": "NeurIPS",
+  "conferences.icml": "ICML",
+  "conferences.cvpr": "CVPR",
+  "conferences.major-industry-events": "major industry events",
+  "conferences.keynotes": "keynotes",
+  "research.ai-research": "AI research",
+  "research.computer-science": "computer science",
+  "research.medicine": "medicine",
+  "research.economics": "economics",
+  "research.physics": "physics",
+  "research.climate": "climate",
+  "research.engineering": "engineering",
+  "research.breakthroughs": "breakthroughs",
+  "research.preprints": "preprints",
+  "research.peer-reviewed-papers": "peer-reviewed papers",
+  "opportunities.grants": "grants",
+  "opportunities.tenders": "tenders",
+  "opportunities.scholarships": "scholarships",
+  "opportunities.fellowships": "fellowships",
+  "opportunities.accelerators": "accelerators",
+  "opportunities.hackathons": "hackathons",
+  "opportunities.funding-programs": "funding programs",
+  "opportunities.government-schemes": "government schemes",
+  "opportunities.calls-for-participation": "calls for participation",
+  "finance.central-banks": "central banks",
+  "finance.interest-rates": "interest rates",
+  "finance.inflation": "inflation",
+  "finance.gdp": "GDP",
+  "finance.employment": "employment",
+  "finance.equities": "equities",
+  "finance.bonds": "bonds",
+  "finance.currencies": "currencies",
+  "finance.commodities": "commodities",
+  "finance.banking": "banking",
+  "finance.credit": "credit",
+  "finance.asset-managers": "asset managers",
+  "finance.macroeconomics": "macroeconomics",
+  "sports.cricket": "cricket",
+  "sports.football": "football",
+  "sports.chess": "chess",
+  "sports.tennis-golf": "tennis and golf",
+  "sports.olympics-athletics": "Olympics and athletics",
+  "sports.motorsport": "motorsport",
+  "disasters-public-safety.accidents-disasters": "accidents and disasters",
+  "disasters-public-safety.crime-justice": "crime and justice",
+  "disasters-public-safety.public-health": "public health",
+  "disasters-public-safety.weather-climate-events": "weather and climate events",
+  "national-politics.elections-campaigns": "elections and campaigns",
+  "national-politics.opposition-parties": "opposition and party politics",
+  "national-politics.prime-ministers-cabinet": "prime ministers and cabinet"
+ },
+ "items": [
+  {
+   "id": "01e3cb4434992eb6",
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "source": "BBC Business",
+   "guess": [
+    "finance",
+    "energy"
+   ],
+   "snippet": "Amazon versus Walmart – the race for faster delivery - Published I'm waiting for a delivery of novelty holiday socks. Having compared Amazon and Walmart's websites to see which could deliver it fastest, Amazon has come out ahead – largely b"
+  },
+  {
+   "id": "4d8bb0f52ba8242c",
+   "title": "Why some cyclists run red lights - and what could stop them",
+   "source": "BBC Business",
+   "guess": [
+    "finance",
+    "energy"
+   ],
+   "snippet": "It's 08:00 on a Tuesday morning, where the Upper Tooting Road meets a side street, Ansell Road, in south London. For the past four years, this junction has been named by the London Cycling Campaign as the most dangerous in the capital for c"
+  },
+  {
+   "id": "64266cffc67731f8",
+   "title": "RBI imposes monetary penalty on Sai Sanjivani Co-operative Bank Ltd",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "The Reserve Bank of India (RBI) has, by an order dated December 09, 2026, imposed a monetary penalty of ₹6.00 lakh (Rupees Six Lakh only) on Sai Sanjivani Co-operative Bank Ltd. (the bank) for contravention of provisions of Sections 20(1) a"
+  },
+  {
+   "id": "87011ba951ef15a2",
+   "title": "Governor’s Interaction with MSMEs and Banks",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "On the eve of the 626th Central Board Meeting of the Reserve Bank of India, Governor Shri Sanjay Malhotra interacted with MSME entrepreneurs and senior officials of banks in Shillong to understand their perspectives on access to finance and"
+  },
+  {
+   "id": "acb018644aa72fb4",
+   "title": "Result of Underwriting Auction conducted on December 18, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "In the underwriting auction conducted on December 18, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government securities, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Pri"
+  },
+  {
+   "id": "01c8e683f413a466",
+   "title": "US State Department rejects Beijing account of Trump’s Taiwan remarks as ‘inaccurate’",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "US State Department rejects Beijing account of Trump’s Taiwan remarks as ‘inaccurate’ Official breaks two-day silence to affirm Washington remains committed to one-China policy, contradicting Chinese foreign ministry Nearly 48 hours after P"
+  },
+  {
+   "id": "045996ade4957ec1",
+   "title": "Woman accused of antisemitic comment on netball court pleads not guilty",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Jody Scarcella subject to 'public hearing on the court' over alleged antisemitic remarks In short: A court has heard of the heated scenes and \"finger pointing\" after a woman allegedly made antisemitic remarks at a junior netball game in May"
+  },
+  {
+   "id": "072119a49d29b60d",
+   "title": "Vietnam fast-tracks airport near Hanoi for APEC leaders",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "HO CHI MINH CITY -- Vietnam is fast-tracking an airport outside Hanoi for Asia-Pacific Economic Cooperation forum meetings in 2027, as well as for a logistics boost at an electronics factory hub. Project also aims to boost Bac Ninh, Samsung"
+  },
+  {
+   "id": "0c34519d4ae7fb9e",
+   "title": "Woman's 'shiny scales' snake surprise in city rooftop garden",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "In short: An Adelaide woman was surprised to find a snake on her rooftop garden while watering her plants. She was contacted by a family who believe it might be their pet, but the snake has since disappeared. What's next? A snake expert sai"
+  },
+  {
+   "id": "1326559ef5801f1d",
+   "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Argentinian court eases house arrest conditions for ex-President Kirchner The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact. An Argentinian appeals court has ordered the re"
+  },
+  {
+   "id": "26864e031804252a",
+   "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The federal opposition has criticised several aspects of the royal commission into antisemitism as “not good enough”, including that no recommendations specifically addressed Islamic extremism and that it did not take a tougher approach to "
+  },
+  {
+   "id": "26ce57b3300ea48a",
+   "title": "China’s brain-computer interface gains put it ahead in tech race",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Developments in brain-computer interfaces this year have improved lives in China and cemented its leadership in the emerging technology. Patients began receiving NEO, the world’s first brain implant approved for commercial use. Another devi"
+  },
+  {
+   "id": "33b89478ef23a58f",
+   "title": "US set to wall off market from Chinese cars as analysts warn of pitfalls",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "HONG KONG -- When Ethan Robertson, an American car influencer based in Shanghai, began introducing Chinese cars to English-speaking YouTube audiences in 2020, he had little idea his side project would coincide with the meteoric rise of Chin"
+  },
+  {
+   "id": "393a0acd11b13e14",
+   "title": "Canberra drivers 'panicked' as licence suspensions, fines falsely issued",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "ACT government apologises for incorrectly issuing fines, licence suspensions to more than 100 drivers More than 100 ACT motorists have been incorrectly issued licence suspensions and traffic infringement notices. Access Canberra has apologi"
+  },
+  {
+   "id": "3f6d2e3a99fe7125",
+   "title": "Man accused of helping Dezi Freeman again denied bail",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Man accused of helping Dezi Freeman denied bail a second time In short Mark Anthony Mahony, 66, is charged with attempting to pervert the course of justice by providing accommodation to police killer Dezi Freeman while he was on the run. Th"
+  },
+  {
+   "id": "460e07b557bc5b4a",
+   "title": "Republicans defy Trump and override veto to release Epstein files",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Republicans defy Trump and override veto to release Epstein files NewsFeed Republicans defy Trump and override veto to release Epstein files Republican lawmakers have joined Democrats to override Donald Trump’s veto of a law forcing the rel"
+  },
+  {
+   "id": "4714d82d9bdef996",
+   "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling Unpaid wages and job losses expose the human cost of Zimbabwe’s diamond crisis. Harare, Zimbabwe – Zimbabwe’s diamond industry is facing mounting difficulties, with unp"
+  },
+  {
+   "id": "48e66eda3dd5bcb7",
+   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "Tragedy of a social media moderator in Spain and her family's fight for justice - Published In 2022, Inés Mendoza moved from her native France to Barcelona, where she started working as a content moderator for social media company Meta. A h"
+  },
+  {
+   "id": "4cabaffc6a105ddf",
+   "title": "Jewish leaders say disagreement isn't 'licence to demonise Jews'",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Australia's Jewish leaders react to findings of antisemitism, social cohesion royal commission In short: Australia's Jewish leaders have reacted to the Royal Commission on Antisemitism and Social Cohesion's final report which was released t"
+  },
+  {
+   "id": "519db907d707d642",
+   "title": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights From Xi and Takaichi’s rare encounter at G20 to Hong Kong billionaire Eric Fok’s wedding, here are top stories from SCMP’s recent reporting "
+  },
+  {
+   "id": "6cf63f30032d16e1",
+   "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any "
+  },
+  {
+   "id": "708e676ee67f549d",
+   "title": "New Victorian MP accused of grooming teenager",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Police are investigating an allegation that a newly elected Liberal MP sexually assaulted a teenager 15 years ago. The MP is accused of trying to kiss the teenager when he was a leader of a youth organisation, and there are also allegations"
+  },
+  {
+   "id": "74b9b2522bd10c14",
+   "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity Maduro’s lawyer, Barry Pollack, argued on Thursday that Venezuela had not withdrawn his client’s immunity. Ousted Venezuelan President Nicolas Maduro and his wife, "
+  },
+  {
+   "id": "8b44b23f112fe96d",
+   "title": "Indigenous anti-logging activist not punished for 'principled' protest",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "No conviction recorded for Indigenous activist Ruth Langford over Tasmanian protest In short: Ruth Langford, also known as Tipruthanna, will have to pay just $82 in court costs after no conviction was recorded for trespass in a Tasmanian lo"
+  },
+  {
+   "id": "8f4b6a8bb2b7ecae",
+   "title": "Coroner refers balcony fall death to unsolved homicide squad",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The death of a man, who fell from a unit block balcony in 2021. has been referred to the NSW Police unsolved homicide team. Steven Rausch was found dead in a garden bed below his unit on May 4, 2021. What's next? The NSW Police unsolved hom"
+  },
+  {
+   "id": "96316d26c7ef943e",
+   "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any "
+  },
+  {
+   "id": "a79d4a37b7bc04f9",
+   "title": "Thailand's CP faces additional conditions for virtual bank license",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "BANGKOK -- A planned Thai virtual bank venture led by Charoen Pokphand (CP) Group must meet additional requirements to obtain a license to operate, the country's central bank said, after the conglomerate failed to restructure its businesses"
+  },
+  {
+   "id": "ac88cdf95f3c729d",
+   "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any "
+  },
+  {
+   "id": "ace30cae40137ca2",
+   "title": "Israelis block roads in violent anti-government protests",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Israelis block roads in violent anti-government protests NewsFeed Israelis block roads in violent anti-government protests Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem, a"
+  },
+  {
+   "id": "b491bf629f59572d",
+   "title": "$10 bandage helped save four-year-old's life after snake bite",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Mum's pleas for snake awareness after four-year-old son bitten in Gunning garage In short: Haylee Laidely's son was bitten by a tiger snake on their property in the New South Wales Southern Tablelands. Ms Laidely had seen a demonstration of"
+  },
+  {
+   "id": "bae9ed1ca5bf535b",
+   "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A woman is recovering in hospital after being bitten by a crocodile at Fitzroy Island, in what the tourism industry says is the first recorded incident at the popular destination. The woman was bitten by a juvenile saltwater crocodile while"
+  },
+  {
+   "id": "c33d21d09fb714a1",
+   "title": "Site of controversial proposed abalone farm in Victoria to be sold",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Yumbah Aquaculture to sell land earmarked for abalone farm after lengthy battle In short: A 45.5-hectare parcel of land that has been the topic of debate for 10 years will be sold. Yumbah Aquaculture says the Nyamat Abalone farm is \"no long"
+  },
+  {
+   "id": "c3576f5633a91e65",
+   "title": "Blue dye found in place of unapproved peptide in TGA testing",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "TGA warns of 'serious complications' from use of unapproved peptides An unapproved peptide containing nearly seven times the labelled amount and another containing only blue-coloured dye, has prompted an urgent warning from the medicines re"
+  },
+  {
+   "id": "d81a87094d40ec51",
+   "title": "POLITICO’s festive roundtable: Europe’s budget baubles and New Year’s resolutions",
+   "source": "Politico Europe",
+   "guess": [
+    "government-policy",
+    "geopolitics"
+   ],
+   "snippet": "Listen on It’s not the Christmas present that EU leaders had hoped for. A canceled summit meant to agree on a new long-term budget has left Brussels and the capitals in limbo. As crucial elections in France, Italy and Poland come into view,"
+  },
+  {
+   "id": "dace14ed05854e9e",
+   "title": "Victoria police investigating new Liberal MP over allegations he groomed a teenager",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Victoria police are investigating allegations a newly elected Victorian Liberal MP groomed a teenager. The allegations, first reported by the Herald Sun, relate to a complainant who was a teenager at the time and date back almost two decade"
+  },
+  {
+   "id": "dbc4bdc1cae3b460",
+   "title": "US lawmaker warns American AI giants need to be regulated as much as China",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "US lawmaker warns American AI giants need to be regulated as much as China Chris Van Hollen claims AI firms in US should not be allowed to ‘call the shots’ when it comes to making policy choices on new guard rails Competition with China sho"
+  },
+  {
+   "id": "e47954f9dd7a1f33",
+   "title": "Through the Lens: The Year in Asia, January to June",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Our photographers and editors have captured the moments that defined Asia in 2026. From inspiring achievements to tragic events, these images tell the stories of a remarkable year. Through photography, Nikkei Asia looks back at the events t"
+  },
+  {
+   "id": "eab909284076446c",
+   "title": "V'landys intervenes to end Wests Tigers boardroom stoush",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The NRL has taken two spots on the Wests Tigers board after 12 months of infighting. It gives the league control from the Holman Barnes Group, which has run the club in recent years. What's next? The NRL will have two places on the six-pers"
+  },
+  {
+   "id": "ef4eef07b6a98da5",
+   "title": "'Time running out' as China bends Taiwan Strait status quo: think tank",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Taiwan tensions 'Time running out' as China bends Taiwan Strait status quo: think tank Pushing back 'not a futile exercise' for major countries, London-based CSRI says People dine near a TV screen showing a news report on operations around "
+  },
+  {
+   "id": "f36c1cb089fa9da5",
+   "title": "Former Brisbane doctor charged with sexually assaulting 46 women",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Former Brisbane doctor Stan Theodoros charged with 172 additional historical sexual assault offences A Brisbane former doctor has been hit with a further 172 charges of sexual assault of women aged in their mid-teens to 40s between 1979 and"
+  },
+  {
+   "id": "fe1250783775f906",
+   "title": "South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "International relations South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks Seoul moves ahead with $350bn US investment pledge under tariff deal South Korean President Lee Jae Myung and U.S. President Donald Trump agr"
+  },
+  {
+   "id": "0e7dd37f918d17f5",
+   "title": "Mathocalypse Tracker",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "This tracker acts as an updating version of Quantifying the mathocalypse. It lists the 100 most-studied open problems in mathematics as of January 2026 and records which have been solved since. The list. Problems are ranked by the number of"
+  },
+  {
+   "id": "174b9762978ab635",
+   "title": "The Hacker News community in your city",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "by @borisfyi Meet the Hacker News community in your city. Click the iconson the map to list hackers from a city. Fill out the form, paste the text below into your HN profile's “about”, then press “Join”. If you do meet in real life and want"
+  },
+  {
+   "id": "a022d5edfb27bdc8",
+   "title": "Π1: Expanding the Horizon of Physical Autonomy",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 78 # Comments: 19"
+  },
+  {
+   "id": "1b18834629e1a908",
+   "title": "Woman murdered, body set on fire at her flat in Bengaluru; toddler rescued",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A 22-year-old woman was allegedly murdered, and her body was set on fire at her rented flat in east Bengaluru’s Hulimavu on Thursday, the police said. Her one-and-a-half-year-old daughter was rescued by neighbours and is out of danger. The "
+  },
+  {
+   "id": "26a7a223ae5e2c47",
+   "title": "Four months after mega stir, students back on Ranchi streets; several detained",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Shubham Tigga is a Correspondent at The Indian Express, presently based in Pune, where he covers the... Read More - Tags: - Hemant Soren Four months after they called off their month-long stir seeking exam reforms, student protesters were b"
+  },
+  {
+   "id": "5fe4640953f3ff17",
+   "title": "Stem cell therapy for autism: What the Supreme Court wants the government to stop, and why? | Explained",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "THE STORY SO FAR: Autism spectrum disorder (ASD) is a neurodevelopmental condition that affects how a person communicates and interacts with others. It can also involve restricted or repetitive patterns of behaviour and interests. Autism is"
+  },
+  {
+   "id": "664e03d81f0d0fc9",
+   "title": "Supreme Court asks Bar Council of India to consider menstrual leave policy for law students",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Supreme Court on Thursday (December 17, 2026) asked the Bar Council of India (BCI) to examine the feasibility of a menstrual leave policy for law students, observing that uniform attendance rules may not always account for the difficult"
+  },
+  {
+   "id": "7cbfae0e4d424afb",
+   "title": "Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memorial",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Union Home Minister Amit Shah will visit Ayodhya on December 23, 2026, to inaugurate the martyrs’ memorial (Hutatma Smarak) on the Ram temple premises, dedicated to those who lost their lives during the Ram Janmabhoomi movement. The Martyrs"
+  },
+  {
+   "id": "b1573ef986de7511",
+   "title": "Avakai Festival in Vijayawada: Cinema, literature and culture take centre stage",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Vijayawada is in the midst of a three-day celebration of cinema, literature and the performing arts as Avakai, the Amaravati Festival of Cinema, Culture and Literature, brings together an engaging line-up of writers, filmmakers, musicians a"
+  },
+  {
+   "id": "d2b24d9ff59a20c4",
+   "title": "Government to explore options to make public spaces in Kozhikode disabled-friendly",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Wheelchairs capable of moving across the sand, access mats, and mobility buggies are some of the new features being explored for differently abled people on the Kozhikode beach as part of the ‘CM Kaaval Mission’, the government initiative t"
+  },
+  {
+   "id": "60c306efca7136af",
+   "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027",
+   "source": "ET Tech",
+   "guess": [
+    "technology-companies",
+    "startups-venture-capital"
+   ],
+   "snippet": "Meta Platforms is planning to launch an enterprise version of its Muse artificial intelligence assistant in the first half of 2027, The Information reported on Thursday, citing an internal memo from Chief Product Officer Chris Cox. The move"
+  },
+  {
+   "id": "7746de6878ba81a6",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "source": "TechCrunch",
+   "guess": [
+    "startups-venture-capital",
+    "technology-companies"
+   ],
+   "snippet": "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise made in spring by releasing a limited public preview of its real-time AI model. People "
+  },
+  {
+   "id": "c049d1cbb01bda46",
+   "title": "New York City approves safety bill regulating Amazon package deliveries",
+   "source": "ET Tech",
+   "guess": [
+    "technology-companies",
+    "startups-venture-capital"
+   ],
+   "snippet": "New York City lawmakers approved new licensing rules in a Thursday vote that target Amazon.com's use of subcontracted package couriers in a move that could upend how the online retailer conducts business in the nation's largest city. Counci"
+  }
+ ]
+}

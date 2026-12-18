@@ -1,0 +1,308 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Lutnick, in combative Senate hearing, says rule will make smuggled chips 'brick' in China",
+     "summary": "In a three-hour Banking Committee hearing Lutnick deflected blame to Bessent and Greer, said smuggled chips went via Dell and Supermicro, expects Alice Huang to be indicted 'very very soon', and announced a rule requiring GPS-like location software that disables chips in China.",
+     "what": "Commerce Secretary testified on Nvidia chip diversion.",
+     "why": "Bipartisan pressure, calls to resign, and a proposed hardware-tracking mandate for export-restricted chips.",
+     "next": "The tracking rule text and Alice Huang indictment.",
+     "importance": 5,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Howard Lutnick",
+      "Nvidia",
+      "Alice Huang",
+      "Senate Banking Committee"
+     ],
+     "evidence": [
+      {
+       "item_id": "a4b671a4dff51c5c",
+       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "923adc32e61dfb08",
+       "url": "https://economictimes.indiatimes.com/tech/technology/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips/articleshow/136838897.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "0cd16d80c160db58",
+       "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "0d65e7b95cfab686",
+       "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
+       "source": "SCMP China"
+      },
+      {
+       "item_id": "8b76c9ab02743720",
+       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "16 Dec: Lutnick under Senate scrutiny over China chip record; hearing Thursday",
+      "today": "Lutnick testified, announced chip-bricking rule, defended Huang",
+      "next": "January public testimony by Nvidia board"
+     },
+     "reclassified_from": "semiconductor-industry.gpus"
+    },
+    {
+     "headline": "Senate Banking leaders ask Nvidia chairman to testify publicly in January on smuggling",
+     "summary": "Chairman Harvey Jones and three board national-security committee members are asked to appear; subpoenas threatened if they decline. Single source (TechCrunch).",
+     "what": "Senators Scott and Warren sent a letter.",
+     "why": "Escalates oversight from Huang to the board.",
+     "next": "Nvidia response; January hearing.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Nvidia",
+      "Harvey Jones",
+      "Tim Scott",
+      "Elizabeth Warren"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa3ea7c82288f40e",
+       "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Huang filing and Nvidia scrutiny",
+      "before": "16 Dec: Huang told House Intelligence Committee of more affairs with foreign nationals",
+      "today": "Senators seek public board testimony",
+      "next": "January hearing"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bessent: H200 is the ceiling for China chip sales, but limit will rise",
+     "summary": "Bessent said the US will not sell China chips beyond Nvidia's H200, expected to rise as newer generations arrive. Single source.",
+     "what": "Treasury Secretary set out policy line.",
+     "why": "Signals ceiling is moving.",
+     "next": "New generation approvals.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Scott Bessent",
+      "Nvidia",
+      "AMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "d326546404865044",
+       "url": "https://economictimes.indiatimes.com/tech/technology/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says/articleshow/136819186.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Chinese firms seek AI compute via US data centres and other routes",
+     "summary": "Tencent and Alibaba looked at renting cutting-edge compute in US data centres; a US rule last month limits overseas data centres' computing power for Chinese customers. Single source.",
+     "what": "Reuters report on workarounds.",
+     "why": "Shows controls driving legal and illegal access routes.",
+     "next": "Rule enforcement.",
+     "importance": 3,
+     "event_type": "INDUSTRY_TREND",
+     "entities": [
+      "Tencent",
+      "Alibaba"
+     ],
+     "evidence": [
+      {
+       "item_id": "eff3d3b942b0df10",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136819356.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Chip stocks surge: Nasdaq +4.1% and SOX +8.6% as Lutnick says Huang unaware of smuggling",
+     "summary": "Nikkei reports US tech rose sharply overnight, lifting Asian shares on Friday, after Lutnick said he did not believe Huang knew of alleged smuggling. Single source.",
+     "what": "Market rebound after hearing.",
+     "why": "Nvidia scandal driving sector swings.",
+     "next": "Friday trading.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "Philadelphia Semiconductor Index"
+     ],
+     "evidence": [
+      {
+       "item_id": "2ddcc354747d96e5",
+       "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks",
+       "source": "Nikkei Asia"
+      },
+      {
+       "item_id": "4f1b388cc8102300",
+       "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Huang filing and Nvidia scrutiny",
+      "before": "16 Dec: Nvidia shares fell to half their record high amid Huang scrutiny",
+      "today": "Sector rebounded sharply on Lutnick's remarks",
+      "next": "Further hearings"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "California police recover over $200M of stolen Nvidia chips; Foxconn unit staff dismissed over Taiwan theft",
+     "summary": "Police stopped trucks in Ontario, CA after a 9 Dec chase, and stopped a third theft; Foxconn says it dismissed staff after a report of nearly 100 chips stolen at Ingrasys in Hsinchu and sold to Hong Kong and China.",
+     "what": "Two separate chip theft cases reported.",
+     "why": "Shows physical theft and diversion of AI hardware.",
+     "next": "Investigations into links between thefts.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Nvidia",
+      "Foxconn",
+      "Ingrasys"
+     ],
+     "evidence": [
+      {
+       "item_id": "786199712a074f50",
+       "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "a794acb2f466562d",
+       "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "b2383922309b5843",
+       "url": "https://economictimes.indiatimes.com/tech/technology/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-in-taiwan/articleshow/136824812.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "New York attorney general subpoenaed Nvidia in mid-November over Huang activities",
+     "summary": "Civil investigation, early stage, seeks what Nvidia knew and any communications with the Trump administration. Single source (WSJ via ET Tech).",
+     "what": "State probe reported.",
+     "why": "Adds state-level legal exposure.",
+     "next": "Subpoena response.",
+     "importance": 3,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "Letitia James",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf6eb68baedf2dc2",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/the-new-york-attorney-general-is-investigating-nvidia/articleshow/136808748.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Huang filing and Nvidia scrutiny",
+      "before": "17 Dec: Huang admitted more affairs; Nvidia stock down about 50% from peak",
+      "today": "NY attorney general probe reported",
+      "next": "Subpoena response"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.hbm",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Micron FQ1 revenue up 366% to $63.61B, gross margin 86.7%; shares fall after hours",
+     "summary": "EPS $39.93 vs $38.34 expected; second-quarter revenue guidance about $68bn; stock fell more than 6-7% after hours amid profit-taking and buyback disappointment.",
+     "what": "Micron reported record quarter.",
+     "why": "Shows memory supercycle intensity.",
+     "next": "Share reaction Friday.",
+     "importance": 3,
+     "event_type": "EARNINGS",
+     "entities": [
+      "Micron"
+     ],
+     "evidence": [
+      {
+       "item_id": "d9267e0b73446090",
+       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "df74ad2e0936f0ca",
+       "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "memory-shortage-2026",
+      "title": "Memory shortage 2026",
+      "before": "16 Dec: Omdia said memory prices to fall from 2028 as supply outpaces demand",
+      "today": "Micron posts record results",
+      "next": "Price trends"
+     },
+     "reclassified_from": "semiconductor-industry.memory"
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.fabs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "High-NA EUV: payoff depends on redesigned resists, masks and layouts",
+     "summary": "Semiconductor Engineering says the scanner has largely proven itself but shallower focus shifts the burden to resists, wafer flatness, stitching and masks; one exposure can replace three EUV exposures.",
+     "what": "Technical analysis of High-NA adoption.",
+     "why": "Determines how fast High-NA reaches volume.",
+     "next": "Resist and mask readiness.",
+     "importance": 2,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "High-NA EUV"
+     ],
+     "evidence": [
+      {
+       "item_id": "514ff95933317070",
+       "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "semiconductor-industry.manufacturing-equipment"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Commerce rule requiring tracking and disabling of smuggled chips",
+  "Nvidia board public hearing in January",
+  "Alice Huang indictment"
+ ]
+}

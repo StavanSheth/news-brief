@@ -1,0 +1,279 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Redis timeline: compromise began 13 Dec, GitHub tokens abused on 14 Dec",
+     "summary": "BleepingComputer says attackers added malicious workflows to public and internal Redis repositories after compromising GitHub tokens, exposed credentials and took 8.4 MB of backups from 26 entry-level databases.",
+     "what": "Redis disclosed dates and scope of the breach of its release infrastructure.",
+     "why": "Shows GitHub token theft leading to release-pipeline and customer-data exposure.",
+     "next": "Further Redis findings on release integrity.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Redis",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "e4ecb6da9d95a112",
+       "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "redis-breach",
+      "title": "Redis breach",
+      "before": "17 Dec: Redis engineers' GitHub accounts hijacked to push secret-dumping workflows; backups from 26 databases taken",
+      "today": "Initial compromise dated 13 Dec; GitHub tokens used on 14 Dec",
+      "next": "Redis follow-up on signing key and releases"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Go 1.28 release candidate: about 20% faster builds, inferred composite literal types",
+     "summary": "Draft notes cite roughly 20% faster builds, ~20% smaller object files and dropped repetitive composite literal types; final release expected February 2027.",
+     "what": "Go 1.28 RC published.",
+     "why": "Aimed at agent-heavy and constrained build environments.",
+     "next": "Final release in February 2027.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Go"
+     ],
+     "evidence": [
+      {
+       "item_id": "eb570c8874224c4b",
+       "url": "https://go.dev/doc/go1.28",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "github-open-source.libraries"
+    },
+    {
+     "headline": "systemd v263 adds pseudo-TTY broker and drops features",
+     "summary": "Adds a pseudo-TTY broker, UKI-profile boot menu restrictions and new systemd-report metrics; inotify-backed device watch will be removed later.",
+     "what": "systemd 263 released with incompatible changes.",
+     "why": "Core Linux init update with removals to plan for.",
+     "next": "Distro adoption.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "systemd"
+     ],
+     "evidence": [
+      {
+       "item_id": "03182f4b78210105",
+       "url": "https://lwn.net/Articles/1114741/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "PHP advisory: shell escaping bypass with legacy charsets allows command injection",
+     "summary": "GHSA for CVE-2026-128988: escapeshellcmd() and mail() fifth argument can fail to escape metacharacters in multibyte locales, allowing unauthenticated command execution in affected setups.",
+     "what": "PHP published the advisory.",
+     "why": "Pairs with the critical PHP security releases announced for 17 Dec.",
+     "next": "Upgrade to patched versions.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "PHP"
+     ],
+     "evidence": [
+      {
+       "item_id": "8cb6b6a4d1d1c7e3",
+       "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "php-critical-releases",
+      "title": "PHP critical security releases",
+      "before": "17 Dec: PHP announced critical security releases for all supported versions",
+      "today": "Advisory details a shell escaping bypass via legacy charsets",
+      "next": "Patched version uptake"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Magnolia launches a free post-quantum CA in Europe using Merkle Tree Certificates",
+     "summary": "Geomys' Magnolia will issue free MTCs via ACME and offers experimental services tested with Chrome Canary.",
+     "what": "Public post-quantum CA announced.",
+     "why": "Aims to become a built-in option in ACME clients.",
+     "next": "ACME client integration.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Geomys",
+      "Magnolia"
+     ],
+     "evidence": [
+      {
+       "item_id": "d144393c5f0ecad6",
+       "url": "https://blog.magnolia-ca.eu/hello/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Mojo v1.3.0 adds enums, unions and guard statements",
+     "summary": "Also multiple typed exception handlers per try block.",
+     "what": "Mojo release.",
+     "why": "Language syntax additions.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Mojo"
+     ],
+     "evidence": [
+      {
+       "item_id": "7f313bc976df277f",
+       "url": "https://mojolang.org/releases/v1.3.0/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Kitten Red LZSS library: ratio near zlib -9, decode about 5.1 GB/s",
+     "summary": "C99 library 1.5% smaller than zlib -9 on Silesia and ~10x faster to decompress, but compression is very slow.",
+     "what": "Show HN open-source project.",
+     "why": "Suits compress-once, decompress-many cases.",
+     "next": "Independent benchmarks.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_PROJECT",
+     "entities": [
+      "Kitten Red"
+     ],
+     "evidence": [
+      {
+       "item_id": "f0c7d4c2ebcd6203",
+       "url": "https://github.com/FedNazar/KittenRed",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GitHub answers how Copilot Fusion picks a model after Copilot Day",
+     "summary": "Fusion selects a model or combination per task at a chosen effort level; GitHub cites energy savings with Microsoft AI for Good Lab.",
+     "what": "GitHub blog Q&A from the 15 Dec event.",
+     "why": "Clarifies model routing and cost controls.",
+     "next": "Fusion pricing details.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "GitHub",
+      "Copilot Fusion"
+     ],
+     "evidence": [
+      {
+       "item_id": "ef9e4bc38abeaba4",
+       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+       "source": "GitHub Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Whiteboard (YC W26) turns large PRs into interactive visual reviews",
+     "summary": "Beta tool shows diagrams that zoom into diffs and agent traces, with a GitHub App.",
+     "what": "Show HN launch.",
+     "why": "Targets review of agent-written large PRs.",
+     "next": "Beta feedback.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Whiteboard"
+     ],
+     "evidence": [
+      {
+       "item_id": "df5f8b9d12160ca7",
+       "url": "https://whiteboard.build/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ReTree speculative decoder reuses target-scored branches without training",
+     "summary": "Reuses sibling branches left at mismatches in tree verification.",
+     "what": "arXiv paper.",
+     "why": "Training-free speedup.",
+     "next": "Benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "ReTree"
+     ],
+     "evidence": [
+      {
+       "item_id": "88a8f43371653e7e",
+       "url": "https://arxiv.org/abs/2612.26034",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-4CIaCuhVhyc",
+   "url": "https://www.youtube.com/watch?v=4CIaCuhVhyc",
+   "channel": "GitHub",
+   "title": "GitHub Copilot in the cloud: sandboxes, computer use, session continuity",
+   "transcript_state": "available",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Cloud sandboxes give a full terminal and port forwarding to preview the app in a browser",
+    "Copilot gets its own desktop and browser for end-to-end testing with screenshots; users can take control",
+    "Cloud sessions are visible from the GitHub mobile app and github.com"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Go 1.28 final release expected February 2027"
+ ]
+}

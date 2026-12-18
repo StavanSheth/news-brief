@@ -1,0 +1,375 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.frameworks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "TanStack Start 1.0 ships stable with 5.5x SSR throughput claim",
+     "summary": "First stable line is @tanstack/react-start 1.169, needs Vite 8, retires useSession and renames .inputValidator() to .validator().",
+     "what": "TanStack Start committed to stable APIs.",
+     "why": "Migration breaking changes for RC users.",
+     "next": "Uptake and migration reports.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "TanStack Start",
+      "Tanner Linsley"
+     ],
+     "evidence": [
+      {
+       "item_id": "42c7a51e5c0ee09d",
+       "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenCode 2.6.0 drops Electron for a Rust-based native desktop app",
+     "summary": "Claims up to 100x faster, 40 MB CPU / 90 MB GPU memory and up to 40% smaller installers; adds plain-JS GUI plugins.",
+     "what": "OpenCode v2.6.0 changelog.",
+     "why": "Shows agent-tool vendors leaving Electron.",
+     "next": "User benchmarks.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "OpenCode",
+      "Rune"
+     ],
+     "evidence": [
+      {
+       "item_id": "a510a3146ad2bf78",
+       "url": "https://opencode.ai/changelog/v2.6.0",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.apis"
+    },
+    {
+     "headline": "GitHub explains how Copilot Fusion picks models after Copilot Day",
+     "summary": "Fusion chooses a model or combination per task at the chosen effort level; also covers code-review tuning and cost predictability.",
+     "what": "GitHub blog Q&A.",
+     "why": "Clarifies routing and cost controls.",
+     "next": "Pricing details.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "GitHub",
+      "Copilot Fusion"
+     ],
+     "evidence": [
+      {
+       "item_id": "ef9e4bc38abeaba4",
+       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+       "source": "GitHub Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google ML Kit Decisions API enters alpha for on-device boolean, choice and score decisions",
+     "summary": "Processes text and images in one pass, returning in hundreds of milliseconds, with complex tasks delegated to Gemini.",
+     "what": "InfoQ reports the alpha.",
+     "why": "Avoids full LLM generation for classification.",
+     "next": "Device support and beta.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Google",
+      "ML Kit"
+     ],
+     "evidence": [
+      {
+       "item_id": "0eeec2abd8ee727b",
+       "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.sdks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Pool launches Sign in with Photos toolkit for scoped camera-roll access",
+     "summary": "Lets developers request only the photos an app needs instead of the full library.",
+     "what": "TechCrunch report.",
+     "why": "Privacy-scoped photo access for apps.",
+     "next": "Developer adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Pool"
+     ],
+     "evidence": [
+      {
+       "item_id": "6ee18dddc49a2db1",
+       "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Aurora PostgreSQL database cluster groups enter preview",
+     "summary": "Coordinates rolling minor upgrades, maintenance, monitoring and point-in-time-consistent backups across related clusters.",
+     "what": "AWS preview announcement.",
+     "why": "Simplifies operating fleets of clusters.",
+     "next": "GA timing.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon Aurora"
+     ],
+     "evidence": [
+      {
+       "item_id": "63218c0a6031bd3f",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Apache Iceberg materialized views build data-lake pipelines in SQL, up to 9x faster",
+     "summary": "AWS tests showed a Glue Iceberg materialized view running an analytics suite over 9x faster than the base tables.",
+     "what": "AWS announcement.",
+     "why": "Replaces orchestration code and full rebuilds.",
+     "next": "Independent benchmarks.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS Glue",
+      "Apache Iceberg"
+     ],
+     "evidence": [
+      {
+       "item_id": "94e75e4dc3971ae8",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.devops",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CloudFormation stack alias renames stacks without recreating resources",
+     "summary": "An alias works in place of the stack name in any operation except creation.",
+     "what": "AWS announcement.",
+     "why": "Removes risky replacement of stateful resources.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS CloudFormation"
+     ],
+     "evidence": [
+      {
+       "item_id": "ab1fc90caffd032a",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.observability",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CloudWatch ingests AWS Config configuration items",
+     "summary": "Config changes can be queried in Logs Insights or CloudWatch Omni and alarmed on.",
+     "what": "AWS announcement.",
+     "why": "Joins config history with telemetry.",
+     "next": "Regional availability.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon CloudWatch",
+      "AWS Config"
+     ],
+     "evidence": [
+      {
+       "item_id": "adab8c07dc430c11",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.ci-cd"
+    },
+    {
+     "headline": "S3 server access logs via CloudWatch get field selection; RDS for Db2 gains Database Insights",
+     "summary": "Field selection cuts log size and cost, rolling out over weeks; Db2 gets Standard and Advanced Database Insights.",
+     "what": "Two AWS announcements.",
+     "why": "Cost and visibility controls.",
+     "next": "Rollout completion.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Amazon S3",
+      "Amazon RDS"
+     ],
+     "evidence": [
+      {
+       "item_id": "4e7a0194f643cd3e",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "deae7bc47c671e85",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "BofA survey: 56% of fund managers expect a hyperscaler to cut capex",
+     "summary": "35% name an AI bubble the top risk and 34% an AI hyperscaler credit event.",
+     "what": "BofA December Global Fund Manager Survey.",
+     "why": "Financing risk for AI data-centre build-out.",
+     "next": "Hyperscaler capex guidance.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Bank of America"
+     ],
+     "evidence": [
+      {
+       "item_id": "8e2a3b15fcb76b79",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-bubble-hyperscaler-credit-risks-top-market-concerns-56-expect-capex-cuts-bofa/articleshow/136807152.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Lambda layers become tag-based, ABAC-controlled resources; Graviton5 C9g/M9g reach Mumbai",
+     "summary": "Layers can be tagged, shared and deleted with their versions; Graviton5 instances claim up to 25% better compute than Graviton4.",
+     "what": "Two AWS announcements.",
+     "why": "Finer permissions and regional capacity.",
+     "next": "Further regions.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS Lambda",
+      "Graviton5"
+     ],
+     "evidence": [
+      {
+       "item_id": "d3dfc4f70518caa2",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "ad4c27e18276360d",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "PHP advisory: shell-escape bypass in legacy charsets enables command injection",
+     "summary": "CVE-2026-128988: escapeshellcmd() and mail()'s fifth argument may fail to escape metacharacters in multibyte locales.",
+     "what": "PHP published a GitHub advisory.",
+     "why": "Unauthenticated command execution in affected setups.",
+     "next": "Patched versions.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "PHP"
+     ],
+     "evidence": [
+      {
+       "item_id": "8cb6b6a4d1d1c7e3",
+       "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rust Anything gates agent-written Rust migrations on 100% behavioural parity",
+     "summary": "Open-source MCP server records production inputs, outputs and side effects across twelve languages and blocks deployment until the Rust version matches.",
+     "what": "InfoQ report.",
+     "why": "Addresses the proof problem in agent migrations.",
+     "next": "Real-world use.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_PROJECT",
+     "entities": [
+      "Rust Anything",
+      "Erkam Yaman"
+     ],
+     "evidence": [
+      {
+       "item_id": "92bd32805f9cbb1b",
+       "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": []
+}

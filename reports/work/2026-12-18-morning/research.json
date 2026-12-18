@@ -1,0 +1,214 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Three arXiv papers target recursive self-improvement of LLM agents",
+     "summary": "RoVeRSI uses rolling verification on noisy feedback from batched data streams, NavRSI addresses multi-objective agent-harness self-improvement (utility, safety, tokens, tool cost), and RSIGraph proposes a self-improving graph-reasoning planner. All are preprints.",
+     "what": "Three 15-16 Dec preprints extend recursive self-improvement (RSI) of agents without weight updates.",
+     "why": "Shows agent self-improvement moving toward deployment constraints such as noisy feedback and competing costs.",
+     "next": "Benchmarks and replication of the RSI claims.",
+     "importance": 3,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "RoVeRSI",
+      "NavRSI",
+      "RSIGraph"
+     ],
+     "evidence": [
+      {
+       "item_id": "131518bea8fe3daf",
+       "url": "https://arxiv.org/abs/2612.25282",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "247e7d2b3f47be07",
+       "url": "https://arxiv.org/abs/2612.25663",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "3da19c99a488835c",
+       "url": "https://arxiv.org/abs/2612.25152",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "SkipStop self-distills whether and how long a reasoning model should think",
+     "summary": "The preprint says a frozen copy of the model can supervise itself, removing the need for a per-domain verifier to learn when to think and for how long.",
+     "what": "arXiv cs.CL paper on hybrid reasoning models that overthink.",
+     "why": "Cuts verifier-dependence in training adaptive reasoning length.",
+     "next": "Results against verifier-based RL baselines.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "SkipStop"
+     ],
+     "evidence": [
+      {
+       "item_id": "025ec9e9e6272cca",
+       "url": "https://arxiv.org/abs/2612.25461",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantinuum Helios simulates 3+1D lattice gauge theory with 96 link qubits",
+     "summary": "A preprint reports real-time dynamics of a 3+1D Z2 lattice gauge theory with dynamical matter on a 4x4x2 periodic lattice on Quantinuum's Helios trapped-ion processor.",
+     "what": "Extends quantum simulation of lattice gauge dynamics from 1+1D and 2+1D to 3+1D.",
+     "why": "A step toward quantum simulation of higher-dimensional gauge physics. Preprint, single source.",
+     "next": "Peer review and comparison with classical methods.",
+     "importance": 3,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "Quantinuum",
+      "Helios"
+     ],
+     "evidence": [
+      {
+       "item_id": "1c0b0afd4b29211f",
+       "url": "https://arxiv.org/abs/2612.25299",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "180-atom Rydberg simulator probes Kibble-Zurek-like scaling at weak first-order transition",
+     "summary": "Preprint quenches a 180-atom frustrated triangular lattice on a programmable Rydberg processor to test defect scaling at a weak first-order transition. Single source.",
+     "what": "Experiment on whether Kibble-Zurek physics extends beyond continuous transitions.",
+     "why": "Addresses a theoretically unsettled question.",
+     "next": "Independent replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "Rydberg"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c5e7b3a6c46e560",
+       "url": "https://arxiv.org/abs/2612.25526",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Loss and damage fund approves first $83.6M for five countries",
+     "summary": "The Fund for Responding to Loss and Damage approved requests from Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu at a Manila board meeting. Campaigners say it meets under 3 percent of demand.",
+     "what": "First funding tranche from the UN-backed fund set up in 2022, chosen from 119 submitting nations.",
+     "why": "Operational milestone for climate redress, but far below stated need.",
+     "next": "Next tranches and donor pledges.",
+     "importance": 4,
+     "event_type": "FUNDING_AWARD",
+     "entities": [
+      "FRLD",
+      "Armenia",
+      "Somalia",
+      "Jamaica",
+      "Ivory Coast",
+      "Vanuatu"
+     ],
+     "evidence": [
+      {
+       "item_id": "22665e2cdfa92970",
+       "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "469d93b3f8dc51d2",
+       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Four Huaraz residents file new climate damages claim against RWE in Essen",
+     "summary": "Three women and one man seek a share of flood-defence costs for glacial Lake Palcacocha, building on the earlier Lliuya case.",
+     "what": "New lawsuit in Essen over glacier-lake flood risk above Huaraz.",
+     "why": "Tests whether the earlier precedent against RWE can be reused.",
+     "next": "Court admissibility decision.",
+     "importance": 3,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "RWE",
+      "Huaraz"
+     ],
+     "evidence": [
+      {
+       "item_id": "d436b562e74086b1",
+       "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "47e06918451fa928",
+       "url": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": {
+      "id": "peru-rwe-climate-lawsuit",
+      "title": "Peruvians v RWE",
+      "before": "17 Dec: Peruvians file climate damages claim against RWE in Essen",
+      "today": "Guardian and DW give more detail on the four plaintiffs and Lake Palcacocha risk",
+      "next": "Essen court response"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "TRIPP corridor expanded at G20 with $350M Central Asian rail pledges",
+     "summary": "Trump signed a declaration with Armenia, Azerbaijan, Turkey, Kazakhstan and Uzbekistan; Kazakhstan and Uzbekistan would invest over $350 million in railways and infrastructure. DW assesses implications for Russia, Turkey and Iran. Single source.",
+     "what": "Armenia-Azerbaijan peace transport project widened into a Central Asia-Europe trade corridor.",
+     "why": "Shifts trade routes bypassing Russia and Iran.",
+     "next": "Investment follow-through.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_ACTION",
+     "entities": [
+      "TRIPP",
+      "Trump",
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "evidence": [
+      {
+       "item_id": "e99ca8c87952cff5",
+       "url": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Verification of the Beal's conjecture claim (earlier editions)",
+  "FRLD next funding rounds"
+ ]
+}
