@@ -1,0 +1,32 @@
+{
+ "id": "3989a83618124f0d",
+ "kind": "news",
+ "url": "https://dev.meta.ai/models/muse-glimmer",
+ "title": "Muse Glimmer 1.5",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-18T21:24:54+00:00",
+ "fetched_at": "2026-12-19T05:38:33+00:00",
+ "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 427 # Comments: 131",
+ "text": "Muse Glimmer 1.5\nMuse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size, built to run on supported GPUs and compatible Macs.\nMeet Muse Glimmer 1.5\nReliable tool calling, persistent state across restarts and self-managed memory keep your agents working reliably through hours-long sessions.\nMuse Glimmer 1.5 can analyze what's on screen and use connected tools to take action. It can use apps, read documents and pull out what matters, all on your own machine.\nDownload the weights under Apache 2.0, then fine-tune, quantize and deploy anywhere, from a supported GPU to a compatible Mac.\nMuse Glimmer\nIntroducing Muse Glimmer 1.5\nIntroducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that delivers best-in-class, agentic and coding performance on a Mac or PC with a single consumer GPU\nMuse Glimmer 1.5 benchmarks\nCookbooks and quickstarts\nPrompting guide\nGet the most out of Muse Glimmer by using the correct chat template and following these prompting best practices.\nSpeculative decoding\nSpeed up inference by using a smaller, faster draft model to propose candidate tokens that the full model verifies.\nvLLM\nDeploy with vLLM for high-throughput, low-latency inference with an OpenAI-compatible API endpoint.\nllama.cpp\nRun on your machine with llama.cpp, a C/C++ inference engine that supports CPU, mixed CPU/GPU and full GPU execution.\nExecuTorch\nRun Muse Glimmer 1.5 on supported phones, tablets, and edge devices with ExecuTorch, the PyTorch framework for on-device inference.\nStay up-to-date\nOur latest updates delivered to your inbox\nSubscribe to our newsletter to keep up with the latest AI updates, releases and more.",
+ "text_kind": "full",
+ "content_hash": "c033d2cda9019e24",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.inference",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "github-open-source",
+   "micro_topic": "github-open-source.inference-serving",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

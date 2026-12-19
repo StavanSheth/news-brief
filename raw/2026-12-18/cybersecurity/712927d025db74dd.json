@@ -1,0 +1,26 @@
+{
+ "id": "712927d025db74dd",
+ "kind": "news",
+ "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+ "title": "State Department takes systems offline amid cybersecurity investigation",
+ "source_id": "ars",
+ "source": "Ars Technica",
+ "tier": 2,
+ "published_at": "2026-12-18T20:48:59+00:00",
+ "fetched_at": "2026-12-19T05:38:33+00:00",
+ "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+ "text": "According to an internal memo obtained by Reuters on Thursday, the US State Department has taken some of its systems offline after an undisclosed “potential security incident.” The memo confirms that an investigation by the department’s Cyber Incident Response Team is ongoing. An updated Reuters report says affected systems are expected to stay offline during the investigation and remediation process.\nIn response to the Reuters report, a State Department spokesperson told ABC News that the department was “extremely aggressive in patching and implementing additional security measures which protected Department information,” following the NemesIIS disclosure. According to an official familiar with the matter, there have been no major operational impacts as a result of the shutdown, and it does not appear that any data was improperly accessed.\nThe State Department has not confirmed whether the incident is related to the NemesIIS finding or whether any intrusion occurred. The agency has not commented on which systems were taken down or when they might be back online.\nAs reported by Ars, the NemesIIS (CVE-2026-142748) vulnerability is considered a 9.8 out of 10 on the Common Vulnerability Scoring System (CVSS). That score reflects how little an attacker needs to find success. The vulnerability is remotely exploitable, simple to trigger, requires zero authentication, and has a high potential for putting both data integrity and system operations at risk.\nThe Windows vulnerability allows nefarious actors to execute malicious code on IIS web servers running ASP.NET on .NET Framework. Microsoft released a patch on December 8, but that doesn’t guarantee rollout to impacted systems right away. CISA added the flaw to its Known Exploited Vulnerabilities catalog on December 9, and by the start of the following week, security researchers were warning of attacks targeting government infrastructure.",
+ "text_kind": "full",
+ "content_hash": "20d8ebe45e282200",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 8,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

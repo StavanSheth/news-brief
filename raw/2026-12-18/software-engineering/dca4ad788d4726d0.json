@@ -1,0 +1,26 @@
+{
+ "id": "dca4ad788d4726d0",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+ "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-18T19:23:00+00:00",
+ "fetched_at": "2026-12-19T05:38:33+00:00",
+ "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Triggers support WHEN conditions, UPDATE OF column lists, and transition tables, and constraint triggers can be deferred to the end of the transaction. You write trigger functions in PL/pgSQL, for example to record every status change on an orders table in an audit table. Triggers are available in all AWS Regions where Aurora DSQL is available, at no additional cost. To learn more, see Triggers in Aurora DSQL in the Aurora DSQL User Guide.",
+ "text": "Amazon Aurora DSQL now supports PostgreSQL triggers\n                 Posted on: Dec 18, 2026\n                \nAmazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view.\nYou can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Triggers support WHEN conditions, UPDATE OF column lists, and transition tables, and constraint triggers can be deferred to the end of the transaction. You write trigger functions in PL/pgSQL, for example to record every status change on an orders table in an audit table.\nTriggers are available in all AWS Regions where Aurora DSQL is available, at no additional cost. To learn more, see Triggers in Aurora DSQL in the Aurora DSQL User Guide.",
+ "text_kind": "full",
+ "content_hash": "19e20c65354ae493",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

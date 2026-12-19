@@ -1,0 +1,32 @@
+{
+ "id": "db8fc01926d27bdd",
+ "kind": "news",
+ "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
+ "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-18T22:04:56+00:00",
+ "fetched_at": "2026-12-19T05:38:33+00:00",
+ "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniques primarily target malicious logic introduced at the Register-Transfer Level (RTL) or gate-level netlist. Recently, a new threat... » read more The post Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF) appeared first on Semiconductor Engineering .",
+ "text": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.”\nAbstract\n“Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniques primarily target malicious logic introduced at the Register-Transfer Level (RTL) or gate-level netlist. Recently, a new threat has emerged in which HTs are embedded within compromised standard-cell implementations, allowing the gate-level netlist to remain structurally legitimate while malicious behavior remains hidden inside the cells. Such Trojans are difficult to detect using conventional RTL- and gate-level detection techniques, as they do not explicitly target intra-cell behavior. To address this challenge, we propose a cell-aware test-generation framework for detecting cell-embedded HTs. Our proposed methodology identifies rare intra-cell conditions and employs Boolean satisfiability (SAT) to derive feasible cell-input conditions for activation. It employs directed Automated Test Pattern Generation (ATPG) to generate design-level test patterns followed by compatibility-based pattern compaction. We evaluate our proposed methodology across a diverse set of benchmark designs. Experimental results demonstrate an average Trojan coverage of 97.6%, substantially outperforming random simulation, test generation, and existing HT detection techniques under the evaluated threat model for cell-embedded HTs.”\nFind the technical paper here. December 2026.\nRaghul Saravanan, Sudipta Paria, Swarup Bhunia, and Sai Manoj P D. “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” arXiv:2612.23340, December 14, 2026. DOI: 10.48550/arXiv.2612.23340.",
+ "text_kind": "full",
+ "content_hash": "dbfd484bececa6a5",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.malware",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
