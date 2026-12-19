@@ -1,0 +1,34 @@
+{
+ "id": "69409391dcca332b",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+ "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-19T15:26:32+00:00",
+ "fetched_at": "2026-12-19T17:14:27+00:00",
+ "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+ "text": "Threat actors are replying to bug reports on GitHub with tailored fake fixes that trick users into running a PowerShell command that installs malware.\nThe comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among several other projects.\nIn at least one case, the developer who filed the bug report appears to have run the command.\nReplies written for each bug\nA researcher who asked not to be named told BleepingComputer they identified 50 malicious comments from 36 accounts across 45 repositories.\nBleepingComputer reviewed comments on Codex, Claude Code, Bambu Studio, and v2rayN, a proxy client with more than 123,000 stars on GitHub.\nAll four point to the same domain. A fifth, on Audacity, was deleted by maintainers after a collaborator flagged it.\nEach reply is written for the issue it sits under. It claims to have hit the same bug, offers an invented root cause that reuses error strings and version numbers from the original report, and says the fix worked.\nThe replies arrive fast, in some cases within minutes. On v2rayN, the bug report is in Chinese, while the fake fix is in English and correctly references details from the Chinese text and logs.\nThe researcher says the personalization suggests the comments may be AI-generated, though this is unconfirmed.\nOne command, one domain\nEach comment tells the user to open PowerShell and paste a one-line command.\nThe command (shown below) assembles the domain syslog[.]sbs from fragments, so it never appears as plain text, then fetches and executes its contents in memory.\nNote: Readers should not copy-paste or run the command:\nThe fragments are split differently from one comment to the next, likely to evade filters.\nAt the time of writing, seven of the security vendors on VirusTotal flag the domain, while more than 50, including Google Safe Browsing, rate it clean.\nAccording to a ThreatFox entry, the domain only responds to requests with a PowerShell user agent. It serves a base64 and XOR-encoded loader that downloads a ZIP archive from a second server at 135.126.63[.]96.\nThe archive contains runtime.exe, an executable posing as Microsoft's Sysinternals WinObj utility, which the loader launches.\nThreatFox classifies it as an \"Unknown Loader,\" and BleepingComputer has not yet determined the final payload.\nIssue author says the fix worked\nOn the Claude Code issue, the developer who reported the bug replied to the fake fix.\n\"I'm now seeing task lists after running this and restarting Claude. Why does this work?\" they wrote.\nThe malicious comment tells users to fully close and restart Claude Desktop after running the command, which may explain why the problem appeared to go away.\nThe comments were hidden as \"abuse\", and the thread has since been locked.\nResponses elsewhere vary. Audacity's maintainers deleted the comment within about an hour of it being flagged.\nOn Bambu Studio, the issue author warned others that \"the response above is malware,\" but the comment itself remains visible, as do those on the Codex and v2rayN issues.\nNot limited to AI tools\nThe targets are not limited to AI coding tools. Bambu Studio is a 3D printing slicer, Audacity an audio editor.\nA Reddit post describes bot accounts replying to issues on game recompilation projects with PowerShell commands disguised as GPU fixes. One commenter says they ran such a command \"a couple weeks ago.\"\nThe command was removed from the post, so BleepingComputer could not confirm whether it is part of the same campaign.\nGitHub has been abused this way before.\nIn 2024, BleepingComputer reported on malware hosted through GitHub comments on Microsoft repositories, and on a fake \"GitHub Scanner\" campaign that used bogus issues to push the Lumma Stealer.\nThe tactic is not unique to GitHub either. That year, cybercriminals also posed as helpful Stack Overflow users to push malware.\nAnyone who ran a command from one of these comments should treat the device as compromised and rotate credentials and tokens from a clean machine.\nBleepingComputer has reached out to GitHub, Anthropic, and OpenAI for comment.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "e4f8a1bc5ab91c49",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.malware",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "CN"
+ ]
+}

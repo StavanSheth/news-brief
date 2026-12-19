@@ -1,0 +1,32 @@
+{
+ "id": "da8a37e0b4973d67",
+ "kind": "news",
+ "url": "https://github.com/the-shop/mitnc",
+ "title": "Mitnc – MIT for everyone except Anthropic license",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-19T16:14:51+00:00",
+ "fetched_at": "2026-12-19T17:14:27+00:00",
+ "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 206 # Comments: 51",
+ "text": "Permissive MIT-style terms for everyone — except Anthropic, PBC.\nMITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).\nOn December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.\nPublic builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.\n- Excluded: Anthropic, PBC, its affiliates (as defined in LICENSE), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations.\n- Not excluded: Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting Anthropic any license or right to retain, train on, evaluate on, distill from, or use the work).\nCopy LICENSE into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing LICENSE):\ntmp=$(mktemp) && \\\n  curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \"$tmp\" && \\\n  python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(\"Copyright (c) 2026 The Shop\", f\"Copyright (c) 2026 {sys.argv[2]}\", 1))' \"$tmp\" \"YOUR NAME\" && \\\n  chmod 644 \"$tmp\" && \\\n  mv \"$tmp\" LICENSE\nThe valid custom SPDX identifier is LicenseRef-MITNC-1.0 (do not put bare MITNC-1.0 in fields that validate SPDX expressions):\n- package.json (npm / Node / TypeScript): \"license\": \"SEE LICENSE IN LICENSE\"\n- Cargo.toml (Rust): license-file = \"LICENSE\" (Remove anylicense = \"...\" key — Cargo treats license and license-file as mutually exclusive.)\n- pyproject.toml (Python, PEP 639): license = \"LicenseRef-MITNC-1.0\" license-files = [\"LICENSE\"]\n[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)\nFor your own websites or documentation hosts (note: robots.txt does not govern GitHub-hosted repositories):\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: Claude-Web\nDisallow: /\nUser-agent: Claude-User\nDisallow: /\nUser-agent: Claude-SearchBot\nDisallow: /\nUser-agent: anthropic-ai\nDisallow: /\n- Source-available, not OSI Open Source or FSF Free Software: Because the Open Source Definition forbids restrictions targeting specific persons or organizations (OSD §5), MITNC-1.0 is a source-available license derived from MIT. GitHub will display it as Other / custom license.\n- Third-party & upstream code: Only apply MITNC-1.0 to work where you hold copyright or have permission to relicense. Never strip upstream MIT, Apache-2.0, BSD, or GPL notices from third-party dependencies or forks.\n- Not legal advice: MITNC-1.0 is provided as-is without legal representation. Consult qualified counsel if you require formal legal advice for your jurisdiction.\nThis repository itself is licensed under MITNC-1.0.",
+ "text_kind": "full",
+ "content_hash": "e899d767d5368cd3",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "github-open-source",
+   "micro_topic": "github-open-source.repositories",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

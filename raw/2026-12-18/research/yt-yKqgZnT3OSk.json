@@ -1,0 +1,18 @@
+{
+ "id": "yt-yKqgZnT3OSk",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=yKqgZnT3OSk",
+ "title": "Depth vs. Width & Transformer Bottlenecks | Stanford CS312 Lecture 9 with Tatsunori Hashimoto",
+ "source_id": "yt-UCBa5G_ESCn8Yd4vw5U-gIcg",
+ "source": "Stanford Online",
+ "tier": 3,
+ "domain": "research",
+ "published_at": "2026-12-18T21:00:31+00:00",
+ "fetched_at": "2026-12-19T17:15:08+00:00",
+ "description": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nIs it better to make a network deeper or wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto covers extending model capacity: depth vs. width, realized expressivity, and transformer bottlenecks such as the softmax bottleneck and shortcuts to automata. He starts with universal approximation and the theory of depth separation, then shows why practice looks very different, and closes with what transformers can and cannot express compared with RNNs and state space models.\n\nKey questions answered in this lecture:\nQ: Does universal approximation mean neural networks are expressive enough?\nA: Hashimoto calls it only the starting point. A wide enough network can approximate any continuous function on a compact set, but the grid-style construction needs a number of units that grows exponentially with precision, so it says little about how to design real networks.\n\nQ: Are deep networks exponentially more expressive than wide networks?\nA: In theory, yes. In Telgarsky's construction, stacking ReLU layers repeatedly folds a sawtooth and doubles its oscillations at each layer, while a shallow network needs exponential width to match it. Hashimoto notes the deeper network is never less expressive than the shallow one.\n\nQ: Why don't we see exponential benefits from depth in practice?\nA: The constructions are fragile: each layer has a slope of two, so a small amount of parameter noise is amplified and destroys the sawtooth. Empirically, loss is flat across a wide range of depth-to-width ratios, and the number of linear regions in a ReLU network grows roughly linearly with the number of neurons.\n\nQ: How can a model get more parameters without paying more compute?\nA: Mixture of experts. Several feed-forward networks sit in each layer and a router picks the top k for each token, so total parameters grow while active parameters stay fixed. Hashimoto calls training it alchemical because heuristic load-balancing losses keep experts evenly used.\n\nQ: What is the softmax bottleneck?\nA: Logits have rank at most the hidden dimension, and log probabilities at most that plus one, but real language distributions can have higher rank. The same low-rank projection also shrinks gradients in the backward pass. Raising the hidden dimension helps, with strong diminishing returns.\n\nQ: Can transformers express things that RNNs and state space models cannot?\nA: Yes. Tasks like q-sparse averaging and copying a substring are easy for attention, but an RNN must store the whole sequence in its state. Transformers can also shortcut finite automata like parity in log-depth, though Hashimoto notes these shortcuts are brittle and often fail to generalize to longer sequences.\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intel",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "f245f12027e773e7",
+ "countries": []
+}
