@@ -1,0 +1,32 @@
+{
+ "id": "964a64476890f2b0",
+ "kind": "news",
+ "url": "https://github.com/LEXUGE/robotic",
+ "title": "Block Anthropic traffic from your websites",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-20T12:37:23+00:00",
+ "fetched_at": "2026-12-20T17:28:01+00:00",
+ "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 975 # Comments: 411",
+ "text": "Block known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables or Cloudflare.\nFrom https://github.com/the-shop/mitnc/tree/main#why-this-exists\nOn December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.\nPublic builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.\nReview anthropic.nft, then load it:\nsudo nft --check --file anthropic.nft\nsudo nft --file anthropic.nft\nThis replaces only inet block_anthropic, leaving other tables intact. It\nfilters all host-input ports/protocols, including replies from blocked addresses,\nbut not forwarded traffic. Keep a rollback path.\nFor persistence, copy the file to /etc/nftables.d/anthropic.nft and add this to\nyour existing nftables configuration after any reset commands:\ninclude \"/etc/nftables.d/anthropic.nft\"\nTo uninstall, remove the include and run:\nsudo nft delete table inet block_anthropic\nCreate a WAF custom rule, paste rule-inline.txt into the Expression Editor, choose Block, and deploy. It covers all proxied hostnames in the zone unless you add a hostname condition.\nAlternatively, use a reusable IP list:\n- Create an account-level custom IP list named anthropic_sources.\n- Import sources.csv, without a header.\n- Create a WAF custom rule using rule.txt, with action Block.\nCSV imports add/update entries; remove withdrawn addresses explicitly when refreshing. List quotas depend on your plan. If the inline rule exceeds Cloudflare's size limit, use the list-backed rule.\nLocal updates require Python 3.10+ and curl:\npython3 data/update.py\nRefreshes data/anthropic.json and all exports; applies no\nfirewall changes. Source URLs and timestamps are recorded in the JSON. Review\nthe diff before deploying. Use --render to regenerate from local data or\n--check to check export consistency without fetching.",
+ "text_kind": "full",
+ "content_hash": "0da61df19f4f1eb2",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

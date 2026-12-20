@@ -1,0 +1,32 @@
+{
+ "id": "b5b334606da61797",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus",
+ "title": "Flipper Zero used as a live GPU monitor to monitor stats",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-20T12:25:00+00:00",
+ "fetched_at": "2026-12-20T17:28:01+00:00",
+ "summary": "Flipper Zero, the popular pocket-sized hardware hacking and electronics multitool, has been demonstrated working as a handy GPU monitoring gadget.",
+ "text": "Flipper Zero used as a live GPU monitor to monitor stats — the handy gadget's display can toggle between stats and charts for up to four GPUs\nDev shares open-source vibe-coded software for the Flipper SD card and a script for the Linux daemon.\nA popular pocket-sized hardware hacking and electronics multitool has been demonstrated working as a handy GPU monitoring gadget. Software engineer Juan Quirino (1quirino on GitHub) recently released flipper-nvtop under the permissive MIT license, and it delivers a \"live nvtop-style GPU monitor on a Flipper Zero plugged into a Linux machine over USB.\" Its diminutive display can be used to monitor up to four GPUs, with the directional pad used to toggle through the stats and charts pages for each one.\nThe Flipper Zero was designed for interacting with a diverse range of electronic gadgets and gizmos, so it isn't that surprising to see its use here. But there's something about it being used for GPU status monitoring that warms our hardware. Though this device gained a (sometimes undesirable) reputation for its hacking-friendly feature set, using it as a GPU status display is an undeniably white-hat application.\nIn the GitHub readme, Quirino shares a brief video clip of the Flipper Zero with its scrolling live-update charts. The status screen provides the following live data, from top to bottom:\n- Top line: GPU index, utilization %, temperature (C), power draw (W)\n- Bars: UTL (GPU utilization), MEM (VRAM used / total), PWR (power draw / power limit)\n- Footer: VRAM in GB (used/total), host CPU% and RAM%\n- Bottom: 64-sample rolling GPU utilization sparkline (1 sample/sec)\nUsing the Zero's controls, pushing lef/right on the pad cycles through your multiple GPUs, if you are lucky enough to own several. Users can also jab the OK button to toggle the screen backlight. Pressing Back exits the status app.\nQuirino has been using the flipper-nvtop tool to monitor his Nvidia GeForce RTX 3070 while he uses the GPU to train reinforcement learning policies. On social media, he also reveals that Claude was used to build and deploy a port of nvtop as a .FAP for running on the Zero. Be aware that for this Flipper Zero GPU monitoring to work, you'll also need to be running Linux with Nvidia drivers (nvidia-smi) and Python 3 so the PC-side Python script can run and communicate with the pocketable hacking tool.\nWe've featured the Flipper Zero in news previously, and even reviewed a Video Game Module for the device in 2024. The creators of the Zero announced the Flipper One back in May this year, which adds a standalone Linux computer with networking chops to the tiny gadget – and lots more possibilities. They admitted there was much work to be done, but it looks like the feature set is quite complete now as the extremely successful Kickstarter project wrapped up the crowdfunding stage this Friday (Dec 18).\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nMark Tyson is a news editor at Tom's Hardware. He enjoys covering the full breadth of PC tech; from business and semiconductor design to products approaching the edge of reason.",
+ "text_kind": "full",
+ "content_hash": "a128ebc4e55339ae",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.gpus",
+   "score": 8,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
