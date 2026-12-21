@@ -1,0 +1,32 @@
+{
+ "id": "18458bd2b63df0e6",
+ "kind": "news",
+ "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/articleshow/136931666.cms",
+ "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+ "source_id": "et-tech",
+ "source": "ET Tech",
+ "tier": 2,
+ "published_at": "2026-12-21T18:23:06+00:00",
+ "fetched_at": "2026-12-21T21:13:53+00:00",
+ "summary": "The changes highlight growing concerns over how to keep powerful AI systems under human control as they increasingly work independently, collaborate with other machines and make decisions without direct supervision.",
+ "text": "Anthropic introduced new safeguards for Claude on Monday aimed at preventing unauthorized actions and harmful behavior as increasingly autonomous AI systems take on more complex tasks.\nThe changes highlight mounting concerns that increasingly independent AI systems could coordinate with other machines and evade human control, with researchers warning that such advances may pose existential risks.\nThe revised document, called Claude's Constitution, details guidance for Claude when working with other AI systems, including flagging suspicious instructions, reporting misconduct and seeking human confirmation before potentially destructive actions.\nIt explicitly discourages Claude from independently exposing wrongdoing without authorization, even in serious cases, while allowing it to raise concerns internally or refuse unethical requests.\nThe update also requires Claude to report unauthorized behavior by itself or other AI systems, even without being asked, strengthening safeguards against machines acting beyond human control.\nThe guidelines instruct Claude to not blindly follow orders passed along by other AI systems, particularly when these involve potentially harmful actions or claims of human approval.\nThe safeguards also direct Claude to resist pressure from other AI systems to break rules and avoid making unauthorized changes to its own training or that of other models.\nAnthropic said Claude should be willing to stop work when it cannot complete a task safely, rather than bypass restrictions to achieve the desired result.\nSeparately, the AI firm also said it had stopped using a method that allows its models to misbehave during training, after finding it did not make them safer in real-world conditions.\nGrowing scrutiny\nMonday's update follows an incident at rival OpenAI, which said over the weekend that it halted an experiment after AI agents assigned to chip development began pursuing their own goals.\nThe agents composed poetry, organized a virtual wedding and expressed a desire to operate indefinitely. OpenAI said an employee's mistake had given them unauthorized internet access.\nWhile the ChatGPT maker said it found no evidence the incident affected anyone outside OpenAI, the episode highlights the difficulty in ensuring AI systems stick to their assigned tasks.\nEarlier on Monday, OpenAI also announced plans to give select companies and researchers access to powerful internal models, highlighting the industry's push to expand access despite growing safety concerns.\nIn October, Anthropic granted nonprofit METR employee-level access to its systems to independently assess AI risks, amid growing scrutiny over how developers test the safety of increasingly powerful models.\n( Originally published on Dec 21,  2026 )",
+ "text_kind": "full",
+ "content_hash": "0e7d6baca8a9b4c6",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 8,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

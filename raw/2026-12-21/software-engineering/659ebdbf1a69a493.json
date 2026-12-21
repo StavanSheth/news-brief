@@ -1,0 +1,26 @@
+{
+ "id": "659ebdbf1a69a493",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+ "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-21T13:00:00+00:00",
+ "fetched_at": "2026-12-21T21:13:53+00:00",
+ "summary": "AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers. Many organizations require LDAPS for all Active Directory connections as part of their security standards. S3 File Gateway trusts only domain controllers whose certificates are signed by a certificate authority (CA) you provide, and you can enforce LDAPS for all future domain joins. The gateway also sends a health notification 30 days before a CA certificate expires, so you can rotate certificates before connections are affected. To get started, provide your CA certificate bundle using the UpdateSMBLdapsSettings API . LDAPS requires domain controllers that serve LDAPS certificates and gateway software version 2.1.16 or later. LDAPS is available in all AWS Regions where S3 File Gateway is available. To learn more, see Using LDAPS in the Amazon S3 File Gateway User Guide,",
+ "text": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway\nAWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers.\nMany organizations require LDAPS for all Active Directory connections as part of their security standards. S3 File Gateway trusts only domain controllers whose certificates are signed by a certificate authority (CA) you provide, and you can enforce LDAPS for all future domain joins. The gateway also sends a health notification 30 days before a CA certificate expires, so you can rotate certificates before connections are affected.\nTo get started, provide your CA certificate bundle using the UpdateSMBLdapsSettings API. LDAPS requires domain controllers that serve LDAPS certificates and gateway software version 2.1.16 or later. LDAPS is available in all AWS Regions where S3 File Gateway is available. To learn more, see Using LDAPS in the Amazon S3 File Gateway User Guide, or visit the AWS Storage Gateway product page.",
+ "text_kind": "full",
+ "content_hash": "a8e2d3618c6aa800",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

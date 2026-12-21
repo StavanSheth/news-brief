@@ -1,0 +1,18 @@
+{
+ "id": "yt-OonbF37KGXA",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=OonbF37KGXA",
+ "title": "Compression, Description Length & Generalization | Stanford CS312 Lecture 11 with Suhas Kotha",
+ "source_id": "yt-UCBa5G_ESCn8Yd4vw5U-gIcg",
+ "source": "Stanford Online",
+ "tier": 3,
+ "domain": "research",
+ "published_at": "2026-12-21T18:00:20+00:00",
+ "fetched_at": "2026-12-21T21:14:33+00:00",
+ "description": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhy would a model that compresses data better also generalize better? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers generalization through compression: information theory and entropy, Kolmogorov complexity, Solomonoff induction, and the minimum description length principle. He then applies these ideas to architectures such as looping and mixture of experts, sharpness and flat minima, data filtering, and data augmentation.\n\nKey questions answered in this lecture:\nQ: How is training loss related to compression?\nA: Shannon's source coding theorem says no code can beat the entropy of a distribution on average. Kotha explains that cross-entropy measures the bits a model needs to compress data, so minimizing it also minimizes the KL divergence to the true distribution.\n\nQ: What are Kolmogorov complexity and Solomonoff induction?\nA: Kolmogorov complexity is the length of the shortest program that outputs a string. Solomonoff induction combines Occam's razor with Bayes' rule over all programs, and its error is bounded by the complexity of the true distribution divided by the number of samples. It is incomputable, so minimum description length serves as a practical stand-in.\n\nQ: How does minimum description length guide architecture design?\nA: Kotha argues parameter count is a poor measure of description length, since an eight-model ensemble can be distilled into one model. The goal is a fixed description length with more runtime. Looping does this and can help as compute grows, while mixture of experts tolerates repeated epochs worse than dense models.\n\nQ: Why might flat minima generalize better?\nA: A flat minimum can be specified to a given error tolerance with fewer bits than a sharp one, so it has a shorter description length. Smaller batch sizes, higher learning rates, and sharpness-aware minimization reduce sharpness, though Kotha cautions that sharpness depends on parameterization and sometimes correlates negatively with generalization.\n\nQ: Should you filter data when you are limited by data?\nA: It depends on how many times you repeat it. In a single pass, keeping only the highest-quality data helps. With repeated epochs and larger models, results from CLIP and language model experiments favor keeping all the data, in line with the compression view that adding data should not hurt.\n\nQ: Why does data augmentation help if processing data cannot add information?\nA: The data processing inequality says a deterministic transform adds no information, but Kotha notes models are not optimal compressors. Augmentations such as flips, crops, and mixup inject invariances the model has not inferred, and in contrastive learning the augmentation defines a similarity structure between samples.\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "327c768875017cba",
+ "countries": []
+}

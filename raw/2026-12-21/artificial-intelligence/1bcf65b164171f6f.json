@@ -1,0 +1,32 @@
+{
+ "id": "1bcf65b164171f6f",
+ "kind": "news",
+ "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+ "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-21T18:04:34+00:00",
+ "fetched_at": "2026-12-21T21:13:53+00:00",
+ "summary": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 482 # Comments: 263",
+ "text": "There’s currently no reason to use Fable 5.2 or Opus 5.5\nThere are three ways an AI model can be better than other models: quality, cost per task and time per task. When I see a leaderboard, I like to look for models that are not dominated on all three metrics.\nCurrently, on the Agent Duel leaderboard, Opus 5.5 and Fable 5.2 are dominated on all three metrics by other models!\nHere is the leaderboard, filtering out all fully dominated models.\nOpus 5.5 is dominated by Gemini 4 Neon. Neon scores 11 Elo points higher (1,062 vs. 1,051). On a typical task, Neon costs 46% less ($1.15 vs. $2.14) and finishes about six seconds sooner (4.8 vs. 4.9 minutes).\nFable 5.2 is dominated by GPT-6.3 Astra. Astra scores 32 Elo points higher (1,105 vs. 1,073). On a typical task, Astra costs 47% less ($2.15 vs. $4.03) and finishes 2.2 minutes sooner (3.6 vs. 5.8 minutes).\nOpenAI and Google shine on this analysis, with two models each being non-dominated. Gemini Helium, in particular, is impressive, being non-dominated on two metrics.\nOne surprise is Qwen 4 Max, which has a respectable Elo over 1000 at quite a low cost per task.",
+ "text_kind": "full",
+ "content_hash": "14102176f6799e03",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

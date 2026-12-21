@@ -1,0 +1,26 @@
+{
+ "id": "6dc9b7e92f2c48a5",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1115634/",
+ "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-21T19:48:17+00:00",
+ "fetched_at": "2026-12-21T21:13:53+00:00",
+ "summary": "Version 25.12.7 of the OpenWrt router distribution has been released. This release addresses a number of security problems, including a flaw in the uHTTPd web server that would allow anyone who can reach the web interface to run commands as root without authentication. OpenWrt's default firewall settings block access to uHTTPd from the WAN, but any attacker with access to the LAN or another network allowed to reach the web interface could run commands as root. There are also fixes for vulnerabilities in several other components; see the release notes for a full list. Updating is strongly recommended.",
+ "text": "OpenWrt 25.12.7 fixes critical vulnerability\nVersion 25.12.7 of the OpenWrt router distribution has been released. This release addresses a number of security problems, including a flaw in the uHTTPd web server that would allow anyone who can reach the web interface to run commands as root without authentication. OpenWrt's default firewall settings block access to uHTTPd from the WAN, but any attacker with access to the LAN or another network allowed to reach the web interface could run commands as root. There are also fixes for vulnerabilities in several other components; see the release notes for a full list. Updating is strongly recommended.\nThe LWN site is currently under high scraper load, so comment display has been suppressed for anonymous users. If you are a human, you may read the comments by clicking the button below:\nNote: you can avoid this step in the future by logging into your LWN account.",
+ "text_kind": "full",
+ "content_hash": "7d496f1121305669",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 11,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

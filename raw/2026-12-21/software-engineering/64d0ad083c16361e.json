@@ -1,0 +1,29 @@
+{
+ "id": "64d0ad083c16361e",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+ "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-21T19:02:59+00:00",
+ "fetched_at": "2026-12-21T21:13:53+00:00",
+ "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+ "text": "An operation believed to serve China’s interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.\nOkta Threat Intelligence tracks this activity cluster as O-UNC-103 and has identified overlaps in infrastructure and tactics, techniques, and procedures (TTPs) previously observed in operations by the Chinese threat group Vapor Panda. However, the company does not have high confidence in the attribution.\nAccording to Okta, the operations associated with O-UNC-103 target a broad range of organizations and industries, including:\n- Semiconductor designers, foundries, and hardware suppliers\n- Semiconductor and data center software providers\n- Rare earth mineral suppliers\n- AI and quantum computing investment firms\n- U.S. federal regulators\n- Think tanks and political organizations\n- Telecommunications providers\n- Research institutions\n- U.S. and UK media organizations\nAccording to the identity and access management (IAM) company, the attacks began in early November, targeting the semiconductor industry, then shifted to media and publishing entities, with the latest activity on December 11.\nIn many of these attacks, initial access was achieved through exposed valid account credentials or API/session tokens, likely stolen via malware or in supply-chain attacks.\n“During our analysis of these attacks, we observed compromises caused by common identity misconfigurations, such as unintended MFA bypass conditions or broken access control in a targeted web application,” Okta says.\n“However, the most common feature in all compromise events was a threat actor in possession of compromised credentials for highly privileged accounts.”\nOkta noted that in every successful intrusion where a password was provided, MFA wasn’t required by policy, which is a key security gap enabling compromise in those cases.\nAfter establishing access, AI agents created new accounts for persistence and reset passwords and multi-factor authentication (MFA) factors on privileged accounts to lock out legitimate administrators.\nThe researchers also observed attempts to harvest additional OAuth client secrets.\nIn most cases, the agents probed web applications for common OAuth 2.0 misconfigurations, including open redirects, insecure grant types, and improper JWT signature validation by APIs.\nOkta confirmed the attackers accessed Microsoft 365, cloud management consoles, developer tools, CI/CD systems, databases, and VPNs (focusing on clients commonly used in China).\nThe report highlights clear signs of AI use in the attacks, such as sessions initiated on one operating system and completed on another within seconds.\nThe complete list of indicators of compromise (IoCs) associated with this campaign is available here.\nOkta did not name any victimized or targeted entities or confirm whether any data was stolen in the attacks.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "f6fe4b0a706b7a49",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.ci-cd",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US",
+  "CN"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "7c713bc97a0e6ecc",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+ "title": "Amazon SQS now supports up to 100 message attributes",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-21T08:00:00+00:00",
+ "fetched_at": "2026-12-21T21:13:53+00:00",
+ "summary": "Amazon Simple Queue Service (Amazon SQS) now supports up to 100 message attributes per message, increased from 10, so you can attach richer metadata to messages sent to your standard and FIFO queues. Amazon Simple Notification Service (Amazon SNS) subscriptions that deliver to Amazon SQS queues with raw message delivery enabled also support up to 100 message attributes. Amazon SQS is a fully managed message queuing service that enables you to decouple and scale microservices, distributed systems, and serverless applications. Message attributes carry structured metadata, such as identifiers, routing information, and tracing data, alongside the message body, allowing consumers to act without parsing the payload. Platform teams running shared messaging for many applications and teams building multi-tenant applications often need more than 10 attributes per message. Previously, these customers had to encode multiple values into a single attribute or move metadata into the message body. You",
+ "text": "Amazon SQS now supports up to 100 message attributes\nAmazon Simple Queue Service (Amazon SQS) now supports up to 100 message attributes per message, increased from 10, so you can attach richer metadata to messages sent to your standard and FIFO queues. Amazon Simple Notification Service (Amazon SNS) subscriptions that deliver to Amazon SQS queues with raw message delivery enabled also support up to 100 message attributes.\nAmazon SQS is a fully managed message queuing service that enables you to decouple and scale microservices, distributed systems, and serverless applications. Message attributes carry structured metadata, such as identifiers, routing information, and tracing data, alongside the message body, allowing consumers to act without parsing the payload. Platform teams running shared messaging for many applications and teams building multi-tenant applications often need more than 10 attributes per message. Previously, these customers had to encode multiple values into a single attribute or move metadata into the message body. You can now include up to 100 attributes per message, within the 1 MiB maximum message size, using the existing SendMessage and SendMessageBatch APIs.\nSupport for up to 100 message attributes is available today in all commercial AWS Regions and the AWS GovCloud (US) Regions. To learn more, see Amazon SQS message attributes in the Amazon SQS Developer Guide and Amazon SNS raw message delivery in the Amazon SNS Developer Guide.",
+ "text_kind": "full",
+ "content_hash": "a9024766c48a7ed3",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
