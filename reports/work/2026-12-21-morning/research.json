@@ -1,0 +1,181 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "arXiv paper claims six results backed by 2,032 Lean-checked theorems from multi-model discovery",
+     "summary": "A preprint reports division-free resultant circuits, modular subset-sum algorithms and elliptic-curve summation ideals, found by invariant-gated multi-model discovery and verified in 11 standalone Lean 4.37.0 modules.",
+     "what": "Authors say six results across symbolic computation, subset-sum, integer straight-line programs and combinatorics on words were machine-verified.",
+     "why": "Pairs AI-driven discovery with formal verification, a pattern also seen in recent AI proof claims. Unreviewed preprint.",
+     "next": "Independent review of the claimed results.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "Lean 4"
+     ],
+     "evidence": [
+      {
+       "item_id": "eb943fa3c8a3dc85",
+       "url": "https://arxiv.org/abs/2612.29654",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Neuro-symbolic framework uses an LLM to propose MIP cutting planes and Lean 4 to verify them",
+     "summary": "The NSCG preprint has an LLM propose cut families and separation algorithms while Lean 4 checks their mathematical validity, aiming to automate work that needed optimisation experts.",
+     "what": "A framework for generating cutting planes for mixed integer programming solvers.",
+     "why": "Could cut the expert effort needed to develop new cut families. Unreviewed preprint.",
+     "next": "Benchmarks against solver cut libraries.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "NSCG",
+      "Lean 4"
+     ],
+     "evidence": [
+      {
+       "item_id": "f1d0dd48a643806e",
+       "url": "https://arxiv.org/abs/2612.29783",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Fields medallist Venkatesh stresses purpose of proofs as AI firms claim open-problem solutions",
+     "summary": "In The Hindu, Akshay Venkatesh says mathematics sits between sciences and humanities and that the purpose of a proof matters, as AI companies are credited with solving major open problems. He speaks at IIT-Madras on 22 Dec.",
+     "what": "Interview ahead of the second TNQ Distinguished Lectures in Mathematics.",
+     "why": "Adds a mathematician's view to the debate over AI-generated proofs.",
+     "next": "His IIT-Madras lecture on 22 December.",
+     "importance": 2,
+     "event_type": "ANALYST_VIEW",
+     "entities": [
+      "Akshay Venkatesh",
+      "IIT-Madras",
+      "Institute for Advanced Study"
+     ],
+     "evidence": [
+      {
+       "item_id": "17b53da1b769ffa3",
+       "url": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "lean-proofs-verification",
+      "title": "AI Lean proof verification",
+      "before": "17 Dec: OpenAI says it solved Beal's conjecture, proof still unverified",
+      "today": "A Fields medallist says the purpose of a proof matters as AI firms claim solutions.",
+      "next": "Verification of AI proof claims."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Russian and Chinese physicists dispute credit for record near-room-temperature superconductor",
+     "summary": "SCMP says two Chinese teams set a new near room-temperature superconductivity record this week, while Beijing-based Russian physicist Dmitrii Semenok claims his group saw the resistance drop first in 2025; the Chinese teams reject this. Single source.",
+     "what": "A priority dispute over a milestone superconducting material.",
+     "why": "Credit and replication questions around a headline record.",
+     "next": "Published data and any replication.",
+     "importance": 3,
+     "event_type": "RESEARCH_CLAIM",
+     "entities": [
+      "Dmitrii Semenok",
+      "Centre for High Pressure Science and Technology Advanced Research"
+     ],
+     "evidence": [
+      {
+       "item_id": "1bebdb5b009f1273",
+       "url": "https://www.scmp.com/news/china/science/article/3378789/russian-chinese-scientists-exchange-fire-over-milestone-superconductor-material-discovery",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.medicine",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Doctor banned in Canada holds active Florida licence while promoting bleach and ivermectin",
+     "summary": "The Guardian says Viliam Makis lost his Canadian licence in 2019, was barred this year from calling himself a doctor in Alberta, yet holds a Florida licence; his research is supported by Florida surgeon general Joseph Ladapo and he urged his 700,000 X followers toward chlorine-based products. Single source.",
+     "what": "Investigation of how a sanctioned physician obtained Florida licensure.",
+     "why": "Raises questions about licensing oversight and spread of unproven treatments.",
+     "next": "Any Florida licensing board response.",
+     "importance": 3,
+     "event_type": "INVESTIGATION",
+     "entities": [
+      "Viliam Makis",
+      "Joseph Ladapo",
+      "Florida"
+     ],
+     "evidence": [
+      {
+       "item_id": "5285a20104872dba",
+       "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-cCh44Igvlro",
+   "url": "https://www.youtube.com/watch?v=cCh44Igvlro",
+   "channel": "Stanford Online",
+   "title": "Regularization & Fine-Tuning with Limited Data | Stanford CS312 Lecture 10 with Suhas Kotha",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Covers pre-training under data limits: bias-variance, double descent, implicit and explicit regularization, weight decay (from the description; transcript unavailable).",
+    "Description says tuning weight decay far above usual with 200M tokens gave power-law scaling and lowered extrapolated best loss from 3.76 to 3.43.",
+    "Description says five averaged independent models beat one model of equal total size, giving roughly 5x data efficiency.",
+    "Also covers fine-tuning: in-context learning as implicit inference, learning-rate handoffs, catastrophic forgetting."
+   ]
+  },
+  {
+   "item_id": "yt-WBduInNhsAc",
+   "url": "https://www.youtube.com/watch?v=WBduInNhsAc",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why a good simulation leaves things out — Dennis Wilson",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Says every model is an idealisation that loses information from reality, and that is often desirable.",
+    "Frames the aim as the simplest math describing a physical system, like Kolmogorov complexity.",
+    "Says machine learning is good at separating chaos or observational noise from the aspects worth modelling.",
+    "Their work aims to compress that information into a form a human scientist can understand."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Akshay Venkatesh lecture at IIT-Madras, 22 Dec",
+  "Replication of the near-room-temperature superconductor record"
+ ]
+}

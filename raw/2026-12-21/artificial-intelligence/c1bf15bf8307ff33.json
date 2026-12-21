@@ -7,23 +7,23 @@
  "source": "arXiv cs.CL",
  "tier": 1,
  "published_at": "2026-12-21T05:00:00+00:00",
- "fetched_at": "2026-12-21T06:06:01+00:00",
+ "fetched_at": "2026-12-21T05:47:19+00:00",
  "summary": "arXiv:2612.30164v1 Announce Type: new Abstract: While autoregressive (AR) Multimodal Large Language Models (MLLMs) excel at complex document-to-markup generation, their sequential decoding causes severe latency. Conversely, existing parallel and diffusion-based methods accelerate inference but often struggle to maintain strict structural dependencies, resulting in significantly higher parsing errors. To bridge this gap, we propose DARL (Diffusion AutoRegression with Look-ahead), a novel hybrid decoding framework. DARL introduces a Sliding Diffusion Block (SDB) that maintains a verified AR prefix for strict syntactic correctness while speculatively generating a localized window of future tokens in parallel. To optimize these discrete diffusion trajectories, we introduce Online Monte Carlo Trajectory Generation (OMTG) and Diffusion Trajectory Preference Optimization (DTPO). OMTG dynamically samples candidate paths based on the model's real-time state, effectively mitigating the exposure ",
  "text": "Computer Science > Computation and Language\n  [Submitted on 18 Dec 2026]\nTitle:DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling\nView PDF HTML (experimental)\n            Abstract:While autoregressive (AR) Multimodal Large Language Models (MLLMs) excel at complex document-to-markup generation, their sequential decoding causes severe latency. Conversely, existing parallel and\ndiffusion-based methods accelerate inference but often struggle to maintain strict structural dependencies, resulting in significantly higher parsing errors. To bridge this gap, we propose DARL (Diffusion\nAutoRegression with Look-ahead), a novel hybrid decoding framework. DARL introduces a Sliding Diffusion Block (SDB) that maintains a verified AR prefix for strict syntactic correctness while speculatively\ngenerating a localized window of future tokens in parallel. To optimize these discrete diffusion trajectories, we introduce Online Monte Carlo Trajectory Generation (OMTG) and Diffusion Trajectory Preference\nOptimization (DTPO). OMTG dynamically samples candidate paths based on the model's real-time state, effectively mitigating the exposure bias inherent in static heuristics. DTPO integrates immediate and\nlook-ahead rewards to optimize current accuracy and facilitate future correctness, ensuring stable and rapid convergence of the predictive trajectory space. Experiments on OmniDocBench-1.5 and olmOCR-Bench\ndemonstrate that DARL establishes a new Pareto frontier in document parsing. It achieves up to a 2.3x speedup while matching or exceeding the state-of-the-art accuracy of AR baselines. The code and model are\navailable at this https URL.\nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
  "text_kind": "full",
  "content_hash": "c8b8a3251bf60bc7",
  "classification": [
   {
-   "domain": "research",
-   "micro_topic": null,
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.multimodal-ai",
    "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   },
   {
    "domain": "artificial-intelligence",
-   "micro_topic": null,
+   "micro_topic": "artificial-intelligence.ai-research",
    "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   }
  ],
  "collector": "rss",

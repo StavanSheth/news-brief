@@ -1,0 +1,160 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Linux 7.4 released with lazy preemption for sched-ext and TCP ROCCET",
+     "summary": "Release adds close_range() options, proxy execution in sched-ext, a steal-time VM governor and better BPF loop verification.",
+     "what": "Kernel 7.4 announced; 6.18.70 stable reverted two ping-breaking commits.",
+     "why": "Major kernel release for scheduling, BPF and networking.",
+     "next": "Distro adoption.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Linux kernel"
+     ],
+     "evidence": [
+      {
+       "item_id": "86986449cb8482c1",
+       "url": "https://lwn.net/Articles/1115143/",
+       "source": "LWN.net"
+      },
+      {
+       "item_id": "1e1781950e88d81a",
+       "url": "https://lwn.net/Articles/1115194/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.adoption",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Intel-backed SVT-AV2 open-source encoder opens for testing",
+     "summary": "AOMedia says AV2 is typically 30% more efficient than AV1; the encoder is preliminary and not production-ready.",
+     "what": "First public AV2 encoder for testing.",
+     "why": "Step toward AV2 adoption.",
+     "next": "Production-ready release.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "AOMedia",
+      "Intel",
+      "SVT-AV2"
+     ],
+     "evidence": [
+      {
+       "item_id": "e6faec23afa43e6e",
+       "url": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Developer backlash against Anthropic spreads across blogs and repos",
+     "summary": "A paying user cancelled Claude Ultra subscriptions, George Hotz criticised Anthropic's restrictions, and a GitHub repo helps sites block Anthropic traffic.",
+     "what": "Several HN front-page posts on 20 Dec react against Anthropic.",
+     "why": "Shows developer sentiment around Anthropic's restrictions; opinion posts only.",
+     "next": "Whether cancellations or blocking scale.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Anthropic",
+      "George Hotz"
+     ],
+     "evidence": [
+      {
+       "item_id": "039676d6b71956bb",
+       "url": "https://verne.sh/goodbye-anthropic/",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "c98798dac129daff",
+       "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "964a64476890f2b0",
+       "url": "https://github.com/LEXUGE/robotic",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "c4a09bbe00e8fdee",
+       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "github-open-source.repositories"
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI slop reports strain maintainers as bug bounty industry shifts",
+     "summary": "The Guardian says AI-produced vulnerability reports, plausible but wrong, flooded maintainers such as Daniel Stenberg after 2025.",
+     "what": "Feature on AI's effect on bug bounties and maintainer triage.",
+     "why": "Review load on maintainers is growing.",
+     "next": "Policy changes by bounty platforms.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Daniel Stenberg"
+     ],
+     "evidence": [
+      {
+       "item_id": "c531a92e2f3325a6",
+       "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-kTzVSauYdV8",
+   "url": "https://www.youtube.com/watch?v=kTzVSauYdV8",
+   "channel": "GitHub",
+   "title": "People, process, and GitHub: Eliminating 90% of enterprise AppSec risk",
+   "transcript_state": "available",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Manulife John Hancock says it eliminated over 90% of AppSec vulnerabilities with people, process and GitHub controls",
+    "Step one: a repo metadata file, maintained by developers, maps code to applications and integrates with CMDB and Jira",
+    "Step two: all security tools, not only GitHub Advanced Security, are integrated into developer workflow",
+    "Problem cited: fragmented tools, growing backlog and pressure to remediate fast"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Whether Anthropic-related developer backlash grows on GitHub"
+ ]
+}

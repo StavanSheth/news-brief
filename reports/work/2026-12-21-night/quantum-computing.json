@@ -1,0 +1,321 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Bravyi-Kitaev superfast circuits codesigned for heavy-hex hardware",
+     "summary": "Preprint codesigns fermion-to-qubit encoding with heavy-hex coupling graphs to avoid routing overhead in 2D fermionic simulation.",
+     "what": "arXiv preprint on codesigned BK superfast circuits.",
+     "why": "Cuts Pauli-weight and SWAP overhead on IBM-style connectivity.",
+     "next": "Look for hardware demonstrations.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "88d733c24ab4bd1c",
+       "url": "https://arxiv.org/abs/2612.29543",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Unified analysis of Trotter extrapolation gives trace-distance guarantees",
+     "summary": "A note unifies earlier analyses, approximating circuits with Hamiltonian-simulation blocks by a quasi-probability mix of product-formula circuits.",
+     "what": "Generalized Trotter extrapolation guarantee.",
+     "why": "Gives error bounds for general circuit outputs.",
+     "next": "Follow-up resource estimates.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "63fa273f2279927d",
+       "url": "https://arxiv.org/abs/2612.29705",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Low-weight codewords proposed as shared resource for decoded quantum interferometry",
+     "summary": "Preprint asks whether Bossert-Hergert decoding with low-weight dual codewords lets DQI handle denser max-XORSAT instances.",
+     "what": "DQI with BH decoding studied.",
+     "why": "Tests DQI on denser problems.",
+     "next": "Classical-vs-quantum comparisons.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "d1672e9285b34c0d",
+       "url": "https://arxiv.org/abs/2612.29786",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Quantum Legendre readout proposed to avoid exponential sampling for PDE solutions",
+     "summary": "Uses a priori regularity of PDE solutions to read out amplitude-encoded solutions efficiently.",
+     "what": "Legendre readout algorithm.",
+     "why": "Readout cost can cancel PDE speedups.",
+     "next": "Fault-tolerant resource estimates.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "7f78a45806078ecf",
+       "url": "https://arxiv.org/abs/2612.29527",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Scaling law proposed for logical gate error in color codes",
+     "summary": "Preprint tests a two-term law, from a neutral-atom experiment, for logical gate error versus correction interval across color codes.",
+     "what": "Scaling law examined.",
+     "why": "Sets how often to run correction rounds.",
+     "next": "Experimental checks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "15fed1eb76553bfa",
+       "url": "https://arxiv.org/abs/2612.29986",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Shelob compiler tracks merge corrections in lattice surgery with ZX",
+     "summary": "Compiler handles stochastic merge corrections that most lattice-surgery compilers ignore.",
+     "what": "Shelob compilation tool.",
+     "why": "Correctness for surface-code computation.",
+     "next": "Benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "71b703eaa618d9a5",
+       "url": "https://arxiv.org/abs/2612.29725",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "GKP code states prepared enforcing only half the stabilizers",
+     "summary": "Gaussian input satisfies n of 2n stabilizer conditions; the rest need modular quadrature measurements.",
+     "what": "GKP preparation scheme.",
+     "why": "Reduces non-Gaussian resource needs.",
+     "next": "Finite-squeezing experiments.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "9e3de0f284f63f74",
+       "url": "https://arxiv.org/abs/2612.29525",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Exact stabilizer code lengths derived for addressable transversal phase gates",
+     "summary": "Minimum length for single-error detection is 3k+4g+4+3e.",
+     "what": "Lower bound derived.",
+     "why": "Limits for transversal T gates.",
+     "next": "Code constructions.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "cbd832db85edbd62",
+       "url": "https://arxiv.org/abs/2612.29978",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Reference-frame-independent QKD extended to energy-time entanglement",
+     "summary": "Preprint extends RFI-QKD to energy-time encoding to cut alignment needs in networks.",
+     "what": "Protocol extension.",
+     "why": "Eases scaling of quantum networks.",
+     "next": "Experimental tests.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "209107f38e868652",
+       "url": "https://arxiv.org/abs/2612.29768",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "QKD optimisation framework for fibres sharing bidirectional classical traffic",
+     "summary": "Analytical framework balances photon spectral width, filter bandwidth and detector gating against Raman noise.",
+     "what": "QKD optimisation.",
+     "why": "Enables coexistence with data traffic.",
+     "next": "Field trials.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "539a2aa4ceb4ed1c",
+       "url": "https://arxiv.org/abs/2612.29498",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "yubikey-agent v0.2.0 adds post-quantum SSH keys",
+     "summary": "Filippo Valsorda's release supports post-quantum SSH keys on YubiKey 4/5 and upcoming YubiKey 6.",
+     "what": "yubikey-agent v0.2.0 released.",
+     "why": "Practical PQ migration for SSH users.",
+     "next": "YubiKey 6 availability.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "yubikey-agent",
+      "YubiKey"
+     ],
+     "evidence": [
+      {
+       "item_id": "b387314fee1592b9",
+       "url": "https://words.filippo.io/yubikey-agent-pqc/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "quantum-computing.hardware"
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Stabilizer Renyi entropies bound T-gate cost of approximate state preparation",
+     "summary": "Bounds depend non-monotonically on Renyi order; growing alpha with qubit count gives exponential improvement.",
+     "what": "SRE-based T-count bounds.",
+     "why": "Quantifies magic cost for Dicke and Hubbard states.",
+     "next": "Applied estimates.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "385d82ad25b5ff5b",
+       "url": "https://arxiv.org/abs/2612.29507",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Qibo gets comprehensive quantum_info module",
+     "summary": "Open-source framework gains states, channels, entropies and Clifford and Hamiltonian simulators.",
+     "what": "Software release.",
+     "why": "Tooling for simulation and calibration.",
+     "next": "Adoption.",
+     "importance": 1,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Qibo"
+     ],
+     "evidence": [
+      {
+       "item_id": "165fcfa129970f9c",
+       "url": "https://arxiv.org/abs/2612.29517",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "1 Jan 2027: NSA CNSA 2.0 requirements for new national security system acquisitions apply",
+  "Outcome of D-Wave/QuantumCT $15M gate-model sale"
+ ]
+}

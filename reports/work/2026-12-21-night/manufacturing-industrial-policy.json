@@ -1,0 +1,153 @@
+{
+ "domain": "manufacturing-industrial-policy",
+ "micro_topics": [
+  {
+   "micro_topic": "manufacturing-industrial-policy.factories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US intelligence says Russia's GRU was behind Serbian explosives plant blasts",
+     "summary": "NYT-reported assessment points to the GRU for the Prva Iskra blasts that killed at least 16; Serbia is seeking international help; Moscow denies.",
+     "what": "Attribution reported by NYT, ABC, BBC and DW.",
+     "why": "Sabotage of a defense factory in Europe.",
+     "next": "Serbian findings.",
+     "importance": 4,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "GRU",
+      "Prva Iskra",
+      "Serbia"
+     ],
+     "evidence": [
+      {
+       "item_id": "00e8942d03303e70",
+       "url": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "7a999d1910d1afa2",
+       "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      },
+      {
+       "item_id": "742c62982a1d58c5",
+       "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Volvo Cars hands Chengdu and Ghent plants to Geely in $580m deals",
+     "summary": "Volvo transfers control of both plants but will keep building cars under contract amid a 'critical' restructuring.",
+     "what": "Two plant transfers.",
+     "why": "Asset-light shift.",
+     "next": "Closing and job impact.",
+     "importance": 3,
+     "event_type": "CORPORATE_ACTION",
+     "entities": [
+      "Volvo Cars",
+      "Geely"
+     ],
+     "evidence": [
+      {
+       "item_id": "e661154884874c1b",
+       "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
+       "source": "Electrek"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Furniture factory fire in India kills at least nine workers",
+     "summary": "Workers asleep inside died of suffocation per local media.",
+     "what": "Fatal factory fire.",
+     "why": "Worker-safety concerns.",
+     "next": "Investigation.",
+     "importance": 2,
+     "event_type": "INCIDENT",
+     "entities": [
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "d578cc1907bebeaf",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "manufacturing-industrial-policy.capacity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US truckload capacity stayed flat in 2026 despite higher rates",
+     "summary": "FreightWaves says accepted tenders are flat while spot rates are 50%+ higher since June.",
+     "what": "SONAR data analysis.",
+     "why": "Sets 2027 rate outlook.",
+     "next": "Tender trends.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "FreightWaves SONAR"
+     ],
+     "evidence": [
+      {
+       "item_id": "1104342e77ef4f89",
+       "url": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "manufacturing-industrial-policy.exports",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US Senate reportedly passes new chip export controls; single source",
+     "summary": "TechCrunch, citing CNBC, says a bill combining the AI Overwatch, Chip Security and MATCH Acts passed unanimously; single source, web search could not confirm.",
+     "what": "Bill would block top AI chips to adversaries and require chip tracking.",
+     "why": "Tightens US-China chip controls.",
+     "next": "House action.",
+     "importance": 5,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "US Senate",
+      "Elizabeth Warren"
+     ],
+     "evidence": [
+      {
+       "item_id": "4792c1bb8f4a321a",
+       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "us-china-chip-export-curbs",
+      "title": "US-China chip export curbs",
+      "before": "16 Dec: China warned over new US chip curbs",
+      "today": "20 Dec: Senate reportedly passes controls",
+      "next": "House vote"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "House action on chip export bill"
+ ]
+}

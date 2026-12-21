@@ -8,11 +8,11 @@
  "tier": 3,
  "domain": "cybersecurity",
  "published_at": "2026-12-20T17:02:48+00:00",
- "fetched_at": "2026-12-20T17:28:36+00:00",
+ "fetched_at": "2026-12-21T06:01:29+00:00",
  "description": "The query says google.com, but the server it asks is the attacker's. This ClickFix chain uses a DNS TXT lookup to deliver its next command, and at a glance it looks like routine DNS traffic.\n\nFull video: https://youtu.be/uOl963VB3oA?si=1lzA5JOYEj_vmTLH",
- "transcript_state": "unavailable",
- "transcript_source": null,
- "text": "",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "In this campaign, the lure lived on a typo-squatted domain, verification-redirect.com. The word verification spelled with two F's. And the command that it dropped on the clipboard was this PowerShell one-liner using the commandlet resolve-dnsname. It asks for the TXT record for google.com, but it sets the server parameter to the attacker's own IP address. Whatever comes back is handed straight to cmd.exe to run this command on the command prompt. Think about how clever that is, especially from a like telemetry or visibility point of view. Like maybe at a glance, google.com looks totally harmless, and DNS TXT records hold SPF and domain verification stuff all the time. But here, the attacker's DNS server answers with another PowerShell command. The command reaches out to a /get data endpoint, and it pipes whatever it gets right into invoke expression.",
  "content_hash": "f17bc12e4db324a7",
  "countries": []
 }

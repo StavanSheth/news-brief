@@ -8,11 +8,11 @@
  "tier": 3,
  "domain": "leaders-people",
  "published_at": "2026-12-20T21:20:37+00:00",
- "fetched_at": "2026-12-21T06:06:47+00:00",
+ "fetched_at": "2026-12-21T05:59:54+00:00",
  "description": "",
- "transcript_state": "unavailable",
- "transcript_source": null,
- "text": "",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "Releasing a frontier model publicly is the only way we currently have to test whether it's aligned. The charter principle of OpenAI is iterative deployment, and I think this is actually the only tractable way that we've found to build AIs that actually do what we tell them to do. But this plan to make superintelligence systems aligned through iterative deployment can't work if we're not actually deploying intermediate systems, and then testing them in the real world, and seeing whether they're being dishonest often, or score-seeking in malicious ways, or whether they end up jaggedly incompetent at the kinds of fuzzy tasks that are needed in order to build an aligned successor. We just don't have another way to tell how aligned modern systems are short of just using them in a bunch of different ways over a long period of time. That's because alignment is a pre-paradigmatic science. These systems are trained to sound nice when they're put inside an evaluation, but in a way that often doesn't generalize. GPT-4 Astra, which OpenAI called at the time of its release, quote, the world's most aligned model, end quote, doesn't cheat on some well-known evaluations from a year or two ago. But when you trivially modify one of those tests, it will [music] cheat every single time. And the models are now smart enough that they can often tell when they're being honeypotted during an evaluation. So good behavior during evaluations tells us ever less about how they'll actually behave once they are unobserved and out in the real world and free to disobey us.",
  "content_hash": "70291725d8ea34d0",
  "countries": []
 }

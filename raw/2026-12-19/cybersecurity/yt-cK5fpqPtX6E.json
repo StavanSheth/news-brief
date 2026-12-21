@@ -8,11 +8,11 @@
  "tier": 3,
  "domain": "cybersecurity",
  "published_at": "2026-12-19T17:46:21+00:00",
- "fetched_at": "2026-12-20T05:32:10+00:00",
+ "fetched_at": "2026-12-21T06:01:29+00:00",
  "description": "ClickFix leaves a trail if you know where to look. The Run dialog history in the registry, explorer.exe spawning PowerShell, and DNS lookups that skip your normal resolver all add up to a sequence worth hunting for.\n\nFull video: https://youtu.be/uOl963VB3oA?si=1lzA5JOYEj_vmTLH",
- "transcript_state": "unavailable",
- "transcript_source": null,
- "text": "",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "How do you actually catch this stuff? Well, the good news is that every one of these chains does leave a trail, and the strongest detection is the sequence, not any single domain here. For the forensic artifacts, especially for ClickFix, right, you can check the RunMRU key in the user's registry. That's the history of the run dialog like command box. That run dialog window that pops open, anything that you type in there or anything that someone pastes into there, that's evidence that they pasted it in. And look, if you're running Sysmon, which I really, really would love you to do, Event ID 1, process creation, explorer.exe is the one that's kind of behind the scenes here handling that run dialog entry. So it'll spawn like powershell.exe and the commandlets maybe you've got some script logging in the transcription there. If you see that resolve-dns name and the type txt on the command line, that's a big red flag. Sysmon Event 22 can also give you DNS queries by processes and your network logs should show a workstation trying to send DNS straight to a random IP address rather than your normal resolver.",
  "content_hash": "ec9ec84f34a01795",
  "countries": []
 }

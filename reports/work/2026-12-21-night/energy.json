@@ -1,0 +1,506 @@
+{
+ "domain": "energy",
+ "micro_topics": [
+  {
+   "micro_topic": "energy.oil",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Drone strikes two tankers at Iraq's Basra ports; 21 Indian seafarers safe",
+     "summary": "A drone hit the Marshall Islands-flagged SHT2 near Khor Al Zubair on 20 Dec, with debris falling on a second tanker; India's ports ministry says all 21 Indian crew are safe. A second LPG tanker with 19 Indian crew was hit in the Red Sea.",
+     "what": "Two tankers were struck by an unidentified drone in the ship-to-ship loading area at Basra; no casualties reported.",
+     "why": "Extends tanker attacks into Iraqi export waters, adding to Gulf loading risk.",
+     "next": "Attribution, any Basra loading suspension, insurer response.",
+     "importance": 4,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "MT SHT2",
+      "Iraq",
+      "Basra",
+      "India Ministry of Ports"
+     ],
+     "evidence": [
+      {
+       "item_id": "ff54a7b0be6f8168",
+       "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+       "source": "gCaptain"
+      },
+      {
+       "item_id": "794e5273f32a2e2f",
+       "url": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
+       "source": "The Hindu National"
+      },
+      {
+       "item_id": "e15488be5ea7fb15",
+       "url": "https://indianexpress.com/article/india/indian-seafarers-safe-after-drone-attack-on-tanker-near-iraq-projectile-strike-in-red-sea-11014424/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "18 Dec: Iran hit at least eight tankers in a day",
+      "today": "20 Dec: drone strikes SHT2 and another tanker at Basra",
+      "next": "Further attacks on Gulf loading hubs; Brent reaction"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Brent edges up to about $90.5 after 6% weekly jump on Houthi and Iran attacks",
+     "summary": "Brent rose to about $90.50 and WTI to $81.19 in early Monday trade after a roughly 6% weekly gain, the first in three weeks, on attacks on tankers and Saudi facilities; prices had touched a four-month low earlier.",
+     "what": "Oil extended last week's rally on supply-disruption fears.",
+     "why": "Brent is now well above the ~$84 of 16 Dec, reversing the oversupply narrative for now.",
+     "next": "Whether attacks persist; WTI January contract expiry Monday.",
+     "importance": 4,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Brent",
+      "WTI",
+      "Houthis",
+      "Iran"
+     ],
+     "evidence": [
+      {
+       "item_id": "6e7b1c3f8543acbf",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "d69296c6ff6f4fdf",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "17 Dec: Brent near $84 as API shows surprise US crude draw",
+      "today": "Brent about $90.5, up from $84 on 16 Dec",
+      "next": "Further tanker or Saudi-facility attacks"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Houthis target Saudi refineries and power plants; threaten Red Sea ports",
+     "summary": "Houthis reported Friday attacks on two Saudi refineries (including Jazan), two power stations and a gas plant, and threatened Red Sea ports after Saudi-led forces hit Yemen's Ras Isa; the East-West pipeline is also targeted.",
+     "what": "Houthi strikes on Saudi energy sites escalated this week.",
+     "why": "The East-West pipeline is Saudi Arabia's main Hormuz bypass, so hits there raise supply risk.",
+     "next": "Saudi response; any damage to Jazan or the pipeline.",
+     "importance": 4,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "Houthis",
+      "Saudi Arabia",
+      "Aramco",
+      "Jazan refinery"
+     ],
+     "evidence": [
+      {
+       "item_id": "d69296c6ff6f4fdf",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
+       "source": "OilPrice.com"
+      },
+      {
+       "item_id": "ebefabd7f68f5d9f",
+       "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "18 Dec: Iran hit at least eight tankers in a day, a war record",
+      "today": "Houthis claim hits on Saudi refineries and threaten Red Sea ports",
+      "next": "Saudi retaliation; East-West pipeline status"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rubio says US no closer to ending Iran war; Gulf crude exports near pre-war levels",
+     "summary": "Rubio said Washington is not closer to a resolution and that only Iranian oil is not being exported; OilPrice says shuttle shipping and ship-to-ship transfers have taken Gulf crude exports near pre-war volumes, though attacks continue near Fujairah and Sohar hubs.",
+     "what": "US diplomatic stalemate coincides with a rebound in workaround exports.",
+     "why": "Rebounding flows feed the 2027 glut thesis while attacks keep a risk premium.",
+     "next": "Any US-Iran talks; attacks near Gulf of Oman hubs.",
+     "importance": 4,
+     "event_type": "GOVERNMENT_STATEMENT",
+     "entities": [
+      "Marco Rubio",
+      "Iran",
+      "Strait of Hormuz"
+     ],
+     "evidence": [
+      {
+       "item_id": "82b93e26de0c1fbb",
+       "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "e1b1e386ea35a515",
+       "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "15 Dec: tankers resumed Fujairah and Sohar transfer hubs",
+      "today": "21 Dec: Rubio says no resolution close; exports rebound",
+      "next": "Talks, attacks near transfer hubs"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.gas",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Houthi drone hits Khazeen LPG storage company in Jeddah",
+     "summary": "The Saudi-led coalition said a Houthi drone struck Khazeen, an LPG storage and filling firm, in Jeddah on 20 Dec; the company did not comment. Houthis have repeatedly hit Saudi energy sites over six months.",
+     "what": "Drone attack on an LPG facility in a western Saudi port city.",
+     "why": "Shows strikes reaching Red Sea-coast gas infrastructure.",
+     "next": "Damage assessment; further strikes.",
+     "importance": 3,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "Houthis",
+      "Khazeen",
+      "Saudi Arabia"
+     ],
+     "evidence": [
+      {
+       "item_id": "439455aa732b9dbf",
+       "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Grist report: 130 US data-center gas plants could rival Canada's 2024 emissions",
+     "summary": "Tom's Hardware, citing Grist, says 56 plants were added in eight months, with emissions that could rival Canada's total in 2024.",
+     "what": "Report counts planned gas plants for AI data centers.",
+     "why": "Gas build-out for data centers is a fast-growing emissions source.",
+     "next": "Permit decisions; geothermal and SMR alternatives.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Grist",
+      "Environmental Integrity Project"
+     ],
+     "evidence": [
+      {
+       "item_id": "55c7df6b5b341d0d",
+       "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "datacenter-gas-plants",
+      "title": "Data-center gas plants",
+      "before": "16 Dec: EIP counts 130 gas plants, 191 GW, 864m tons a year",
+      "today": "20 Dec: Grist-based report says 56 added in eight months",
+      "next": "Permitting outcomes"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.electricity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "German regulator says 25.3 GW new capacity needed within a decade",
+     "summary": "OilPrice cites the Federal Network Agency saying supply will fall short of demand unless about 50 new plants are built; single source.",
+     "what": "Regulator warns of a supply shortfall.",
+     "why": "Challenges the Energiewende adequacy of supply.",
+     "next": "Capacity auctions.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Bundesnetzagentur",
+      "Germany"
+     ],
+     "evidence": [
+      {
+       "item_id": "2b855a04b6dfb9c9",
+       "url": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Karpowership to deploy two floating power plants in Venezuela",
+     "summary": "200 MW deal with state utility Corpoelec at Lake Maracaibo, connected via the Ramón Laguna plant; terms undisclosed.",
+     "what": "Two powerships signed for Zulia.",
+     "why": "Quick capacity for a strained grid.",
+     "next": "Commissioning date.",
+     "importance": 2,
+     "event_type": "SUPPLY_DEAL",
+     "entities": [
+      "Karpowership",
+      "Corpoelec"
+     ],
+     "evidence": [
+      {
+       "item_id": "0bb391a946b2ae7f",
+       "url": "https://splash247.com/karpowership-lands-two-vessel-deal-in-venezuela/",
+       "source": "Splash247"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.renewables",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Pakistan's solar build-out shields it from Hormuz crisis",
+     "summary": "OilPrice says Pakistan is cutting fuel import reliance through renewables under its Just Energy Transition and Investment Plan after almost a year of trade restrictions.",
+     "what": "Commentary on Pakistan's diversification.",
+     "why": "Example of import-exposed economy using solar for security.",
+     "next": "Plan implementation.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Pakistan"
+     ],
+     "evidence": [
+      {
+       "item_id": "0b42312ca56ccdc6",
+       "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Enhanced geothermal draws investment despite cost gap with wind and solar",
+     "summary": "OilPrice argues breakthroughs in enhanced geothermal are drawing interest even though it cannot match wind or solar on cost.",
+     "what": "Analysis piece on geothermal.",
+     "why": "Signals firm-power demand.",
+     "next": "Project announcements.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Iceland"
+     ],
+     "evidence": [
+      {
+       "item_id": "ff83606b51a2f75a",
+       "url": "https://oilprice.com/Energy/Energy-General/Geothermal-Cant-Match-Wind-or-Solar-on-Cost-So-Why-Is-Everyone-Piling-In.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.batteries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Vietnam's Kim Long partners with BYD on EV battery plant",
+     "summary": "The bus maker will open a battery plant with BYD technology transfer, part of Vietnam's push beyond assembly.",
+     "what": "Kim Long and BYD deal.",
+     "why": "Local battery capacity in Vietnam.",
+     "next": "Plant timeline.",
+     "importance": 3,
+     "event_type": "SUPPLY_DEAL",
+     "entities": [
+      "Kim Long",
+      "BYD"
+     ],
+     "evidence": [
+      {
+       "item_id": "39ede3180059b3aa",
+       "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.energy-markets",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "energy.production",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Iraq and Kurdish authorities agree joint border command amid oil-smuggling push",
+     "summary": "Baghdad's PM ordered federal forces to take command of Kurdish border crossings and oil fields; the deal sets joint coordination of border security.",
+     "what": "Central-regional deal after tension.",
+     "why": "Bears on control of Kurdish oil exports.",
+     "next": "Implementation.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_STATEMENT",
+     "entities": [
+      "Ali al-Zaidi",
+      "Kurdistan"
+     ],
+     "evidence": [
+      {
+       "item_id": "c7420605b3dd3c0a",
+       "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Canada's minister calls Pacific Link oil pipeline a capstone project",
+     "summary": "Minister Tim Hodgson told the BBC the Alberta-to-west-coast pipeline shows Canada is predictable for investment.",
+     "what": "Ministerial comments to BBC.",
+     "why": "Would open new export route for Alberta crude.",
+     "next": "Regulatory steps.",
+     "importance": 2,
+     "event_type": "GOVERNMENT_STATEMENT",
+     "entities": [
+      "Tim Hodgson",
+      "Canada"
+     ],
+     "evidence": [
+      {
+       "item_id": "f6331991909ed7b8",
+       "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.energy-transition",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Canada EV registrations up 46.5% through Q3",
+     "summary": "Statistics Canada data show zero-emission registrations up 46.5% year on year and 17.6% on Q2 while overall car sales fell 3.9%.",
+     "what": "Official data via Electrek.",
+     "why": "Strong EV growth in a shrinking market.",
+     "next": "Q4 data.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Statistics Canada"
+     ],
+     "evidence": [
+      {
+       "item_id": "1035bab72c875547",
+       "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
+       "source": "Electrek"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.energy-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Iran's parliament approves Hamid Bovard as oil minister",
+     "summary": "Bovard pledged over 80% of lost production capacity would be restored within 48 hours (per state media), amid the US blockade and damaged infrastructure.",
+     "what": "Confirmation of acting minister.",
+     "why": "Signals Iran's push to restore output.",
+     "next": "Whether restoration claims hold.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_STATEMENT",
+     "entities": [
+      "Hamid Bovard",
+      "Iran"
+     ],
+     "evidence": [
+      {
+       "item_id": "907216df8a4b79fa",
+       "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Hacker sentenced to 100 months for aiding Russian-backed attacks on US oil and gas",
+     "summary": "Artem Revenskii worked with state-backed Sector16 against ICS and SCADA systems between Feb and Oct 2025.",
+     "what": "Sentencing announced.",
+     "why": "Shows state-backed targeting of energy ICS.",
+     "next": "Further prosecutions.",
+     "importance": 2,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "Artem Revenskii",
+      "Sector16"
+     ],
+     "evidence": [
+      {
+       "item_id": "64c9a29ff2bc00dc",
+       "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-yHaVAQB-NCY",
+   "url": "https://www.youtube.com/watch?v=yHaVAQB-NCY",
+   "channel": "Engineering with Rosie",
+   "title": "A Wind Turbine Tower Made of Wood?",
+   "transcript_state": "available",
+   "micro_topic": "energy.renewables",
+   "points": [
+    "Swedish company Modbian makes wind turbine towers from wood",
+    "Presenter has composites background and notes wood is nature's composite, with aligned cellulose fibres",
+    "Aligning fibres along the tower axis could give strong, stiff, light towers",
+    "She visited Sweden to test whether the idea is serious"
+   ]
+  },
+  {
+   "item_id": "yt-QG41v4VIoJs",
+   "url": "https://www.youtube.com/watch?v=QG41v4VIoJs",
+   "channel": "Just Have a Think",
+   "title": "Super El Niño 2027. The Real Trouble Is Just Beginning!",
+   "transcript_state": "available",
+   "micro_topic": "energy.energy-transition",
+   "points": [
+    "Carbon Brief analysis by Zeke Hausfather combined 600+ simulations from 14 climate models",
+    "Projections for this El Niño extend far beyond previous major events",
+    "Peak expected around now, with biggest impacts possibly in 2027",
+    "Scientists suggest human activity raises the odds of such strong events"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Brent reaction to Houthi strikes on Saudi sites and Basra tanker attacks",
+  "Iran restoration claims by Bovard",
+  "Germany capacity auction response"
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Writeup details a 17-year-old macOS bug found by a colleague",
+     "summary": "A short writeup describes a bug that appears to have lurked in macOS since 2009 (or 2001, depending on how it is counted).",
+     "what": "Blog post tagged C and reverse-engineering explains the bug.",
+     "why": "Long-lived OS bugs show gaps in low-level code review.",
+     "next": "Whether Apple fixes it.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "macOS"
+     ],
+     "evidence": [
+      {
+       "item_id": "99b4fe875c25f203",
+       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.ci-cd"
+    },
+    {
+     "headline": "Essay: TypeScript 7.1 adds first-party Content Mapper plugin API",
+     "summary": "Colin McDonnell calls Content Mappers a built-in plugin system in TypeScript 7.1 that few expected.",
+     "what": "Essay published 11 Dec argues the API is a big deal; HN discussion on 20 Dec.",
+     "why": "A first-party plugin system changes how tooling extends TypeScript.",
+     "next": "TypeScript 7.1 release notes.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "TypeScript",
+      "Colin McDonnell"
+     ],
+     "evidence": [
+      {
+       "item_id": "49611ffbc6911667",
+       "url": "https://colinhacks.com/essays/typescript-content-mappers",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Luxir launches open-source engine for full-text, vector and faceted search",
+     "summary": "Luxir combines full-text, vector and faceted search with analytics in one open-source engine driven by plain JSON over curl.",
+     "what": "Project site promotes a native-code search engine.",
+     "why": "Another entrant in unified search and vector databases.",
+     "next": "Independent benchmarks.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Luxir"
+     ],
+     "evidence": [
+      {
+       "item_id": "108560924c6740e7",
+       "url": "https://luxir.org/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ESP-DECT runs a DECT base station on a $5 ESP32-S3 with no DECT chip",
+     "summary": "The project drives the ESP32-S3 Wi-Fi radio as a software defined radio retuned to the DECT band so an ordinary GAP handset can register and place calls.",
+     "what": "Show HN open-source repository.",
+     "why": "Shows cordless-phone bases need no dedicated radio hardware.",
+     "next": "Handset compatibility reports.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "ESP32-S3",
+      "DECT"
+     ],
+     "evidence": [
+      {
+       "item_id": "0c866cbd2d1d9d5a",
+       "url": "https://github.com/gianklug/esp-dect",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.ci-cd"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "TypeScript 7.1 release and Content Mapper API"
+ ]
+}

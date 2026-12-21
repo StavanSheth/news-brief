@@ -1,0 +1,208 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Fields medallist Venkatesh weighs AI claims of solving open maths problems",
+     "summary": "In a Hindu interview, Akshay Venkatesh says AI firms being credited with solving open problems makes the purpose of a proof matter more; he lectures at IIT-Madras on 22 Dec.",
+     "what": "Venkatesh, in Chennai for the TNQ Distinguished Lectures, said mathematics sits between the sciences and humanities.",
+     "why": "A leading mathematician frames the debate over AI-generated proofs around understanding, not just verification.",
+     "next": "His IIT-Madras lecture on 22 Dec.",
+     "importance": 2,
+     "event_type": "INTERVIEW",
+     "entities": [
+      "Akshay Venkatesh",
+      "IIT-Madras",
+      "IAS"
+     ],
+     "evidence": [
+      {
+       "item_id": "17b53da1b769ffa3",
+       "url": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "lean-proofs-verification",
+      "title": "AI Lean proof verification",
+      "before": "17 Dec: OpenAI says it solved Beal's conjecture, proof unverified",
+      "today": "Venkatesh stresses the purpose of a proof amid AI claims",
+      "next": "Verification of the Beal claim"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Preprint pairs LLM proposals with Lean 4 to generate MIP cutting planes",
+     "summary": "The Neuro-Symbolic Cut Generation framework has an LLM propose cut families and separation algorithms while Lean 4 checks their validity. arXiv preprint, single source.",
+     "what": "Authors automate new cut-family development for mixed integer programming solvers.",
+     "why": "Shows LLM plus formal verification applied to optimisation solver design.",
+     "next": "Peer review and solver benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv",
+      "Lean 4"
+     ],
+     "evidence": [
+      {
+       "item_id": "f1d0dd48a643806e",
+       "url": "https://arxiv.org/abs/2612.29783",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Preprint claims 2,032 Lean-checked theorems on resultants and subset-sum",
+     "summary": "Using multi-model discovery and Lean 4.37.0 verification across 11 modules, the paper reports six results including division-free cubic resultant circuits. Single-source preprint.",
+     "what": "Six results across symbolic computation, subset-sum, elliptic-curve ideals and combinatorics on words.",
+     "why": "Another AI-assisted, machine-verified maths output.",
+     "next": "Independent review.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv",
+      "Lean 4"
+     ],
+     "evidence": [
+      {
+       "item_id": "eb943fa3c8a3dc85",
+       "url": "https://arxiv.org/abs/2612.29654",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Near-room-temperature superconductivity record sparks Russia-China priority dispute",
+     "summary": "SCMP reports Beijing-based Dmitrii Semenok says his group glimpsed the effect in 2025; two Chinese teams behind the new record reject this. Single source.",
+     "what": "A record for near room-temperature superconductivity this week drew a priority claim from Semenok, rebutted by the Chinese teams.",
+     "why": "Credit for a milestone materials result is contested.",
+     "next": "Published papers and data from each side.",
+     "importance": 3,
+     "event_type": "RESEARCH_DISPUTE",
+     "entities": [
+      "Dmitrii Semenok",
+      "Chinese research teams"
+     ],
+     "evidence": [
+      {
+       "item_id": "1bebdb5b009f1273",
+       "url": "https://www.scmp.com/news/china/science/article/3378789/russian-chinese-scientists-exchange-fire-over-milestone-superconductor-material-discovery",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.medicine",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Doctor banned in Canada now holds Florida licence, promotes unproven treatments",
+     "summary": "The Guardian says Viliam Makis lost his Canadian licence in 2019 yet holds an active Florida licence and promotes ivermectin and industrial bleach online.",
+     "what": "Makis, whose research Florida's surgeon general has publicly supported, recommends antiparasitics and chlorine-based products to 700,000 X followers.",
+     "why": "Raises questions about licensing and health misinformation.",
+     "next": "Any Florida board response.",
+     "importance": 3,
+     "event_type": "PUBLIC_HEALTH",
+     "entities": [
+      "Viliam Makis",
+      "Joseph Ladapo"
+     ],
+     "evidence": [
+      {
+       "item_id": "5285a20104872dba",
+       "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Sydney named host of 2027 Earthshot Prize",
+     "summary": "Prince William announced Sydney will host the 2027 Earthshot Prize, his first Australia visit in over a decade.",
+     "what": "Announced in a video with Cate Blanchett and Robert Irwin; the prize gives winners grants for environmental work.",
+     "why": "Brings a major environmental award to Australia, NZ and the Pacific.",
+     "next": "Event date and finalists.",
+     "importance": 1,
+     "event_type": "EVENT_ANNOUNCEMENT",
+     "entities": [
+      "Prince William",
+      "Earthshot Prize",
+      "Sydney"
+     ],
+     "evidence": [
+      {
+       "item_id": "7f215e8425b62f21",
+       "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-cCh44Igvlro",
+   "url": "https://www.youtube.com/watch?v=cCh44Igvlro",
+   "channel": "Stanford Online",
+   "title": "Regularization & Fine-Tuning with Limited Data | Stanford CS312 Lecture 10",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Web text grows about 3% a year while compute keeps rising, so pre-training must handle data limits (per description)",
+    "Tuning weight decay far above usual in 200M-token runs gives monotonic power-law scaling and lowers extrapolated loss from 3.76 to 3.43",
+    "Averaging five independent models beats one model of equal total parameters, roughly 5x data efficiency"
+   ]
+  },
+  {
+   "item_id": "yt-WBduInNhsAc",
+   "url": "https://www.youtube.com/watch?v=WBduInNhsAc",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why a good simulation leaves things out - Dennis Wilson",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Wilson says losing some reality is desirable because science wants the simplest explanation, akin to Kolmogorov complexity",
+    "Machine learning can separate chaos and observational noise from the interesting part of a system",
+    "His work aims to compress that into a form a human scientist can understand"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Venkatesh lecture at IIT-Madras, 22 Dec",
+  "Verification status of the superconductor record and the Semenok priority claim"
+ ]
+}

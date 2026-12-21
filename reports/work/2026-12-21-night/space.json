@@ -1,0 +1,147 @@
+{
+ "domain": "space",
+ "micro_topics": [
+  {
+   "micro_topic": "space.launches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SpaceX aborts Starship Flight 16 attempt over ground propellant leak",
+     "summary": "CNBC reports Sunday's Flight 16 attempt from Starbase was delayed after a leak in the ground-side propellant system; single source, a web search did not confirm.",
+     "what": "Flight 16 scrubbed.",
+     "why": "Delays second dual catch attempt after Flight 15 ship catch.",
+     "next": "New launch date.",
+     "importance": 3,
+     "event_type": "LAUNCH_EVENT",
+     "entities": [
+      "SpaceX",
+      "Starship"
+     ],
+     "evidence": [
+      {
+       "item_id": "769392e8b60e0241",
+       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "yt-fMIxeBzASrA",
+       "url": "https://www.youtube.com/watch?v=fMIxeBzASrA",
+       "source": "Everyday Astronaut"
+      },
+      {
+       "item_id": "yt-4JHyMzjx-o4",
+       "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4",
+       "source": "Everyday Astronaut"
+      }
+     ],
+     "thread": {
+      "id": "starship-florida",
+      "title": "Starship Flight 16",
+      "before": "17 Dec: SpaceX readies Starship Flight 16",
+      "today": "Attempt aborted on 20 Dec",
+      "next": "Reattempt"
+     },
+     "reclassified_from": "space.rockets"
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.satellites",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Suspected Chinese spy satellite Yaogan-50 02 survived rock collision, study says",
+     "summary": "SCMP says researchers found the probe shed dozens of debris pieces but remains largely intact. Single source.",
+     "what": "Study on Yaogan-50 02 impact.",
+     "why": "Shows debris risk from small impacts.",
+     "next": "Further tracking.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Yaogan-50 02"
+     ],
+     "evidence": [
+      {
+       "item_id": "750a80d056525a26",
+       "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.missions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ESA rejects Australia's final bid to fly Katherine Bennell-Pegg on EPIC mission",
+     "summary": "ABC reports ESA turned down the government's bid; the astronaut says she is deeply disappointed.",
+     "what": "Bid rejected.",
+     "why": "Ends Australian flight hopes for now.",
+     "next": "Future ESA slots.",
+     "importance": 2,
+     "event_type": "GOVERNMENT_PROGRAM",
+     "entities": [
+      "ESA",
+      "Katherine Bennell-Pegg"
+     ],
+     "evidence": [
+      {
+       "item_id": "974c4f8b192ad337",
+       "url": "https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-fMIxeBzASrA",
+   "url": "https://www.youtube.com/watch?v=fMIxeBzASrA",
+   "channel": "Everyday Astronaut",
+   "title": "Watch Starship Flight 16 Launch and Booster Catch(?)",
+   "transcript_state": "available",
+   "micro_topic": "space.launches",
+   "points": [
+    "Flight 16 targeted NET 20 Dec 21:00 UTC with a 75-minute window",
+    "Second attempt to catch both stages after Flight 15's first ship catch"
+   ]
+  },
+  {
+   "item_id": "yt-4JHyMzjx-o4",
+   "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4",
+   "channel": "Everyday Astronaut",
+   "title": "[SCRUBBED] Watch Starship Flight 16 Launch and Booster Catch(?)",
+   "transcript_state": "available",
+   "micro_topic": "space.launches",
+   "points": [
+    "Launch was scrubbed; stream marked scrubbed"
+   ]
+  },
+  {
+   "item_id": "yt-di0BOeoQ3dY",
+   "url": "https://www.youtube.com/watch?v=di0BOeoQ3dY",
+   "channel": "Everyday Astronaut",
+   "title": "Can Starship Launch From Starbase But Land In Florida?",
+   "transcript_state": "available",
+   "micro_topic": "space.launches",
+   "points": [
+    "Starship pad built inside LC-39A fence at Kennedy",
+    "Real Starship hardware is in Florida"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Starship Flight 16 reattempt",
+  "21 Dec: Crew-13 Dragon ISS port relocation",
+  "21 Dec: Moon Base mission control chat with Gene Kranz"
+ ]
+}

@@ -7,7 +7,7 @@
  "source": "arXiv quant-ph",
  "tier": 1,
  "published_at": "2026-12-21T05:00:00+00:00",
- "fetched_at": "2026-12-21T06:06:01+00:00",
+ "fetched_at": "2026-12-21T05:47:19+00:00",
  "summary": "arXiv:2612.29768v1 Announce Type: new Abstract: Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment. Polarization-based protocols require tracking of polarization transformations during transmission, whereas energy-time encodings require interferometric phase stabilization between distant parties. Reference-Frame-Independent Quantum Key Distribution relaxes this need for a shared reference frame, but has been mostly investigated in polarization or prepare-and-measure schemes. We extend it to energy-time entanglement analyzed entirely in the time domain, and demonstrate it on a deployed 1.7 km free-space link. Our analyzer measures in two mutually unbiased time-superposition bases in a single interferometer, which eliminates remaining phase stabilization requirements in this protocol. We obtain quantum bit error rates of 4.9% and asymptotic key rates of 4.76 kbit/s in daylight. The correlation parameter $C$ stays at 0.9, under drif",
  "text": "Quantum Physics\n  [Submitted on 17 Dec 2026]\nTitle:Robust Quantum Communication with Energy-Time Entanglement\nView PDF HTML (experimental)\n            Abstract:Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment. Polarization-based protocols require tracking of polarization transformations during transmission, whereas energy-time encodings require interferometric phase stabilization between distant parties. Reference-Frame-Independent Quantum Key Distribution relaxes this need for a shared reference frame, but has been mostly investigated in polarization or prepare-and-measure schemes. We extend it to energy-time entanglement analyzed entirely in the time domain, and demonstrate it on a deployed 1.7 km free-space link. Our analyzer measures in two mutually unbiased time-superposition bases in a single interferometer, which eliminates remaining phase stabilization requirements in this protocol. We obtain quantum bit error rates of 4.9% and asymptotic key rates of 4.76 kbit/s in daylight. The correlation parameter $C$ stays at 0.9, under drift speeds of up to 0.29 rad/s, higher than expected from Doppler-induced drifts in most satellite scenarios. This establishes energy-time entanglement as a practical alternative to polarization for satellite links and heterogeneous quantum networks.\n    \nCurrent browse context:\nquant-ph\n    Change to browse by:\n    \n  \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
  "text_kind": "full",
@@ -15,15 +15,9 @@
  "classification": [
   {
    "domain": "quantum-computing",
-   "micro_topic": null,
+   "micro_topic": "quantum-computing.networking",
    "score": 0,
-   "confidence": "LOW"
-  },
-  {
-   "domain": "research",
-   "micro_topic": null,
-   "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   }
  ],
  "collector": "rss",

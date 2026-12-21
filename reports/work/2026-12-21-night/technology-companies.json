@@ -1,0 +1,133 @@
+{
+ "domain": "technology-companies",
+ "micro_topics": [
+  {
+   "micro_topic": "technology-companies.platform-changes",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Japan's smartphone act at one year: app fees fall, few switch defaults",
+     "summary": "JFTC's 18 Dec report says Apple and Google cut Japan in-app commissions (Apple 26%, 21% for alternative payments) and rival app stores opened on iPhones, but only about 4% switched browser or search default. Single source.",
+     "what": "JFTC one-year review of Japan's smartphone competition law.",
+     "why": "Shows early regulatory effect on app-store fees versus weak user switching.",
+     "next": "Further JFTC enforcement and fee changes.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "JFTC",
+      "Apple",
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "6ef090ea0c851934",
+       "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.product-launches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI claims Birch and Swinnerton-Dyer proof; unverified, single source",
+     "summary": "The Verge reports OpenAI's Dan Roberts posted a 'millennial update' claiming a solution to the BSD Millennium Prize problem; single source, a web search found no confirmation and it is unverified.",
+     "what": "OpenAI claims another Millennium Prize result via X post and its maths repository.",
+     "why": "If verified it would be a major AI maths result, following Anthropic's reported Riemann claim.",
+     "next": "Independent verification by mathematicians.",
+     "importance": 3,
+     "event_type": "RESEARCH_CLAIM",
+     "entities": [
+      "OpenAI",
+      "Dan Roberts",
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "8eb530568dbecf8e",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+       "source": "The Verge"
+      }
+     ],
+     "thread": {
+      "id": "lean-proofs-verification",
+      "title": "AI Lean proof verification",
+      "before": "17 Dec: OpenAI claimed Beal's conjecture proof, unverified",
+      "today": "OpenAI now claims a BSD solution",
+      "next": "Verification of the claims"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Wired tests OpenAI's Skydive voice agent on iPhone",
+     "summary": "Wired's hands-on says Skydive, OpenAI's voice computer-control agent, moved faster than the reviewer could follow.",
+     "what": "Hands-on review of Skydive.",
+     "why": "First independent impression of the launch.",
+     "next": "Wider availability and reliability reports.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "OpenAI",
+      "Skydive"
+     ],
+     "evidence": [
+      {
+       "item_id": "b0948ff7c98dbaa8",
+       "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+       "source": "Wired"
+      }
+     ],
+     "thread": {
+      "id": "agent-launch-race",
+      "title": "AI agent launches",
+      "before": "OpenAI launched Skydive voice interface",
+      "today": "Wired hands-on review",
+      "next": "Rollout"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.corporate-ai-technology-strategy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "a16z's Casado: AI agents 'shitty' beyond coding despite $10bn exits",
+     "summary": "TechCrunch says Casado's portfolio exits include Cursor to SpaceX ($60bn), OpenRouter to Stripe (~$7.5bn) and World Labs to AMD ($8.2bn); he thinks agents are weak outside coding.",
+     "what": "Profile of a16z's Martin Casado.",
+     "why": "Reveals the scale of 2026 AI exits and an investor's view of agent limits.",
+     "next": "Further AI acquisitions.",
+     "importance": 2,
+     "event_type": "INTERVIEW_OR_PROFILE",
+     "entities": [
+      "Martin Casado",
+      "a16z",
+      "Cursor",
+      "SpaceX",
+      "Stripe",
+      "AMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "e31198c1f048eeac",
+       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+       "source": "TechCrunch"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Independent verification of OpenAI's BSD claim",
+  "CES 6-9 Jan 2027"
+ ]
+}

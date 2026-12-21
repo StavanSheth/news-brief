@@ -1,0 +1,129 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "TypeScript 7.1 to add Content Mappers, a first-party compiler plugin system",
+     "summary": "Colin McDonnell says the feature lets .ts files import .sql, .toml and similar files with types, without LSP hacks. Single blog source.",
+     "what": "Essay describing Content Mappers in TypeScript 7.1.",
+     "why": "Could change how dev tools integrate with TypeScript projects.",
+     "next": "TypeScript 7.1 release notes.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "TypeScript",
+      "Colin McDonnell"
+     ],
+     "evidence": [
+      {
+       "item_id": "49611ffbc6911667",
+       "url": "https://colinhacks.com/essays/typescript-content-mappers",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "17-year-old macOS install -C bug can make compressed files appear empty",
+     "summary": "Writeup says HFS-compressed files can look empty after install -C or chflags/fchflags calls, present since 2009.",
+     "what": "Blog writeup of a long-lived macOS bug.",
+     "why": "Silent data-looking-lost behavior in build and install tooling.",
+     "next": "Apple response.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "macOS"
+     ],
+     "evidence": [
+      {
+       "item_id": "99b4fe875c25f203",
+       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.ci-cd"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Developer backlash against Anthropic spreads across blogs and repos",
+     "summary": "A paying user cancelled Claude Ultra subscriptions, George Hotz criticised Anthropic's restrictions, and a GitHub repo helps sites block Anthropic traffic.",
+     "what": "Several HN front-page posts on 20 Dec react against Anthropic.",
+     "why": "Shows developer sentiment around Anthropic's restrictions; opinion posts only.",
+     "next": "Whether cancellations or blocking scale.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Anthropic",
+      "George Hotz"
+     ],
+     "evidence": [
+      {
+       "item_id": "039676d6b71956bb",
+       "url": "https://verne.sh/goodbye-anthropic/",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "c98798dac129daff",
+       "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "964a64476890f2b0",
+       "url": "https://github.com/LEXUGE/robotic",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Luxir open-source search engine combines full-text, vector and faceted search",
+     "summary": "Luxir pitches native code with a work-stealing scheduler and no garbage collector, queried via plain JSON.",
+     "what": "Project site launched on HN.",
+     "why": "Another entrant in unified search and analytics engines.",
+     "next": "Benchmarks.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Luxir"
+     ],
+     "evidence": [
+      {
+       "item_id": "108560924c6740e7",
+       "url": "https://luxir.org/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "TypeScript 7.1 release for Content Mappers"
+ ]
+}

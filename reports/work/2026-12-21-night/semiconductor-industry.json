@@ -1,0 +1,247 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US Senate unanimously passes chip export-control bills; House vote expected Monday",
+     "summary": "The package folds in the AI Overwatch, Chip Security and MATCH Acts, giving Congress power over advanced chip exports, requiring chip tracking and pressing allies to restrict equipment sales such as ASML DUV immersion tools.",
+     "what": "Passed without objection in an overnight session on 20-21 Dec; the House is expected to take up similar legislation on Monday.",
+     "why": "Moves chip controls from executive discretion to statute amid the Nvidia smuggling scandal, and reaches equipment makers in allied countries.",
+     "next": "House vote Monday 21 Dec; allied reaction (Netherlands, Japan).",
+     "importance": 5,
+     "event_type": "LEGISLATION",
+     "entities": [
+      "US Senate",
+      "Nvidia",
+      "ASML",
+      "Elizabeth Warren"
+     ],
+     "evidence": [
+      {
+       "item_id": "946ea14af4a0b322",
+       "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "fd8075ce181970da",
+       "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "4792c1bb8f4a321a",
+       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "c71ca6b442971a45",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-in-focus-as-us-senate-clears-ai-chip-export-control-bills-what-it-means-for-ai-stocks-11797819183259.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "match-act-ndaa",
+      "title": "MATCH Act and chip export legislation",
+      "before": "17 Dec: House voted 216-212 against the NDAA package carrying the MATCH Act",
+      "today": "The Senate passed the MATCH, AI Overwatch and Chip Security provisions as a standalone package.",
+      "next": "House vote Monday."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Japan chip-equipment stocks fall on export-control concern",
+     "summary": "Kokusai Electric fell as much as 6.6%, Screen almost 5% and Tokyo Electron 2.1%; each gets at least a third of revenue from China.",
+     "what": "Investors fear Japanese toolmakers will be pressed to limit China shipments after the Senate vote.",
+     "why": "Shows market sensitivity of equipment makers to the allied-restriction clause.",
+     "next": "House vote and any Japanese government response.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Tokyo Electron",
+      "Kokusai Electric",
+      "Screen Holdings"
+     ],
+     "evidence": [
+      {
+       "item_id": "7c7a383b36dafa7b",
+       "url": "https://www.livemint.com/market/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls-11797820836329.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "US adds three Nvidia-backed Japanese AI firms to Entity List over chip smuggling",
+     "summary": "Ubitus, Visual Technology and NHP Solution were among 47 entities added, limiting access to controlled chips such as Nvidia B300. Single source (Tom's Hardware, citing NHK).",
+     "what": "Commerce blacklisted the three Tokyo firms for involvement in diversion of advanced chips.",
+     "why": "Enforcement now reaches firms in a close US ally.",
+     "next": "Further Entity List additions.",
+     "importance": 3,
+     "event_type": "EXPORT_CONTROL",
+     "entities": [
+      "Ubitus",
+      "Visual Technology",
+      "NHP Solution",
+      "US Commerce Department"
+     ],
+     "evidence": [
+      {
+       "item_id": "6d0ed4118c8d56be",
+       "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "18 Dec: Lutnick says new rule will make smuggled chips 'brick' in China",
+      "today": "Commerce blacklists three Japanese firms in a 47-entity batch.",
+      "next": "More enforcement and Senate hearings."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Singapore may take further action against Nvidia customer Megaspeed within days",
+     "summary": "Minister Shanmugam said the Attorney-General found a legal basis for action and an investigator was appointed for Megaspeed and three linked firms. Single source.",
+     "what": "Follows the US Commerce blacklisting of the Singapore-based cloud firm accused of diverting AI chips to China.",
+     "why": "First sign of host-country enforcement over the diversion route.",
+     "next": "Announcement expected within days.",
+     "importance": 3,
+     "event_type": "ENFORCEMENT",
+     "entities": [
+      "Megaspeed",
+      "K. Shanmugam",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "1cbdccb466971655",
+       "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang probe",
+      "before": "16 Dec: Lettall chairman resigns after Nvidia-server indictment tied to Megaspeed",
+      "today": "Singapore signals its own action against Megaspeed.",
+      "next": "Announcement within days."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia shares rebound 14.6% in two days; still down 24% in 2026",
+     "summary": "Mint says Nvidia closed Friday at $141.22 and Wells Fargo is the latest broker to cut its target while still seeing upside, as probes closed loopholes for remote China access.",
+     "what": "Stock recovered from earlier lows before the Senate vote; analysts turning cautious.",
+     "why": "Sentiment on the Nvidia scandal is the swing factor for AI-chip stocks.",
+     "next": "House export vote and Senate Banking hearings in January.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "Wells Fargo"
+     ],
+     "evidence": [
+      {
+       "item_id": "c71ca6b442971a45",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-in-focus-as-us-senate-clears-ai-chip-export-control-bills-what-it-means-for-ai-stocks-11797819183259.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "2e268f235e2c2087",
+       "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang probe",
+      "before": "16 Dec: Nvidia closed at $119.18, about 50% below its high",
+      "today": "Shares bounced to $141.22 on Friday.",
+      "next": "House vote and January hearings."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.accelerators",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AMD runs 763B-parameter DeepSeek V4.1 Flash on one 192GB Ryzen AI Max PRO 400",
+     "summary": "At 2-bit precision with a 135GB lookup table offloaded to NVMe, AMD reports up to 32 tokens per second with a drafter model. Single source, AMD's own test.",
+     "what": "AMD announced support for the model on its largest-memory Ryzen AI Max PRO 400 PCs.",
+     "why": "Shows large-model inference on a single local chip via memory offload.",
+     "next": "Independent benchmarks.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AMD",
+      "DeepSeek"
+     ],
+     "evidence": [
+      {
+       "item_id": "ce15826a195b160f",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": "semiconductor-industry.gpus"
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.cpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Chips and Cheese dissects AMD Venice SoC: Zen 6 and Zen 6c CCDs attach differently",
+     "summary": "Test SP7 systems with 16 channels of MRDIMM-12800 reach 1,638 GB/s theoretical bandwidth per socket, about 2.67x Turin's DDR5-6400.",
+     "what": "Follow-up to the Zen 6 core analysis; the two CCD types connect to the IO dies differently.",
+     "why": "Early look at next-gen EPYC memory and interconnect design.",
+     "next": "Launch details.",
+     "importance": 2,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "AMD",
+      "Chips and Cheese"
+     ],
+     "evidence": [
+      {
+       "item_id": "11b9e5682384cefc",
+       "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": "semiconductor-industry.memory"
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.supply-chains",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "US House vote on the export-control package, Monday 21 Dec",
+  "Singapore action on Megaspeed, expected within days",
+  "Senate Banking hearing with Nvidia's chairman requested for January"
+ ]
+}

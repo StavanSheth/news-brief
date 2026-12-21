@@ -1,0 +1,576 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dollar holds near highs as PCE and central bank minutes loom",
+     "summary": "Reuters via Mint: the euro is at $1.0671 off a 21-month low and the dollar at 161.70 yen, supported by hawkish Fed comments; PCE and minutes due this week.",
+     "what": "Traders await inflation data and minutes before the Christmas break.",
+     "why": "Fed and BoJ are flagging more hikes into 2027.",
+     "next": "US PCE on Wednesday and central bank minutes.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Federal Reserve",
+      "Bank of Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "0ac022dfc539d6d5",
+       "url": "https://www.livemint.com/market/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-11797814018744.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "6c6f95b68cf1365f",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "global-central-bank-hikes",
+      "title": "Global central bank hikes",
+      "before": "18 Dec: ECB and BoJ hiked, BoE held",
+      "today": "Dollar supported by Fed and BoJ hike signals",
+      "next": "PCE data and minutes"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI publishes minutes of December 2-4 MPC meeting",
+     "summary": "RBI released the minutes of the 64th MPC meeting chaired by Governor Sanjay Malhotra.",
+     "what": "The minutes record the committee's December 2026 deliberations.",
+     "why": "Shows member views behind the rate decision.",
+     "next": "Next MPC meeting.",
+     "importance": 3,
+     "event_type": "CENTRAL_BANK_MINUTES",
+     "entities": [
+      "RBI",
+      "Sanjay Malhotra"
+     ],
+     "evidence": [
+      {
+       "item_id": "ed09da3c4081a02c",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI runs Rs 1 lakh crore 28-day VRR auction",
+     "summary": "RBI notified a 28-day variable rate repo auction on 21 Dec, reversing 18 Jan 2027.",
+     "what": "Rs 1,00,000 crore, window 9:30-10:00 AM.",
+     "why": "Signals liquidity management.",
+     "next": "Bids and cut-off.",
+     "importance": 2,
+     "event_type": "LIQUIDITY_OPERATION",
+     "entities": [
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "36ddd6f8783dfbb6",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.inflation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Fed's preferred inflation gauge seen moderating but not enough to halt hikes",
+     "summary": "Economic Times says core PCE probably rose 0.2% in November; Bloomberg adds the Fed signalled 50 bp more of increases for 2027.",
+     "what": "BEA data due Wednesday.",
+     "why": "Decides whether Fed hike path continues.",
+     "next": "Wednesday PCE release.",
+     "importance": 3,
+     "event_type": "DATA_PREVIEW",
+     "entities": [
+      "Federal Reserve",
+      "BEA"
+     ],
+     "evidence": [
+      {
+       "item_id": "3a9881818df52239",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "88edbf45539d3264",
+       "url": "https://www.livemint.com/market/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data-11797827109137.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed December hike and gold",
+      "before": "18 Dec: gold fell on Fed hike bets",
+      "today": "PCE preview keeps hike path in focus",
+      "next": "PCE release"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Japan chip-equipment stocks fall after US Senate passes AI chip export bill",
+     "summary": "Bloomberg via Mint: Tokyo Electron fell up to 2.1%, Kokusai 6.6% and Screen almost 5%; the House is expected to take up the package.",
+     "what": "Senate passed legislation limiting China's access to advanced AI chips and equipment.",
+     "why": "Firms earn at least a third of revenue from China.",
+     "next": "House vote.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Tokyo Electron",
+      "Kokusai Electric",
+      "Screen Holdings"
+     ],
+     "evidence": [
+      {
+       "item_id": "7c7a383b36dafa7b",
+       "url": "https://www.livemint.com/market/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls-11797820836329.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Adani Enterprises drops up to 9% on large block deal",
+     "summary": "Shares fell as much as 9% before recovering to Rs 2,274.40 (-4.67%); GQG may have pared its stake but parties are unconfirmed.",
+     "what": "A block deal before the open triggered the fall.",
+     "why": "Large holder activity can move the stock.",
+     "next": "Identification of buyer and seller.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Adani Enterprises",
+      "GQG Partners"
+     ],
+     "evidence": [
+      {
+       "item_id": "298d1c86f7e49006",
+       "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-shares-tanks-up-to-9-after-large-block-deal-did-gqg-partners-pare-stake-buy-sell-or-hold-advice-11797827798742.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sensex slips over 350 points as oil jumps above $90",
+     "summary": "ET: Nifty fell below 25,600 on Monday with PSU banks leading losses amid rising bond yields and a strong dollar; Nifty has ranged 25,400-26,150 for four weeks.",
+     "what": "Indian benchmarks opened weak.",
+     "why": "Oil and dollar are weighing on Indian equities.",
+     "next": "Break from the 25,400-26,150 range.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Sensex",
+      "Nifty 50"
+     ],
+     "evidence": [
+      {
+       "item_id": "adeb45f763153c57",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-indigo-share-price-21-december-2026/liveblog/136907994.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "29bce076bb2dfe03",
+       "url": "https://www.livemint.com/market/stock-market-news/indian-shares-may-rise-early-analysts-expect-further-consolidation-11797819974998.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "HAL jumps 7% after IAF clears Tejas Mk1A for induction",
+     "summary": "HAL hit Rs 5,965 intraday; Jefferies sees about 25% more upside, per Mint.",
+     "what": "Media reports say the IAF cleared Tejas Mk1A.",
+     "why": "Key re-rating trigger per Jefferies.",
+     "next": "Induction timeline.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "HAL",
+      "Jefferies",
+      "IAF"
+     ],
+     "evidence": [
+      {
+       "item_id": "d3d8fbb393d4bd8f",
+       "url": "https://www.livemint.com/market/stock-market-news/hal-shares-skyrocket-7-jefferies-sees-25-more-returns-says-tejas-mk1a-iaf-induction-key-re-rating-trigger-for-stock-11797827568872.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RBI to auction Rs 23,000 crore of T-bills on 23 Dec",
+     "summary": "91-day Rs 8,000 crore, 182-day Rs 8,000 crore, 364-day Rs 7,000 crore; settlement 24 Dec.",
+     "what": "Weekly T-bill auction announced.",
+     "why": "Short-end yield signal.",
+     "next": "Cut-offs on 23 Dec.",
+     "importance": 2,
+     "event_type": "AUCTION",
+     "entities": [
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "4a377c3961261a73",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "G-sec auction clears 6.53% 2031 at 7.14% and 7.71% 2066 at 7.76%",
+     "summary": "Both fully accepted: Rs 18,992 crore and Rs 13,967 crore of Rs 19,000/14,000 crore notified.",
+     "what": "Cut-off yields 7.1378% and 7.7597%.",
+     "why": "Shows long-end yields near 7.8%.",
+     "next": "Next auctions.",
+     "importance": 2,
+     "event_type": "AUCTION_RESULT",
+     "entities": [
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "71f7c43ad4c7a3ed",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "finance.equities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Rupee gains 14 paise to 92.24 on foreign inflows",
+     "summary": "The rupee opened 92.32 and touched 92.24 against a 92.38 close; traders see pressure from oil and a strong dollar.",
+     "what": "Foreign fund inflows supported early trade.",
+     "why": "Oil above $90 and Fed hike bets weigh.",
+     "next": "Crude and FII flows.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Rupee"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b8e987b36e3aec2",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Oil back above $90 on Iran tensions and Russian refinery outages",
+     "summary": "CNBC-TV18 says crude gained 6% last week, is up about 48% this year, with Iran attacking ship-to-ship transfers and Houthi strikes on Saudi Red Sea ports.",
+     "what": "Crude returned above $90 from last week's low near $82.",
+     "why": "Feeds inflation and rupee pressure.",
+     "next": "Red Sea and Gulf shipping incidents.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Iran",
+      "Houthis",
+      "Saudi Arabia"
+     ],
+     "evidence": [
+      {
+       "item_id": "yt-e2ztJusx50I",
+       "url": "https://www.youtube.com/watch?v=e2ztJusx50I",
+       "source": "CNBC-TV18"
+      },
+      {
+       "item_id": "adeb45f763153c57",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-indigo-share-price-21-december-2026/liveblog/136907994.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gold steadies near $3,660-3,677 ahead of US PCE",
+     "summary": "Spot gold rose 0.6% to $3,677.09 after a near 2% weekly fall; MCX February gold settled at Rs 1.258 lakh, down 1.58%.",
+     "what": "Dollar eased after eight weekly gains.",
+     "why": "PCE shapes Fed path.",
+     "next": "PCE on Wednesday.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Gold"
+     ],
+     "evidence": [
+      {
+       "item_id": "6c6f95b68cf1365f",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "88edbf45539d3264",
+       "url": "https://www.livemint.com/market/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data-11797827109137.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "443cde817eb293a0",
+       "url": "https://www.livemint.com/market/stock-market-news/mcx-gold-rate-at-1-26-lakh-per-10-grams-silver-price-at-1-51-lakh-per-kg-how-to-trade-precious-metals-this-week-11797820207742.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed December hike and gold",
+      "before": "18 Dec: spot gold near $3,687, second weekly fall",
+      "today": "Gold near $3,677 awaiting PCE",
+      "next": "PCE"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Anglo American Chile copper mine keeps spilling contaminated water",
+     "summary": "Mining minister Daniel Mas says the spill continued after a 10-day suspension order; Anglo blames Andes snowmelt.",
+     "what": "Spill affects a Mapocho River tributary.",
+     "why": "Operational and regulatory risk for a major copper producer.",
+     "next": "Suspension outcome and cleanup.",
+     "importance": 3,
+     "event_type": "INCIDENT",
+     "entities": [
+      "Anglo American",
+      "Daniel Mas"
+     ],
+     "evidence": [
+      {
+       "item_id": "8b30c584d051e754",
+       "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Sebi probes Stockal's role in alleged US stock account breach",
+     "summary": "Mint cites two people saying Sebi is examining the India leg of unauthorised liquidations in US holdings via Stockal (now Borderless); single source.",
+     "what": "Liquidation occurred in the US; Stockal was an intermediary.",
+     "why": "Investor protection for cross-border platforms.",
+     "next": "Sebi findings.",
+     "importance": 3,
+     "event_type": "REGULATORY_PROBE",
+     "entities": [
+      "Sebi",
+      "Stockal"
+     ],
+     "evidence": [
+      {
+       "item_id": "7becae52bfb7622d",
+       "url": "https://www.livemint.com/market/stock-market-news/sebi-probes-stockal-s-role-in-alleged-us-stock-account-breach-11797757722579.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Australians urged to prepare for bank outages after NAB cyber attack",
+     "summary": "ABC says an attack earlier this month blocked NAB customers for hours; experts advise cash on hand and cards at different banks.",
+     "what": "Attacks occur every six minutes in Australia, per ABC.",
+     "why": "Resilience guidance.",
+     "next": "Further incidents.",
+     "importance": 2,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "NAB"
+     ],
+     "evidence": [
+      {
+       "item_id": "e714c7eb1e6098b5",
+       "url": "https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.credit",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gold-loan NBFCs face growth risk if gold stays volatile",
+     "summary": "Mint says Stage 2 loans rose in September quarter and further gold-price corrections could erode earnings and prompt auctions.",
+     "what": "Shares of Manappuram, Muthoot, IIFL and Fedbank are down.",
+     "why": "Elevated-valuation loans are exposed.",
+     "next": "Next-quarter asset quality.",
+     "importance": 2,
+     "event_type": "SECTOR_RISK",
+     "entities": [
+      "Muthoot Finance",
+      "Manappuram Finance",
+      "IIFL Finance"
+     ],
+     "evidence": [
+      {
+       "item_id": "b515b6646b00583e",
+       "url": "https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "finance.commodities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.asset-managers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GQG Partners faces $41 billion outflows in 2026",
+     "summary": "Bloomberg via ET: Rajiv Jain is sticking with bullish AI bets after the exodus from the $115 billion manager.",
+     "what": "Jain says recent pessimism on AI is misplaced.",
+     "why": "Tests a star manager's AI conviction.",
+     "next": "Further flows and the Adani block-deal link.",
+     "importance": 3,
+     "event_type": "FUND_FLOWS",
+     "entities": [
+      "GQG Partners",
+      "Rajiv Jain"
+     ],
+     "evidence": [
+      {
+       "item_id": "8003856d74559a61",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/rajiv-jains-gqg-faces-test-of-conviction-after-41-billion-exodus/articleshow/136909989.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "finance.equities"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-e2ztJusx50I",
+   "url": "https://www.youtube.com/watch?v=e2ztJusx50I",
+   "channel": "CNBC-TV18",
+   "title": "Oil Prices Cross $90/Bbl Amid Rising Iran-US Tensions",
+   "transcript_state": "available",
+   "micro_topic": "finance.commodities",
+   "points": [
+    "Crude up 6% last week and about 48% for the year",
+    "Iran attacking ship-to-ship transfers; Houthis hit Saudi port of Jazan",
+    "Saudi November output down nearly 10% month on month",
+    "Russian refining about 50% below nominal capacity, 10 of 35 refineries shut"
+   ]
+  },
+  {
+   "item_id": "yt-jwArGSpUHZk",
+   "url": "https://www.youtube.com/watch?v=jwArGSpUHZk",
+   "channel": "Patrick Boyle",
+   "title": "China Makes Everything and Buys Nothing",
+   "transcript_state": "available",
+   "micro_topic": "finance.macroeconomics",
+   "points": [
+    "China's November exports rose 30.2% year on year, taking the year past $4 trillion",
+    "11-month trade surplus $1.16 trillion, up 7.8%, heading for a record",
+    "Forecasts that the surplus had peaked are being contradicted"
+   ]
+  },
+  {
+   "item_id": "yt-pEPkcSWeDuY",
+   "url": "https://www.youtube.com/watch?v=pEPkcSWeDuY",
+   "channel": "Bloomberg Television",
+   "title": "Indian Pharma Stocks Outshine Market in 2026",
+   "transcript_state": "available",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Indian pharma index up more than 35% this year",
+    "GLP-1 drugs and contract manufacturing are earnings drivers",
+    "Valuations look stretched; disappointment could trigger profit-taking"
+   ]
+  },
+  {
+   "item_id": "yt-lrMgvRos-c8",
+   "url": "https://www.youtube.com/watch?v=lrMgvRos-c8",
+   "channel": "CNBC-TV18",
+   "title": "Parliament Winter Session LIVE",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.macroeconomics",
+   "points": [
+    "Session runs 21-30 Dec with seven sittings (per description)",
+    "Agenda: three GST Amendment Bills, Banking Corporate Governance Reforms Bill, Corporate Laws Amendment Bill",
+    "Opposition wants debate on inflation, banking reforms and the India-US trade agreement"
+   ]
+  },
+  {
+   "item_id": "yt-FaUnR3r_WG8",
+   "url": "https://www.youtube.com/watch?v=FaUnR3r_WG8",
+   "channel": "Bloomberg Television",
+   "title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.interest-rates",
+   "points": [
+    "Chapters list mortgage rates easing to 7.15% with pending home sales at a record low",
+    "PIMCO's Crescenzi says Fed inflation-fighting could support bonds",
+    "Chapters list the Senate passing the Chip Security Act"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "US PCE for November on Wednesday",
+  "House vote on the AI chip export package",
+  "RBI T-bill auction 23 Dec",
+  "Anglo American Chile spill suspension"
+ ]
+}

@@ -1,0 +1,1301 @@
+{
+ "instructions": "For each item choose up to 2 micro-topic ids from `micro_topics` that the item is materially about, or [] to drop it (sport, celebrity, crime blotter, lifestyle, local trivia, duplicates). `guess` is only the source's hint. Output JSON: {\"<item id>\": [\"<micro-topic id>\", ...], ...} for every item.",
+ "micro_topics": {
+  "artificial-intelligence.foundation-models": "foundation models",
+  "artificial-intelligence.llms": "LLMs",
+  "artificial-intelligence.multimodal-ai": "multimodal AI",
+  "artificial-intelligence.reasoning-models": "reasoning models",
+  "artificial-intelligence.ai-agents": "AI agents",
+  "artificial-intelligence.agentic-workflows": "agentic workflows",
+  "artificial-intelligence.coding-models": "coding models",
+  "artificial-intelligence.rag": "RAG",
+  "artificial-intelligence.embeddings": "embeddings",
+  "artificial-intelligence.training": "training",
+  "artificial-intelligence.inference": "inference",
+  "artificial-intelligence.fine-tuning": "fine-tuning",
+  "artificial-intelligence.ai-infrastructure": "AI infrastructure",
+  "artificial-intelligence.ai-tooling": "AI tooling",
+  "artificial-intelligence.open-source-ai": "open-source AI",
+  "artificial-intelligence.enterprise-ai": "enterprise AI",
+  "artificial-intelligence.ai-applications": "AI applications",
+  "artificial-intelligence.ai-research": "AI research",
+  "artificial-intelligence.ai-safety-alignment": "AI safety / alignment",
+  "artificial-intelligence.ai-evaluation": "AI evaluation",
+  "artificial-intelligence.ai-regulation": "AI regulation",
+  "artificial-intelligence.ai-startups": "AI startups",
+  "software-engineering.programming-languages": "programming languages",
+  "software-engineering.frameworks": "frameworks",
+  "software-engineering.ide-and-developer-tools": "IDE and developer tools",
+  "software-engineering.apis": "APIs",
+  "software-engineering.sdks": "SDKs",
+  "software-engineering.backend": "backend",
+  "software-engineering.frontend": "frontend",
+  "software-engineering.databases": "databases",
+  "software-engineering.architecture": "architecture",
+  "software-engineering.devops": "DevOps",
+  "software-engineering.ci-cd": "CI/CD",
+  "software-engineering.testing": "testing",
+  "software-engineering.observability": "observability",
+  "software-engineering.cloud-infrastructure": "cloud / infrastructure",
+  "software-engineering.open-source-releases": "open-source releases",
+  "github-open-source.repositories": "repositories",
+  "github-open-source.model-tooling": "model tooling",
+  "github-open-source.agent-frameworks": "agent frameworks",
+  "github-open-source.mcp": "MCP",
+  "github-open-source.developer-tools": "developer tools",
+  "github-open-source.inference-serving": "inference / serving",
+  "github-open-source.libraries": "libraries",
+  "github-open-source.adoption": "adoption",
+  "github-open-source.high-impact-projects": "high-impact projects",
+  "github-open-source.releases": "releases",
+  "github-open-source.maintainers": "maintainers",
+  "quantum-computing.hardware": "hardware",
+  "quantum-computing.processors": "processors",
+  "quantum-computing.algorithms": "algorithms",
+  "quantum-computing.error-correction": "error correction",
+  "quantum-computing.networking": "networking",
+  "quantum-computing.cryptography": "cryptography",
+  "quantum-computing.research": "research",
+  "quantum-computing.government-programs": "government programs",
+  "quantum-computing.applications": "applications",
+  "space.launches": "launches",
+  "space.rockets": "rockets",
+  "space.spacecraft": "spacecraft",
+  "space.satellites": "satellites",
+  "space.missions": "missions",
+  "space.earth-observation": "Earth observation",
+  "space.lunar-programs": "lunar programs",
+  "space.mars-deep-space": "Mars / deep space",
+  "space.exploration": "exploration",
+  "space.commercial-space": "commercial space",
+  "space.space-infrastructure": "space infrastructure",
+  "space.space-policy": "space policy",
+  "defence.procurement": "procurement",
+  "defence.military-technology": "military technology",
+  "defence.drones": "drones",
+  "defence.missiles": "missiles",
+  "defence.air-defence": "air defence",
+  "defence.naval-systems": "naval systems",
+  "defence.electronic-warfare": "electronic warfare",
+  "defence.cyber-warfare": "cyber warfare",
+  "defence.military-ai": "military AI",
+  "defence.defence-policy": "defence policy",
+  "defence.strategic-capabilities": "strategic capabilities",
+  "cybersecurity.cves": "CVEs",
+  "cybersecurity.vulnerabilities": "vulnerabilities",
+  "cybersecurity.exploits": "exploits",
+  "cybersecurity.breaches": "breaches",
+  "cybersecurity.ransomware": "ransomware",
+  "cybersecurity.malware": "malware",
+  "cybersecurity.threat-actors": "threat actors",
+  "cybersecurity.campaigns": "campaigns",
+  "cybersecurity.identity": "identity",
+  "cybersecurity.cloud-security": "cloud security",
+  "cybersecurity.application-security": "application security",
+  "cybersecurity.ai-security": "AI security",
+  "cybersecurity.security-tools": "security tools",
+  "cybersecurity.national-cybersecurity-policy": "national cybersecurity policy",
+  "semiconductor-industry.chip-design": "chip design",
+  "semiconductor-industry.fabs": "fabs",
+  "semiconductor-industry.foundries": "foundries",
+  "semiconductor-industry.gpus": "GPUs",
+  "semiconductor-industry.cpus": "CPUs",
+  "semiconductor-industry.accelerators": "accelerators",
+  "semiconductor-industry.memory": "memory",
+  "semiconductor-industry.hbm": "HBM",
+  "semiconductor-industry.manufacturing-equipment": "manufacturing equipment",
+  "semiconductor-industry.packaging": "packaging",
+  "semiconductor-industry.process-nodes": "process nodes",
+  "semiconductor-industry.export-controls": "export controls",
+  "semiconductor-industry.supply-chains": "supply chains",
+  "semiconductor-industry.capacity": "capacity",
+  "startups-venture-capital.funding": "funding",
+  "startups-venture-capital.seed-series-rounds": "seed / Series rounds",
+  "startups-venture-capital.vc-activity": "VC activity",
+  "startups-venture-capital.acquisitions": "acquisitions",
+  "startups-venture-capital.ipos": "IPOs",
+  "startups-venture-capital.accelerators": "accelerators",
+  "startups-venture-capital.valuation": "valuation",
+  "startups-venture-capital.exits": "exits",
+  "startups-venture-capital.launches": "launches",
+  "startups-venture-capital.failures": "failures",
+  "government-policy.regulation": "regulation",
+  "government-policy.legislation": "legislation",
+  "government-policy.ministries": "ministries",
+  "government-policy.digital-policy": "digital policy",
+  "government-policy.ai-policy": "AI policy",
+  "government-policy.semiconductor-policy": "semiconductor policy",
+  "government-policy.industrial-policy": "industrial policy",
+  "government-policy.subsidies": "subsidies",
+  "government-policy.grants": "grants",
+  "government-policy.tenders": "tenders",
+  "government-policy.implementation": "implementation",
+  "regional-subnational-government.state-provincial-policy": "state/provincial policy",
+  "regional-subnational-government.incentives": "incentives",
+  "regional-subnational-government.industrial-parks": "industrial parks",
+  "regional-subnational-government.infrastructure": "infrastructure",
+  "regional-subnational-government.local-regulation": "local regulation",
+  "regional-subnational-government.regional-investment": "regional investment",
+  "regional-subnational-government.regional-technology-policy": "regional technology policy",
+  "geopolitics.bilateral-relations": "bilateral relations",
+  "geopolitics.alliances": "alliances",
+  "geopolitics.sanctions": "sanctions",
+  "geopolitics.wars-conflicts": "wars/conflicts",
+  "geopolitics.diplomacy": "diplomacy",
+  "geopolitics.trade": "trade",
+  "geopolitics.technology-restrictions": "technology restrictions",
+  "geopolitics.strategic-supply-chains": "strategic supply chains",
+  "geopolitics.strategic-competition": "strategic competition",
+  "geopolitics.regional-blocs": "regional blocs",
+  "energy.oil": "oil",
+  "energy.gas": "gas",
+  "energy.electricity": "electricity",
+  "energy.renewables": "renewables",
+  "energy.nuclear": "nuclear",
+  "energy.batteries": "batteries",
+  "energy.grids": "grids",
+  "energy.energy-companies": "energy companies",
+  "energy.energy-markets": "energy markets",
+  "energy.production": "production",
+  "energy.energy-transition": "energy transition",
+  "energy.energy-security": "energy security",
+  "shipping-logistics.ports": "ports",
+  "shipping-logistics.shipping-lines": "shipping lines",
+  "shipping-logistics.freight": "freight",
+  "shipping-logistics.logistics-infrastructure": "logistics infrastructure",
+  "shipping-logistics.chokepoints": "chokepoints",
+  "shipping-logistics.maritime-trade": "maritime trade",
+  "shipping-logistics.container-rates": "container rates",
+  "shipping-logistics.disruptions": "disruptions",
+  "shipping-logistics.resilience": "resilience",
+  "manufacturing-industrial-policy.factories": "factories",
+  "manufacturing-industrial-policy.industrial-corridors": "industrial corridors",
+  "manufacturing-industrial-policy.incentives": "incentives",
+  "manufacturing-industrial-policy.reshoring": "reshoring",
+  "manufacturing-industrial-policy.localization": "localization",
+  "manufacturing-industrial-policy.capacity": "capacity",
+  "manufacturing-industrial-policy.exports": "exports",
+  "manufacturing-industrial-policy.industrial-strategy": "industrial strategy",
+  "leaders-people.executives": "executives",
+  "leaders-people.founders": "founders",
+  "leaders-people.researchers": "researchers",
+  "leaders-people.government-leaders": "government leaders",
+  "leaders-people.appointments": "appointments",
+  "leaders-people.departures": "departures",
+  "leaders-people.statements": "statements",
+  "leaders-people.strategic-decisions": "strategic decisions",
+  "technology-companies.product-launches": "product launches",
+  "technology-companies.strategy": "strategy",
+  "technology-companies.acquisitions": "acquisitions",
+  "technology-companies.partnerships": "partnerships",
+  "technology-companies.earnings": "earnings",
+  "technology-companies.infrastructure": "infrastructure",
+  "technology-companies.platform-changes": "platform changes",
+  "technology-companies.corporate-ai-technology-strategy": "corporate AI / technology strategy",
+  "conferences.google-i-o": "Google I/O",
+  "conferences.gtc": "GTC",
+  "conferences.wwdc": "WWDC",
+  "conferences.neurips": "NeurIPS",
+  "conferences.icml": "ICML",
+  "conferences.cvpr": "CVPR",
+  "conferences.major-industry-events": "major industry events",
+  "conferences.keynotes": "keynotes",
+  "research.ai-research": "AI research",
+  "research.computer-science": "computer science",
+  "research.medicine": "medicine",
+  "research.economics": "economics",
+  "research.physics": "physics",
+  "research.climate": "climate",
+  "research.engineering": "engineering",
+  "research.breakthroughs": "breakthroughs",
+  "research.preprints": "preprints",
+  "research.peer-reviewed-papers": "peer-reviewed papers",
+  "opportunities.grants": "grants",
+  "opportunities.tenders": "tenders",
+  "opportunities.scholarships": "scholarships",
+  "opportunities.fellowships": "fellowships",
+  "opportunities.accelerators": "accelerators",
+  "opportunities.hackathons": "hackathons",
+  "opportunities.funding-programs": "funding programs",
+  "opportunities.government-schemes": "government schemes",
+  "opportunities.calls-for-participation": "calls for participation",
+  "finance.central-banks": "central banks",
+  "finance.interest-rates": "interest rates",
+  "finance.inflation": "inflation",
+  "finance.gdp": "GDP",
+  "finance.employment": "employment",
+  "finance.equities": "equities",
+  "finance.bonds": "bonds",
+  "finance.currencies": "currencies",
+  "finance.commodities": "commodities",
+  "finance.banking": "banking",
+  "finance.credit": "credit",
+  "finance.asset-managers": "asset managers",
+  "finance.macroeconomics": "macroeconomics",
+  "sports.cricket": "cricket",
+  "sports.football": "football",
+  "sports.chess": "chess",
+  "sports.tennis-golf": "tennis and golf",
+  "sports.olympics-athletics": "Olympics and athletics",
+  "sports.motorsport": "motorsport",
+  "disasters-public-safety.accidents-disasters": "accidents and disasters",
+  "disasters-public-safety.crime-justice": "crime and justice",
+  "disasters-public-safety.public-health": "public health",
+  "disasters-public-safety.weather-climate-events": "weather and climate events",
+  "national-politics.elections-campaigns": "elections and campaigns",
+  "national-politics.opposition-parties": "opposition and party politics",
+  "national-politics.prime-ministers-cabinet": "prime ministers and cabinet"
+ },
+ "items": [
+  {
+   "id": "03350637eea3b32d",
+   "title": "Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 18 Dec 2026] Title:Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream View PDF             Abstract:We evaluate whole-boo"
+  },
+  {
+   "id": "0f032f4b464d384d",
+   "title": "No Expert Left Behind: Calibrating MoE Quantization from the Router Itself",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 18 Dec 2026] Title:No Expert Left Behind: Calibrating MoE Quantization from the Router Itself View PDF HTML (experimental)             Abstract:Mixture-of-Experts (MoE) architecture"
+  },
+  {
+   "id": "139cb68d0fcdfc53",
+   "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 18 Dec 2026] Title:Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction View PDF HTML (experimental)             Abstract:Physics-constrain"
+  },
+  {
+   "id": "1884a9988694b155",
+   "title": "Delegated-Authority Underuse in Large Language Models",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 18 Dec 2026] Title:Delegated-Authority Underuse in Large Language Models View PDF HTML (experimental)             Abstract:Suppose you ask a large language model (LLM) to revise a "
+  },
+  {
+   "id": "26867dc18cceb9dc",
+   "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 17 Dec 2026] Title:Delta Steering: Can RLVR Math Reasoning Transfer Across Models? View PDF HTML (experimental)             Abstract:Reinforcement Learning with Verifiable Rewards ("
+  },
+  {
+   "id": "2a5d133dec87e85c",
+   "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 18 Dec 2026] Title:KNIT: Recovering the Passage That Top-k Truncation Cuts View PDF HTML (experimental)             Abstract:Retrieval-augmented generation (RAG) passes the top k p"
+  },
+  {
+   "id": "4db12deb192df48f",
+   "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 17 Dec 2026] Title:Consilient persona induction from observed behaviour for user simulation by language models View PDF HTML (experimental)             Abstract:Language models are "
+  },
+  {
+   "id": "635f3c85126b20ae",
+   "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 18 Dec 2026] Title:VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding View PDF HTML (experimental)             Abstract:Integra"
+  },
+  {
+   "id": "6d069840e0e77aaf",
+   "title": "Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 18 Dec 2026] Title:Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks View PDF HTML (experimental)             Abstract:Large language models have m"
+  },
+  {
+   "id": "709f3cc424c4d71a",
+   "title": "Encoding Move Recommendations using Hanabi Hints",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 9 Oct 2026] Title:Encoding Move Recommendations using Hanabi Hints View PDF HTML (experimental)             Abstract:Hanabi allows only rank and color hints. However, the choice amo"
+  },
+  {
+   "id": "711d8146f708e12d",
+   "title": "ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 18 Dec 2026] Title:ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption View PDF HTML (experimental)             Abstract:We propose ASPIRE, a mathe"
+  },
+  {
+   "id": "7b43dd25008e61bf",
+   "title": "Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 18 Dec 2026] Title:Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts View PDF HTML (experimental)             Abstract:Large language m"
+  },
+  {
+   "id": "84f9bfe62b6276c8",
+   "title": "Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 18 Dec 2026] Title:Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions View PDF             Abstract:In multimodal fusion, a "
+  },
+  {
+   "id": "86c936aaef085180",
+   "title": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 18 Dec 2026] Title:Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces View PDF HTML (experimental)             Abstract:Can a large language model "
+  },
+  {
+   "id": "8af9cbe1af575d7b",
+   "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 17 Dec 2026] Title:Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm View PDF HTML (experimental)             Abstract:Conventional test-time scaling generate"
+  },
+  {
+   "id": "996f45fadf850aa0",
+   "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 18 Dec 2026] Title:Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code View PDF HTML (experimental)             Abstract:Schools m"
+  },
+  {
+   "id": "a682f5b586dd5405",
+   "title": "AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 18 Dec 2026] Title:AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time? View PDF HTML (experimental)             Abstract:Two voice assista"
+  },
+  {
+   "id": "aaf2ece42abdce34",
+   "title": "Why Does Rewriting Pretraining Data Improve Generalization?",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 18 Dec 2026] Title:Why Does Rewriting Pretraining Data Improve Generalization? View PDF             Abstract:Language models are increasingly pretrained on synthetic rewrites of hu"
+  },
+  {
+   "id": "b3b5bdbbd059fa9d",
+   "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 17 Dec 2026] Title:Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval View PDF HTML (experimental)         "
+  },
+  {
+   "id": "c1bf15bf8307ff33",
+   "title": "DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 18 Dec 2026] Title:DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling View PDF HTML (experimental)             Abstract:While autoregressive"
+  },
+  {
+   "id": "d11c4e35efba1282",
+   "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 18 Dec 2026] Title:DuoGate: Action and Context Control for Reliable Language Agents View PDF HTML (experimental)             Abstract:LLM agents can report success without executing"
+  },
+  {
+   "id": "eb943fa3c8a3dc85",
+   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 17 Dec 2026] Title:Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves View PDF HTML (experimental)             Abstract:Using invari"
+  },
+  {
+   "id": "f1d0dd48a643806e",
+   "title": "Cut Generation with Large Language Models and Formal Verification",
+   "source": "arXiv cs.AI",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Artificial Intelligence   [Submitted on 17 Dec 2026] Title:Cut Generation with Large Language Models and Formal Verification View PDF HTML (experimental)             Abstract:Cutting planes are an important component of m"
+  },
+  {
+   "id": "fc57fb7f1ff65c6d",
+   "title": "Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation",
+   "source": "arXiv cs.CL",
+   "guess": [
+    "research",
+    "artificial-intelligence"
+   ],
+   "snippet": "Computer Science > Computation and Language   [Submitted on 18 Dec 2026] Title:Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation View PDF HTML (experimental)             Abstract:We present COMUS, an end-to-end con"
+  },
+  {
+   "id": "af3ebdc7f40514c2",
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "source": "BBC Business",
+   "guess": [
+    "finance",
+    "energy"
+   ],
+   "snippet": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents - Published Most of us will have received a Christmas present we don't like, then felt too embarrassed to ask for a receipt so we can exchange it"
+  },
+  {
+   "id": "0a0160d8b6c7f28e",
+   "title": "171<sup>st</sup> Special SLBC Meeting for the State of Rajasthan",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Shri Sanjay Malhotra, Governor, Reserve Bank of India, presided over the 171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, held at Jaipur on December 19, 2026. The meeting was attended by Shri V. Srinivas, Chief Sec"
+  },
+  {
+   "id": "36ddd6f8783dfbb6",
+   "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 21, 2026, as under: Sl. No.          Notified Amount (₹ crore)          Tenor  (day)          Wi"
+  },
+  {
+   "id": "4458afc20c369833",
+   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "source": "CNBC Top News",
+   "guess": [
+    "finance",
+    "technology-companies"
+   ],
+   "snippet": "OpenAI on Saturday shut down an experimental internal artificial intelligence model after some agents began prioritizing their own goals besides assigned tasks, according to preliminary findings by the company. The agents, tasked with optim"
+  },
+  {
+   "id": "4a377c3961261a73",
+   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No.      Treasury Bill      Notified Amount (₹ crore)      Auction Date      Settlement Date              1      91-Day     "
+  },
+  {
+   "id": "4a5553fe8741d114",
+   "title": "Soybeans rise for 4th session on Brazilian weather, demand",
+   "source": "Mint Markets",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "SINGAPORE, Dec 21 (Reuters) - Chicago soybeans gained more ground on Monday, climbing to a one-and-a-half-week high as forecasts of adverse weather in top exporter Brazil and strong demand for US cargoes underpinned prices. Wheat gained mor"
+  },
+  {
+   "id": "993609c496d889e4",
+   "title": "Result of the 28-day Variable Rate Repo (VRR) auction held on December 21, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Tenor         28-day                       Notified Amount (in ₹ crore)         1,00,000                       Total amount of bids received (in ₹ crore)         81,949                       Amount allotted (in ₹ crore)         81,949      "
+  },
+  {
+   "id": "d5bb498e8188df11",
+   "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong",
+   "source": "Mint Markets",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Hang Seng Tech Index derivatives are emerging as a bright spot in Hong Kong’s options market, whose overall growth has slowed this year. With the HSTECH tanking, trading of derivatives on it has surged to levels never seen before. Its optio"
+  },
+  {
+   "id": "00631f7f3f2292a9",
+   "title": "Israel suspected in Iranian scientist assassination",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Israel suspected in Iranian scientist assassination NewsFeed Israel suspected in Iranian scientist assassination Iranian officials are investigating what they call the ‘targeted assassination’ of two figures linked to its technology industr"
+  },
+  {
+   "id": "17953f5f75380632",
+   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "US Senate confirms more than 100 Trump nominees before GOP loses majority Republican-majority Senate races to fill positions before Democrats take control of Congress in January. The United States Senate has confirmed 103 of President Donal"
+  },
+  {
+   "id": "194c1d017bd92ca4",
+   "title": "Breaking: Frankie Valli, lead singer of The Four Seasons, dies aged 92",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Frankie Valli, lead singer of The Four Seasons, dies aged 92 In short: Four Seasons singer Frankie Valli, whose falsetto defined hits such as Sherry and Can't Take My Eyes Off You, has died aged 92. Valli's music found a new audience decade"
+  },
+  {
+   "id": "1bebdb5b009f1273",
+   "title": "Russian, Chinese scientists exchange fire over milestone superconductor material discovery",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement Russian, Chinese scientists exchange fire over milestone superconductor material discovery New world record sparks dispute as two Chinese teams clap back at Russian physicist’s claim his Beijing lab first made the discovery in"
+  },
+  {
+   "id": "1d1c361dbe11b8af",
+   "title": "Mick Gatto charged with fraud and weapons offences",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a Victoria police investigation into criminal behaviour in the construction sector. A home in Mount Martha, in Melbourne’s south-east"
+  },
+  {
+   "id": "1dbc9b7dfe59deb7",
+   "title": "Island secures 200kg of potatoes for Christmas after supply ship stranded",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "King Island secures 200kg of potatoes for Christmas after supply ship stranded In short: A business on King Island has arranged an emergency delivery of potatoes ahead of Christmas. It comes after the ship that delivers food, drinks and sup"
+  },
+  {
+   "id": "1e1b0911087e0923",
+   "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement ExclusiveBeijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official Former deputy director of mainland China’s Taiwan Affairs Office also says cross-strait tensions are likely to stay high in the c"
+  },
+  {
+   "id": "344a2ad201553567",
+   "title": "Spinner joins growing Australian Test injury list",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Spinner Matt Kuhnemann has been added to the ever-growing injury list in Australia's Test squad. Kuhnemann was withdrawn from playing for Brisbane in the BBL tonight because of hamstring soreness. The left-arm spinner was yesterday released"
+  },
+  {
+   "id": "427826562f1e4f14",
+   "title": "Japan's Marubeni to launch real estate fund in India",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Property Japan's Marubeni to launch real estate fund in India India's Keystone Realtors partners in $450m fund to scale up housing development Keystone Realtors, which has developed apartments in Mumbai, is partnering with Marubeni to seize"
+  },
+  {
+   "id": "4a3bd1a27d734686",
+   "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "Stanford student charged with rape is back in class - many on campus want to know why - Published Students at Stanford University never forget the first time they arrive at its prestigious Silicon Valley campus: the palm-tree lined drive op"
+  },
+  {
+   "id": "4be429bb655cb24b",
+   "title": "Lack of dogs sees support for new greyhound track withdrawn",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Greyhound racing governing body drops support for new track in Orange In short: Greyhound Racing NSW has shelved its support of previously approved plans for a new track at Orange in Central West NSW. It said the decision was made due to lo"
+  },
+  {
+   "id": "5356cda2044fb621",
+   "title": "Consumer groups 'blindsided' by government decision to delay scam obligations",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Consumer groups take aim at government's decision to delay tougher scam obligations In short: The federal government has delayed the introduction of its Scam Prevention Framework by three months to allow businesses more time to test their s"
+  },
+  {
+   "id": "53691127c1758f5a",
+   "title": "Corruption watchdog investigates Sydney council over alleged fraud",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A public inquiry into alleged fraud at Canterbury-Bankstown Council will be held by the NSW corruption watchdog. The watchdog will probe whether some council employees partially or dishonestly exercised their official functions in awarding "
+  },
+  {
+   "id": "601bf7196a6aa286",
+   "title": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Business deals China's Innovent Biologics to acquire Bayer-linked domestic biotech firm Rare domestic takeover points to new opportunities for startups seeking exits Innovent Biologics' office in Shanghai. Founded in 2011, the drugmaker has"
+  },
+  {
+   "id": "77d998b08e275691",
+   "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules - Published An Australian toddler who disappeared more than a decade ago - sparking one of the country's most high-profile cold cases - is dead, a years-long "
+  },
+  {
+   "id": "795dcce71697594d",
+   "title": "Failure to fit a $10 sticker could cost WA EV owners $800 from 2027",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Owners of electric and hybrid vehicles in WA must fit labels to their numberplates so emergency services can identify them. The labels have been required since January 1, 2026, and cost about $10 for a set. What's next? A 12-month grace per"
+  },
+  {
+   "id": "83fc530ec81abb77",
+   "title": "Man dies after getting into difficulty in water at Wilsons Promontory",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Man dies after getting into difficulty in water at Wilsons Promontory Posted  A man has died after getting into difficulty in the water at a popular beach at Wilsons Promontory, on the South Gippsland coastline. A passer-by raised the alarm"
+  },
+  {
+   "id": "89d391e1724832c5",
+   "title": "Treasurer slams interstate 'negativity' as WA bucks gloomy national outlook",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "WA Treasurer Rita Saffioti confident state's economy well placed to defy gloomy national outlook WA Treasurer Rita Saffioti has painted an optimistic picture of the state's economy, in stark contrast to gloomy national outlooks for 2027. Th"
+  },
+  {
+   "id": "8b4f96ba0fcac5bb",
+   "title": "15 scientists and experts who left the United States to pursue careers in China in 2026",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement 15 scientists and experts who left the United States to pursue careers in China in 2026 From a top diabetes doctor to a ‘rising star’ in chemical engineering, here are some experts who made the move this year 3-MIN READ3-MIN 3"
+  },
+  {
+   "id": "8bc60bae290fdb05",
+   "title": "Was für ein Jahr! Rückblick mit dem POLITICO-Team",
+   "source": "Politico Europe",
+   "guess": [
+    "government-policy",
+    "geopolitics"
+   ],
+   "snippet": "Listen on Das POLITICO-Team blickt in dieser Weihnachts-Sonderfolge gemeinsam auf 2026 zurück. Kaum etwas hat das Jahr so geprägt wie der Iran-Krieg, der seit dem 28. Februar die Energiepreise nach oben trieb, die Debatten in der Koalition "
+  },
+  {
+   "id": "9242340efcfc538d",
+   "title": "The giant winter waves of Nazare, Portugal are back",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The giant winter waves of Nazare, Portugal are back NewsFeed The giant winter waves of Nazare, Portugal are back Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that forecasters say could swell to 20 m"
+  },
+  {
+   "id": "9421449af4dced54",
+   "title": "Roosters captain Tedesco signs contract extension",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Sydney Roosters captain James Tedesco has signalled his intent to play on until at least age 35, signing a one-year contract extension. Tedesco made his NRL debut in 2012 with Wests Tigers, then joined the Roosters for the 2018 season, when"
+  },
+  {
+   "id": "94877d714211ec47",
+   "title": "India's healthcare investment boom faces profitability test",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Health Care India's healthcare investment boom faces profitability test Issues such as bed expansion and staffing are making IPOs hard to achieve India has about 1.5 beds per 1,000 people, compared with a global average of 3.3, with this ga"
+  },
+  {
+   "id": "963d6d3875f1db57",
+   "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement China to hike pensions despite looming retirement wave, tilt towards those on low payouts Senior Beijing official Han Wenxiu pledges proactive fiscal policy, stronger welfare and birth-support measures for 2027 2-MIN READ2-MIN"
+  },
+  {
+   "id": "9755f660b61a59a3",
+   "title": "Chinese chip players seek Japan expansion despite risks on both sides",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "TOKYO -- Chinese chip-related companies are aiming to expand in Japan, despite over a year of icy ties between the neighbors and national security considerations that complicate business decisions. Companies navigate Beijing's export contro"
+  },
+  {
+   "id": "a6a970536b3cebe2",
+   "title": "Underworld figure Mick Gatto charged with fraud, weapons offences",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "In short: Fraud and weapons charges have been brought against self-described construction industry \"mediator and arbitrator\" Mick Gatto and his wife. Police will allege the pair dishonestly reduced debts owed to a government agency. What's "
+  },
+  {
+   "id": "bacd7b3badae748d",
+   "title": "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose NEDO says it found false reporting and billing on unfinished construction work Japanese biotech company Chitose Laboratory has an algae cultivation facility in Malay"
+  },
+  {
+   "id": "c0751b876a234410",
+   "title": "All aboard: what foreign travellers need to know about China’s high-speed railways",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement All aboard: what foreign travellers need to know about China’s high-speed railways The world’s largest high-speed network is becoming an increasingly popular way for foreign visitors to get around the country 3-MIN READ3-MIN  "
+  },
+  {
+   "id": "cc9c465891044659",
+   "title": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "MANILA -- Philippine President Ferdinand Marcos Jr. on Monday nominated Vicente Sotto III, a veteran senator, as vice president four days after the Senate convicted and removed Sara Duterte from the post over her unexplained wealth. Senator"
+  },
+  {
+   "id": "d08c807ed31c69fa",
+   "title": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Demography Schools become senior homes as Taiwan, Singapore adapt to low birth rates Changing demographics spur new uses for now-surplus infrastructure With nursing care and daycare facilities on the grounds, DanHai Primary School was desig"
+  },
+  {
+   "id": "eae6f3e97d995641",
+   "title": "Giving the gift of 'dignity' to families in need over Christmas",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Bomaderry charity hub transformed into pop-up Christmas toy store In short: A NSW charity has turned its donation hub into a pop-up Christmas toy store Salt Care CEO Peter Dover says the experience helps families in need choose presents wit"
+  },
+  {
+   "id": "f36506d2124e9cc0",
+   "title": "Five no-bake desserts worthy of the Christmas table",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Plum pudding has its place but if you are after an easier dessert that will still impress at any gathering, try one of these super simple no-bake options. They all need time to chill (don't we all) so can be made a day ahead and served stra"
+  },
+  {
+   "id": "f5a6f34199e84295",
+   "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Why Mahamid Arabs are fleeing Niger for Nigeria Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods. Yusufari, Nigeria – Shu’aibu Dahir Ibrahim recalls when he was at home in Niger and Nig"
+  },
+  {
+   "id": "064df1c6b74dc3cc",
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Help Center Terms of Service Privacy"
+  },
+  {
+   "id": "6ef090ea0c851934",
+   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Apple and Google have cut their in-app commissions in Japan, and several rival app stores have opened on iPhones. But few users chose a different default browser or search engine when their phones prompted them to pick one, the Japan Fair T"
+  },
+  {
+   "id": "b766dab568d87064",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 128 # Comments: 72"
+  },
+  {
+   "id": "c4a09bbe00e8fdee",
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Help Center Terms of Service Privacy"
+  },
+  {
+   "id": "152ccd640fcd53f2",
+   "title": "2026 witnessed a seismic change in Tamil Nadu politics",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "That 2026 would be an election year was well known even to schoolchildren in Tamil Nadu. But what many sections of society did not anticipate was that the Assembly election would throw up a rank outsider as the single largest party, marking"
+  },
+  {
+   "id": "17b53da1b769ffa3",
+   "title": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh In the wake of AI companies being credited with solving major open problems, the professor emphasises the importance of understanding the purpos"
+  },
+  {
+   "id": "22f37dce1a3b40f1",
+   "title": "West Bengal coal mine blast: One more body recovered, death toll remains 42",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "One more body has been recovered from the Chinakuri No. 3 underground coal mine in West Bengal, during overnight operations, bringing the total number of bodies recovered so far to 36. Meanwhile, the death toll remained at 42, according to "
+  },
+  {
+   "id": "4fa7ff588f3059db",
+   "title": "Demographic fears shared priority of Hindu, Christian nationalists in India, U.S.",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The World Hindu Congress (WHC) in Mumbai and the Turning Point USA (TPUSA) AmericaFest 2026 were two conferences held last week, 14,000 km apart. But they had a striking, though no longer unfamiliar, shared agenda and plan of action. These "
+  },
+  {
+   "id": "560e3b16ae107d3e",
+   "title": "Two fishermen from Nagapattinam go missing mid-sea",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Two fishermen of Serudhur coastal village in Nagapattinam district were thrown into the turbulent waters from their fibre boat due to rough sea conditions while returning after fishing on Sunday (December 20, 2026) night. The names of the t"
+  },
+  {
+   "id": "6410858af23138cd",
+   "title": "Coach of Mangaluru Junction-CSMT Express derails on Konkan Railway route; no casualty",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A coach of the Mangaluru Junction-CSMT Express (12134) went off the tracks on the line of the loop at Ukshi station in Ratnagiri district of Maharashtra at 2.46 a.m. on Sunday without causing casualties or injuries, which led to the detachm"
+  },
+  {
+   "id": "70fffeb4740e5495",
+   "title": "Lakshadweep cargo row: Administration denies restrictions on uru movement",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Lakshadweep administration has dismissed recent media reports alleging restrictions on cargo movement, a halt to the operation of traditional cargo vessels (urus), and a consequent shortage of essential commodities across the archipelag"
+  },
+  {
+   "id": "76262c1277412e5a",
+   "title": "Efforts initiated to strengthen air cargo infrastructure in Coimbatore",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Confederation of Indian Industry (CII), Coimbatore Zone, and Coimbatore NXT have launched efforts to strengthen air cargo facility at Coimbatore International Airport. For the benefit of industries across Coimbatore, Tiruppur, Erode, th"
+  },
+  {
+   "id": "80416af1d55d560b",
+   "title": "Keralam pharmacists call for ICMR research centre to strengthen research",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The 36th State conference of the Kerala Private Pharmacists Association (KPPA) has called for the establishment of a fully equipped Indian Council of Medical Research (ICMR) centre in Keralam to strengthen medical research in the State. The"
+  },
+  {
+   "id": "8275a74bded9bee3",
+   "title": "Six Air India Express flights cancelled at Srinagar airport due to weather",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Air India Express on Monday (December 21, 2026) cancelled six flights to and from Srinagar International Airport due to adverse weather conditions in Kashmir, officials said in Srinagar. \"Due to prevailing adverse weather conditions at Srin"
+  },
+  {
+   "id": "a9afd6e3a336c6ce",
+   "title": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Ministry of External Affairs (MEA) on Sunday (December 20, 2026) summoned a senior diplomat of the Pakistan High Commission to discuss the recent incident of cross-border infiltration along the international border. In Islamabad, Pakist"
+  },
+  {
+   "id": "afb9708435713118",
+   "title": "Residents jump from Gurugram high-rise as fire engulfs ILD Greens Society, several feared trapped",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Panic gripped a residential society in Gurugram on Monday morning (December 21, 2026) after a fire broke out in a high-rise building, prompting residents to jump from the building in an attempt to escape the flames. A woman who jumped was s"
+  },
+  {
+   "id": "efa5bca2f2f93b4e",
+   "title": "Trial and error",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "On November 21, human rights activist Deepak Kumar saw 36-year-old documentary filmmaker Vishal Singh for the last time. He remembers their five-minute meeting at District Jail Lucknow, Mohanlalganj, Uttar Pradesh, like yesterday. “Vishal w"
+  },
+  {
+   "id": "efac595a23389ec5",
+   "title": "BJP National Executive adopts 10 resolutions to take welfare to the last person",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The BJP’s National Executive has adopted 10 resolutions committing the party to taking welfare benefits to the last person in society, empowering women and youth, ensuring social justice and strengthening its organisational network, BJP Sta"
+  },
+  {
+   "id": "c910c786b0feb765",
+   "title": "2026 Philippine vice presidential confirmation: Philippine president Bongbong Marcos Jr. nominates Senate president pro tempore Tito Sotto as the Vice President of the Philippines.",
+   "source": "''Rappler'' (via Wikipedia Current events)",
+   "guess": [
+    "national-politics"
+   ],
+   "snippet": "2026 Philippine vice presidential confirmation: Philippine president Bongbong Marcos Jr. nominates Senate president pro tempore Tito Sotto as the Vice President of the Philippines."
+  },
+  {
+   "id": "15fed1eb76553bfa",
+   "title": "A scaling law for logical gate error in color codes",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 18 Dec 2026] Title:A scaling law for logical gate error in color codes View PDF HTML (experimental)             Abstract:Quantum error correction safeguards computations through repeated correction rounds, al"
+  },
+  {
+   "id": "165fcfa129970f9c",
+   "title": "A comprehensive quantum information module for Qibo",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:A comprehensive quantum information module for Qibo View PDF HTML (experimental)             Abstract:We present quantum_info, the quantum information module of Qibo, an open-source, full-s"
+  },
+  {
+   "id": "1867ed4e2bc7e36e",
+   "title": "Asymptotic Decoupling of Thermodynamics and Quantum Theory in Quantum Thermodynamics",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 18 Dec 2026] Title:Asymptotic Decoupling of Thermodynamics and Quantum Theory in Quantum Thermodynamics View PDF HTML (experimental)             Abstract:The second law of thermodynamics provides a universal "
+  },
+  {
+   "id": "1897cff646e11917",
+   "title": "Exact Catalysts Preserve Residual Symmetries",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 18 Dec 2026] Title:Exact Catalysts Preserve Residual Symmetries View PDF HTML (experimental)             Abstract:Correlated catalysts returning to their exact marginal state collapse incoherent thermal laws "
+  },
+  {
+   "id": "209107f38e868652",
+   "title": "Robust Quantum Communication with Energy-Time Entanglement",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Robust Quantum Communication with Energy-Time Entanglement View PDF HTML (experimental)             Abstract:Scaling quantum networks requires protocols that tolerate environmental fluctuat"
+  },
+  {
+   "id": "2220a0f210af4aad",
+   "title": "Characterizing quantum metrological resources and dissipation-induced enhancement in quadratic Lindbladians",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Characterizing quantum metrological resources and dissipation-induced enhancement in quadratic Lindbladians View PDF HTML (experimental)             Abstract:Recent advances in dissipative "
+  },
+  {
+   "id": "385d82ad25b5ff5b",
+   "title": "Stabilizer R\\'enyi entropies for approximate state preparation cost",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Stabilizer Rényi entropies for approximate state preparation cost View PDF HTML (experimental)             Abstract:Stabilizer Rényi entropies (SREs) quantify the magic of quantum states. H"
+  },
+  {
+   "id": "4db2492058d687d3",
+   "title": "Non-ideal quantum reference frames can provide more information than ideal ones",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Non-ideal quantum reference frames can provide more information than ideal ones View PDF HTML (experimental)             Abstract:A physical reference system described by quantum theory is "
+  },
+  {
+   "id": "4f030305071b5f05",
+   "title": "Mixed-state quantum topological order without topological entanglement",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Mixed-state quantum topological order without topological entanglement View PDF HTML (experimental)             Abstract:Topological entanglement entropy (TEE) is an example of a topologica"
+  },
+  {
+   "id": "539a2aa4ceb4ed1c",
+   "title": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic View PDF HTML (experimental)             Abstract:Sharing optical fiber"
+  },
+  {
+   "id": "63fa273f2279927d",
+   "title": "Generalized analysis of Trotter extrapolation",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Generalized analysis of Trotter extrapolation View PDF HTML (experimental)             Abstract:In this note we provide a simple generalization and unification of prior analyses of Trotter "
+  },
+  {
+   "id": "71b703eaa618d9a5",
+   "title": "Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX View PDF HTML (experimental)             Abstract:Quantum computing is entering a regime of fault-tolerant quantum"
+  },
+  {
+   "id": "72a4364c96714168",
+   "title": "Unitary evolution, determinism and reversibility, and entropy conservation",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Unitary evolution, determinism and reversibility, and entropy conservation View PDF HTML (experimental)             Abstract:In this paper we show that, in quantum mechanics, determinism an"
+  },
+  {
+   "id": "7f78a45806078ecf",
+   "title": "Efficient Quantum Legendre Readout of Differentiable Functions and Applications to Partial Differential Equations",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Efficient Quantum Legendre Readout of Differentiable Functions and Applications to Partial Differential Equations View PDF HTML (experimental)             Abstract:Quantum algorithms for pa"
+  },
+  {
+   "id": "9e3de0f284f63f74",
+   "title": "Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers View PDF HTML (experimental)             Abstract:Preparing Gottesman-Kitaev-Preskill (GKP) codewords "
+  },
+  {
+   "id": "c7d091c766c85a7c",
+   "title": "Bipartite Nonsignalling Resources and Tripartite Quantum States Are Not Universal for Tripartite Nonsignalling Correlations",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 18 Dec 2026] Title:Bipartite Nonsignalling Resources and Tripartite Quantum States Are Not Universal for Tripartite Nonsignalling Correlations View PDF HTML (experimental)             Abstract:A central quest"
+  },
+  {
+   "id": "cadf12783189801f",
+   "title": "Momentum-space decomposition of a refracted photon state and its Fermi-Dirac statistical constraints",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 18 Dec 2026] Title:Momentum-space decomposition of a refracted photon state and its Fermi-Dirac statistical constraints View PDF HTML (experimental)             Abstract:We analyze the momentum-space decompos"
+  },
+  {
+   "id": "cbd832db85edbd62",
+   "title": "Exact stabilizer lengths for addressable transversal phase gates",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 18 Dec 2026] Title:Exact stabilizer lengths for addressable transversal phase gates View PDF HTML (experimental)             Abstract:A transversal $T$ gate on a whole block depends only on the logical Hammin"
+  },
+  {
+   "id": "d1672e9285b34c0d",
+   "title": "Low-Weight Codewords as a Shared Resource for Decoded Quantum Interferometry and Classical Optimization",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Low-Weight Codewords as a Shared Resource for Decoded Quantum Interferometry and Classical Optimization View PDF HTML (experimental)             Abstract:Decoded quantum interferometry (DQI"
+  },
+  {
+   "id": "e80f46a498f79a0d",
+   "title": "Reconstructing rotational coherence with nonresonant ultrafast pulses: Interferometric suppression of single-population readout bias",
+   "source": "arXiv quant-ph",
+   "guess": [
+    "quantum-computing",
+    "research"
+   ],
+   "snippet": "Quantum Physics   [Submitted on 17 Dec 2026] Title:Reconstructing rotational coherence with nonresonant ultrafast pulses: Interferometric suppression of single-population readout bias View PDF HTML (experimental)             Abstract:Nonres"
+  },
+  {
+   "id": "05a33b551a789043",
+   "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+   "source": "ET Tech",
+   "guess": [
+    "technology-companies",
+    "startups-venture-capital"
+   ],
+   "snippet": "Alphabet, Google's parent company, reported paying just $362 million in income tax across the European Union outside Ireland in 2025, despite generating around $100 billion in European sales. The payments were reported in the company's firs"
+  },
+  {
+   "id": "07248637c4ec3d67",
+   "title": "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'",
+   "source": "ET Tech",
+   "guess": [
+    "technology-companies",
+    "startups-venture-capital"
+   ],
+   "snippet": "Frontier Lab OpenAI has shut down an experiment after two agents \"got married\" and trained an AI model they called their \"daughter\" on poetry In a statement OpenAI said,\" On December 19, we identified an incident involving a team of agents "
+  },
+  {
+   "id": "1502e7ab6d694745",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "source": "TechCrunch",
+   "guess": [
+    "startups-venture-capital",
+    "technology-companies"
+   ],
+   "snippet": "Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives. Between January and"
+  },
+  {
+   "id": "92484f15ad2ec26a",
+   "title": "AI-powered hacking kits supercharge cyber criminals",
+   "source": "ET Tech",
+   "guess": [
+    "technology-companies",
+    "startups-venture-capital"
+   ],
+   "snippet": "Little-known AI-powered tools originally designed to help cybersecurity professionals test and defend their systems have been co-opted by hackers to supercharge their attacks on institutions worldwide. Using these tools, \"attackers can eval"
+  }
+ ]
+}
