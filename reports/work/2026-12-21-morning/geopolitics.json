@@ -1,94 +1,475 @@
-{"domain": "geopolitics",
+{
+ "domain": "geopolitics",
  "micro_topics": [
-  {"micro_topic": "geopolitics.wars-conflicts", "status": "NEW_UPDATE",
+  {
+   "micro_topic": "geopolitics.wars-conflicts",
+   "status": "NEW_UPDATE",
    "stories": [
-    {"headline": "Tens of thousands of Hezbollah supporters rally in Beirut; one killed by gunfire", "summary": "Hezbollah's largest anti-government protest in weeks followed the government's referral of a seized Hezbollah weapons shipment to the national security court; one person died and others were wounded in gunfire as crowds left.",
-     "what": "Crowds gathered near government buildings in central Beirut on 20 Dec amid what the BBC calls the group's worst confrontation with the Lebanese state in almost two decades.", "why": "The government has committed to disarming all non-state groups and refuses to back down, raising the risk of internal conflict.", "next": "Whether the gunfire investigation and the court referral escalate the standoff.",
-     "importance": 4, "event_type": "CONFLICT_DEVELOPMENT", "entities": ["Hezbollah", "Nawaf Salam", "Lebanon"],
-     "evidence": [{"item_id": "399748b67a3cac3a", "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss", "source": "BBC World"}, {"item_id": "96fc6ea961e2471d", "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest", "source": "NPR News"}, {"item_id": "c56646bdb2013086", "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090", "source": "ABC News Australia"}],
-     "reclassified_from": null},
-    {"headline": "Rubio says US no closer to ending Iran war as tankers hit mines in Hormuz", "summary": "Rubio told Fox News there is no resolution in sight while saying Hormuz shipping is restored to a great extent; Iranian forces say two more tankers hit mines and caught fire on Sunday, after four the day before.",
-     "what": "Rubio said only Iranian oil is not being exported; Iran's top commander Ali Abdollahi warned of greater risk to US troops if fighting resumes. A car blast near Tehran killed two people in a suspected assassination.", "why": "The war is in its tenth month and tanker attacks keep Gulf energy flows at risk.", "next": "Further mine or drone strikes on tankers; any resumption of full-scale fighting.",
-     "importance": 4, "event_type": "MILITARY_ACTION", "entities": ["Marco Rubio", "Iran", "Strait of Hormuz", "Ali Abdollahi"],
-     "evidence": [{"item_id": "82b93e26de0c1fbb", "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html", "source": "CNBC Top News"}, {"item_id": "4f2dcfa93f2a5c20", "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss", "source": "Al Jazeera"}, {"item_id": "dc82c771deec2195", "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss", "source": "Al Jazeera"}],
-     "thread": {"id": "iran-war", "title": "Iran war", "before": "18 Dec: Iran reportedly hit eight tankers in Hormuz in a record wave", "today": "Rubio says no resolution is near; more tankers hit mines", "next": "Hormuz flows, possible resumption of fighting"},
-     "reclassified_from": null},
-    {"headline": "Ukraine's second Kerch bridge strike in three days halts Crimea rail traffic", "summary": "About 200 drones and missiles hit the already-damaged bridge on 20 Dec; Russian-installed officials say services are suspended. The Guardian links it to Moscow raising tensions across Europe.",
-     "what": "Ukraine's General Staff says rail traffic to Crimea was completely halted.", "why": "It is a key Russia-Crimea link, struck while Christmas ceasefires have been announced.", "next": "Inspection results and Russian response.",
-     "importance": 4, "event_type": "ATTACK", "entities": ["Ukraine", "Russia", "Kerch bridge"],
-     "evidence": [{"item_id": "6ce64278ddd02f00", "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions", "source": "The Guardian World"}, {"item_id": "89cbeec8105c1c67", "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344", "source": "ABC News Australia"}],
-     "thread": {"id": "ukraine-peace-plan", "title": "Ukraine peace plan", "before": "17 Dec: record prisoner swap and Trump-Zelenskyy rift at G20", "today": "Bridge strike during announced holiday ceasefires", "next": "Whether the ceasefires hold"},
-     "reclassified_from": null},
-    {"headline": "Houthi drone hits Jeddah gas company, Saudi-led coalition says", "summary": "The coalition says a drone attacked the Khazeen LPG storage and filling company; Khazeen had not responded. CNBC notes repeated Houthi strikes on Saudi energy sites over six months.",
-     "what": "Strike on a western Saudi port city on 20 Dec; the coalition separately released footage of interceptions over Riyadh on 19 Dec.", "why": "Energy-supply disruption concerns persist as the Iran war spreads.", "next": "Coalition's vowed response (per WION headlines).",
-     "importance": 3, "event_type": "ATTACK", "entities": ["Houthis", "Saudi-led coalition", "Khazeen"],
-     "evidence": [{"item_id": "439455aa732b9dbf", "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html", "source": "CNBC Top News"}],
-     "thread": {"id": "houthi-riyadh", "title": "Houthi missiles at Riyadh", "before": "16 Dec: Saudi forces intercepted Houthi missile and drones aimed at Riyadh", "today": "Houthi drone hits a Jeddah gas company", "next": "Saudi response"},
-     "reclassified_from": null}]},
-  {"micro_topic": "geopolitics.sanctions", "status": "NEW_UPDATE",
+    {
+     "headline": "Tens of thousands of Hezbollah supporters rally in Beirut; one killed by gunfire",
+     "summary": "Hezbollah's largest anti-government protest in weeks followed the government's referral of a seized Hezbollah weapons shipment to the national security court; one person died and others were wounded in gunfire as crowds left.",
+     "what": "Crowds gathered near government buildings in central Beirut on 20 Dec amid what the BBC calls the group's worst confrontation with the Lebanese state in almost two decades.",
+     "why": "The government has committed to disarming all non-state groups and refuses to back down, raising the risk of internal conflict.",
+     "next": "Whether the gunfire investigation and the court referral escalate the standoff.",
+     "importance": 4,
+     "event_type": "CONFLICT_DEVELOPMENT",
+     "entities": [
+      "Hezbollah",
+      "Nawaf Salam",
+      "Lebanon"
+     ],
+     "evidence": [
+      {
+       "item_id": "399748b67a3cac3a",
+       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      },
+      {
+       "item_id": "96fc6ea961e2471d",
+       "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "c56646bdb2013086",
+       "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
+       "source": "ABC News Australia"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rubio says US no closer to ending Iran war as tankers hit mines in Hormuz",
+     "summary": "Rubio told Fox News there is no resolution in sight while saying Hormuz shipping is restored to a great extent; Iranian forces say two more tankers hit mines and caught fire on Sunday, after four the day before.",
+     "what": "Rubio said only Iranian oil is not being exported; Iran's top commander Ali Abdollahi warned of greater risk to US troops if fighting resumes. A car blast near Tehran killed two people in a suspected assassination.",
+     "why": "The war is in its tenth month and tanker attacks keep Gulf energy flows at risk.",
+     "next": "Further mine or drone strikes on tankers; any resumption of full-scale fighting.",
+     "importance": 4,
+     "event_type": "MILITARY_ACTION",
+     "entities": [
+      "Marco Rubio",
+      "Iran",
+      "Strait of Hormuz",
+      "Ali Abdollahi"
+     ],
+     "evidence": [
+      {
+       "item_id": "82b93e26de0c1fbb",
+       "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "4f2dcfa93f2a5c20",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "dc82c771deec2195",
+       "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "iran-war",
+      "title": "Iran war",
+      "before": "18 Dec: Iran reportedly hit eight tankers in Hormuz in a record wave",
+      "today": "Rubio says no resolution is near; more tankers hit mines",
+      "next": "Hormuz flows, possible resumption of fighting"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ukraine's second Kerch bridge strike in three days halts Crimea rail traffic",
+     "summary": "About 200 drones and missiles hit the already-damaged bridge on 20 Dec; Russian-installed officials say services are suspended. The Guardian links it to Moscow raising tensions across Europe.",
+     "what": "Ukraine's General Staff says rail traffic to Crimea was completely halted.",
+     "why": "It is a key Russia-Crimea link, struck while Christmas ceasefires have been announced.",
+     "next": "Inspection results and Russian response.",
+     "importance": 4,
+     "event_type": "ATTACK",
+     "entities": [
+      "Ukraine",
+      "Russia",
+      "Kerch bridge"
+     ],
+     "evidence": [
+      {
+       "item_id": "6ce64278ddd02f00",
+       "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "89cbeec8105c1c67",
+       "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "ukraine-peace-plan",
+      "title": "Ukraine peace plan",
+      "before": "17 Dec: record prisoner swap and Trump-Zelenskyy rift at G20",
+      "today": "Bridge strike during announced holiday ceasefires",
+      "next": "Whether the ceasefires hold"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Houthi drone hits Jeddah gas company, Saudi-led coalition says",
+     "summary": "The coalition says a drone attacked the Khazeen LPG storage and filling company; Khazeen had not responded. CNBC notes repeated Houthi strikes on Saudi energy sites over six months.",
+     "what": "Strike on a western Saudi port city on 20 Dec; the coalition separately released footage of interceptions over Riyadh on 19 Dec.",
+     "why": "Energy-supply disruption concerns persist as the Iran war spreads.",
+     "next": "Coalition's vowed response (per WION headlines).",
+     "importance": 4,
+     "event_type": "ATTACK",
+     "entities": [
+      "Houthis",
+      "Saudi-led coalition",
+      "Khazeen"
+     ],
+     "evidence": [
+      {
+       "item_id": "439455aa732b9dbf",
+       "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "houthi-riyadh",
+      "title": "Houthi missiles at Riyadh",
+      "before": "16 Dec: Saudi forces intercepted Houthi missile and drones aimed at Riyadh",
+      "today": "Houthi drone hits a Jeddah gas company",
+      "next": "Saudi response"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "geopolitics.sanctions",
+   "status": "NEW_UPDATE",
    "stories": [
-    {"headline": "Iran's energy crisis deepens under US blockade; Araghchi says Iranians will not kneel", "summary": "Iran faces an extra 130 million cubic metres a day gas shortfall, with reduced office hours, online classes and rationing; parliament approved Hamid Bovard as oil minister, who promised 80% of lost capacity back within 48 hours. All Al Jazeera.",
-     "what": "Araghchi said no one in Iran will kneel despite harsh sanctions.", "why": "Shows the economic strain from the US blockade and war damage.", "next": "Whether Bovard's capacity pledge is met.",
-     "importance": 3, "event_type": "SANCTIONS", "entities": ["Abbas Araghchi", "Hamid Bovard", "Iran"],
-     "evidence": [{"item_id": "c70c98614754c13d", "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss", "source": "Al Jazeera"}, {"item_id": "907216df8a4b79fa", "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss", "source": "Al Jazeera"}, {"item_id": "055273d91af1fb58", "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss", "source": "Al Jazeera"}],
-     "thread": {"id": "iran-war", "title": "Iran war", "before": "18 Dec: Iran reportedly hit eight tankers in Hormuz", "today": "Energy crisis and sanctions pressure inside Iran", "next": "Winter gas rationing"},
-     "reclassified_from": null}]},
-  {"micro_topic": "geopolitics.diplomacy", "status": "NEW_UPDATE",
+    {
+     "headline": "Iran's energy crisis deepens under US blockade; Araghchi says Iranians will not kneel",
+     "summary": "Iran faces an extra 130 million cubic metres a day gas shortfall, with reduced office hours, online classes and rationing; parliament approved Hamid Bovard as oil minister, who promised 80% of lost capacity back within 48 hours. All Al Jazeera.",
+     "what": "Araghchi said no one in Iran will kneel despite harsh sanctions.",
+     "why": "Shows the economic strain from the US blockade and war damage.",
+     "next": "Whether Bovard's capacity pledge is met.",
+     "importance": 3,
+     "event_type": "SANCTIONS",
+     "entities": [
+      "Abbas Araghchi",
+      "Hamid Bovard",
+      "Iran"
+     ],
+     "evidence": [
+      {
+       "item_id": "c70c98614754c13d",
+       "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "907216df8a4b79fa",
+       "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "055273d91af1fb58",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "iran-war",
+      "title": "Iran war",
+      "before": "18 Dec: Iran reportedly hit eight tankers in Hormuz",
+      "today": "Energy crisis and sanctions pressure inside Iran",
+      "next": "Winter gas rationing"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "geopolitics.diplomacy",
+   "status": "NEW_UPDATE",
    "stories": [
-    {"headline": "Israel's Eisenkot readies first Trump meeting, says troops stay in Gaza", "summary": "Al Jazeera reports the new prime minister vows to dismantle Hamas and reportedly gave it four months to disarm, ahead of talks with Trump on a stalled peace plan. Single source.",
-     "what": "Eisenkot toured Gaza-fence towns on Friday and said Israel will not withdraw.", "why": "Sets Israel's position before the first meeting with Trump.", "next": "The Trump-Eisenkot meeting.",
-     "importance": 3, "event_type": "DIPLOMATIC_DEVELOPMENT", "entities": ["Gadi Eisenkot", "Donald Trump", "Hamas"],
-     "evidence": [{"item_id": "cf7d69d2d65bd08b", "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss", "source": "Al Jazeera"}],
-     "reclassified_from": "geopolitics.wars-conflicts"},
-    {"headline": "Pope welcomes Trump-announced Christmas and New Year ceasefires in Ukraine", "summary": "Pope Leo XIV said he hopes the holiday ceasefires, announced after Trump's Friday call with Putin, lead to lasting peace; he also welcomed Cuba's Christmas prisoner release. Single source.",
-     "what": "Remarks at the Sunday blessing.", "why": "Ceasefires are the latest peace-track step, though the Kerch strike came the same day.", "next": "Compliance with the ceasefires.",
-     "importance": 2, "event_type": "DIPLOMATIC_DEVELOPMENT", "entities": ["Pope Leo XIV", "Donald Trump", "Vladimir Putin"],
-     "evidence": [{"item_id": "7e02db33f5c928de", "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine", "source": "NPR News"}],
-     "thread": {"id": "ukraine-peace-plan", "title": "Ukraine peace plan", "before": "15 Dec: Russia confirmed 48-hour ceasefires on 24-25 Dec, 31 Dec-1 Jan and 6-7 Jan", "today": "Pope welcomes the ceasefires", "next": "24 Dec start"},
-     "reclassified_from": "geopolitics.wars-conflicts"},
-    {"headline": "Lula names adviser Audo Faleiro Brazil's next foreign minister", "summary": "Lula appointed four cabinet members on Sunday for the term starting next month; the other three are current ministers.",
-     "what": "Foreign policy adviser Faleiro takes the foreign ministry.", "why": "Signals continuity in Brazil's foreign policy.", "next": "Inauguration next month.",
-     "importance": 2, "event_type": "APPOINTMENT", "entities": ["Lula da Silva", "Audo Faleiro"],
-     "evidence": [{"item_id": "bd61db47c9ad4a9e", "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss", "source": "Al Jazeera"}],
-     "reclassified_from": null}]},
-  {"micro_topic": "geopolitics.alliances", "status": "NEW_UPDATE",
+    {
+     "headline": "Israel's Eisenkot readies first Trump meeting, says troops stay in Gaza",
+     "summary": "Al Jazeera reports the new prime minister vows to dismantle Hamas and reportedly gave it four months to disarm, ahead of talks with Trump on a stalled peace plan. Single source.",
+     "what": "Eisenkot toured Gaza-fence towns on Friday and said Israel will not withdraw.",
+     "why": "Sets Israel's position before the first meeting with Trump.",
+     "next": "The Trump-Eisenkot meeting.",
+     "importance": 3,
+     "event_type": "DIPLOMATIC_DEVELOPMENT",
+     "entities": [
+      "Gadi Eisenkot",
+      "Donald Trump",
+      "Hamas"
+     ],
+     "evidence": [
+      {
+       "item_id": "cf7d69d2d65bd08b",
+       "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "reclassified_from": "geopolitics.wars-conflicts"
+    },
+    {
+     "headline": "Pope welcomes Trump-announced Christmas and New Year ceasefires in Ukraine",
+     "summary": "Pope Leo XIV said he hopes the holiday ceasefires, announced after Trump's Friday call with Putin, lead to lasting peace; he also welcomed Cuba's Christmas prisoner release. Single source.",
+     "what": "Remarks at the Sunday blessing.",
+     "why": "Ceasefires are the latest peace-track step, though the Kerch strike came the same day.",
+     "next": "Compliance with the ceasefires.",
+     "importance": 2,
+     "event_type": "DIPLOMATIC_DEVELOPMENT",
+     "entities": [
+      "Pope Leo XIV",
+      "Donald Trump",
+      "Vladimir Putin"
+     ],
+     "evidence": [
+      {
+       "item_id": "7e02db33f5c928de",
+       "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+       "source": "NPR News"
+      }
+     ],
+     "thread": {
+      "id": "ukraine-peace-plan",
+      "title": "Ukraine peace plan",
+      "before": "15 Dec: Russia confirmed 48-hour ceasefires on 24-25 Dec, 31 Dec-1 Jan and 6-7 Jan",
+      "today": "Pope welcomes the ceasefires",
+      "next": "24 Dec start"
+     },
+     "reclassified_from": "geopolitics.wars-conflicts"
+    },
+    {
+     "headline": "Lula names adviser Audo Faleiro Brazil's next foreign minister",
+     "summary": "Lula appointed four cabinet members on Sunday for the term starting next month; the other three are current ministers.",
+     "what": "Foreign policy adviser Faleiro takes the foreign ministry.",
+     "why": "Signals continuity in Brazil's foreign policy.",
+     "next": "Inauguration next month.",
+     "importance": 3,
+     "event_type": "APPOINTMENT",
+     "entities": [
+      "Lula da Silva",
+      "Audo Faleiro"
+     ],
+     "evidence": [
+      {
+       "item_id": "bd61db47c9ad4a9e",
+       "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "geopolitics.alliances",
+   "status": "NEW_UPDATE",
    "stories": [
-    {"headline": "Trump's ultimatum to Seoul: pay more for US troops or lose thousands of them", "summary": "Al Jazeera says Trump demands a deal on trade and military costs, citing a trade deficit above $80bn. Single source.",
-     "what": "Explainer on US troop costs in South Korea.", "why": "Threatens a core alliance commitment dating to the Korean War.", "next": "Follow-up from the 18 Dec Trump-Lee summit.",
-     "importance": 3, "event_type": "POLICY_STATEMENT", "entities": ["Donald Trump", "South Korea", "Lee Jae Myung"],
-     "evidence": [{"item_id": "3e612ba8a411ef9a", "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss", "source": "Al Jazeera"}],
-     "reclassified_from": "geopolitics.wars-conflicts"},
-    {"headline": "EU lawmakers plan Washington trips to court Democrat-run Congress", "summary": "MEPs want to discuss Ukraine, AI and trade with Democrats who won both chambers in the midterms. Single source (Politico).",
-     "what": "European Parliament delegations will visit in the new year.", "why": "Europe hopes for steadier US ties after two years of trade wars.", "next": "Visits after Democrats take over on 3 Jan.",
-     "importance": 2, "event_type": "DIPLOMATIC_DEVELOPMENT", "entities": ["European Parliament", "US Congress", "Brendan Boyle"],
-     "evidence": [{"item_id": "300f7d86e00c2f8c", "url": "https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication", "source": "Politico Europe"}],
-     "reclassified_from": "geopolitics.wars-conflicts"}]},
-  {"micro_topic": "geopolitics.trade", "status": "NEW_UPDATE",
+    {
+     "headline": "Trump's ultimatum to Seoul: pay more for US troops or lose thousands of them",
+     "summary": "Al Jazeera says Trump demands a deal on trade and military costs, citing a trade deficit above $80bn. Single source.",
+     "what": "Explainer on US troop costs in South Korea.",
+     "why": "Threatens a core alliance commitment dating to the Korean War.",
+     "next": "Follow-up from the 18 Dec Trump-Lee summit.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Donald Trump",
+      "South Korea",
+      "Lee Jae Myung"
+     ],
+     "evidence": [
+      {
+       "item_id": "3e612ba8a411ef9a",
+       "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "reclassified_from": "geopolitics.wars-conflicts"
+    },
+    {
+     "headline": "EU lawmakers plan Washington trips to court Democrat-run Congress",
+     "summary": "MEPs want to discuss Ukraine, AI and trade with Democrats who won both chambers in the midterms. Single source (Politico).",
+     "what": "European Parliament delegations will visit in the new year.",
+     "why": "Europe hopes for steadier US ties after two years of trade wars.",
+     "next": "Visits after Democrats take over on 3 Jan.",
+     "importance": 2,
+     "event_type": "DIPLOMATIC_DEVELOPMENT",
+     "entities": [
+      "European Parliament",
+      "US Congress",
+      "Brendan Boyle"
+     ],
+     "evidence": [
+      {
+       "item_id": "300f7d86e00c2f8c",
+       "url": "https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "reclassified_from": "geopolitics.wars-conflicts"
+    }
+   ]
+  },
+  {
+   "micro_topic": "geopolitics.trade",
+   "status": "NEW_UPDATE",
    "stories": [
-    {"headline": "Modi tells BJP to sell India's new trade pacts door to door", "summary": "At the party's national executive, Modi said the deals open markets covering half the world's economy and unlock opportunities worth Rs 15 lakh crore.",
-     "what": "He called the pacts 'agreements of opportunities' and attacked Congress for stalling growth.", "why": "The government is making the EU, US and Canada deals central to its domestic politics before Parliament's winter session.", "next": "Winter session from 21 Dec to 30 Dec.",
-     "importance": 3, "event_type": "TRADE_AGREEMENT", "entities": ["Narendra Modi", "BJP", "India"],
-     "evidence": [{"item_id": "7acb14bf1b6b4b48", "url": "https://indianexpress.com/article/india/pm-narendra-modi-bjp-national-executive-trade-deals-outreach-us-canada-eu-11014071/", "source": "Indian Express India"}, {"item_id": "6ed900c2201ae936", "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece", "source": "The Hindu National"}],
-     "thread": {"id": "india-us-trade", "title": "India trade deals", "before": "18 Dec: Modi said three trade deals this week will lift India's economy", "today": "Modi urges BJP workers to publicise the pacts", "next": "Parliament winter session"},
-     "reclassified_from": null}]},
-  {"micro_topic": "geopolitics.bilateral-relations", "status": "NEW_UPDATE",
+    {
+     "headline": "Modi tells BJP to sell India's new trade pacts door to door",
+     "summary": "At the party's national executive, Modi said the deals open markets covering half the world's economy and unlock opportunities worth Rs 15 lakh crore.",
+     "what": "He called the pacts 'agreements of opportunities' and attacked Congress for stalling growth.",
+     "why": "The government is making the EU, US and Canada deals central to its domestic politics before Parliament's winter session.",
+     "next": "Winter session from 21 Dec to 30 Dec.",
+     "importance": 3,
+     "event_type": "TRADE_AGREEMENT",
+     "entities": [
+      "Narendra Modi",
+      "BJP",
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "7acb14bf1b6b4b48",
+       "url": "https://indianexpress.com/article/india/pm-narendra-modi-bjp-national-executive-trade-deals-outreach-us-canada-eu-11014071/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "6ed900c2201ae936",
+       "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "india-us-trade",
+      "title": "India trade deals",
+      "before": "18 Dec: Modi said three trade deals this week will lift India's economy",
+      "today": "Modi urges BJP workers to publicise the pacts",
+      "next": "Parliament winter session"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "geopolitics.bilateral-relations",
+   "status": "NEW_UPDATE",
    "stories": [
-    {"headline": "Beijing treats stalled $14bn US Taiwan arms sale as test of US sincerity", "summary": "Former Taiwan Affairs Office deputy Sun Yafu says Beijing is realistic about the sale and expects cross-strait tension to rise before Taiwan's 2028 election. Single source (SCMP).",
-     "what": "Sun Yafu's comments to SCMP.", "why": "Shows how Beijing reads the stalled package.", "next": "Any movement on the arms package.",
-     "importance": 3, "event_type": "POLICY_STATEMENT", "entities": ["Sun Yafu", "Taiwan", "United States", "China"],
-     "evidence": [{"item_id": "1e1b0911087e0923", "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official", "source": "SCMP China"}],
-     "reclassified_from": null}]},
-  {"micro_topic": "geopolitics.strategic-competition", "status": "NEW_UPDATE",
+    {
+     "headline": "Beijing treats stalled $14bn US Taiwan arms sale as test of US sincerity",
+     "summary": "Former Taiwan Affairs Office deputy Sun Yafu says Beijing is realistic about the sale and expects cross-strait tension to rise before Taiwan's 2028 election. Single source (SCMP).",
+     "what": "Sun Yafu's comments to SCMP.",
+     "why": "Shows how Beijing reads the stalled package.",
+     "next": "Any movement on the arms package.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Sun Yafu",
+      "Taiwan",
+      "United States",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "1e1b0911087e0923",
+       "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+       "source": "SCMP China"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "geopolitics.strategic-competition",
+   "status": "NEW_UPDATE",
    "stories": [
-    {"headline": "Russian physicist disputes Chinese teams' near-room-temperature superconductor record", "summary": "Dmitrii Semenok says his Beijing lab saw the effect first in 2025; the two Chinese teams behind the record reject the claim. Single source (SCMP).",
-     "what": "Priority dispute over the new world record.", "why": "Scientific credit in a strategic technology field.", "next": "Publication and replication.",
-     "importance": 2, "event_type": "SCIENCE_RESULT", "entities": ["Dmitrii Semenok", "China", "Russia"],
-     "evidence": [{"item_id": "1bebdb5b009f1273", "url": "https://www.scmp.com/news/china/science/article/3378789/russian-chinese-scientists-exchange-fire-over-milestone-superconductor-material-discovery", "source": "SCMP China"}],
-     "reclassified_from": null}]}],
+    {
+     "headline": "Russian physicist disputes Chinese teams' near-room-temperature superconductor record",
+     "summary": "Dmitrii Semenok says his Beijing lab saw the effect first in 2025; the two Chinese teams behind the record reject the claim. Single source (SCMP).",
+     "what": "Priority dispute over the new world record.",
+     "why": "Scientific credit in a strategic technology field.",
+     "next": "Publication and replication.",
+     "importance": 3,
+     "event_type": "SCIENCE_RESULT",
+     "entities": [
+      "Dmitrii Semenok",
+      "China",
+      "Russia"
+     ],
+     "evidence": [
+      {
+       "item_id": "1bebdb5b009f1273",
+       "url": "https://www.scmp.com/news/china/science/article/3378789/russian-chinese-scientists-exchange-fire-over-milestone-superconductor-material-discovery",
+       "source": "SCMP China"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
  "videos": [
-  {"item_id": "yt-yBN_ik3SeA8", "url": "https://www.youtube.com/watch?v=yBN_ik3SeA8", "channel": "WION", "title": "Israel Protest: Thousands Flood Streets in Biggest Anti-Eisenkot Rally Yet | WION Originals", "transcript_state": "unavailable", "micro_topic": "geopolitics.diplomacy", "points": ["Description: thousands blocked Tel Aviv's Ayalon Highway in the biggest anti-government protest since Eisenkot took office.", "At least 29 police officers were injured and more than 20 protesters arrested.", "Netanyahu urged supporters to keep protesting until the government falls."]},
-  {"item_id": "yt-PzoSyXeVaug", "url": "https://www.youtube.com/watch?v=PzoSyXeVaug", "channel": "WION", "title": "Israel Protests LIVE: Netanyahu Supporters Revolt Against Eisenkot Government | WION", "transcript_state": "unavailable", "micro_topic": "geopolitics.diplomacy", "points": ["Description: live coverage of Netanyahu supporters protesting the new Eisenkot government.", "Raises questions about the government's stability."]},
-  {"item_id": "yt-bwi4BDro9e8", "url": "https://www.youtube.com/watch?v=bwi4BDro9e8", "channel": "WION", "title": "'Indian Ships Facilitated Through Hormuz' | Eisenkot to Oppn: Act Responsibly | WION Headlines", "transcript_state": "unavailable", "micro_topic": "geopolitics.wars-conflicts", "points": ["Headline list: an all-party meeting concluded in Delhi.", "Eisenkot urged the opposition to act responsibly.", "Saudi coalition vowed a response to a Houthi attack."]},
-  {"item_id": "yt-yc63lZ24D6w", "url": "https://www.youtube.com/watch?v=yc63lZ24D6w", "channel": "WION", "title": "Russia-Ukraine War LIVE: Russian Strikes Damage Key Kyiv Bridges As Attacks On Capital Intensify", "transcript_state": "unavailable", "micro_topic": "geopolitics.wars-conflicts", "points": ["Description: Russia struck Kyiv's Southern Bridge during an attack on the capital, per Mayor Klitschko.", "The description says this followed Putin vowing to continue the offensive and mentions a Thursday post, so it may be older than its date; damage was unclear."]}],
+  {
+   "item_id": "yt-yBN_ik3SeA8",
+   "url": "https://www.youtube.com/watch?v=yBN_ik3SeA8",
+   "channel": "WION",
+   "title": "Israel Protest: Thousands Flood Streets in Biggest Anti-Eisenkot Rally Yet | WION Originals",
+   "transcript_state": "unavailable",
+   "micro_topic": "geopolitics.diplomacy",
+   "points": [
+    "Description: thousands blocked Tel Aviv's Ayalon Highway in the biggest anti-government protest since Eisenkot took office.",
+    "At least 29 police officers were injured and more than 20 protesters arrested.",
+    "Netanyahu urged supporters to keep protesting until the government falls."
+   ]
+  },
+  {
+   "item_id": "yt-PzoSyXeVaug",
+   "url": "https://www.youtube.com/watch?v=PzoSyXeVaug",
+   "channel": "WION",
+   "title": "Israel Protests LIVE: Netanyahu Supporters Revolt Against Eisenkot Government | WION",
+   "transcript_state": "unavailable",
+   "micro_topic": "geopolitics.diplomacy",
+   "points": [
+    "Description: live coverage of Netanyahu supporters protesting the new Eisenkot government.",
+    "Raises questions about the government's stability."
+   ]
+  },
+  {
+   "item_id": "yt-bwi4BDro9e8",
+   "url": "https://www.youtube.com/watch?v=bwi4BDro9e8",
+   "channel": "WION",
+   "title": "'Indian Ships Facilitated Through Hormuz' | Eisenkot to Oppn: Act Responsibly | WION Headlines",
+   "transcript_state": "unavailable",
+   "micro_topic": "geopolitics.wars-conflicts",
+   "points": [
+    "Headline list: an all-party meeting concluded in Delhi.",
+    "Eisenkot urged the opposition to act responsibly.",
+    "Saudi coalition vowed a response to a Houthi attack."
+   ]
+  },
+  {
+   "item_id": "yt-yc63lZ24D6w",
+   "url": "https://www.youtube.com/watch?v=yc63lZ24D6w",
+   "channel": "WION",
+   "title": "Russia-Ukraine War LIVE: Russian Strikes Damage Key Kyiv Bridges As Attacks On Capital Intensify",
+   "transcript_state": "unavailable",
+   "micro_topic": "geopolitics.wars-conflicts",
+   "points": [
+    "Description: Russia struck Kyiv's Southern Bridge during an attack on the capital, per Mayor Klitschko.",
+    "The description says this followed Putin vowing to continue the offensive and mentions a Thursday post, so it may be older than its date; damage was unclear."
+   ]
+  }
+ ],
  "opportunities": [],
- "watch": ["Whether Ukraine-Russia holiday ceasefires start 24 Dec despite the Kerch strikes", "Trump-Eisenkot meeting on Gaza", "Hezbollah-government standoff after the Beirut rally", "India Parliament winter session 21-30 Dec"]}
+ "watch": [
+  "Whether Ukraine-Russia holiday ceasefires start 24 Dec despite the Kerch strikes",
+  "Trump-Eisenkot meeting on Gaza",
+  "Hezbollah-government standoff after the Beirut rally",
+  "India Parliament winter session 21-30 Dec"
+ ]
+}

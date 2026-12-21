@@ -1,68 +1,239 @@
-{"domain": "semiconductor-industry",
+{
+ "domain": "semiconductor-industry",
  "micro_topics": [
-  {"micro_topic": "semiconductor-industry.export-controls", "status": "NEW_UPDATE", "stories": [
-   {"headline": "US Senate unanimously passes three chip export-control bills; House vote expected Monday", "summary": "The bills combine the AI Overwatch, Chip Security and MATCH Acts: congressional power over advanced chip exports, mandatory chip location tracking, and a push on allies to restrict more chipmaking equipment sales to China, including ASML DUV immersion tools.",
-    "what": "Passed without objection in an overnight Sunday session as the Nvidia smuggling scandal pressures lawmakers; the provisions had earlier been in a defense bill that failed in the House.",
-    "why": "Would codify chip-tracking and tighten equipment controls that reach allied suppliers.",
-    "next": "House vote Monday 21 Dec, then presidential signature.",
-    "importance": 5, "event_type": "LEGISLATION", "entities": ["US Senate", "AI Overwatch Act", "Chip Security Act", "MATCH Act", "ASML", "Elizabeth Warren"],
-    "evidence": [
-     {"item_id": "946ea14af4a0b322", "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss", "source": "Al Jazeera"},
-     {"item_id": "fd8075ce181970da", "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia", "source": "The Guardian Technology"},
-     {"item_id": "4792c1bb8f4a321a", "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/", "source": "TechCrunch"},
-     {"item_id": "c71ca6b442971a45", "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-in-focus-as-us-senate-clears-ai-chip-export-control-bills-what-it-means-for-ai-stocks-11797819183259.html", "source": "Mint Markets"}],
-    "thread": {"id": "nvidia-china-fallout", "title": "Nvidia China fallout", "before": "17 Dec: House voted 216-212 against the NDAA package carrying the MATCH Act", "today": "Senate passes the same provisions as standalone bills.", "next": "House vote on Monday."},
-    "reclassified_from": null},
-   {"headline": "Japanese chip-gear stocks fall on Senate export-control bill", "summary": "Kokusai Electric fell as much as 6.6%, Screen Holdings almost 5% and Tokyo Electron up to 2.1%; they get at least a third of revenue from China. Single source (Bloomberg via Mint).",
-    "what": "Investors fear pressure on Japanese firms to limit China shipments.",
-    "why": "Shows the bill's equipment provisions reach non-US suppliers.",
-    "next": "House vote and any Japanese government response.",
-    "importance": 3, "event_type": "MARKET_MOVE", "entities": ["Tokyo Electron", "Kokusai Electric", "Screen Holdings"],
-    "evidence": [{"item_id": "7c7a383b36dafa7b", "url": "https://www.livemint.com/market/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls-11797820836329.html", "source": "Mint Markets"}],
-    "thread": null, "reclassified_from": null},
-   {"headline": "US adds three Nvidia-backed Japanese AI firms to Entity List over chip smuggling", "summary": "Ubitus, Visual Technology and NHP Solution were among 47 entities added by Commerce, which cuts their access to controlled chips such as Nvidia B300. Single source (Tom's Hardware citing NHK).",
-    "what": "Commerce blacklisted the Tokyo-based firms for involvement in smuggling.",
-    "why": "Shows enforcement reaching firms in a close US ally.",
-    "next": "Nvidia and Japanese government response.",
-    "importance": 3, "event_type": "REGULATORY_ACTION", "entities": ["Ubitus", "Visual Technology", "NHP Solution", "US Department of Commerce"],
-    "evidence": [{"item_id": "6d0ed4118c8d56be", "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling", "source": "Tom's Hardware"}],
-    "thread": {"id": "nvidia-china-fallout", "title": "Nvidia China fallout", "before": "18 Dec: Lutnick says rule will make smuggled chips 'brick' in China", "today": "Entity List additions hit Japanese AI firms.", "next": "More listings."},
-    "reclassified_from": null},
-   {"headline": "Singapore may take further action against Nvidia customer Megaspeed within days", "summary": "Minister K. Shanmugam says the Attorney-General's Chambers found a legal basis for action, and an investigator was appointed for Megaspeed and three linked firms. US prosecutors allege Megaspeed helped divert AI chips to China.",
-    "what": "The announcement could come within days, following the US Commerce listing.",
-    "why": "Extends the Nvidia diversion probe to Singapore.",
-    "next": "Singapore announcement.",
-    "importance": 3, "event_type": "LEGAL_OR_ENFORCEMENT", "entities": ["Megaspeed", "K. Shanmugam", "Nvidia", "Singapore"],
-    "evidence": [{"item_id": "1cbdccb466971655", "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html", "source": "CNBC Top News"}],
-    "thread": {"id": "nvidia-huang-filing", "title": "Huang filing and Nvidia scrutiny", "before": "16 Dec: Megaspeed named in Lettall chairman Shao resignation coverage", "today": "Singapore signals further action on Megaspeed.", "next": "Announcement within days."},
-    "reclassified_from": "semiconductor-industry.gpus"}]},
-  {"micro_topic": "semiconductor-industry.gpus", "status": "NEW_UPDATE", "stories": [
-   {"headline": "Nvidia down 24% in 2026 as analysts trim targets, yet up 12.5% since Huang's return", "summary": "Mint says Nvidia is down 24.28% year to date at 19 Dec, and Wells Fargo is the latest to cut its target, while shares are up 12.5% in a month since Jensen Huang's reinstatement on 23 Nov. Single source.",
-    "what": "Closures of loopholes allowing remote China access to Nvidia chips followed the investigations.",
-    "why": "Quantifies the scandal's market cost.",
-    "next": "Reaction to the Senate bill on Monday.",
-    "importance": 2, "event_type": "MARKET_MOVE", "entities": ["Nvidia", "Jensen Huang", "Wells Fargo"],
-    "evidence": [
-     {"item_id": "2e268f235e2c2087", "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html", "source": "Mint Markets"},
-     {"item_id": "85a2cb444d6f43cf", "url": "https://www.livemint.com/market/stock-market-news/nvidia-share-price-ai-stock-jumps-12-50-after-reinstatement-of-jensen-huang-as-company-ceo-will-rally-continue-11797824580822.html", "source": "Mint Markets"}],
-    "thread": {"id": "nvidia-huang-filing", "title": "Huang filing and Nvidia scrutiny", "before": "16 Dec: Nvidia closed at $119.18, 50% below its high", "today": "Stock rebounded to about $141 but remains down 24% for the year.", "next": "Analyst target revisions."},
-    "reclassified_from": null},
-   {"headline": "AMD runs DeepSeek's 763B-parameter V4.1 Flash on a single 192GB Ryzen AI Max PRO 400", "summary": "AMD says the model runs at lower precision with a 135GB lookup table offloaded to SSD, reaching up to 32 tokens per second with a drafter in its own test.",
-    "what": "Support announced for Ryzen AI Max PRO 400 with 192GB unified memory.",
-    "why": "Shows large-model local inference on a PC chip, per AMD's own benchmark.",
-    "next": "Independent benchmarks.",
-    "importance": 2, "event_type": "PRODUCT_OR_MODEL_LAUNCH", "entities": ["AMD", "DeepSeek"],
-    "evidence": [{"item_id": "ce15826a195b160f", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter", "source": "Tom's Hardware"}],
-    "thread": null, "reclassified_from": null}]},
-  {"micro_topic": "semiconductor-industry.supply-chains", "status": "NEW_UPDATE", "stories": [
-   {"headline": "Chinese chip firms seek Japan expansion despite icy ties and export-control risk", "summary": "Chinese chip-related companies showed at Semicon Japan; Xiamen Maida briefly halted shipments to Japan earlier in 2026 to check Beijing's export rules.",
-    "what": "Firms navigate Beijing's export controls and a wary Japanese market.",
-    "why": "Shows Chinese suppliers still courting Japan's equipment ecosystem.",
-    "next": "Japanese security screening of such entries.",
-    "importance": 2, "event_type": "REPORT_OR_RESEARCH", "entities": ["Xiamen Maida Intelligence Technology", "Semicon Japan"],
-    "evidence": [{"item_id": "9755f660b61a59a3", "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/chinese-chip-players-seek-japan-expansion-despite-risks-on-both-sides", "source": "Nikkei Asia"}],
-    "thread": null, "reclassified_from": null}]}
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US Senate unanimously passes three chip export-control bills; House vote expected Monday",
+     "summary": "The bills combine the AI Overwatch, Chip Security and MATCH Acts: congressional power over advanced chip exports, mandatory chip location tracking, and a push on allies to restrict more chipmaking equipment sales to China, including ASML DUV immersion tools.",
+     "what": "Passed without objection in an overnight Sunday session as the Nvidia smuggling scandal pressures lawmakers; the provisions had earlier been in a defense bill that failed in the House.",
+     "why": "Would codify chip-tracking and tighten equipment controls that reach allied suppliers.",
+     "next": "House vote Monday 21 Dec, then presidential signature.",
+     "importance": 5,
+     "event_type": "LEGISLATION",
+     "entities": [
+      "US Senate",
+      "AI Overwatch Act",
+      "Chip Security Act",
+      "MATCH Act",
+      "ASML",
+      "Elizabeth Warren"
+     ],
+     "evidence": [
+      {
+       "item_id": "946ea14af4a0b322",
+       "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "fd8075ce181970da",
+       "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "4792c1bb8f4a321a",
+       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "c71ca6b442971a45",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-in-focus-as-us-senate-clears-ai-chip-export-control-bills-what-it-means-for-ai-stocks-11797819183259.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "17 Dec: House voted 216-212 against the NDAA package carrying the MATCH Act",
+      "today": "Senate passes the same provisions as standalone bills.",
+      "next": "House vote on Monday."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Japanese chip-gear stocks fall on Senate export-control bill",
+     "summary": "Kokusai Electric fell as much as 6.6%, Screen Holdings almost 5% and Tokyo Electron up to 2.1%; they get at least a third of revenue from China. Single source (Bloomberg via Mint).",
+     "what": "Investors fear pressure on Japanese firms to limit China shipments.",
+     "why": "Shows the bill's equipment provisions reach non-US suppliers.",
+     "next": "House vote and any Japanese government response.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Tokyo Electron",
+      "Kokusai Electric",
+      "Screen Holdings"
+     ],
+     "evidence": [
+      {
+       "item_id": "7c7a383b36dafa7b",
+       "url": "https://www.livemint.com/market/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls-11797820836329.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "US adds three Nvidia-backed Japanese AI firms to Entity List over chip smuggling",
+     "summary": "Ubitus, Visual Technology and NHP Solution were among 47 entities added by Commerce, which cuts their access to controlled chips such as Nvidia B300. Single source (Tom's Hardware citing NHK).",
+     "what": "Commerce blacklisted the Tokyo-based firms for involvement in smuggling.",
+     "why": "Shows enforcement reaching firms in a close US ally.",
+     "next": "Nvidia and Japanese government response.",
+     "importance": 3,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "Ubitus",
+      "Visual Technology",
+      "NHP Solution",
+      "US Department of Commerce"
+     ],
+     "evidence": [
+      {
+       "item_id": "6d0ed4118c8d56be",
+       "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout",
+      "before": "18 Dec: Lutnick says rule will make smuggled chips 'brick' in China",
+      "today": "Entity List additions hit Japanese AI firms.",
+      "next": "More listings."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Singapore may take further action against Nvidia customer Megaspeed within days",
+     "summary": "Minister K. Shanmugam says the Attorney-General's Chambers found a legal basis for action, and an investigator was appointed for Megaspeed and three linked firms. US prosecutors allege Megaspeed helped divert AI chips to China.",
+     "what": "The announcement could come within days, following the US Commerce listing.",
+     "why": "Extends the Nvidia diversion probe to Singapore.",
+     "next": "Singapore announcement.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_ENFORCEMENT",
+     "entities": [
+      "Megaspeed",
+      "K. Shanmugam",
+      "Nvidia",
+      "Singapore"
+     ],
+     "evidence": [
+      {
+       "item_id": "1cbdccb466971655",
+       "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Huang filing and Nvidia scrutiny",
+      "before": "16 Dec: Megaspeed named in Lettall chairman Shao resignation coverage",
+      "today": "Singapore signals further action on Megaspeed.",
+      "next": "Announcement within days."
+     },
+     "reclassified_from": "semiconductor-industry.gpus"
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia down 24% in 2026 as analysts trim targets, yet up 12.5% since Huang's return",
+     "summary": "Mint says Nvidia is down 24.28% year to date at 19 Dec, and Wells Fargo is the latest to cut its target, while shares are up 12.5% in a month since Jensen Huang's reinstatement on 23 Nov. Single source.",
+     "what": "Closures of loopholes allowing remote China access to Nvidia chips followed the investigations.",
+     "why": "Quantifies the scandal's market cost.",
+     "next": "Reaction to the Senate bill on Monday.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang",
+      "Wells Fargo"
+     ],
+     "evidence": [
+      {
+       "item_id": "2e268f235e2c2087",
+       "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "85a2cb444d6f43cf",
+       "url": "https://www.livemint.com/market/stock-market-news/nvidia-share-price-ai-stock-jumps-12-50-after-reinstatement-of-jensen-huang-as-company-ceo-will-rally-continue-11797824580822.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Huang filing and Nvidia scrutiny",
+      "before": "16 Dec: Nvidia closed at $119.18, 50% below its high",
+      "today": "Stock rebounded to about $141 but remains down 24% for the year.",
+      "next": "Analyst target revisions."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "AMD runs DeepSeek's 763B-parameter V4.1 Flash on a single 192GB Ryzen AI Max PRO 400",
+     "summary": "AMD says the model runs at lower precision with a 135GB lookup table offloaded to SSD, reaching up to 32 tokens per second with a drafter in its own test.",
+     "what": "Support announced for Ryzen AI Max PRO 400 with 192GB unified memory.",
+     "why": "Shows large-model local inference on a PC chip, per AMD's own benchmark.",
+     "next": "Independent benchmarks.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AMD",
+      "DeepSeek"
+     ],
+     "evidence": [
+      {
+       "item_id": "ce15826a195b160f",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.supply-chains",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Chinese chip firms seek Japan expansion despite icy ties and export-control risk",
+     "summary": "Chinese chip-related companies showed at Semicon Japan; Xiamen Maida briefly halted shipments to Japan earlier in 2026 to check Beijing's export rules.",
+     "what": "Firms navigate Beijing's export controls and a wary Japanese market.",
+     "why": "Shows Chinese suppliers still courting Japan's equipment ecosystem.",
+     "next": "Japanese security screening of such entries.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Xiamen Maida Intelligence Technology",
+      "Semicon Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "9755f660b61a59a3",
+       "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/chinese-chip-players-seek-japan-expansion-despite-risks-on-both-sides",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
  ],
  "videos": [],
  "opportunities": [],
- "watch": ["US House vote on the Senate-passed chip export-control package, Monday 21 Dec", "Singapore action against Megaspeed, expected within days", "Japanese equipment makers' response to the equipment provisions", "Nvidia chairman testimony requested by Senate Banking in January"]}
+ "watch": [
+  "US House vote on the Senate-passed chip export-control package, Monday 21 Dec",
+  "Singapore action against Megaspeed, expected within days",
+  "Japanese equipment makers' response to the equipment provisions",
+  "Nvidia chairman testimony requested by Senate Banking in January"
+ ]
+}

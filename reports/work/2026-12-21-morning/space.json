@@ -1,28 +1,155 @@
-{"domain": "space",
+{
+ "domain": "space",
  "micro_topics": [
-  {"micro_topic": "space.rockets", "status": "NEW_UPDATE",
-   "stories": [{"headline": "SpaceX scrubs Starship Flight 16 over ground-side propellant leak", "summary": "SpaceX stood down from the 20 Dec attempt after finding a leak in the ground-side propellant system; new attempts could come 21 and 22 Dec. Musk also cited weather, ships near the flight path and pad glitches.",
-     "what": "The 16th Starship test flight attempt from Starbase was aborted on Sunday. Plans were a V3 booster catch and a ship carrying 24 Starlink V3 satellites.", "why": "Flight 16 is the second attempt to catch both stages, which would make Starship the first fully recovered orbital rocket.", "next": "Next launch attempt 21 or 22 Dec per SpaceX website.",
-     "importance": 3, "event_type": "LAUNCH_OR_TEST", "entities": ["SpaceX", "Starship", "Elon Musk"],
-     "evidence": [{"item_id": "769392e8b60e0241", "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html", "source": "CNBC Top News"}, {"item_id": "yt-4JHyMzjx-o4", "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4", "source": "Everyday Astronaut"}],
-     "thread": {"id": "starship-florida", "title": "Starship Florida launch", "before": "15 Dec: SpaceX set Flight 16 for Sunday 20 Dec with booster-catch tweaks", "today": "The 20 Dec attempt was scrubbed over a ground-side leak", "next": "Retry 21 or 22 Dec"},
-     "reclassified_from": null}]},
-  {"micro_topic": "space.satellites", "status": "NEW_UPDATE",
-   "stories": [{"headline": "Suspected Chinese spy satellite Yaogan-50 02 survived space-rock collision, study says", "summary": "Xian Jiaotong University researchers say the satellite shed 62 small pieces, mostly skin, but remains largely intact. Single source (SCMP).",
-     "what": "A new study concludes Yaogan-50 02 survived the impact first revealed by the US Space Force in September, contrary to earlier reports it broke apart.", "why": "Corrects the earlier assumption of a break-up and bears on debris and space-safety assessments.", "next": "Whether further tracking data confirms the study's findings.",
-     "importance": 2, "event_type": "SCIENCE_RESULT", "entities": ["Yaogan-50 02", "Xian Jiaotong University", "US Space Force"],
-     "evidence": [{"item_id": "750a80d056525a26", "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says", "source": "SCMP China"}],
-     "reclassified_from": null}]},
-  {"micro_topic": "space.missions", "status": "NEW_UPDATE",
-   "stories": [{"headline": "ESA rejects Australia's final bid to fly Katherine Bennell-Pegg on 2028 EPIC mission", "summary": "ESA turned down Australia's final funding bid; Australia separately rejected a private offer of an ISS seat. Bennell-Pegg said she is deeply disappointed. Single source (ABC).",
-     "what": "No funding agreement was reached for the Australian of the Year to fly on ESA's EPIC mission.", "why": "Ends the near-term prospect of an Australian government-backed astronaut flight.", "next": "Any renewed Australia-ESA talks.",
-     "importance": 2, "event_type": "POLICY_OR_PROGRAM", "entities": ["Katherine Bennell-Pegg", "ESA", "Australian Government"],
-     "evidence": [{"item_id": "974c4f8b192ad337", "url": "https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480", "source": "ABC News Australia"}],
-     "thread": {"id": "esa-crew-launch-funds", "title": "ESA crew launch funding", "before": "18 Dec: ESA Council adopted EUR7.9bn 2027 budgets", "today": "ESA declined Australia's final bid for an EPIC seat", "next": "Unclear"},
-     "reclassified_from": null}]}],
+  {
+   "micro_topic": "space.rockets",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SpaceX scrubs Starship Flight 16 over ground-side propellant leak",
+     "summary": "SpaceX stood down from the 20 Dec attempt after finding a leak in the ground-side propellant system; new attempts could come 21 and 22 Dec. Musk also cited weather, ships near the flight path and pad glitches.",
+     "what": "The 16th Starship test flight attempt from Starbase was aborted on Sunday. Plans were a V3 booster catch and a ship carrying 24 Starlink V3 satellites.",
+     "why": "Flight 16 is the second attempt to catch both stages, which would make Starship the first fully recovered orbital rocket.",
+     "next": "Next launch attempt 21 or 22 Dec per SpaceX website.",
+     "importance": 3,
+     "event_type": "LAUNCH_OR_TEST",
+     "entities": [
+      "SpaceX",
+      "Starship",
+      "Elon Musk"
+     ],
+     "evidence": [
+      {
+       "item_id": "769392e8b60e0241",
+       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "yt-4JHyMzjx-o4",
+       "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4",
+       "source": "Everyday Astronaut"
+      }
+     ],
+     "thread": {
+      "id": "starship-florida",
+      "title": "Starship Florida launch",
+      "before": "15 Dec: SpaceX set Flight 16 for Sunday 20 Dec with booster-catch tweaks",
+      "today": "The 20 Dec attempt was scrubbed over a ground-side leak",
+      "next": "Retry 21 or 22 Dec"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.satellites",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Suspected Chinese spy satellite Yaogan-50 02 survived space-rock collision, study says",
+     "summary": "Xian Jiaotong University researchers say the satellite shed 62 small pieces, mostly skin, but remains largely intact. Single source (SCMP).",
+     "what": "A new study concludes Yaogan-50 02 survived the impact first revealed by the US Space Force in September, contrary to earlier reports it broke apart.",
+     "why": "Corrects the earlier assumption of a break-up and bears on debris and space-safety assessments.",
+     "next": "Whether further tracking data confirms the study's findings.",
+     "importance": 2,
+     "event_type": "SCIENCE_RESULT",
+     "entities": [
+      "Yaogan-50 02",
+      "Xian Jiaotong University",
+      "US Space Force"
+     ],
+     "evidence": [
+      {
+       "item_id": "750a80d056525a26",
+       "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
+       "source": "SCMP China"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.missions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ESA rejects Australia's final bid to fly Katherine Bennell-Pegg on 2028 EPIC mission",
+     "summary": "ESA turned down Australia's final funding bid; Australia separately rejected a private offer of an ISS seat. Bennell-Pegg said she is deeply disappointed. Single source (ABC).",
+     "what": "No funding agreement was reached for the Australian of the Year to fly on ESA's EPIC mission.",
+     "why": "Ends the near-term prospect of an Australian government-backed astronaut flight.",
+     "next": "Any renewed Australia-ESA talks.",
+     "importance": 2,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "Katherine Bennell-Pegg",
+      "ESA",
+      "Australian Government"
+     ],
+     "evidence": [
+      {
+       "item_id": "974c4f8b192ad337",
+       "url": "https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "esa-crew-launch-funds",
+      "title": "ESA crew launch funding",
+      "before": "18 Dec: ESA Council adopted EUR7.9bn 2027 budgets",
+      "today": "ESA declined Australia's final bid for an EPIC seat",
+      "next": "Unclear"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
  "videos": [
-  {"item_id": "yt-4JHyMzjx-o4", "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4", "channel": "Everyday Astronaut", "title": "[SCRUBBED] Watch Starship Flight 16 Launch and Booster Catch(?)", "transcript_state": "available", "micro_topic": "space.rockets", "points": ["Host said Flight 16 could be a trifecta: booster catch, orbital launch and ship catch.", "Liftoff was targeted for about 3:00 pm Central.", "The stream is labelled scrubbed; the flight did not launch."]},
-  {"item_id": "yt-di0BOeoQ3dY", "url": "https://www.youtube.com/watch?v=di0BOeoQ3dY", "channel": "Everyday Astronaut", "title": "Can Starship Launch From Starbase But Land In Florida?", "transcript_state": "available", "micro_topic": "space.rockets", "points": ["Starship hardware is in Florida being tested at the pad inside Launch Complex 39A for the first time.", "Hardware is shipped horizontally by barge to Florida rather than flown.", "Video covers launch profiles, safety and cost factors against flying it over; Florida offers more launch inclinations and room for pads but has no active factory yet."]},
-  {"item_id": "yt-fMIxeBzASrA", "url": "https://www.youtube.com/watch?v=fMIxeBzASrA", "channel": "Everyday Astronaut", "title": "Watch Starship Flight 16 Launch and Booster Catch(?)", "transcript_state": "unavailable", "micro_topic": "space.rockets", "points": ["Description: Flight 16 targeted 20 Dec 21:00 UTC with a 75-minute window, Ship 43 and Booster 23.", "Plan: 24 Starlink V3 satellites, a roughly 22.5-hour mission of about 14 orbits at around 275 km.", "Booster 23 to be caught about 6.5 minutes after liftoff; ship catch planned around 1:32 pm CT Monday."]}],
+  {
+   "item_id": "yt-4JHyMzjx-o4",
+   "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4",
+   "channel": "Everyday Astronaut",
+   "title": "[SCRUBBED] Watch Starship Flight 16 Launch and Booster Catch(?)",
+   "transcript_state": "available",
+   "micro_topic": "space.rockets",
+   "points": [
+    "Host said Flight 16 could be a trifecta: booster catch, orbital launch and ship catch.",
+    "Liftoff was targeted for about 3:00 pm Central.",
+    "The stream is labelled scrubbed; the flight did not launch."
+   ]
+  },
+  {
+   "item_id": "yt-di0BOeoQ3dY",
+   "url": "https://www.youtube.com/watch?v=di0BOeoQ3dY",
+   "channel": "Everyday Astronaut",
+   "title": "Can Starship Launch From Starbase But Land In Florida?",
+   "transcript_state": "available",
+   "micro_topic": "space.rockets",
+   "points": [
+    "Starship hardware is in Florida being tested at the pad inside Launch Complex 39A for the first time.",
+    "Hardware is shipped horizontally by barge to Florida rather than flown.",
+    "Video covers launch profiles, safety and cost factors against flying it over; Florida offers more launch inclinations and room for pads but has no active factory yet."
+   ]
+  },
+  {
+   "item_id": "yt-fMIxeBzASrA",
+   "url": "https://www.youtube.com/watch?v=fMIxeBzASrA",
+   "channel": "Everyday Astronaut",
+   "title": "Watch Starship Flight 16 Launch and Booster Catch(?)",
+   "transcript_state": "unavailable",
+   "micro_topic": "space.rockets",
+   "points": [
+    "Description: Flight 16 targeted 20 Dec 21:00 UTC with a 75-minute window, Ship 43 and Booster 23.",
+    "Plan: 24 Starlink V3 satellites, a roughly 22.5-hour mission of about 14 orbits at around 275 km.",
+    "Booster 23 to be caught about 6.5 minutes after liftoff; ship catch planned around 1:32 pm CT Monday."
+   ]
+  }
+ ],
  "opportunities": [],
- "watch": ["Starship Flight 16 retry on 21 or 22 Dec", "NASA Moon Base fireside chat with Isaacman and Gene Kranz, 21 Dec 10:30 a.m. EST", "Crew-13 Dragon port relocation at ISS, 21 Dec"]}
+ "watch": [
+  "Starship Flight 16 retry on 21 or 22 Dec",
+  "NASA Moon Base fireside chat with Isaacman and Gene Kranz, 21 Dec 10:30 a.m. EST",
+  "Crew-13 Dragon port relocation at ISS, 21 Dec"
+ ]
+}
