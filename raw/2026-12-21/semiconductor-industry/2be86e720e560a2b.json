@@ -1,0 +1,26 @@
+{
+ "id": "2be86e720e560a2b",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.30181",
+ "title": "MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-21T05:00:00+00:00",
+ "fetched_at": "2026-12-21T06:06:01+00:00",
+ "summary": "arXiv:2612.30181v1 Announce Type: new Abstract: Reinforcement learning (RL) has become an increasingly common paradigm for training LLM memory builders that compress multi-session dialogues into external memory. Yet existing rewards leave retention under-supervised: terminal rewards re-test old facts only once at the end, while dense session-level rewards certify only that newly written content is answerable now. Later memory maintenance can therefore render previously answerable questions unanswerable without these rewards noticing---a failure mode we formalize as silent forgetting and measure with a longitudinal protocol separating never-acquired, stably retained, and silently forgotten outcomes, plus the normalized Memory Retention Length (nMRL). We propose MemRetain, which replays historical questions against the current memory as a retention reward. Uniform replay already reduces forgetting, yet a training-side diagnosis shows that it squanders most of its budget: ${\\sim}75\\%$ of ",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 18 Dec 2026]\nTitle:MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay\nView PDF HTML (experimental)\n            Abstract:Reinforcement learning (RL) has become an increasingly common paradigm for training LLM memory builders that compress multi-session dialogues into external memory. Yet existing rewards leave retention under-supervised: terminal rewards re-test old facts only once at the end, while dense session-level rewards certify only that newly written content is answerable now. Later memory maintenance can therefore render previously answerable questions unanswerable without these rewards noticing---a failure mode we formalize as silent forgetting and measure with a longitudinal protocol separating never-acquired, stably retained, and silently forgotten outcomes, plus the normalized Memory Retention Length (nMRL). We propose MemRetain, which replays historical questions against the current memory as a retention reward. Uniform replay already reduces forgetting, yet a training-side diagnosis shows that it squanders most of its budget: ${\\sim}75\\%$ of replay groups score identically across rollouts and carry no retention signal. Variance-Prioritized Replay (VPR) therefore allocates the budget to questions whose cross-rollout answer variance predicts informative GRPO gradients. On LoCoMo, LongMemEval, and PerLTQA, MemRetain reduces the silent-forgetting (SilF) rate by 1.69, 1.33, and 0.61 points over the MemBuilder baseline (RL without replay), while improving end-of-dialogue accuracy and nMRL on all three.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "eaba690fc411461c",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.memory",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

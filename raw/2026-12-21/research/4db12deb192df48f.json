@@ -1,0 +1,32 @@
+{
+ "id": "4db12deb192df48f",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.29581",
+ "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-21T05:00:00+00:00",
+ "fetched_at": "2026-12-21T06:06:01+00:00",
+ "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy ",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 17 Dec 2026]\nTitle:Consilient persona induction from observed behaviour for user simulation by language models\nView PDF HTML (experimental)\n            Abstract:Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over no persona. Reasoning about when observed behaviour identifies response distributions in new contexts can thus improve the personas from which language models simulate users for synthetic experiments.\n    \nSubmission history\nFrom: Keertana Chidambaram [view email]\n[v1] Thu, 17 Dec 2026 19:39:28 UTC (424 KB)\nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "a8d7b83c7b70fec7",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

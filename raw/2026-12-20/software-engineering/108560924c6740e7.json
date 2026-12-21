@@ -1,0 +1,32 @@
+{
+ "id": "108560924c6740e7",
+ "kind": "news",
+ "url": "https://luxir.org/",
+ "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-20T17:54:24+00:00",
+ "fetched_at": "2026-12-21T06:06:01+00:00",
+ "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 135 # Comments: 20",
+ "text": "Full-spectrum search.\nBuilt to be the fastest.\nFull-text, vector, and faceted search with analytics, from one open source engine. Start with curl and plain JSON. Native code that gets more from every core and every gigabyte.\nSearch at the speed of light\nSection titled “Search at the speed of light”\nDesigned for the most search per core, per gigabyte, and per dollar. In the cloud, you pay for inefficiency forever. Luxir is built to make every core, byte, and cycle count.\nEvery core\nA work-stealing scheduler shares indexing, merging, and query execution across all cores. Network IO is asynchronous, so a slow client never holds a core.\nEvery gigabyte\nNative code, no garbage collector, no heap ceiling. Segments are immutable and memory-mapped, read straight from the page cache.\nEvery cycle\nPostings decoding, scoring, and vector distance run on SIMD paths, and top-k requests prune with block-max bounds whenever the request allows it.\nLuxir is designed to scale up first\nOne large cloud instance costs roughly the same per core as several small ones, without the cross-node coordination overhead. Luxir is built to put that whole machine to work. The architecture overview explains how.\nStart. Index. Search.\nSection titled “Start. Index. Search.”\nThree commands from nothing to a working search.\n- Start the server Download it and run it. The HTTP/JSON API is on port 9400; add a data directory to keep data across restarts.\n- Index documents One JSON document per line, as many as you like. Field types come from the name: title_t is full text, author_name supports word search plus whole-name facets and sorting, year_i is an integer. The collection appears on first write.\n- Search Write queries in the Luxir query language or as structured JSON.\nSearch, facets, and analytics in one request\nSection titled “Search, facets, and analytics in one request”\nHang facets and metrics off any query and they run in the same pass over the same index view. One round trip returns the top documents, the counts for the sidebar, and the number for the header.\n- Dune$9.99\n- Dune Messiah$8.49\n- Children of Dune$8.99\nFast top-k, exact counts when asked: leave out get_number and the engine prunes\nwith block-max bounds; ask for it and the total is counted exhaustively. Facet counts are always\nexact by default.\nFaceting covers nested facets, ranges, date histograms,\nand top documents per bucket; Vector and hybrid\nsearch shows a fused lexical-plus-vector ranking carrying facets of its own.\nThe full spectrum\nSection titled “The full spectrum”\nEvery capability composes with the others: a filter inside a vector search, a facet over a fused ranking, a geo radius under a boolean clause.\nFull-text relevance\nBM25 ranking with block-max pruning; phrase, fuzzy, and prefix matching; a readable query language for developers and a never-fails syntax for end-user search boxes.\nVector and hybrid\nA kNN query is a query like any other. Filters apply inside the vector search rather than after it, and rank fusion combines lexical and vector sources in one request.\nFacets and analytics\nField, range, and date facets with nested sub-operations and statistics over any result set. Counts are exact, never estimated.\nGeo\nBounding-box and radius queries over geo points, dateline-aware, composed with everything else in the tree.\nInfinite streaming\nNDJSON in with no size limit and no bulk requests to chunk; documents out as one stream with no scroll state to keep alive; columnar result streams over gRPC.\nJSON and gRPC, as peers\nJSON concise enough to type by hand. gRPC with generated clients and streams for programs. Both are first-class; neither is a layer over the other.\nGet started\nSection titled “Get started”\n- FeaturesThe compact answer to what Luxir does today: schema, analysis, queries, ranking, facets, vectors, and APIs.\n- SearchingQuery forms, filters, results, counts, sorting, multiple operations, metrics, and streaming export.\n- ArchitectureHow the engine is put together and why: immutable segments, mmap, work stealing, adaptive execution, and native vector integration.",
+ "text_kind": "full",
+ "content_hash": "cc2f69e8bb20d637",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
