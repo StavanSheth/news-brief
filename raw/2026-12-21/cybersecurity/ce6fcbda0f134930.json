@@ -1,0 +1,28 @@
+{
+ "id": "ce6fcbda0f134930",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-low-sophistication-industrial-malware-attacks-100-us-water-utilities-nearly-undetectable-turntag-malware-uses-a-total-of-400-lines-of-code-to-attack-industrial-control-systems-exposed-to-the-internet",
+ "title": "New 'low-sophistication' industrial malware attacks 100 US water utilities",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-21T12:50:00+00:00",
+ "fetched_at": "2026-12-21T13:30:19+00:00",
+ "summary": "New Turntag malware affects industrial operations with internet-exposed controllers without needing passwords or authorization.",
+ "text": "New 'low-sophistication' industrial malware attacks 100 US water utilities — Nearly undetectable Turntag malware uses a total of 400 lines of code to attack industrial control systems exposed to the internet\nCybersecurity firm Dragos says the malware 'took little skill to build or use.'\nOperational technology security firm Dragos reports on a new “Turntag” malware that targets industrial control systems (ICS). Turntag is the tenth identified ICS malware, targeting water and wastewater infrastructure with internet-exposed industrial controllers. It reportedly uses only 400 lines of code across the two Python scripts, Dragos’ adversary hunter Jay Deen describes to The Register. Dragos estimates that up to 100 U.S. water utilities were impacted, and over 2,000 internet-exposed Rockwell Automation PLCs were affected worldwide.\nIn July 2026, water and wastewater utilities lost control of their ICS, with Rockwell Automation MicroLogix 1100 and 1400 programmable logic controllers (PLCs) named specifically. Attackers “changed passwords and IP addresses, and operators lost visibility and control,” says Dragos in its Turntag blog. A second wave of Turntag attacks affected 300 CompactLogix controllers, with 97% of affected controllers showing altered values.\nTurntag specifically targets PLCs, rugged industrial controllers that automate conveyor belts, assembly lines, pumps, etc.; they are what make an industrial facility run like clockwork. In the modern age, these are often programmed remotely, whether through direct programming, a local network, or remotely through the internet. And Deen told The Register that all PLCs connected to the internet without security controls enabled can be targeted by Turntag.\nDeen further says that the malware is of “low sophistication,” but it doesn’t make it ineffective. Turntag simply changes the PLCs’ values through the native protocol the operators use, requiring no passwords or authorization. The nearly undetectable attack only manifests when operators notice a change affecting the outcome of the processes. Dragos states that an owner that doesn’t note its controller values wouldn’t have an easy way to figure out what changed.\nDragos has been following various activities that it eventually unified as Struvite in March this year, using the pattern of mass attacks on industrial controllers. It further states that the attacks are automated, hence the ability to easily scale Turntag to the thousands of affected controllers.\nDragos describes Turntag as built with “little skill,” elaborating that Struvite showed “no evident understanding of the processes behind them.” Deen also adds to this, stating Struvite possibly used an LLM to help them build it. Dragos acknowledges the public discussions associating the activity with Iran-linked CyberAv3ngers, a cyber threat group that overlaps with another Dragos-tracked group, Bauxite. However, Dragos’ findings point to Struvite as a separate group.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nJhet Borja is a serial hobbyist who was taking apart toys from childhood and sketching inventions. He now loves doing DIY projects ranging from designing custom 3D-printed parts, building PCs and keyboards, all the way to woodworking. If he's not getting his hands dirty, he's probably brainstorming his next project.",
+ "text_kind": "full",
+ "content_hash": "9132b4c45f982a0a",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.malware",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US"
+ ]
+}

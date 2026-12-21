@@ -2,49 +2,22 @@
  "domain": "defence",
  "micro_topics": [
   {
-   "micro_topic": "defence.procurement",
-   "status": "NEW_UPDATE",
-   "stories": [
-    {
-     "headline": "US weighs $6bn military aircraft package for Libya",
-     "summary": "Al Jazeera analysis says the proposed package faces political divisions and competing foreign interests. Single source.",
-     "what": "Proposed US sale to Libya examined.",
-     "why": "Tied to efforts to unite rival Libyan forces.",
-     "next": "Congressional notification.",
-     "importance": 2,
-     "event_type": "ANALYSIS",
-     "entities": [
-      "United States",
-      "Libya"
-     ],
-     "evidence": [
-      {
-       "item_id": "b0d7006e516c0af8",
-       "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-       "source": "Al Jazeera"
-      }
-     ],
-     "thread": null,
-     "reclassified_from": "defence.drones"
-    }
-   ]
-  },
-  {
    "micro_topic": "defence.drones",
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Ukraine hits Kerch bridge again with about 200 drones, halting Crimea rail traffic",
-     "summary": "Second attack on the bridge in three days; Ukraine's General Staff says rail traffic to Crimea is completely halted. Carried by BBC, Guardian and ABC.",
-     "what": "Fresh strikes on the Crimean bridge.",
-     "why": "Cuts a key Russian supply route to Crimea.",
-     "next": "Repair timelines and Russian response.",
+     "headline": "Ukraine hits Kerch Bridge again with about 200 drones and missiles, halting rail traffic",
+     "summary": "Ukraine's General Staff says a multi-stage strike on the arch and rail section stopped rail traffic to Crimea; Russian-installed head Aksyonov put the attack at more than 200 drones and missiles. It is the second strike in three days, days before a planned holiday ceasefire.",
+     "what": "Second strike on the Crimean bridge this week.",
+     "why": "Targets Russia's remaining rail link to Crimea.",
+     "next": "Damage inspection, whether the Christmas ceasefire holds.",
      "importance": 4,
-     "event_type": "MILITARY_OPERATION",
+     "event_type": "ATTACK",
      "entities": [
       "Ukraine",
       "Russia",
-      "Kerch bridge"
+      "Kerch Bridge",
+      "Sergei Aksyonov"
      ],
      "evidence": [
       {
@@ -61,24 +34,46 @@
        "item_id": "89cbeec8105c1c67",
        "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
        "source": "ABC News Australia"
+      },
+      {
+       "item_id": "85537abc4d31aeeb",
+       "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+       "source": "Al Jazeera"
       }
      ],
-     "thread": null,
+     "thread": {
+      "id": "russia-ceasefires",
+      "title": "Christmas ceasefires",
+      "before": "16 Dec: Russian strikes as record prisoner swap proceeds",
+      "today": "Ukraine strikes Kerch Bridge before the planned ceasefire",
+      "next": "Ceasefire start and compliance"
+     },
      "reclassified_from": null
     },
     {
-     "headline": "Drone strikes on tankers near Iraq and in Black Sea; Indian crews safe",
-     "summary": "A drone hit tanker MT SHT2 on 20 Dec and Basra ports saw two tankers struck; India says 40 seafarers are safe after this and a Red Sea LPG tanker strike. Black Sea attacks exceed 170 since July.",
-     "what": "Multiple merchant ship attacks.",
-     "why": "Maritime drone attacks are spreading across theatres.",
-     "next": "Further attacks.",
+     "headline": "Drones hit two tankers off Iraq's Basra ports; 21 Indian seafarers safe",
+     "summary": "An unidentified drone hit MT SHT2 near Khor Al Zubair and debris hit another tanker; UKMTO also reported an attack on a bulk carrier in the Strait of Hormuz.",
+     "what": "Drone attacks on Gulf shipping on 20 Dec.",
+     "why": "Iran-linked escalation in a key oil route.",
+     "next": "Further attacks and insurance reaction.",
      "importance": 4,
-     "event_type": "MILITARY_OPERATION",
+     "event_type": "ATTACK",
      "entities": [
       "MT SHT2",
-      "Sarbananda Sonowal"
+      "Iraq",
+      "UKMTO"
      ],
      "evidence": [
+      {
+       "item_id": "ff54a7b0be6f8168",
+       "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+       "source": "gCaptain"
+      },
+      {
+       "item_id": "0019f239c3d1000a",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+       "source": "OilPrice.com"
+      },
       {
        "item_id": "794e5273f32a2e2f",
        "url": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
@@ -88,36 +83,21 @@
        "item_id": "e15488be5ea7fb15",
        "url": "https://indianexpress.com/article/india/indian-seafarers-safe-after-drone-attack-on-tanker-near-iraq-projectile-strike-in-red-sea-11014424/",
        "source": "Indian Express India"
-      },
-      {
-       "item_id": "ff54a7b0be6f8168",
-       "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
-       "source": "gCaptain"
-      },
-      {
-       "item_id": "8640281d801b3664",
-       "url": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece",
-       "source": "The Hindu National"
-      },
-      {
-       "item_id": "3497e9eb4f226bf6",
-       "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-       "source": "Al Jazeera"
       }
      ],
-     "thread": null,
      "reclassified_from": null
     },
     {
-     "headline": "Ukraine airdrops explosive ground robots from aerial drones onto Russian dugouts",
-     "summary": "Tom's Hardware, citing United24, says the technique was used in Operation Whale, which recaptured over 300 square miles. Single source.",
-     "what": "New drone-deployment tactic.",
-     "why": "Extends reach of ground robots.",
-     "next": "Wider use.",
-     "importance": 3,
-     "event_type": "MILITARY_TECHNOLOGY",
+     "headline": "Ukraine airdrops explosive ground robots from drones onto Russian dugouts",
+     "summary": "Ukrainian forces use aerial drones to deploy ground attack robots; Tom's Hardware, citing United24, ties it to the ten-month Operation Whale. Single source.",
+     "what": "New deployment technique reported.",
+     "why": "Shows layered air-ground unmanned tactics.",
+     "next": "Wider adoption.",
+     "importance": 2,
+     "event_type": "CAPABILITY",
      "entities": [
-      "Ukraine"
+      "Ukraine",
+      "Operation Whale"
      ],
      "evidence": [
       {
@@ -126,17 +106,16 @@
        "source": "Tom's Hardware"
       }
      ],
-     "thread": null,
      "reclassified_from": null
     },
     {
-     "headline": "Drone attack kills 13 civilians at Nyala displacement camp, rights group says",
-     "summary": "Emergency Lawyers blames Sudan's army. Single source.",
-     "what": "Drone strike in Sudan.",
-     "why": "Civilian toll of drone war.",
-     "next": "Investigations.",
+     "headline": "Drone attack on Nyala displacement camp kills 13 in Sudan, rights group says",
+     "summary": "Emergency Lawyers blames Sudan's army for a Saturday strike on a football field in South Darfur.",
+     "what": "Drone strike on civilians.",
+     "why": "Continued drone war in Darfur.",
+     "next": "UN findings.",
      "importance": 3,
-     "event_type": "MILITARY_OPERATION",
+     "event_type": "ATTACK",
      "entities": [
       "Sudan",
       "Emergency Lawyers"
@@ -148,38 +127,12 @@
        "source": "Al Jazeera"
       }
      ],
-     "thread": null,
-     "reclassified_from": null
-    },
-    {
-     "headline": "SolaNika flies drone 12 hours on ground laser power; BBC reports Punjab drug drones",
-     "summary": "Japanese startup claims endurance record with 225W laser; separate BBC piece covers drug-carrying drones across India's Punjab border.",
-     "what": "Two drone items.",
-     "why": "Endurance and border-smuggling uses.",
-     "next": "Scaling of laser power.",
-     "importance": 2,
-     "event_type": "MILITARY_TECHNOLOGY",
-     "entities": [
-      "SolaNika"
-     ],
-     "evidence": [
-      {
-       "item_id": "4b7a654eae13d2ab",
-       "url": "https://www.tomshardware.com/tech-industry/drones/drones-achieved-12-hour-flight-time-using-ground-based-225w-laser-power-japanese-startup-solanika-demonstrated-world-record-flight-endurance-feat-earlier-this-month",
-       "source": "Tom's Hardware"
-      },
-      {
-       "item_id": "0607d222a3241f77",
-       "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World"
-      }
-     ],
      "thread": {
-      "id": "solanika-laser-drone",
-      "title": "Laser-powered drone",
-      "before": "18 Dec: Japanese startup powers drone for 12 hours with 100 m laser",
-      "today": "Tom's Hardware reports the 225W demonstration",
-      "next": "Payload and range limits"
+      "id": "sudan-khartoum-drones",
+      "title": "Sudan drones",
+      "before": "15 Dec: RSF drones from Ethiopia hit Khartoum",
+      "today": "Drone strike on Nyala camp",
+      "next": "Attribution"
      },
      "reclassified_from": null
     }
@@ -190,35 +143,13 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Russian strikes kill 4 and injure dozens in Zaporizhzhia",
-     "summary": "Politico reports a strike on a residential area on 19 Dec. Single source.",
-     "what": "Strikes on Zaporizhzhia.",
-     "why": "Continuing pressure on Ukrainian cities.",
-     "next": "Further strikes.",
+     "headline": "Saudi coalition releases video of Houthi missile and drone interceptions over Riyadh",
+     "summary": "Footage shows interception of a missile and drone launched on 19 Dec; fighting resumed in July after a 2022 truce.",
+     "what": "Coalition publicises 19 Dec interceptions.",
+     "why": "Continued Houthi pressure on Riyadh.",
+     "next": "More launches.",
      "importance": 3,
-     "event_type": "MILITARY_OPERATION",
-     "entities": [
-      "Zaporizhzhia",
-      "Russia"
-     ],
-     "evidence": [
-      {
-       "item_id": "8658b188d031ba33",
-       "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-       "source": "Politico Europe"
-      }
-     ],
-     "thread": null,
-     "reclassified_from": null
-    },
-    {
-     "headline": "Saudi-led coalition releases video of Houthi missile and drone interceptions",
-     "summary": "Footage says to show interception of a missile and a drone launched from Yemen. Single source.",
-     "what": "Coalition video.",
-     "why": "Continues Houthi-Saudi exchange.",
-     "next": "More attacks.",
-     "importance": 3,
-     "event_type": "MILITARY_OPERATION",
+     "event_type": "AIR_DEFENCE",
      "entities": [
       "Saudi-led coalition",
       "Houthis"
@@ -232,11 +163,130 @@
      ],
      "thread": {
       "id": "houthi-riyadh",
-      "title": "Houthi-Saudi missile exchange",
-      "before": "17 Dec: Saudi Arabia intercepts Houthi cruise missile",
-      "today": "Coalition releases interception video",
-      "next": "Further launches"
+      "title": "Houthi missiles at Riyadh",
+      "before": "16 Dec: Saudi forces intercept missile and drones headed for Riyadh",
+      "today": "Video of 19 Dec interceptions",
+      "next": "Further attacks"
      },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Turkey's hybrid-engine ballistic missile enters flight testing",
+     "summary": "The Defense Post headline reports flight tests have begun; no details in the item. Single source.",
+     "what": "Flight testing started.",
+     "why": "New Turkish missile option.",
+     "next": "Test results.",
+     "importance": 2,
+     "event_type": "MISSILE_TEST",
+     "entities": [
+      "Turkey"
+     ],
+     "evidence": [
+      {
+       "item_id": "36215c1faa09741d",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ueS1SY2hMOFlOa2tpZnF5QThRaURoUUhBeG9hZk52RDVhN29ENVg1NzVldklXM1dRVVJUZkRCZFpTR3psYS1sNWx2NWRicXNDNG1lSk0zNnozR3FBbkdvR3JQSG5FMFphaDBsaUU3b1ZWZnRnaDNNSlhn?oc=5",
+       "source": "The Defense Post"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "North Korea's Workers' Party meeting expected to set nuclear build-up plans",
+     "summary": "Kim leads a key party meeting; Al Jazeera cites about 60 warheads and six tests, and Trump says he will meet Kim in 2027.",
+     "what": "Party meeting to outline nuclear plans.",
+     "why": "Sets direction after Dec 16 missile launch.",
+     "next": "Announced goals.",
+     "importance": 3,
+     "event_type": "STRATEGIC_ANNOUNCEMENT",
+     "entities": [
+      "Kim Jong Un",
+      "North Korea"
+     ],
+     "evidence": [
+      {
+       "item_id": "cfcc46b98116c407",
+       "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "kim-nuclear-goals",
+      "title": "Kim nuclear goals",
+      "before": "16 Dec: North Korea fires ballistic missile toward sea",
+      "today": "Party meeting expected to set nuclear plans",
+      "next": "Meeting outcome"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "EU backs joint procurement of missiles and naval mines",
+     "summary": "Nordic Defence Sector headline reports EU support; no detail in the item. Single source.",
+     "what": "EU support for joint buying.",
+     "why": "Pooled demand for munitions.",
+     "next": "Funding details.",
+     "importance": 2,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "EU"
+     ],
+     "evidence": [
+      {
+       "item_id": "1d9dc224a5cbdfcc",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDRSNDlpOGlQSDlsWkw4dkQ4N0JBRUNOUnR5RmNJZU5fREZGanNyUktISlZmblZXbFd0WFpIQzlqN01rZ2ZOR1J1V1RfNlhCN0Z2MmEtOS00bjgxQmkwSWUwVkxfanFuY1g3MzhxUXExbDZsci0xcEFXSm1TcFFELWluVHdraXZEODZVVEJRbVVmUThqVmtub3lFMFZ0NEk?oc=5",
+       "source": "Nordic Defence Sector"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.procurement",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "More EU states in talks to join UK-led Multilateral Defence Mechanism",
+     "summary": "Politico: Germany, Estonia, Lithuania and Denmark are in active talks, six officials say; Britain has set aside at least £400m. The scheme began with the UK, Netherlands, Finland and Poland joined in July.",
+     "what": "Expansion talks on joint financing scheme.",
+     "why": "Shapes European joint procurement outside EU schemes.",
+     "next": "Membership announcements.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP_OR_AGREEMENT",
+     "entities": [
+      "UK",
+      "Germany",
+      "Estonia",
+      "Lithuania",
+      "Denmark"
+     ],
+     "evidence": [
+      {
+       "item_id": "a06b51a2f009389b",
+       "url": "https://www.politico.eu/article/more-eu-countries-in-talks-to-join-uk-defense-procurement-scheme/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Commission allocates €61.2m for common procurement under EDIP",
+     "summary": "eunewsletter.eu reports the allocation under the European Defence Industry Programme.",
+     "what": "Funding allocated.",
+     "why": "Supports joint buying.",
+     "next": "Call awards.",
+     "importance": 2,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "European Commission",
+      "EDIP"
+     ],
+     "evidence": [
+      {
+       "item_id": "816333a3aa4c66cb",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPODFERFNnMzFyR3RFUVZ3U0FOd2lRcFVxb3BUcEM2OU9JWXJ2bjV5Sy1tSGxyNURXdzlKQlA1eTJpNW5taDBvR1F2dkhxUWc0RVpVV25RbndhUVpEUGVRcV9kM2VnNmJVX3B5a3Vaa2pZWFRVS0JNZVJOZUFiVUNYdkJSMWNZV191bElYY2tCTVFmdlB3YmhHcmV3TUhDQVpGQUl1UWJXNGhVZGhKQjNPekFWNkp2eXlNWDRZcDBpZUNzVnpPRkVyREJpdmJjdjJXNU1xMkthV1lLMEk?oc=5",
+       "source": "eunewsletter.eu"
+      }
+     ],
      "reclassified_from": null
     }
    ]
@@ -246,15 +296,16 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "US Senate fails to advance $1.15tn defence policy bill, possibly ending 65-year streak",
-     "summary": "Al Jazeera reports it is the fourth congressional defeat this month; single source, a web search did not confirm.",
-     "what": "Senate rejected advancing the NDAA.",
-     "why": "Threatens an annual law passed for 65 years.",
-     "next": "Revote and Iran war funding limits.",
-     "importance": 4,
-     "event_type": "GOVERNMENT_POLICY",
+     "headline": "US Senate rejects $1.15tn NDAA procedural vote 56-42, fourth defeat this month",
+     "summary": "Al Jazeera says the vote fell short with Republicans seeking passage before Democrats take Congress on 3 January. Single source; web search did not confirm.",
+     "what": "Senate cloture failed.",
+     "why": "Could break a 65-year streak of annual passage.",
+     "next": "Whether Congress revives it before 3 Jan.",
+     "importance": 3,
+     "event_type": "LEGISLATION",
      "entities": [
-      "US Senate"
+      "US Senate",
+      "NDAA"
      ],
      "evidence": [
       {
@@ -265,25 +316,24 @@
      ],
      "thread": {
       "id": "trump-iran-offensive",
-      "title": "NDAA and Iran war funding",
+      "title": "Trump Iran offensive and veto",
       "before": "18 Dec: Senate NDAA stalls over Iran war funding limits",
-      "today": "Senate fails to advance bill",
-      "next": "Possible revote"
+      "today": "Senate vote fails",
+      "next": "Revival attempts"
      },
      "reclassified_from": null
     },
     {
-     "headline": "Beijing treats stalled US$14b Taiwan arms sale as test of US sincerity",
-     "summary": "Former Taiwan Affairs Office official says tensions will stay high. Single source.",
-     "what": "SCMP interview.",
-     "why": "Signals Beijing's reading of US arms policy.",
-     "next": "Whether sale proceeds.",
+     "headline": "Beijing sees stalled US$14bn Taiwan arms sale as test of US sincerity",
+     "summary": "Former TAO deputy Sun Yafu says tensions will likely rise toward Taiwan's 2028 election. Single source.",
+     "what": "Commentary on stalled package.",
+     "why": "Signals Beijing's view of arms sales.",
+     "next": "Package decision.",
      "importance": 3,
-     "event_type": "ANALYSIS",
+     "event_type": "POLICY_STATEMENT",
      "entities": [
-      "Taiwan",
-      "China",
-      "United States"
+      "Sun Yafu",
+      "Taiwan"
      ],
      "evidence": [
       {
@@ -292,7 +342,53 @@
        "source": "SCMP China"
       }
      ],
-     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Saudi defence minister visits Italy",
+     "summary": "Anadolu and Arab News report an official visit.",
+     "what": "Visit began Monday.",
+     "why": "Gulf-European defence ties.",
+     "next": "Agreements.",
+     "importance": 2,
+     "event_type": "DIPLOMACY",
+     "entities": [
+      "Saudi Arabia",
+      "Italy"
+     ],
+     "evidence": [
+      {
+       "item_id": "202fb0bbe2ca226e",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNjRyX0xVSmFYaVBuQ3liR09RRXZ4RTlkTmh0ZnRBZEE1VTA1SzNUa29SbEVZNzU4RWZ1TDZYa2hsNVJnc2Fha1RkX002WlFJRGdHZ1ZXTVhBZVQ2OFQ4dHdVSm1UdjN6b3hWM2lQOWwtdUtnVjFBUWVDOThJaUlqaEtjckV6R3BNaFk4VVdzU1U2emV5bTdJYm1wM3lEMzV1?oc=5",
+       "source": "Anadolu Ajansı"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "defence.military-technology",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Unidentified Chinese jet fuels talk of vertical-landing stealth fighter",
+     "summary": "Unverified footage reportedly from Guizhou shows a single-engine jet; analysts weigh an F-35B-like design or an export fighter. Single source.",
+     "what": "Footage circulated.",
+     "why": "Possible STOVL stealth program.",
+     "next": "Official confirmation.",
+     "importance": 3,
+     "event_type": "CAPABILITY",
+     "entities": [
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "b7511f4b2cdec379",
+       "url": "https://www.scmp.com/news/china/military/article/3378872/mystery-chinese-jet-fuels-speculation-over-vertical-landing-stealth-fighter",
+       "source": "SCMP China"
+      }
+     ],
      "reclassified_from": null
     }
    ]
@@ -301,8 +397,8 @@
  "videos": [],
  "opportunities": [],
  "watch": [
-  "Senate NDAA revote",
-  "Kerch bridge repair and further strikes",
-  "Houthi launches against Saudi Arabia"
+  "Whether Congress revives NDAA before 3 Jan",
+  "Christmas ceasefire start and compliance",
+  "North Korea party meeting outcome"
  ]
 }

@@ -2,15 +2,155 @@
  "domain": "github-open-source",
  "micro_topics": [
   {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Unmerged pull requests ran attacker code in Gemini CLI, tRPC and other builds",
+     "summary": "SafeDep and StepSecurity say one account opened and closed 20 PRs against 11 repos, running code in CI; Gemini CLI's test API key was exposed in a downloadable encrypted file, no stolen secret confirmed. Single source; web search found no independent confirmation.",
+     "what": "Two waves of throwaway PRs triggered CI builds in Gemini CLI, Genesis, tRPC and others.",
+     "why": "Shows CI secrets exposure via PR-triggered workflows even when PRs are never merged.",
+     "next": "Watch for key rotation and workflow-trigger fixes.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Gemini CLI",
+      "tRPC",
+      "SafeDep",
+      "StepSecurity"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf4cbc5b8cc44b00",
+       "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Anthropic's Rattle release draws developer backlash, with a 'No Thanks' PR claimed GitHub's most liked",
+     "summary": "Anthropic published Rattle, a Rust-like language proving code down to x86 bytes, as an unmaintained research preview; HN and Digg items say a 'No Thanks' PR against it became GitHub's most-liked, a claim from one user.",
+     "what": "Rattle open-sourced 17 Dec; developers reacted with a mass-upvoted protest PR.",
+     "why": "Shows community reaction to AI-lab open-source releases.",
+     "next": "Watch whether the PR record claim is verified.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_PROJECT",
+     "entities": [
+      "Anthropic",
+      "Rattle"
+     ],
+     "evidence": [
+      {
+       "item_id": "221d99809838886b",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51RjloQ3VycFd5TmtlbnRSYzJDOHFVMU5CbFNtTnMzUEpUV2hJMlR0dFB0eUpoNVp0Y2V2RkkyOUJxQQ?oc=5",
+       "source": "Digg"
+      },
+      {
+       "item_id": "c4a09bbe00e8fdee",
+       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "web-158fcdabcf31",
+       "url": "https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes",
+       "source": "HackerNoon"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "FBI: TraderTraitor's fake CITA Lab targeted blockchain DevOps staff with malware 'code reviews'",
+     "summary": "The FBI alert says the fake firm lured targets via fraudulent interviews and code-review tests; infrastructure was offline by October 2026.",
+     "what": "FBI exposed a North Korea-linked social-engineering campaign.",
+     "why": "Developer-targeted lures via code tests.",
+     "next": "Further indicators.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "FBI",
+      "TraderTraitor"
+     ],
+     "evidence": [
+      {
+       "item_id": "7a9ba1d8f3358dff",
+       "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Free the Firmware launches to reverse-engineer GPL-licensed binary-only firmware",
+     "summary": "FreeTheFirmware.org is an organized effort to write source for firmware shipped under free licences without source; it coincides with GNU Linux-libre 7.4 removing more blobs.",
+     "what": "New campaign site launched.",
+     "why": "Targets GPL compliance gaps in firmware.",
+     "next": "Watch for first published reconstructions.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_PROJECT",
+     "entities": [
+      "FreeTheFirmware",
+      "GNU Linux-libre"
+     ],
+     "evidence": [
+      {
+       "item_id": "273df75bff817bfc",
+       "url": "https://freethefirmware.org/",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "c1ece4c37097f618",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR2dkUlNKcHBLek9BdnpyVDc5NFZmNzNTN2g2MlduUmtxTEQwVVE2RFhhcVdxS3pQTnhpSVZZOFpoOUJIZWFtXzVkZXpXNzF6eUp3ZldLLXRLSnlNTG54TTM2VXFOQXE0WEN4ZWVCNnJlU3UtNS1BYkpOUGlEYnE0MjU3T05nTXJTY0xWUGIzekw?oc=5",
+       "source": "Observatorio Blockchain"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Darktable 5.8 adds an MCP server; cTrader MCP server joins GitHub MCP Registry",
+     "summary": "Phoronix reports Darktable 5.8 ships an MCP server alongside Wayland wide-gamut/HDR support; FX News Group says cTrader's MCP server is listed in the GitHub MCP Registry.",
+     "what": "Two MCP integrations announced.",
+     "why": "MCP keeps spreading to desktop apps and trading platforms.",
+     "next": "Watch for further registry listings.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Darktable",
+      "cTrader",
+      "GitHub MCP Registry"
+     ],
+     "evidence": [
+      {
+       "item_id": "438743a616c76ba4",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9laFQ0UEJoVVRsREdmNGRpdklHWWQwdzZQRFpKeU50LXVyT1NJdENPalAzMURYcm1ZM3ZCT2d1cGV5SEFwQTlMODdEUDVnVmtUYzd4VHdfLWx5ZkJiYmQwNTlR?oc=5",
+       "source": "Phoronix"
+      },
+      {
+       "item_id": "68b8bdfa448a60ba",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOblA1TFVjNXd3TDNHVWR2bjBBeXdMWFFpeWoyWm8wRk1TUTNHc1F6UkVDblFHMkdkYlF5blpRNW5LTnc3NEIzMDNoN08wa09jTUpab1RKSkZDZVV3Q3pCdWhDWTZPbnFLRUUwaVRVa3ZKamNYSUV6dzB5SVVIOVdrTlpvR0d6NE9YalNsUWx2LVRVNV94cVZiOHlTNnk?oc=5",
+       "source": "FX News Group"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
    "micro_topic": "github-open-source.releases",
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Linux 7.4 released with lazy preemption for sched-ext and TCP ROCCET",
-     "summary": "Release adds close_range() options, proxy execution in sched-ext, a steal-time VM governor and better BPF loop verification.",
-     "what": "Kernel 7.4 announced; 6.18.70 stable reverted two ping-breaking commits.",
-     "why": "Major kernel release for scheduling, BPF and networking.",
-     "next": "Distro adoption.",
+     "headline": "Linux kernel 7.4 released with sched-ext, BPF and TCP ROCCET changes",
+     "summary": "LWN lists new close_range() options, lazy preemption and proxy execution in sched-ext, a steal-time governor, better BPF loop verification and TCP ROCCET; GamingOnLinux adds AMD HDMI 2.1 default.",
+     "what": "Linux 7.4 shipped 20 Dec.",
+     "why": "Mainline baseline for upcoming distros.",
+     "next": "7.5 merge window.",
      "importance": 3,
      "event_type": "OPEN_SOURCE_RELEASE",
      "entities": [
@@ -21,14 +161,69 @@
        "item_id": "86986449cb8482c1",
        "url": "https://lwn.net/Articles/1115143/",
        "source": "LWN.net"
-      },
-      {
-       "item_id": "1e1781950e88d81a",
-       "url": "https://lwn.net/Articles/1115194/",
-       "source": "LWN.net"
       }
      ],
-     "thread": null,
+     "thread": {
+      "id": "linux-kernel-releases",
+      "title": "Linux 7.4 release cycle",
+      "before": "15 Dec: Greg Kroah-Hartman shipped five stable kernels incl. 7.3.9",
+      "today": "Linux 7.4 final released; 6.18.70 stable followed with one fix",
+      "next": "7.5 merge window"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Meta releases Muse Glimmer 1.5, an open 30B model for local agents",
+     "summary": "Technology Org reports the open 30B model; TestingCatalog independently reports a 30B multimodal 1.5 for local coding and agents plus the muse-inference engine.",
+     "what": "Muse Glimmer 1.5 released with open weights.",
+     "why": "Strong open model sized for a single consumer GPU.",
+     "next": "Independent benchmarks.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Meta",
+      "Muse Glimmer"
+     ],
+     "evidence": [
+      {
+       "item_id": "3a717c2c4bddb093",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTk1rWVhLV1pwT1hxTm15Rk5VN2I3MTVmM05ZTnliaGdKazNlakI4N1ozWTN2VEpNakVsckRrUElqWmhZTUEtbW04VUZidW92SjkxNzRiMzRiLVBBLUJwTnp4WkNyQzUwcndKN2VtVTB5dXZ4TTVJWDh1bUpDc2pvcDJjTkdxOVNMOWJIRDFoelo5bFlKeDVPbm1jYW0?oc=5",
+       "source": "Technology Org"
+      },
+      {
+       "item_id": "web-c80ca3b5131e",
+       "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+       "source": "TestingCatalog"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Darktable 5.8, Mixxx 2.6 and Hedgewars 1.1.0 ship; FastFlowLM goes fully MIT",
+     "summary": "9to5Linux and Phoronix cover Darktable 5.8 and Mixxx 2.6 (STEM, AppImage); GamingOnLinux covers Hedgewars 1.1.0; Phoronix says AMD's FastFlowLM 1.0.17 is MIT-licensed throughout.",
+     "what": "Several open-source releases.",
+     "why": "Routine releases; FastFlowLM licence change widens reuse.",
+     "next": "None.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Darktable",
+      "Mixxx",
+      "Hedgewars",
+      "AMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "a72dabb457aae5aa",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSWZHam5MZThQYnh3TFgwUDdlRWR5RUF6TDdncVRfd0h1aDhwekphaEZTdEc4YnF3bUpGLXY1alVGQ3JRMkVhM1BodDZOdlZJZGdxNVlaN09fdy02NFlJREMtVnVyNllwaEVfY1N1dlhCa0p6OFlYMDhlYm5EX3ZfMHZoWmQtZzVFcU9TNDI1SkFnYk1yX0E?oc=5",
+       "source": "9to5Linux"
+      },
+      {
+       "item_id": "8ce7d33aaee79970",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tY2lncFEtVEExd005TXNYbFRDUjRLM2RRTlEtX0pXdmZnME1STWNFeENnQllwLUl6RXl0cVFNNUFFdWJTWFVqY2Z6UV96Y2tQeTQya1FId3dPZjR1YTB6cw?oc=5",
+       "source": "Phoronix"
+      }
+     ],
      "reclassified_from": null
     }
    ]
@@ -38,13 +233,13 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Intel-backed SVT-AV2 open-source encoder opens for testing",
-     "summary": "AOMedia says AV2 is typically 30% more efficient than AV1; the encoder is preliminary and not production-ready.",
-     "what": "First public AV2 encoder for testing.",
+     "headline": "Intel-backed SVT-AV2 open-source encoder opens for testing; AOMedia claims 30% gain over AV1",
+     "summary": "AOMedia released the first preliminary open-source AV2 encoder, far from production-ready.",
+     "what": "SVT-AV2 preview available.",
      "why": "Step toward AV2 adoption.",
-     "next": "Production-ready release.",
+     "next": "Production readiness.",
      "importance": 3,
-     "event_type": "OPEN_SOURCE_RELEASE",
+     "event_type": "OPEN_SOURCE_PROJECT",
      "entities": [
       "AOMedia",
       "Intel",
@@ -57,45 +252,27 @@
        "source": "Tom's Hardware"
       }
      ],
-     "thread": null,
      "reclassified_from": null
     },
     {
-     "headline": "Developer backlash against Anthropic spreads across blogs and repos",
-     "summary": "A paying user cancelled Claude Ultra subscriptions, George Hotz criticised Anthropic's restrictions, and a GitHub repo helps sites block Anthropic traffic.",
-     "what": "Several HN front-page posts on 20 Dec react against Anthropic.",
-     "why": "Shows developer sentiment around Anthropic's restrictions; opinion posts only.",
-     "next": "Whether cancellations or blocking scale.",
-     "importance": 3,
-     "event_type": "MEDIA_OR_ANALYSIS",
+     "headline": "7,500 GitHub repos adopted MITNC licence in 48 hours",
+     "summary": "A Hacker News post with 133 points says 7,500 repos adopted MITNC; no further detail. Single source.",
+     "what": "Rapid licence adoption claim.",
+     "why": "Possible licensing trend.",
+     "next": "Verification.",
+     "importance": 2,
+     "event_type": "ADOPTION",
      "entities": [
-      "Anthropic",
-      "George Hotz"
+      "MITNC"
      ],
      "evidence": [
       {
-       "item_id": "039676d6b71956bb",
-       "url": "https://verne.sh/goodbye-anthropic/",
-       "source": "Hacker News front page"
-      },
-      {
-       "item_id": "c98798dac129daff",
-       "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-       "source": "Hacker News front page"
-      },
-      {
-       "item_id": "964a64476890f2b0",
-       "url": "https://github.com/LEXUGE/robotic",
-       "source": "Hacker News front page"
-      },
-      {
-       "item_id": "c4a09bbe00e8fdee",
-       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-       "source": "Hacker News front page"
+       "item_id": "e056db767f824b7c",
+       "url": "https://mitncpulse.dev/",
+       "source": "Hacker News"
       }
      ],
-     "thread": null,
-     "reclassified_from": "github-open-source.repositories"
+     "reclassified_from": null
     }
    ]
   },
@@ -104,13 +281,13 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "AI slop reports strain maintainers as bug bounty industry shifts",
-     "summary": "The Guardian says AI-produced vulnerability reports, plausible but wrong, flooded maintainers such as Daniel Stenberg after 2025.",
-     "what": "Feature on AI's effect on bug bounties and maintainer triage.",
-     "why": "Review load on maintainers is growing.",
-     "next": "Policy changes by bounty platforms.",
+     "headline": "AI slop reports reshape bug bounties and burden maintainers",
+     "summary": "The Guardian says AI-generated, plausible-looking vulnerability reports, flagged by maintainers like Daniel Stenberg since 2025, are changing the bug-bounty industry.",
+     "what": "Feature on AI's effect on bug bounties.",
+     "why": "Maintainer triage load.",
+     "next": "None specific.",
      "importance": 3,
-     "event_type": "MEDIA_OR_ANALYSIS",
+     "event_type": "ANALYSIS",
      "entities": [
       "Daniel Stenberg"
      ],
@@ -121,20 +298,43 @@
        "source": "The Guardian Technology"
       }
      ],
-     "thread": null,
+     "thread": {
+      "id": "go-llm-contributions",
+      "title": "Maintainers and AI contributions",
+      "before": "16 Dec: Go team set policy for LLM-assisted contributions",
+      "today": "Guardian covers AI slop reports in bug bounties",
+      "next": "More project policies"
+     },
      "reclassified_from": null
     }
    ]
   },
   {
-   "micro_topic": "github-open-source.mcp",
-   "status": "NO_MAJOR_UPDATE",
-   "stories": []
-  },
-  {
-   "micro_topic": "github-open-source.developer-tools",
-   "status": "NO_MAJOR_UPDATE",
-   "stories": []
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "DeepSeek's 3FS vnext branch adds erasure coding and a KVCache client",
+     "summary": "The 3FS repo note says the vnext branch adds EC support and a dedicated KVCache client using the chunk API directly.",
+     "what": "3FS filesystem branch update surfaced on HN.",
+     "why": "Storage layer for AI training and inference.",
+     "next": "Merge to main.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_PROJECT",
+     "entities": [
+      "DeepSeek",
+      "3FS"
+     ],
+     "evidence": [
+      {
+       "item_id": "99f1a62b562e3763",
+       "url": "https://github.com/deepseek-ai/3fs",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
   }
  ],
  "videos": [
@@ -146,15 +346,16 @@
    "transcript_state": "available",
    "micro_topic": "github-open-source.developer-tools",
    "points": [
-    "Manulife John Hancock says it eliminated over 90% of AppSec vulnerabilities with people, process and GitHub controls",
-    "Step one: a repo metadata file, maintained by developers, maps code to applications and integrates with CMDB and Jira",
-    "Step two: all security tools, not only GitHub Advanced Security, are integrated into developer workflow",
-    "Problem cited: fragmented tools, growing backlog and pressure to remediate fast"
+    "Manulife John Hancock says people, process and GitHub controls removed over 90% of AppSec vulnerabilities",
+    "Step one is an inventory via a mandatory repo metadata file tied to CMDB, ServiceNow and Jira",
+    "Step two integrates all security tools into the developer workflow, using GitHub Advanced Security and Actions"
    ]
   }
  ],
  "opportunities": [],
  "watch": [
-  "Whether Anthropic-related developer backlash grows on GitHub"
+  "Further waves of PR-triggered CI attacks on Gemini CLI and tRPC",
+  "Linux 7.5 merge window",
+  "Verification of Rattle 'No Thanks' PR record"
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "id": "3288d27f3b8e66bc",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/video-games/playstation/windows-now-runs-directly-on-ps4-hardware-thanks-to-open-source-tools-no-vm-or-compatibility-layer-needed-gta-iv-muse-dash-and-minecraft-playable-with-unreleased-amd-microcode",
+ "title": "Windows now runs directly on PS4 hardware thanks to open-source tools, no VM or compatibility layer needed",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-21T12:25:00+00:00",
+ "fetched_at": "2026-12-21T13:30:19+00:00",
+ "summary": "PS4-EDK2 installs and runs Windows 10 or 11 directly on PS4 hardware through a custom firmware and driver package. It joins winFour, a similar tool, as the first",
+ "text": "Windows now runs directly on PS4 hardware thanks to open-source tools, no VM or compatibility layer needed — GTA IV, Muse Dash, and Minecraft playable with unreleased AMD microcode\nPS4-EDK2 works well enough to run PC games, but it's only been officially tested on a PS4 Slim.\nDaring hobbyists can now run Windows 10 or 11 directly on PlayStation 4 hardware, no VM needed. A new open-source firmware and driver package, called PS4-EDK2, successfully installed Windows on a PS4 Slim (CUH-2100A) and works well enough to run PC games like GTA IV, Muse Dash, and Minecraft when paired with unreleased AMD development-kit microcode. Still, PS4-EDK2 is in early development and has only been officially tested on the PS4 Slim. A separate tool that launched six days before PS4-EDK2, called winFour, promises similar results but has received less attention on social media. These are the first tools that can install and run Windows directly on PS4 hardware, marking a major leap from Windows VM and Wine compatibility layer tricks that modders previously employed.\nDeveloped by NarYuki, PS4-EDK2 requires a handful of things that PS4 modders may already have at their disposal: a jailbroken PS4, a USB drive prepped for a Windows installation, a minimum of 64GB of disk space, and a USB keyboard. The installation process is fairly straightforward, too. Users simply need to install the latest release, run it through GoldHEN's package installer on their PS4, enable BinLoader on port 9090, and install Windows through the newly added 42EDK II app.\nHardware support for PS4-EDK2 is flaky but workable. Per the GitHub page, PS4-EDK2 works with USB keyboards, mice, and storage devices. It supports Ethernet connectivity, and it can control a PS4's fans. But Wi-Fi and Bluetooth are unstable, and the ps4gpu driver does not include full AMD development-kit CP microcode by default. Users must source their own AMD development-kit microcode to get graphics drivers running properly; otherwise, they'll encounter slowdowns and stuttering when interacting with apps or games in the Windows operating system.\nThe experimental winFour tool appears to be similar to PS4-EDK2, leveraging a custom UEFI and drivers, but its installation process requires dual-booting Linux. winFour's hypervisor also needs AMD-V, which the original \"fat\" PS4's CPU lacks. NarYuki has not tested PS4-EDK2 on the original PS4 and makes no mention of an AMD-V requirement.\nPS4-EDK2's GitHub page lists Claude as a contributor. The winFour page does not, though it's unclear whether this is simply an omission. In any case, AI-assisted workflows have irreversibly changed the video game modding scene, which now pumps out unofficial game ports, impressive bug fixes, and mind-bending jailbreaks at breakneck speed. Other corners of the tech market, from professional software to smartphones, are experiencing a similar shakeup from a rush of hobbyist developers who employ agentic tools.\nYou should only use PS4-EDK2 or winFour if you're willing to put your console at risk. Both tools are experimental and have not undergone much testing. Plus, these tools are unofficial. They are not endorsed or supported by Microsoft and may pose an elevated security risk due to their incomplete, custom drivers.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.",
+ "text_kind": "full",
+ "content_hash": "dd9b98891c1e78f8",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

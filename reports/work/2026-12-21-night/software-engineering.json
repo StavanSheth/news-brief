@@ -6,13 +6,13 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "TypeScript 7.1 to add Content Mappers, a first-party compiler plugin system",
-     "summary": "Colin McDonnell says the feature lets .ts files import .sql, .toml and similar files with types, without LSP hacks. Single blog source.",
-     "what": "Essay describing Content Mappers in TypeScript 7.1.",
-     "why": "Could change how dev tools integrate with TypeScript projects.",
-     "next": "TypeScript 7.1 release notes.",
-     "importance": 2,
-     "event_type": "MEDIA_OR_ANALYSIS",
+     "headline": "TypeScript 7.1 to add first-party Content Mappers plugin API",
+     "summary": "A Colin McDonnell essay says TypeScript 7.1 includes Content Mappers, letting external tools plug into the compiler so .sql or .toml files can be imported from .ts without LSP workarounds. Single-author essay on a Hacker News front page.",
+     "what": "TypeScript 7.1 reportedly ships a compiler-level plugin system for mapping non-TS file types to typed imports.",
+     "why": "Could remove custom tooling and LSP hacks for dev-tool builders.",
+     "next": "Watch the official TypeScript 7.1 release notes for confirmation.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
      "entities": [
       "TypeScript",
       "Colin McDonnell"
@@ -24,29 +24,7 @@
        "source": "Hacker News front page"
       }
      ],
-     "thread": null,
      "reclassified_from": null
-    },
-    {
-     "headline": "17-year-old macOS install -C bug can make compressed files appear empty",
-     "summary": "Writeup says HFS-compressed files can look empty after install -C or chflags/fchflags calls, present since 2009.",
-     "what": "Blog writeup of a long-lived macOS bug.",
-     "why": "Silent data-looking-lost behavior in build and install tooling.",
-     "next": "Apple response.",
-     "importance": 2,
-     "event_type": "RESEARCH_OR_PAPER",
-     "entities": [
-      "macOS"
-     ],
-     "evidence": [
-      {
-       "item_id": "99b4fe875c25f203",
-       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-       "source": "Hacker News front page"
-      }
-     ],
-     "thread": null,
-     "reclassified_from": "software-engineering.ci-cd"
     }
    ]
   },
@@ -55,35 +33,72 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Developer backlash against Anthropic spreads across blogs and repos",
-     "summary": "A paying user cancelled Claude Ultra subscriptions, George Hotz criticised Anthropic's restrictions, and a GitHub repo helps sites block Anthropic traffic.",
-     "what": "Several HN front-page posts on 20 Dec react against Anthropic.",
-     "why": "Shows developer sentiment around Anthropic's restrictions; opinion posts only.",
-     "next": "Whether cancellations or blocking scale.",
-     "importance": 3,
-     "event_type": "MEDIA_OR_ANALYSIS",
+     "headline": "17-year-old macOS install -C bug makes compressed files appear empty",
+     "summary": "A writeup says install -C and chflags/fchflags can make HFS-compressed files look empty, a bug present since 2009. Single blog source.",
+     "what": "Copying or clearing file flags with chflags(2)/fchflags(2) can leave transparently compressed files appearing empty.",
+     "why": "Affects build and install tooling on macOS that relies on install -C.",
+     "next": "Watch for an Apple fix or acknowledgement.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
      "entities": [
-      "Anthropic",
-      "George Hotz"
+      "macOS",
+      "Apple"
      ],
      "evidence": [
       {
-       "item_id": "039676d6b71956bb",
-       "url": "https://verne.sh/goodbye-anthropic/",
-       "source": "Hacker News front page"
-      },
-      {
-       "item_id": "c98798dac129daff",
-       "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-       "source": "Hacker News front page"
-      },
-      {
-       "item_id": "964a64476890f2b0",
-       "url": "https://github.com/LEXUGE/robotic",
+       "item_id": "99b4fe875c25f203",
+       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
        "source": "Hacker News front page"
       }
      ],
-     "thread": null,
+     "reclassified_from": "software-engineering.ci-cd"
+    },
+    {
+     "headline": "GAPVelocity AI adds GitHub import and cleaner VB6 builds to VELO",
+     "summary": "PR Newswire release says the VELO modernization platform now imports from GitHub and produces cleaner VB6 builds.",
+     "what": "Vendor update to a legacy-code modernization platform.",
+     "why": "Shows continued tooling for migrating VB6 estates.",
+     "next": "Watch for customer adoption detail.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "GAPVelocity AI",
+      "VELO"
+     ],
+     "evidence": [
+      {
+       "item_id": "2302f000feb29aa0",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSFZFLUtoX0RhQ2VHbVZZamZ3c1VBb1N3ekRmR3Eyc3RHSU01TS0zTDJBTkw2cXNYTHJraE1Fc2ZLa3Z3U3EzcFl4OS1uSHUzZXpVY00zdzNNcHB2aXVTWHM1ZWJ6YWIyWlc4RkVXSV95WlVvRXRmYjNUN0JGR0ZfVmpWdUdVVlNqUnY0Z1BJTDZjOW5JRkY1UVZVS3hxVEJJQjBUZjFQaC0zcVRPMmZ5RDU4Qld2SjJOcW9IRWI2bm0wVHZmX3F4SklMS1IzcllfVnlCakR4Uk1Xc2c?oc=5",
+       "source": "PR Newswire"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Oracle OpenGrok flaws allow Mercurial argument injection and REST API auth bypass",
+     "summary": "Rescana reports an argument injection via Mercurial and a REST API authorization bypass in OpenGrok that expose source repositories; it advises upgrading to 1.15.1.",
+     "what": "Two OpenGrok vulnerabilities fixed in 1.15.1.",
+     "why": "Can expose private source repositories.",
+     "next": "Upgrade to 1.15.1 and watch for CVE details.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "Oracle",
+      "OpenGrok"
+     ],
+     "evidence": [
+      {
+       "item_id": "1ea762b7aff2b214",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc0twY1FpTE5DMTJ5UjcyeVVXbmRjTktlZkk2YU5NSmI4Z2Z4MndQdlpuejJXaC1YYllwbkMwWGdHcTE4MlZlRTBoV1JnSE1FM01tX1kzWnJTNjhqUy10d05EQ0s3cmt3MEVhei1pSWl5OENGZGxFcXVYTEM3NHQ0MS1HMUlTVnVMRXVIOTFMYnE4c0JfZlk1UnNoNVFtOUVaTkc4TVVtRHhsQk1fVGl1VktJc1pwZU00OE4yazI0c2UyT3NqNmUyU1JfSzNsdw?oc=5",
+       "source": "Rescana"
+      }
+     ],
      "reclassified_from": null
     }
    ]
@@ -93,13 +108,13 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Luxir open-source search engine combines full-text, vector and faceted search",
-     "summary": "Luxir pitches native code with a work-stealing scheduler and no garbage collector, queried via plain JSON.",
-     "what": "Project site launched on HN.",
-     "why": "Another entrant in unified search and analytics engines.",
-     "next": "Benchmarks.",
+     "headline": "Luxir open-source engine combines full-text, vector and faceted search",
+     "summary": "Luxir presents a native-code, GC-free search engine with a work-stealing scheduler, queried via curl and plain JSON. Project site only.",
+     "what": "New open-source search and analytics engine shown on Hacker News.",
+     "why": "Another contender for efficient search per core and per dollar.",
+     "next": "Watch for independent benchmarks.",
      "importance": 2,
-     "event_type": "OPEN_SOURCE_RELEASE",
+     "event_type": "OPEN_SOURCE_PROJECT",
      "entities": [
       "Luxir"
      ],
@@ -110,20 +125,180 @@
        "source": "Hacker News front page"
       }
      ],
-     "thread": null,
      "reclassified_from": null
     }
    ]
   },
   {
-   "micro_topic": "software-engineering.ci-cd",
-   "status": "NO_MAJOR_UPDATE",
-   "stories": []
+   "micro_topic": "software-engineering.architecture",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "InfoQ podcast: guardrails and ADRs to curb architecture drift in AI-assisted code",
+     "summary": "Mandeep Singh says design matters more as code generation speeds up, recommending battle-tested open source and automated guardrails plus ADRs to limit drift.",
+     "what": "Podcast on evolving system design in AI-native development.",
+     "why": "Practical guidance on controlling drift in AI-generated codebases.",
+     "next": "None specific.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "InfoQ",
+      "Mandeep Singh"
+     ],
+     "evidence": [
+      {
+       "item_id": "a3ed9e2a968bc6b0",
+       "url": "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.devops",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FBI: North Korea's TraderTraitor used fake firm CITA Lab to target DevOps staff",
+     "summary": "The FBI alert says TraderTraitor ran fictitious CITA Lab, luring blockchain DevOps employees with fake interviews and code-review tests that installed malware; infrastructure was taken offline by October 2026.",
+     "what": "FBI publicised a social-engineering campaign against crypto-company DevOps employees.",
+     "why": "Fake code-review tests are a developer-targeted malware vector.",
+     "next": "Watch for further indicators and attribution detail.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "FBI",
+      "TraderTraitor",
+      "CITA Lab"
+     ],
+     "evidence": [
+      {
+       "item_id": "7a9ba1d8f3358dff",
+       "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Andhra Pradesh High Court sets Google data-centre PIL for final hearing on 21 January",
+     "summary": "The court declined an urgent hearing; the petitioner says AdaniConneX's reply shows no registered lease was executed, so sanctions and EIA clearance are invalid.",
+     "what": "PIL against Google's hyperscale data centre posted for final hearing on 21 January 2027.",
+     "why": "Legal risk to a major hyperscale build.",
+     "next": "Hearing on 21 Jan 2027.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_REGULATORY",
+     "entities": [
+      "Google",
+      "AdaniConneX",
+      "Andhra Pradesh High Court"
+     ],
+     "evidence": [
+      {
+       "item_id": "c65fda6c8d8b82e2",
+       "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-high-court-posts-google-data-centre-pil-for-final-hearing-on-january-21/article71841119.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Netherlands expects decision on public-sector sovereign cloud platform in Q2 2027",
+     "summary": "Telecompaper reports the Dutch decision is expected in Q2 2027.",
+     "what": "Timeline set for a Dutch government sovereign cloud decision.",
+     "why": "Sets the window for sovereign cloud vendors targeting Dutch public sector.",
+     "next": "Decision in Q2 2027.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Netherlands"
+     ],
+     "evidence": [
+      {
+       "item_id": "cfcb3e3dc4dc6dca",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFBCZURmeXdhRGhPOGRQQjFlV0xpVExTVmJTT09JWUd4N3Ixc2s3UXR0WVBVaXpPNW5KWm43bTJFOU5GZURscm9mOWgxSDZYTGQtUElKRlhZQ3RYTnFGQmpzS3lVTDQ5RjJsbmEtM3FxZ1BUZnRHa25rZTg1N0hkMjNrcDYwUGlxcXUtaGlqU2xwMW9FejBnZ29ZZDI3dmk0eXVrbXVZYjlfOTRkZlRITGUzUlhybi1UTWM5Yi13?oc=5",
+       "source": "Telecompaper"
+      }
+     ],
+     "thread": {
+      "id": "sovereign-cloud-offers",
+      "title": "Sovereign cloud platforms",
+      "before": "17 Dec: Thales, Sopra Steria with OVHcloud (Netherlands) and BT with ServiceNow announced sovereign-cloud offers",
+      "today": "Netherlands says its public-sector platform decision comes in Q2 2027",
+      "next": "Q2 2027 decision"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "CloudPe launches CloudPe 2.0 and expands into Yotta Noida facility",
+     "summary": "ET Datacenters reports the Indian cloud provider's 2.0 launch and expansion into Yotta's Noida site.",
+     "what": "CloudPe 2.0 launch with Noida capacity.",
+     "why": "More domestic cloud capacity in India.",
+     "next": "Watch for service details.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "CloudPe",
+      "Yotta"
+     ],
+     "evidence": [
+      {
+       "item_id": "c3b2d5b92495da2c",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOclMxZnJDQUFaRnpSVWtnY0J2YTRZbURTQXNlOU95T25saTBaRGpJWXNDVnBwX3VMTzRVVmVPQ1pzREVtN3R3VXVrOG5oZkRlYUxCRlhOR1BLa0gyV1drdlk4cjU4T2xXbHowejhONEd0TEV4TzJCellPTjhBYzVMOVMxYUNma1FIRUF1bldPblNESUJPM1RtcU56bDdRXzlOcmdnYWpXdTBQQnFXSXVmRDRheWN0cjI5Vmtoc01KdV90U1NqdWdlVlRyMUk4dFZuX1YxWWRSb3hIN2xkOEpWZmRYZXFtcVNETVZkYnBmSWxrcFo1dTQ00gH3AUFVX3lxTE5yUzFmckNBQVpGelJVa2djQnZhNFltRFNBc2U5T3lPbmxpMFpEaklZc0NWcHBfdUxPNFVWZU9DWnNERW03dHdVdWs4bmhmRGVhTEJGWE5HUEtrSDJXV2t2WThyNThPbFdsejB6OE40R3RMRXhPMkJ6WU9OOEFjNUw5UzFhQ2ZrUUhFQXVuV09uU0RJQk8zVG1xTnpsN1FfOU5yZ2dhald1MFBCcVdJdWZENGF5Y3RyMjlWa2hzTUp1X3RTU2p1Z2VWVHIxSTh0Vm5fVjFZZFJveEg3bGQ4SlZmZFhlcW1xU0RNVmRicGZJbGtwWjV1NDQ?oc=5",
+       "source": "ET Datacenters"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Linux kernel 7.4 released with AMD HDMI 2.1 on by default",
+     "summary": "GamingOnLinux reports kernel 7.4 is out, enabling AMD HDMI 2.1 by default and adding gaming-handheld improvements; a separate item says GNU Linux-libre 7.4 removes more blobs and launches 'Free the Firmware'.",
+     "what": "Linux 7.4 and the matching Linux-libre 7.4 shipped.",
+     "why": "Mainline release affecting distros and handheld/AMD users.",
+     "next": "Distro adoption and 7.5 merge window.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Linux kernel",
+      "GNU Linux-libre",
+      "AMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "c873a821bb863c67",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRXdLbTdrMFUwdW9Sc3dEWlV4TWJhc3BjWFh0MlExQWV0amduZnRidXJlMV84QzFfWDFvUjA0eW8wTW5zM2h3cGkxelZkYmdlc0E3THpzS2F6MVppZVVkb1BrWlFIbEdVMWcxSEJJRlNnRml4WTJyOUtxVzAtNjhYdDdQMVVjLV80NFVkSTdiR1NiUF90RFczdmxTcllOMF9LQjFvalZnaDRHQkRqcWtTYnh0ME1MUDZVUjVnYS1sSHZ2ajdicTBFUllzRFhZMmxaeTF5LUNrSU8?oc=5",
+       "source": "GamingOnLinux"
+      },
+      {
+       "item_id": "c1ece4c37097f618",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR2dkUlNKcHBLek9BdnpyVDc5NFZmNzNTN2g2MlduUmtxTEQwVVE2RFhhcVdxS3pQTnhpSVZZOFpoOUJIZWFtXzVkZXpXNzF6eUp3ZldLLXRLSnlNTG54TTM2VXFOQXE0WEN4ZWVCNnJlU3UtNS1BYkpOUGlEYnE0MjU3T05nTXJTY0xWUGIzekw?oc=5",
+       "source": "Observatorio Blockchain"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
   }
  ],
  "videos": [],
  "opportunities": [],
  "watch": [
-  "TypeScript 7.1 release for Content Mappers"
+  "Andhra Pradesh High Court final hearing on Google data-centre PIL, 21 Jan 2027",
+  "Netherlands sovereign cloud decision, Q2 2027",
+  "Official TypeScript 7.1 notes on Content Mappers"
  ]
 }

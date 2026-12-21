@@ -6,15 +6,56 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Rubio: US no closer to ending Iran war as Hormuz attacks continue",
-     "summary": "Secretary of State Rubio said Washington is not close to resolving the Iran war; Al Jazeera reports Hormuz flows at 80%.",
-     "what": "Rubio's remarks came as attacks on tankers continue.",
-     "why": "Prolonged war threatens energy supply.",
-     "next": "Any talks; Hormuz flow levels.",
+     "headline": "Ukraine strikes Kerch Bridge again; Russia to ferry Crimea passengers by boat",
+     "summary": "Al Jazeera says Ukraine hit the Kerch Bridge on Friday and again Sunday, days before a Trump-brokered holiday ceasefire; Russia says it will ferry passengers by boat.",
+     "what": "Second Ukrainian drone and missile attack in the month on the bridge, Russia's remaining rail link to Crimea.",
+     "why": "Squeezes Russian logistics and tests the planned 24-25 Dec truce.",
+     "next": "Whether the holiday ceasefire holds and how fast Russia restores rail service.",
      "importance": 4,
+     "event_type": "MILITARY_ACTION",
+     "entities": [
+      "Ukraine",
+      "Russia",
+      "Kerch Bridge",
+      "Crimea"
+     ],
+     "evidence": [
+      {
+       "item_id": "85537abc4d31aeeb",
+       "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "018c998a29e66701",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORU5NQjcxUXJnYXdKbkJvVWhMV0s2dU1ucDBwU2JnbnBKTjFNMkl0TWF5VnB0Z2JsQ3Y4QmpoMWpNNUhvZHg1Y3ZGcEx1RjhIMzZoUzhZRFpuRHNGdmJ0WjZXWkxBWUdFb0NDZ2QwM09ScFVvNkJGYl9vSlJ4SWZyckF2REtoZw?oc=5",
+       "source": "Myrtle Beach Sun News"
+      },
+      {
+       "item_id": "web-264e39575ef2",
+       "url": "https://scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
+       "source": "SCMP"
+      }
+     ],
+     "thread": {
+      "id": "ukraine-peace-plan",
+      "title": "Ukraine peace plan",
+      "before": "15 Dec: Russia confirmed 48-hour ceasefires on 24-25 Dec, 31 Dec-1 Jan and 6-7 Jan",
+      "today": "Ukraine hit the Kerch Bridge twice in days before the first truce",
+      "next": "Truce compliance from 24 Dec"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rubio says US not close to ending Iran war as Hormuz tanker attacks continue",
+     "summary": "Single source (CNBC): Rubio told Fox the US is no closer to resolution; Al Jazeera's live blog says Iran reported two more tankers hit mines in Hormuz and Araghchi vowed Iran will not kneel to sanctions. A web search could not confirm.",
+     "what": "Rubio said only Iranian oil is blocked while others' exports flow; Iran claims new tanker mine strikes.",
+     "why": "Signals no near-term end to the war that is driving Gulf energy risk.",
+     "next": "UKMTO incident reports and any talks.",
+     "importance": 3,
      "event_type": "DIPLOMATIC_DEVELOPMENT",
      "entities": [
       "Marco Rubio",
+      "Abbas Araghchi",
       "Iran",
       "Strait of Hormuz"
      ],
@@ -25,35 +66,31 @@
        "source": "CNBC Top News"
       },
       {
-       "item_id": "4f2dcfa93f2a5c20",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-       "source": "Al Jazeera"
-      },
-      {
-       "item_id": "a0976539a76d3d21",
-       "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+       "item_id": "055273d91af1fb58",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
        "source": "Al Jazeera"
       }
      ],
      "thread": {
       "id": "iran-war",
       "title": "Iran war",
-      "before": "18 Dec: Iran reportedly hits eight tankers in Hormuz",
-      "today": "Rubio says no resolution close",
-      "next": "Hormuz flows and talks"
+      "before": "18 Dec: Iran reportedly hit eight tankers in a record single-day wave",
+      "today": "Rubio says no resolution close; more tanker incidents claimed",
+      "next": "Further Hormuz attacks and US sanctions steps"
      },
      "reclassified_from": null
     },
     {
-     "headline": "Tens of thousands of Hezbollah supporters protest in central Beirut",
-     "summary": "A mass anti-government rally in Beirut saw gunfire that killed one and wounded several, ABC reports.",
-     "what": "Hezbollah held its largest rally against the Lebanese government.",
-     "why": "Raises tension over Hezbollah's role in Lebanon.",
-     "next": "Government response and security.",
+     "headline": "Tens of thousands of Hezbollah supporters rally in Beirut; one killed in shooting",
+     "summary": "BBC and NPR report a mass protest near government buildings after Lebanon referred a seized Hezbollah arms shipment to a security court; Al Jazeera says one person died and 23 were wounded.",
+     "what": "Hezbollah's biggest show of force in weeks amid its worst standoff with the state in nearly two decades and the government's disarmament decision.",
+     "why": "Raises risk of internal unrest in Lebanon.",
+     "next": "Government response and further protests.",
      "importance": 4,
-     "event_type": "POLITICAL_DEVELOPMENT",
+     "event_type": "POLITICAL_UNREST",
      "entities": [
       "Hezbollah",
+      "Nawaf Salam",
       "Lebanon"
      ],
      "evidence": [
@@ -66,69 +103,38 @@
        "item_id": "96fc6ea961e2471d",
        "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
        "source": "NPR News"
-      },
-      {
-       "item_id": "c56646bdb2013086",
-       "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-       "source": "ABC News Australia"
       }
      ],
      "thread": null,
      "reclassified_from": null
     },
     {
-     "headline": "Ukraine hits Kerch bridge again with about 200 drones",
-     "summary": "Ukraine attacked the Crimea bridge for the second time in three days, per Guardian and ABC.",
-     "what": "Ukrainian drone strike on bridge to Crimea.",
-     "why": "Targets a key Russian supply route.",
-     "next": "Russian retaliation.",
-     "importance": 4,
-     "event_type": "MILITARY_ACTION",
+     "headline": "Poland foils alleged Russian plot to torch warehouse holding tyres for Ukraine's army",
+     "summary": "UNITED24 reports Poland stopped a suspected Russian arson plot; Reuters and the Telegraph also carry it.",
+     "what": "Polish authorities foiled an alleged sabotage attempt on Ukraine-bound military supplies.",
+     "why": "Adds to a run of Russian-linked sabotage claims in NATO states.",
+     "next": "Charges and attribution.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
      "entities": [
-      "Ukraine",
+      "Poland",
       "Russia",
-      "Kerch bridge"
+      "Ukraine"
      ],
      "evidence": [
       {
-       "item_id": "6ce64278ddd02f00",
-       "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-       "source": "The Guardian World"
-      },
-      {
-       "item_id": "89cbeec8105c1c67",
-       "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
-       "source": "ABC News Australia"
+       "item_id": "2668efcd37cbc28d",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNHEtR0JCUDdTN29ldVZnMWxyV2FfYWNhWXQ4N0JEb0RaT3V0aVdwM3M1UXJBV3o5MnQydkJDd2czYnBhQmk3TFlwajk5eW1XWGs4Q3NGYkJjak5ZLU5lRk15bmE2SFduczJBWm1ZWExfUU9vdzhPcFhHdG9SV2tDQ1UxdlNkdjFoU2VfTzBtVFN1SmdoN29jRF9XYzlpMWctazdRTTBqQnV5ak5EckxKYU5TcFIzSFZ4aGRab2kxVTc5R0VqX3pCNUt5T1JCRFk?oc=5",
+       "source": "UNITED24 Media"
       }
      ],
-     "thread": null,
-     "reclassified_from": null
-    },
-    {
-     "headline": "Houthis strike Jeddah gas company with drone, Saudi-led coalition says",
-     "summary": "A drone hit a gas company in Jeddah; the coalition vows a response.",
-     "what": "Houthi attack on Saudi energy.",
-     "why": "Widens the regional energy-supply risk.",
-     "next": "Coalition response.",
-     "importance": 4,
-     "event_type": "MILITARY_ACTION",
-     "entities": [
-      "Houthis",
-      "Saudi-led coalition"
-     ],
-     "evidence": [
-      {
-       "item_id": "439455aa732b9dbf",
-       "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-       "source": "CNBC Top News"
-      },
-      {
-       "item_id": "yt-bwi4BDro9e8",
-       "url": "https://www.youtube.com/watch?v=bwi4BDro9e8",
-       "source": "WION"
-      }
-     ],
-     "thread": null,
+     "thread": {
+      "id": "russia-sabotage-europe",
+      "title": "Russian-linked sabotage in Europe",
+      "before": "18 Dec: Romania said it foiled Russian-linked plots including on a NATO airbase",
+      "today": "Poland reports a foiled arson plot",
+      "next": "Further arrests"
+     },
      "reclassified_from": null
     }
    ]
@@ -138,144 +144,116 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Israeli PM Eisenkot pairs Trump diplomacy with Gaza war threats",
-     "summary": "Before talks with Trump, Israel's new PM says troops will remain in parts of Gaza; Tel Aviv saw the biggest anti-Eisenkot protest yet (WION).",
-     "what": "Al Jazeera analysis of Eisenkot's Gaza strategy.",
-     "why": "Shapes Gaza ceasefire talks.",
-     "next": "Talks with Trump.",
-     "importance": 3,
+     "headline": "French foreign minister Barrot becomes first foreign minister in Gaza since the war began",
+     "summary": "RFI, Al Jazeera and others report Barrot briefly entered Gaza with seven trucks of tents and urged Israel to lift the blockade; WTOP says Israeli strikes killed seven the same day.",
+     "what": "First visit by a foreign minister to the enclave since October 2023.",
+     "why": "Raises European pressure on Israel's new government over aid access.",
+     "next": "Israeli response and aid flows.",
+     "importance": 4,
      "event_type": "DIPLOMATIC_DEVELOPMENT",
      "entities": [
-      "Gadi Eisenkot",
-      "Donald Trump"
+      "Jean-Noel Barrot",
+      "Israel",
+      "Gaza"
      ],
      "evidence": [
       {
-       "item_id": "cf7d69d2d65bd08b",
-       "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+       "item_id": "0d2d3de4be320dba",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYS10eGYxYjYtMTVoUDlURjdvdGtPQWNtS3RyR1RkcjZQSTFjODI3QjIxd2ttR3FvMjlXNVVoNHY5WjBBMzRpeDRPRFcxbVJsQkJnQ0VaN2pOTXJqdDdMNnFYWmNFYUtMUTZST2FuRUhNQ3F1YW1qUElmZ2JvZnFqc2phS01FTTdJZHZSaXI5THFETjRIbmppSDMtLXdPLW85SEVOVWFLRTZRV3cwYVNPNEY5UkRnV1RPUFE?oc=5",
+       "source": "RFI"
+      },
+      {
+       "item_id": "b6e94ba97be2810d",
+       "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
        "source": "Al Jazeera"
       },
       {
-       "item_id": "yt-yBN_ik3SeA8",
-       "url": "https://www.youtube.com/watch?v=yBN_ik3SeA8",
-       "source": "WION"
+       "item_id": "14431782912ce235",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1FENUVVMHQ3WU1EOFBZS1BMZDZUQzhyUzlKVUl2N25xeHFwM1JOeWc4Z1RjNnRyTFgyX1lsVS1KcE5wN0xYWlJrQ2pCMFBYS1N4MXMtT1pKZmpKaEhoWmt0MUo2WTNWQWNYLVJ5VkNYSHBqZGxRTE1aOWpPZjZxdjlpUGZXbmRsWU9vWkxiOXd2UzlfVVBVM0MzYURPMG4xVE0tX0swY2QySHV1aXhMWURWSlNaVHVSMXZNX2JxWmZfSU1B?oc=5",
+       "source": "WTOP News"
       }
      ],
      "thread": null,
      "reclassified_from": null
     },
     {
-     "headline": "Lula names Audo Faleiro Brazil's foreign minister",
-     "summary": "Brazil's re-elected president named his adviser as foreign minister.",
-     "what": "Cabinet appointment.",
-     "why": "Brazil's foreign policy.",
-     "next": "Confirmation.",
+     "headline": "Israel names first ambassador to Morocco, reciprocating Rabat",
+     "summary": "France 24, Yahoo and others report Israel's appointment.",
+     "what": "Israel appointed its first-ever ambassador to Morocco.",
+     "why": "Deepens normalisation despite Moroccan public opposition over Gaza.",
+     "next": "Accreditation and arrival.",
      "importance": 3,
+     "event_type": "DIPLOMATIC_DEVELOPMENT",
+     "entities": [
+      "Israel",
+      "Morocco"
+     ],
+     "evidence": [
+      {
+       "item_id": "105d75a33c9b6319",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMnBvNUZ6Q3o1bmVMbXlkdTJuWEJpY1hETHhzb2FhaEJnTUhvT0Q4cHZtTjNKY1hYdllNYjdlNGFuR0NVanNZNU9TOG9VcndIWVEySkIyTVBwZnZzaVR4SHFMQzNSSlNPTHZ1ckxCMjB0RlhoY0NGVFQ3NGw2RDhvVmJ2TmE1ZVB2dzhvOXdRMGpqVUZJNk1UbUhGa1EzNnhiZE5fTFlOMGlzSnJid0ZOaW8zQ3NKSVY5QW91ZE5PU0pGTnp1ZU1vcXAwMkY?oc=5",
+       "source": "France 24"
+      },
+      {
+       "item_id": "36c13701e3b091c1",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlRNcEZrMEN6ekFycWVfR0h3cnhRLThlZ2pIQVA2aURfREhuQmRsX1FTblVkOVFXQ0FibHZ5OXpHeUxaYkVKODk0akNhYVV6TFFLeGZMM0hTd19wRG1iNHVTYjRFR0lCR2k2cXNXUk1YdC02SnhYOVp0SFRxbU8zMXhnZHNlNTdVV01SMDIwbGZ3bkpLUTFneklCeDNidw?oc=5",
+       "source": "Yahoo"
+      }
+     ],
+     "thread": {
+      "id": "israel-morocco",
+      "title": "Israel-Morocco ambassadors",
+      "before": "15 Dec: Morocco appointed Zineb Bentahila as first ambassador to Israel",
+      "today": "Israel reciprocates",
+      "next": "Embassy openings"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ukraine's foreign minister says elections are not a bargaining chip between US and Russia",
+     "summary": "Yahoo and Ukrainska Pravda report the remark.",
+     "what": "Kyiv rejected linking elections to US-Russia talks.",
+     "why": "Responds to Trump pushing Ukrainian elections.",
+     "next": "US reaction.",
+     "importance": 3,
+     "event_type": "DIPLOMATIC_DEVELOPMENT",
+     "entities": [
+      "Ukraine",
+      "Trump administration"
+     ],
+     "evidence": [
+      {
+       "item_id": "172eefca860bf59d",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTW5DdFB2NVBrVUhheXhsXzEtdWJYdFhid29iOEc1UzFJZEhyTFVoQTZqcDRRaWhiazIzT2w0aHNlUUZPX1ZCVWE5MWl6WGNRY1hPb2haNzh1UzdpVWJMcWh3WldubTBvSWl4NUJxNy1aa0xBWElxWGMxeEpZU2ViWmMyVkhHSXhJbVpoR0g2SjdlY2UxbnRjRmRnbll5alU?oc=5",
+       "source": "Yahoo"
+      }
+     ],
+     "thread": {
+      "id": "ukraine-peace-plan",
+      "title": "Ukraine peace plan",
+      "before": "16 Dec: Trump closed the G20 pushing Ukrainian elections",
+      "today": "Kyiv says elections are not a bargaining chip",
+      "next": "US-Ukraine talks"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Zaluzhnyi resigns as Ukraine's ambassador to the UK, foreign minister says",
+     "summary": "Ukrinform and Mena FN report the resignation.",
+     "what": "Former army chief Zaluzhnyi leaves the London post.",
+     "why": "Possible domestic political move; no reason given in the items.",
+     "next": "Whether he enters domestic politics.",
+     "importance": 4,
      "event_type": "PERSONNEL_CHANGE",
      "entities": [
-      "Lula",
-      "Audo Faleiro"
+      "Valerii Zaluzhnyi",
+      "Ukraine"
      ],
      "evidence": [
       {
-       "item_id": "bd61db47c9ad4a9e",
-       "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
-       "source": "Al Jazeera"
-      }
-     ],
-     "thread": null,
-     "reclassified_from": null
-    }
-   ]
-  },
-  {
-   "micro_topic": "geopolitics.sanctions",
-   "status": "NEW_UPDATE",
-   "stories": [
-    {
-     "headline": "Araghchi says Iranians will not kneel despite US sanctions",
-     "summary": "Iran's foreign minister defied US sanctions; Iran's parliament approved Hamid Bovard as oil minister amid energy pressures and a winter energy crisis.",
-     "what": "Iranian statements and appointment.",
-     "why": "Sanctions pressure on Iran's energy sector.",
-     "next": "Winter energy shortages.",
-     "importance": 3,
-     "event_type": "SANCTIONS",
-     "entities": [
-      "Abbas Araghchi",
-      "Hamid Bovard"
-     ],
-     "evidence": [
-      {
-       "item_id": "055273d91af1fb58",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-       "source": "Al Jazeera"
-      },
-      {
-       "item_id": "907216df8a4b79fa",
-       "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-       "source": "Al Jazeera"
-      },
-      {
-       "item_id": "c70c98614754c13d",
-       "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-       "source": "Al Jazeera"
-      }
-     ],
-     "thread": null,
-     "reclassified_from": null
-    }
-   ]
-  },
-  {
-   "micro_topic": "geopolitics.bilateral-relations",
-   "status": "NEW_UPDATE",
-   "stories": [
-    {
-     "headline": "Beijing sees stalled US$14b Taiwan arms sale as test of US sincerity",
-     "summary": "A former mainland Taiwan affairs official told SCMP Beijing is watching the stalled arms sale; single source.",
-     "what": "SCMP exclusive.",
-     "why": "US-China-Taiwan signals.",
-     "next": "Whether the sale proceeds.",
-     "importance": 3,
-     "event_type": "DIPLOMATIC_DEVELOPMENT",
-     "entities": [
-      "China",
-      "US",
-      "Taiwan"
-     ],
-     "evidence": [
-      {
-       "item_id": "1e1b0911087e0923",
-       "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
-       "source": "SCMP China"
-      }
-     ],
-     "thread": null,
-     "reclassified_from": null
-    }
-   ]
-  },
-  {
-   "micro_topic": "geopolitics.alliances",
-   "status": "NEW_UPDATE",
-   "stories": [
-    {
-     "headline": "Trump presses Seoul to pay more for US troops in South Korea",
-     "summary": "Al Jazeera explains tensions over trade deficits and troop costs.",
-     "what": "Explainer on cost-sharing dispute.",
-     "why": "Alliance strain.",
-     "next": "Cost-sharing talks.",
-     "importance": 3,
-     "event_type": "DIPLOMATIC_DEVELOPMENT",
-     "entities": [
-      "Donald Trump",
-      "South Korea"
-     ],
-     "evidence": [
-      {
-       "item_id": "3e612ba8a411ef9a",
-       "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-       "source": "Al Jazeera"
+       "item_id": "3af287e195b440e8",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS1o4ZWFqcktqQmxKZlZvaE1GMTg2LUNJMm8tZXUtdTJRdnBtTFd4LXJnTDdxdE5xR2xsZGw5cGJhbnhMcTRYZkc0RVMtUFpyNnZiNS1UMnRZRHpWWlNvTkZ1Zy01aUxPaWxlRktyYXlGMHB3czN0QUU1Q0s3WDNqcTlQTWxNNVNaempCSXU5SjFBUjl0N3lENXJDdUdSLTc4Vm94OGNFb1pJQUIyNk44LW1KUkJJRUhvN2fSAb8BQVVfeXFMUGdCQ0dENUhfdXNBaWJmQTJFRjJyWklpamtyb3NVMGlrY24tZ2JESXZ2bTVfSXR2NFlKNXlXZmJZYWxEZzd0SVF3eWF3UTdRMXhFam1XLXVNNEY0TEZJUUxFOEFzUnlrWW1HNGtLZlA2QjloaHFzV20zSDBCcGk1bVNVN05ZM05DY01ib2dvOTFfbG1ESExPcWJ0Ymc4QndWOWNvMEExbUVOb25ZT1VMUzR4NURVRUpiMGtVNlp6aHM?oc=5",
+       "source": "Ukrinform"
       }
      ],
      "thread": null,
@@ -288,32 +266,146 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Modi urges BJP to sell India's new US, Canada and EU trade pacts",
-     "summary": "Modi told BJP workers the trade deals open opportunities and cited a Rs 15 lakh crore push.",
-     "what": "Modi outreach after trade agreements.",
-     "why": "Signals India's trade-deal agenda.",
-     "next": "Implementation.",
+     "headline": "Goyal and Jaishankar defend India's new trade deals in Parliament",
+     "summary": "On the first day of the Winter Session Goyal told the Rajya Sabha farmers are protected and Jaishankar hailed the FTAs in the Lok Sabha.",
+     "what": "India concluded deals with the US, EU and Canada within days.",
+     "why": "Opposition has called the US deal opaque.",
+     "next": "Debate and publication of deal texts.",
      "importance": 3,
-     "event_type": "TRADE_POLICY",
+     "event_type": "TRADE_AGREEMENT",
      "entities": [
-      "Narendra Modi",
-      "BJP"
+      "Piyush Goyal",
+      "S Jaishankar",
+      "India"
      ],
      "evidence": [
       {
-       "item_id": "7acb14bf1b6b4b48",
-       "url": "https://indianexpress.com/article/india/pm-narendra-modi-bjp-national-executive-trade-deals-outreach-us-canada-eu-11014071/",
+       "item_id": "85c5effd29ff99da",
+       "url": "https://indianexpress.com/article/india/piyush-goyal-farmers-interests-india-us-eu-canada-trade-deals-rajya-sabha-parliament-winter-session-11015112/",
        "source": "Indian Express India"
       },
       {
-       "item_id": "3780cef98cff4865",
-       "url": "https://indianexpress.com/article/india/trade-pacts-opening-doors-to-opportunities-congress-stalled-india-growth-pm-modi-11014247/",
-       "source": "Indian Express India"
+       "item_id": "b67371f02a6f493e",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLXp6M0E2MUdta2NCTzFpTzBMUkl0d0ZDZUNBMW1SRXZuNnZnbzNzSUtweWVJQUVQUlRrVndXamtjUDU3NEVCYll1S0VSZTZwc0YwdnhTN1AwRGFoMUlTaDE2UTI0UXJOdjh3Q0NqampFMVZ4ZW11V3JDOC0weVJ3OXZ1cFNNUG9lbDA3NnhUS3lSSTVuYWxka2pfdFNKX05NRUljX21veXl2eFlTUEF4THgxWlhPSlRhSnhjcVU0Zmt6d3htVjNFd3RpREhkSW02N0J4T25EV1NoajJX0gHiAUFVX3lxTE9yZ3hXcE5BdHlwVy1EM3B1dmdGXzNGU1BacFNBd0xjSW9oNExRYTgtelp6X25Ncl9ORVdHXzJoQXBfN21lQllRZ0paR0FUQS1FNTkwTC1lR21oMnZOUWNpQTA2NE9sWnFsYnFOZ0FvT1JsVGR6YjlIdi1MbkI1clZxaktfUmNIVzhfQTdqUzAxU2ZqWnEwZGhFWWNIQnpuTFFQOWx4cDF0QmpoRkRXaDlmVGtPd0pwazB3aTA5T1VFZjJ3a2dEY3p0N2dIaHVTd2dDWjRFZUxYWTRRUW91NnpXTnc?oc=5",
+       "source": "The Times of India"
+      }
+     ],
+     "thread": {
+      "id": "india-us-trade",
+      "title": "India trade deals",
+      "before": "16 Dec: India signed the EU FTA and an interim US pact",
+      "today": "Ministers defend them in Parliament",
+      "next": "Opposition scrutiny"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "India drafts amendment to India-UK FTA to settle scotch dispute",
+     "summary": "Single source (DW roundup): the commerce ministry prepared a draft amendment after UK scotch shipments were seized.",
+     "what": "Seeks to resolve a bulk scotch dispute.",
+     "why": "Tests the newly operating UK pact.",
+     "next": "UK response.",
+     "importance": 2,
+     "event_type": "TRADE_NEGOTIATION",
+     "entities": [
+      "India",
+      "United Kingdom"
+     ],
+     "evidence": [
+      {
+       "item_id": "2fe485da9ba5a63f",
+       "url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "geopolitics.technology-restrictions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Singapore widens Megaspeed chip probe to three more companies",
+     "summary": "Reuters and Quartz report the expansion; a minister said Singapore has a legal basis for action.",
+     "what": "Probe into the Nvidia-chip case broadened.",
+     "why": "Follows the Lutnick Senate hearing on chip smuggling.",
+     "next": "Charges or export-control findings.",
+     "importance": 4,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "Megaspeed",
+      "Singapore",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "02d154820ffa7e2c",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXRmYllCNkxUMVZBZjBuSTQ5cGMzWU5sNHZpV3hmSzZ6RURDRmIyc1ctNFpkMFpkMXRYRVlLRjVxdWVQVExEbnZEY3NDY3l5UkxYLXE3TUF4ek5VTmFzRF9EQTB0ckNvNzFzNkI4LVljTHdzZGJoNWo4MmY3bDhoQWhtY240czVnTjhSLURLR0p3bzFJVkpXREE5QmdJbHRlTlBCLVBCLVpsME9KSTh5QVVzVDRNZ3dr?oc=5",
+       "source": "Reuters"
       },
       {
-       "item_id": "6ed900c2201ae936",
-       "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
-       "source": "The Hindu National"
+       "item_id": "26f82b7654fdc494",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMVJ5a3pOcmtSRmV5UFNFLThRWktFYjRUeVJfU3FvMXo0OGpFS1Y4YzFBWHB0SFV1ZDlzaVZtdnR5REQtcFhKWHJkYVU1RklBSHBzRi1pSGZZdXZGQVoyM3RLQzlsaGEtb2JUVGU1ZlIwckR0NWdabXVXaDdubTRQMnJseERfQmpRQ3ZIVnhOXzF4ZlpCWkRFSGtHZm8yUQ?oc=5",
+       "source": "Y100 WNCY"
+      }
+     ],
+     "thread": {
+      "id": "megaspeed-chips",
+      "title": "Megaspeed chip smuggling",
+      "before": "18 Dec: Lutnick deflected blame at Senate hearing",
+      "today": "Singapore widens its probe",
+      "next": "Findings"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Trump calls Taiwan chips 'made in China', raising US policy questions",
+     "summary": "NPR, with Straits Times carrying it, reports the remark.",
+     "what": "Trump's phrasing conflicts with established US Taiwan policy.",
+     "why": "Adds to uncertainty after the Trump-Xi dinner.",
+     "next": "Clarification from the White House.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Donald Trump",
+      "Taiwan"
+     ],
+     "evidence": [
+      {
+       "item_id": "55178d1cc2a62417",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
+       "source": "NPR"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "geopolitics.bilateral-relations",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UK tells Saudi Arabia its diplomats must obey law after reports two fled",
+     "summary": "BBC: the Foreign Office raised the issue after The Sun reported two Saudi diplomats left following rape allegations; police made no charges.",
+     "what": "Foreign Office says it made clear to Riyadh that diplomats must respect UK law.",
+     "why": "Strains UK-Saudi ties.",
+     "next": "Any immunity waiver.",
+     "importance": 2,
+     "event_type": "DIPLOMATIC_DEVELOPMENT",
+     "entities": [
+      "United Kingdom",
+      "Saudi Arabia"
+     ],
+     "evidence": [
+      {
+       "item_id": "cda59aa5513af239",
+       "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
       }
      ],
      "thread": null,
@@ -326,46 +418,54 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Russian and Chinese scientists dispute superconductor record; 15 scientists left US for China",
-     "summary": "SCMP reports a dispute over a superconductor discovery and a list of US scientists who moved to China in 2026.",
-     "what": "Two SCMP reports.",
-     "why": "Science talent flows and rivalry.",
-     "next": "Disputes.",
-     "importance": 2,
-     "event_type": "POLICY_ANNOUNCEMENT",
+     "headline": "Kim Jong Un convenes party meeting to set nuclear build-up plans",
+     "summary": "Al Jazeera says North Korea has about 60 warheads; Trump said 18 Dec he would meet Kim in 2027, though nothing is arranged.",
+     "what": "Workers' Party meeting expected to outline strengthened nuclear capability.",
+     "why": "Tests prospects for a Trump-Kim meeting.",
+     "next": "Meeting outcomes.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
      "entities": [
-      "China",
-      "Russia"
+      "Kim Jong Un",
+      "North Korea",
+      "Donald Trump"
      ],
      "evidence": [
       {
-       "item_id": "1bebdb5b009f1273",
-       "url": "https://www.scmp.com/news/china/science/article/3378789/russian-chinese-scientists-exchange-fire-over-milestone-superconductor-material-discovery",
-       "source": "SCMP China"
-      },
-      {
-       "item_id": "8b4f96ba0fcac5bb",
-       "url": "https://www.scmp.com/news/china/science/article/3377402/15-scientists-and-experts-who-left-united-states-pursue-careers-china-2026",
-       "source": "SCMP China"
+       "item_id": "cfcc46b98116c407",
+       "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+       "source": "Al Jazeera"
       }
      ],
      "thread": null,
-     "reclassified_from": null
+     "reclassified_from": "geopolitics.wars-conflicts"
     }
    ]
   }
  ],
  "videos": [
   {
-   "item_id": "yt-yc63lZ24D6w",
-   "url": "https://www.youtube.com/watch?v=yc63lZ24D6w",
+   "item_id": "yt-FBzGWEg4FCk",
+   "url": "https://www.youtube.com/watch?v=FBzGWEg4FCk",
    "channel": "WION",
-   "title": "Russia-Ukraine War LIVE: Russian Strikes Damage Key Kyiv Bridges As Attacks On Capital Intensify",
+   "title": "Russia-Ukraine War: Kyiv Releases Dramatic Footage Of Missile Attack On Crimean Bridge | Originals",
    "transcript_state": "unavailable",
    "micro_topic": "geopolitics.wars-conflicts",
    "points": [
-    "Russia struck Kyiv's Southern Bridge during an ongoing attack.",
-    "Attacks on the capital continue to intensify."
+    "Fire Point released onboard-camera footage of a reported missile strike on the Crimean Bridge",
+    "Description says it amid the ongoing war; no further detail"
+   ]
+  },
+  {
+   "item_id": "yt-XaJXfOI8vko",
+   "url": "https://www.youtube.com/watch?v=XaJXfOI8vko",
+   "channel": "WION",
+   "title": "Knesset LIVE: Netanyahu Speaks to Factions at the Knesset | WION Live",
+   "transcript_state": "unavailable",
+   "micro_topic": "geopolitics.diplomacy",
+   "points": [
+    "Netanyahu, described as opposition head, addresses Likud at the Knesset",
+    "Description gives no detail on content"
    ]
   },
   {
@@ -374,28 +474,29 @@
    "channel": "WION",
    "title": "Israel Protest: Thousands Flood Streets in Biggest Anti-Eisenkot Rally Yet | WION Originals",
    "transcript_state": "unavailable",
-   "micro_topic": "geopolitics.diplomacy",
+   "micro_topic": "geopolitics.wars-conflicts",
    "points": [
-    "Thousands flooded Tel Aviv streets in the biggest anti-Eisenkot rally.",
-    "Demonstrators blocked roads."
+    "Thousands blocked Tel Aviv's Ayalon Highway in the biggest anti-Eisenkot rally so far",
+    "At least 29 officers injured and over 20 arrested; Netanyahu urged protests to continue"
    ]
   },
   {
-   "item_id": "yt-bwi4BDro9e8",
-   "url": "https://www.youtube.com/watch?v=bwi4BDro9e8",
+   "item_id": "yt-CgcaW35ZrLI",
+   "url": "https://www.youtube.com/watch?v=CgcaW35ZrLI",
    "channel": "WION",
-   "title": "'Indian Ships Facilitated Through Hormuz' | Eisenkot to Oppn: Act Responsibly | WION Headlines",
+   "title": "Dhaka Protests LIVE | Bangladesh on Edge: Violence Erupts Ahead of Sheikh Hasina's Return |WION Live",
    "transcript_state": "unavailable",
-   "micro_topic": "geopolitics.wars-conflicts",
+   "micro_topic": "geopolitics.diplomacy",
    "points": [
-    "Headline: Indian ships facilitated through Hormuz.",
-    "Saudi coalition vows response to Houthi attack."
+    "Clashes in Dhaka left seven dead and over 60 injured",
+    "Hasina supporters reportedly involved ahead of her return"
    ]
   }
  ],
  "opportunities": [],
  "watch": [
-  "Eisenkot-Trump talks",
-  "Hormuz flows"
+  "Ukraine holiday ceasefire 24-25 Dec",
+  "Lebanon government response to Hezbollah protests",
+  "Israeli reply to Barrot's call to lift the Gaza blockade"
  ]
 }

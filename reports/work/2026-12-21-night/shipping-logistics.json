@@ -6,15 +6,16 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Bulk carrier and tanker hit by projectiles in Strait of Hormuz, both on fire",
-     "summary": "UKMTO reported both ships struck by unknown projectiles on 21 Dec; the tanker's fire was extinguished and no casualties were reported. Single source; web search found no confirmation.",
-     "what": "Two separate strikes in the strait.",
-     "why": "Attacks continue on the Hormuz transit corridor.",
-     "next": "UKMTO updates; war-risk premiums.",
-     "importance": 3,
-     "event_type": "CONFLICT_OR_SECURITY",
+     "headline": "Bulk carrier and tanker struck by projectiles in Strait of Hormuz",
+     "summary": "UKMTO said both ships caught fire after being hit by unknown projectiles on 21 Dec; the tanker's fire was extinguished and no casualties were reported.",
+     "what": "Two merchant ships hit in separate Hormuz incidents.",
+     "why": "Extends a run of Gulf shipping attacks at a wartime high.",
+     "next": "Further UKMTO reports; insurer and routing responses.",
+     "importance": 4,
+     "event_type": "ATTACK_OR_INCIDENT",
      "entities": [
       "UKMTO",
+      "Iran",
       "Strait of Hormuz"
      ],
      "evidence": [
@@ -22,15 +23,47 @@
        "item_id": "3ee84d448e1aac49",
        "url": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
        "source": "gCaptain"
+      },
+      {
+       "item_id": "40a48168b03cb075",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "877cb97066350e0b",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CNmY0NFBIRGlneUplcHlOcUlBaFJNZGQ3dWQxZlQwRVktYWRFRUlXRUVsWTFVeTQzeUJENjM1SEdOOW9PMzZnQzBoM1E4THRDSkxndnduV1NBRHdpN3lkeWVETno0SGJNbXhrN0d6TTAyVnM?oc=5",
+       "source": "Limapagi"
       }
      ],
      "thread": {
       "id": "hormuz-blockade",
       "title": "Hormuz blockade",
-      "before": "18 Dec: Iran hit at least eight oil tankers in a day",
-      "today": "21 Dec: two more vessels struck",
-      "next": "Further attacks"
+      "before": "18 Dec: Iran hit at least eight oil tankers in a day, a war record",
+      "today": "Two more ships struck on 21 Dec",
+      "next": "More attacks and traffic data"
      },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Brent edges up to $90.50 on Middle East shipping attack worries",
+     "summary": "Brent rose 0.53% to $90.50 in early trade after a 6% weekly jump driven by Iranian tanker attacks and Houthi strikes on Saudi Arabia.",
+     "what": "Oil rose on supply worries.",
+     "why": "Links chokepoint attacks to energy prices.",
+     "next": "Further moves as attacks continue.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Brent",
+      "Houthis",
+      "Iran"
+     ],
+     "evidence": [
+      {
+       "item_id": "6e7b1c3f8543acbf",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
      "reclassified_from": null
     }
    ]
@@ -40,32 +73,95 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Houthis threaten Saudi Red Sea ports after Saudi-led action at Ras Isa",
-     "summary": "The coalition said it acted against three vessels bound for Houthi-held Ras Isa without UN inspection; Houthis threatened Saudi Red Sea ports on 19 Dec.",
-     "what": "Port-targeting threat exchange.",
-     "why": "Raises risk for Red Sea port calls.",
-     "next": "Strikes on Jeddah or Yanbu.",
+     "headline": "Houthi strike on Saudi Jazan port kills a worker",
+     "summary": "Saudi authorities confirmed one killed and two injured when a projectile hit Jazan port as Houthis stepped up attacks on Saudi facilities.",
+     "what": "A projectile hit a Saudi Red Sea port.",
+     "why": "Houthis had threatened Saudi Red Sea ports on 19 Dec.",
+     "next": "Further port attacks and shipping diversions.",
      "importance": 4,
-     "event_type": "CONFLICT_OR_SECURITY",
+     "event_type": "ATTACK_OR_INCIDENT",
      "entities": [
       "Houthis",
+      "Saudi Arabia",
+      "Jazan"
+     ],
+     "evidence": [
+      {
+       "item_id": "6d708bbd4ac52408",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb1Rka1Etblc4MDM5OFFRZ1FNM0l2emJ2MGp4cFFKdXdEZmJwSEpwanJVQ05LX0dBZEx3c2Y1UW5FNHVqYTNwX1BDT0txX0tQeVNZZmtONmRUQXlfWnJ1WGtuWmRmSWV4STZBSDNRN09oZmlGZkVRa1JwVVBRNXE4dHpoT1p0dmpJQ3A1cURzRVRTWkxi?oc=5",
+       "source": "houseofsaud.com"
+      },
+      {
+       "item_id": "5d2e3e3c6695c444",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0lWVWlvTUx0R2pPWG5QU3ppRXpOdFVBQ2tWNHF2dU8tZzhxbXl2S1Z0N1pXaXRqWlhoQU5iOEZtRGVZeUxOaDNuX1A3TTh1SmNac3ZRVFBxcHY2RWpXUm5RTjBOaC0yV2tzcHlEQVc2aHBJb19hYmZ4VlhIVEY0a0tsTlFhcnZic0NwYjAyQUVqVWpxX1hsN3NCZ3VqVVY3OVctOTNWM2VEdlFTai1WVE51Y0FYQjQ?oc=5",
+       "source": "Anadolu Ajansı"
+      },
+      {
+       "item_id": "3553e57ab21f2336",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDJxWlljYk5vZ2JHVGhwVXVvN0h6VkcyTkYzY084YXRFaFpoTjB0NWc5OFBGSk5RbnFqejdFMUxpZ3dmTFZ4MXBDTXR1M1NfXzEyZEpSN2N1Q190T2w3ODRDWTVpbXZQbnBfQ1Q4UVIxQXRrcDJwNjEyT3NlVkZCcmZQUW05MTRUQmVVRUlvVWxTY082Y1c4Yko2ZDBQUEZGVXhJMk5CZmdTdHNuc004YUN3dlozdw?oc=5",
+       "source": "Bloomberg.com"
+      },
+      {
+       "item_id": "66afcf558f7cde95",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": {
+      "id": "red-sea-houthi-saudi",
+      "title": "Houthi-Saudi port war",
+      "before": "19 Dec: Houthis threatened Saudi Red Sea ports after Saudi strike on Ras Isa",
+      "today": "Jazan port hit, one dead",
+      "next": "More strikes"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ship ablaze at Houthi-held Ras Isa port after reported Saudi-led strike",
+     "summary": "Al Jazeera video shows a vessel in flames at Ras Isa; the coalition earlier said it acted against three vessels entering Yemeni waters without UN inspection.",
+     "what": "Strike on ships at Ras Isa.",
+     "why": "Origin of the Houthi threat against Saudi ports.",
+     "next": "Further coalition action.",
+     "importance": 3,
+     "event_type": "ATTACK_OR_INCIDENT",
+     "entities": [
       "Saudi-led coalition",
+      "Houthis",
       "Ras Isa"
      ],
      "evidence": [
+      {
+       "item_id": "9c6850c2183b1857",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
       {
        "item_id": "ebefabd7f68f5d9f",
        "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
        "source": "gCaptain"
       }
      ],
-     "thread": {
-      "id": "hormuz-blockade",
-      "title": "Hormuz blockade",
-      "before": "18 Dec: Iran hit at least eight oil tankers in a day",
-      "today": "19-20 Dec: Houthis threaten Saudi ports",
-      "next": "Port strikes"
-     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Maersk Gulf Ocean Express service calls at Port Freeport",
+     "summary": "Container News reports Port Freeport welcomed Maersk's Gulf Ocean Express service. Single source.",
+     "what": "New liner service call.",
+     "why": "Adds Gulf capacity.",
+     "next": "Volumes.",
+     "importance": 2,
+     "event_type": "SERVICE_LAUNCH",
+     "entities": [
+      "Maersk",
+      "Port Freeport"
+     ],
+     "evidence": [
+      {
+       "item_id": "202546937b4fae8f",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeUVfeTZnZjZDeGk0dTZIdXV4d2NBQ3dvdDNJX1lUV3ozRWNlWC1xZFhQLWJRNWpjVG1vY1o3QWRIbUFfMWw5SVE2UkpjNEpsZ0xQWERVN0FLazY5SVdfSjRydzlpLU4xWjNIX2haM1VQM0pTeFlwLVg1UUZvMkQ2d2ZialhXYTFSSGEzc3p3?oc=5",
+       "source": "Container News"
+      }
+     ],
      "reclassified_from": null
     }
    ]
@@ -75,45 +171,23 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "COSCO Specialized Carriers earmarks $1.2bn for nine LNG dual-fuel car carriers",
-     "summary": "Board approved up to RMB8.1bn for 11,000 ceu ships at Guangzhou Shipyard (six) and Xiamen Shipbuilding (three), delivering 2029-30.",
-     "what": "Newbuild approval.",
-     "why": "Adds large car-carrier capacity.",
-     "next": "Contract signing.",
-     "importance": 3,
-     "event_type": "CONTRACT_AWARD",
+     "headline": "Extended box ship charters show carrier confidence for 2027",
+     "summary": "The Loadstar reports charters being extended, signalling carrier confidence. Single source, headline only.",
+     "what": "Charter extensions.",
+     "why": "Signals tonnage demand.",
+     "next": "Charter rates.",
+     "importance": 2,
+     "event_type": "MARKET_TREND",
      "entities": [
-      "COSCO Shipping Specialized Carriers"
+      "The Loadstar"
      ],
      "evidence": [
       {
-       "item_id": "a6c7e9ffe1bd8ba2",
-       "url": "https://splash247.com/cosco-lines-up-1-2bn-car-carrier-spree/",
-       "source": "Splash247"
+       "item_id": "044400e850d719ca",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzEybFpZQi0yZW9hRzlMNnFHc1M4U3VZTi1PQUNSV0ZyUWFVMHBMVmE5Wm81cVlfSlJIejh2N1Y1bDRXdk9ianhVZDZpUmdlWklNZ2I2Z19VUjJkVlQxWWhDUUJWVHNFRXZoT2YzLW85cFByU0NaM1FrbmlSUVM5bkczMk5QbXFBczNxQw?oc=5",
+       "source": "The Loadstar"
       }
      ],
-     "thread": null,
-     "reclassified_from": null
-    },
-    {
-     "headline": "COSCO to pool multipurpose fleets with possible third-party owners",
-     "summary": "A two-year pool with COSCO Shipping Bulk, run by a RMB300m management company handling chartering and routing.",
-     "what": "New commercial pool.",
-     "why": "Consolidates China's multipurpose tonnage.",
-     "next": "Third-party entry.",
-     "importance": 3,
-     "event_type": "CORPORATE_ACTION",
-     "entities": [
-      "COSCO Shipping"
-     ],
-     "evidence": [
-      {
-       "item_id": "e9d2139f8d9b7ab1",
-       "url": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/",
-       "source": "Splash247"
-      }
-     ],
-     "thread": null,
      "reclassified_from": null
     }
    ]
@@ -123,14 +197,15 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Mexico cargo theft falls 27.6% but attacks on drivers turn more violent",
-     "summary": "FreightWaves says incidents fell 27.6% in the first 11 months; Mexico exempts truckers from electronic hours tracking.",
-     "what": "Weekly cross-border roundup.",
-     "why": "Security and compliance for US-Mexico trucking.",
-     "next": "Border bridge hours.",
+     "headline": "Cargo theft on Mexico border falls 27.6% but violent attacks persist",
+     "summary": "FreightWaves' weekly rundown also notes Mexico exempts truckers from electronic hours tracking and the Colombia-Laredo bridge extends hours for empty trucks.",
+     "what": "Cross-border trucking developments.",
+     "why": "Security and rule changes affect US-Mexico freight.",
+     "next": "Trade talks status.",
      "importance": 2,
-     "event_type": "REPORT_OR_RESEARCH",
+     "event_type": "REPORT_OR_ANALYSIS",
      "entities": [
+      "FreightWaves",
       "Mexico"
      ],
      "evidence": [
@@ -140,7 +215,26 @@
        "source": "FreightWaves"
       }
      ],
-     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Lloyd's List: tanker rates still far above pre-crisis levels",
+     "summary": "Lloyd's List's weekly charts say a historic tanker boom continues. Single source, headline only.",
+     "what": "Tanker rates stay elevated.",
+     "why": "Reflects Red Sea and Gulf attacks.",
+     "next": "Rate trend.",
+     "importance": 2,
+     "event_type": "MARKET_TREND",
+     "entities": [
+      "Lloyd's List"
+     ],
+     "evidence": [
+      {
+       "item_id": "0c76ef27b2e05d76",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbGl1WGhKMzY2Wndib3NnVTh1NWN5YXVfaE5oTEVRbk40Y2Ntcy1rUzlyZnpwczhpNjJBRE8zUUkzQV80WEt0UTRSS29YT2VlM2hRc0lJZm5aS3pfaFFjaTFzS3BlLVRZWkdVcnVYSE1FRzBfY2N0M0EtdmlfZzBhd3Fmc2lGZjltMGZXS3VYWnN4dTctYjVkMDlaUGt3NGRNNmhNUEh5Q1o4M1FrYmlnalU5SkN2VTByaVNvakQ4YW13RU9SWDNzWXk3WmJiczRpNnAwUEpGVVhqcFRMRnFvX3dnczd0clBPclhsMnR1VEFIejJGTWVkNk5LQUM?oc=5",
+       "source": "Lloyd's List"
+      }
+     ],
      "reclassified_from": null
     }
    ]
@@ -150,16 +244,16 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "CII and Coimbatore NXT push to strengthen air cargo at Coimbatore airport",
-     "summary": "Industry bodies launched efforts for the benefit of Coimbatore, Tiruppur, Erode, Nilgiris and Karur industries.",
-     "what": "Local advocacy.",
-     "why": "Export logistics for Tamil Nadu industry.",
-     "next": "Airline commitments.",
+     "headline": "CII and Coimbatore NXT push to strengthen Coimbatore airport air cargo",
+     "summary": "They launched efforts to develop the airport as a regional cargo hub for Coimbatore, Tiruppur, Erode, Nilgiris and Karur industries.",
+     "what": "Industry push for air cargo facilities.",
+     "why": "Export firms lack a local cargo hub.",
+     "next": "Formal proposals.",
      "importance": 2,
-     "event_type": "INFRASTRUCTURE_PROJECT",
+     "event_type": "PROGRAM_UPDATE",
      "entities": [
       "CII",
-      "Coimbatore"
+      "Coimbatore Airport"
      ],
      "evidence": [
       {
@@ -168,7 +262,33 @@
        "source": "The Hindu National"
       }
      ],
-     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.maritime-trade",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "House panel urges criminal probe of Coast Guard cutter builder Eastern Shipbuilding",
+     "summary": "Bloomberg reports the builder has taken almost $1.5B for cutters and delivered none.",
+     "what": "Committee to seek criminal investigation.",
+     "why": "US shipbuilding capacity concern.",
+     "next": "DOJ response.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Eastern Shipbuilding Group",
+      "US Coast Guard"
+     ],
+     "evidence": [
+      {
+       "item_id": "84960683905c87be",
+       "url": "https://gcaptain.com/house-panel-urges-criminal-probe-of-coast-guard-shipbuilder/",
+       "source": "gCaptain"
+      }
+     ],
      "reclassified_from": null
     }
    ]
@@ -178,24 +298,43 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Lakshadweep denies restrictions on traditional cargo vessels",
-     "summary": "The administration said no ban exists on urus; permissions follow scrutiny and several have arrived.",
-     "what": "Denial of shortage reports.",
-     "why": "Island supply continuity.",
-     "next": "Remaining arrivals.",
-     "importance": 2,
-     "event_type": "GOVERNMENT_STATEMENT",
+     "headline": "Woolworths cyber attack leaves remote South Australian stores short of stock",
+     "summary": "Roxby Downs residents make six-hour round trips to Port Augusta for food.",
+     "what": "Supply gaps persist after the attack.",
+     "why": "Shows retail logistics exposure.",
+     "next": "Restocking.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
      "entities": [
-      "Lakshadweep administration"
+      "Woolworths"
      ],
      "evidence": [
       {
-       "item_id": "70fffeb4740e5495",
-       "url": "https://www.thehindu.com/news/national/kerala/lakshadweep-cargo-row-administration-denies-restrictions-on-uru-movement/article71838929.ece",
-       "source": "The Hindu National"
+       "item_id": "b3ed34d0efcf0e3d",
+       "url": "https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492",
+       "source": "ABC News Australia"
       }
      ],
-     "thread": null,
+     "reclassified_from": "shipping-logistics.ports"
+    },
+    {
+     "headline": "Powerful US winter storm threatens Christmas travel from Tuesday",
+     "summary": "BBC says a collision of Arctic and tropical air starts hitting on Tuesday.",
+     "what": "Forecast storm.",
+     "why": "Holiday freight and passengers.",
+     "next": "Storm track.",
+     "importance": 3,
+     "event_type": "WEATHER_EVENT",
+     "entities": [
+      "BBC"
+     ],
+     "evidence": [
+      {
+       "item_id": "7897fa763b3e6ea7",
+       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      }
+     ],
      "reclassified_from": null
     }
    ]
@@ -204,6 +343,8 @@
  "videos": [],
  "opportunities": [],
  "watch": [
-  "UKMTO reports from Hormuz and Red Sea"
+  "Further UKMTO reports on Hormuz and Red Sea attacks",
+  "Houthi follow-up on Saudi Red Sea ports",
+  "US winter storm from Tuesday 22 Dec"
  ]
 }

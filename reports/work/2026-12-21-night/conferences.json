@@ -1,9 +1,49 @@
 {
  "domain": "conferences",
- "micro_topics": [],
+ "micro_topics": [
+  {
+   "micro_topic": "conferences.keynotes",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CES 2027 schedules three keynotes on opening day, 6 January",
+     "summary": "FourWeekMBA lists three keynotes with times on day one of CES 2027 (6-9 Jan). Single source.",
+     "what": "Keynote lineup and times for CES day one published.",
+     "why": "Sets the first big tech keynote slate of 2027; Nvidia's Jensen Huang was earlier reported as a keynote speaker.",
+     "next": "Confirm speakers and times closer to 6 Jan.",
+     "importance": 2,
+     "event_type": "CONFERENCE_EVENT",
+     "entities": [
+      "CES",
+      "FourWeekMBA"
+     ],
+     "evidence": [
+      {
+       "item_id": "1076d116e78daf33",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ1RXMElESGRNRXFZNjdtTHNDbG5nZGlMRkZ0VEZuNTcxdWxNYVFWRVI5RVFuR1dPTEN3azFhczVBY3lYSFJVMzVFWEppaFdkWkVBNUpJaGV3NlFSOXVRNXFaVXc0alNqa3BvRm5hU3JJWlZGa051Sks0TVB5d0tfazJCaDBydldZMmc?oc=5",
+       "source": "FourWeekMBA"
+      }
+     ],
+     "thread": {
+      "id": "ces-2027",
+      "title": "CES 2027",
+      "before": "16 Dec: Jensen Huang reported to give a CES keynote; CES runs 6-9 Jan",
+      "today": "Three day-one keynotes with times listed",
+      "next": "Official lineup and Huang keynote slot"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "conferences.cvpr",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
  "videos": [],
  "opportunities": [],
  "watch": [
-  "CES 6-9 Jan 2027 Las Vegas; Jensen Huang keynote"
+  "CES 2027, Las Vegas, 6-9 Jan: day-one keynotes"
  ]
 }

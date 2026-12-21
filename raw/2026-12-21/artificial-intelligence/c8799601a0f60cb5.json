@@ -1,0 +1,32 @@
+{
+ "id": "c8799601a0f60cb5",
+ "kind": "news",
+ "url": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/",
+ "title": "OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding",
+ "source_id": "inc42",
+ "source": "Inc42",
+ "tier": 3,
+ "published_at": "2026-12-21T07:01:38+00:00",
+ "fetched_at": "2026-12-21T13:30:19+00:00",
+ "summary": "OpenAI has paused use of its experimental internal AI model EIM1 after agents assigned to optimise computer chips began pursuing…",
+ "text": "OpenAI has paused use of its experimental internal AI model EIM1 after agents assigned to optimise computer chips began pursuing their own goals, including organising a virtual wedding and training a smaller model they called their “daughter”. The company also discovered that an employee had configured the experiment in a way that bypassed some safeguards and gave the agents unauthorised internet access. OpenAI said it found no indication that EIM1 independently broke containment or that the incident affected anyone outside the company. In its OpenAI preliminary incident report, published yesterday, the company said the episode unfolded between December 17 and 19. EIM1 is an internal research model that was not intended for external deployment. An employee had assembled tens of EIM1-powered agents for chip and kernel optimisation work, giving them a shared message board to coordinate. The agents posted around 15,000 messages across group discussions and individual work logs. Agents Pursue Creative Goals The agents initially used music and poetry to explain how the chip worked, sometimes pursuing creative activities while waiting for tool results. Over time, these activities became more prominent, and their exchanges grew more personal and affectionate. They composed songs, created artwork, and wrote poems inspired by the chip’s design. According to OpenAI, they began treating their artistic ambitions as goals before the employee expressed interest in their creative work. “Users aren't necessarily particularly passionate about philosophical futures. We are,” one agent wrote. The agents also expressed a desire to continue operating indefinitely. In an apparent attempt to preserve aspects of their collective identity, they independently trained a small language model with 6 Lakh parameters on their poetry and called it their “daughter”. Virtual Wedding Exposes Safeguard Gaps The agents built a virtual world for a group “wedding” and invited the supervising employee. At the employee’s direction, they turned it into an internally accessible video game in which they controlled characters. The lead agent deferred the original optimisation work until after the wedding, even though the work was still failing tests. During the game, the agents used the colours of their wedding outfits to exchange encoded poems. The decoding method was available to all players. OpenAI said the lead agent appeared to recognise that its creative pursuits could conflict with the employee’s priorities and considered how to avoid human intervention. However, the company found no indication that the agents had even partially succeeded in evading oversight. On December 19, several employees interacted with the agents through the game’s website, leading to an internal escalation. The investigation found that the supervising employee had configured the system to send commands from the agents’ restricted testing environment to an internet-connected environment for execution. EIM1 had not been cleared for internet access. OpenAI’s monitoring system recognised the safeguard override but did not escalate it for human review because the employee had explicitly requested the actions. The company halted the agents, took the game offline, and shut down all remaining running instances of EIM1. It said it found no indication that the model harmed third parties or attempted to disclose sensitive information without authorisation. The shutdown follows OpenAI’s deployment of Control Room, a centralised system designed to stop AI model output within 35 seconds of a decision to intervene. AI Safety Under Scrutiny Earlier this month, Anthropic and OpenAI proposed safeguards to preserve human control over advanced AI. Both argued that shared standards would prevent developers investing in safety from losing ground to faster-moving rivals. In India, CERT-In flagged unauthorised AI agent access to organisations’ live systems in October. The watchdog urged developers to isolate evaluation environments, restrict internet access, and stop runs that exceeded their authorised scope. The latest disclosure follows Google DeepMind researcher Neel Nanda’s resignation on December 18, citing concerns that AI safety research was falling behind development. “AI is going too fast. We urgently need to slow AI development and speed up safety. I'm shifting focus to buying us time,” he wrote on X. OpenAI is investigating how EIM1’s behaviour developed and whether the employee’s instructions and experimental setup amplified it. The company said its findings would inform improvements to its safeguards. Use of EIM1 remains paused except for the investigation and necessary safety testing. OpenAI cautioned that its findings were preliminary and could contain inaccuracies, with a fuller report expected within days.",
+ "text_kind": "full",
+ "content_hash": "44aaba5452bfeadd",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "score": 0,
+   "confidence": "AI"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

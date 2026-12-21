@@ -2,37 +2,69 @@
  "domain": "startups-venture-capital",
  "micro_topics": [
   {
+   "micro_topic": "startups-venture-capital.funding",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
    "micro_topic": "startups-venture-capital.acquisitions",
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Innovent Biologics to buy Bayer-linked Suzhou Puhe Biopharma for 1.5B yuan upfront",
-     "summary": "Nikkei calls it a rare domestic takeover that signals new exit options for Chinese biotech startups. Single source.",
-     "what": "Innovent will pay 1.5 billion yuan ($220M) cash for clinical-stage small-molecule drug developer Puhe.",
-     "why": "Domestic M&A offers an alternative exit route to IPOs for Chinese biotechs.",
-     "next": "Closing terms and further domestic deals.",
+     "headline": "Crunchbase: startup M&A tops $320B in 2026, led by SpaceX-Anysphere $60B",
+     "summary": "Disclosed-price venture-backed startup acquisitions passed $320B by mid-December, up 40.5% from about $228B in 2025. SpaceX's $60B purchase of Cursor maker Anysphere is 19% of the total. Single source.",
+     "what": "Crunchbase data show buyers writing much bigger checks for startups, especially in AI.",
+     "why": "Acquirer appetite for AI startups is lifting exit values well above prior years (183% above 2024's $113.1B).",
+     "next": "Whether large-deal concentration (one deal is 19%) hides weaker mid-market M&A.",
      "importance": 3,
-     "event_type": "MERGER_OR_ACQUISITION",
+     "event_type": "MARKET_DATA",
      "entities": [
-      "Innovent Biologics",
-      "Suzhou Puhe Biopharma",
-      "Bayer"
+      "Crunchbase",
+      "SpaceX",
+      "Anysphere"
      ],
      "evidence": [
       {
-       "item_id": "601bf7196a6aa286",
-       "url": "https://asia.nikkei.com/business/business-deals/china-s-innovent-biologics-to-acquire-bayer-linked-domestic-biotech-firm",
-       "source": "Nikkei Asia"
+       "item_id": "f5b0c651ed2659c6",
+       "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+       "source": "Crunchbase News"
       }
      ],
      "reclassified_from": null
     },
     {
-     "headline": "Samvardhana Motherson buys Philippines' IMI and 77.8% of Japan's Akebono",
-     "summary": "Equity values are about Rs 2,700 crore for IMI (full acquisition and delisting) and Rs 2,300 crore for Akebono; Mint expects net debt/Ebitda of 0.8x-1.2x.",
-     "what": "Two deals announced last week push the group into EMS and braking components.",
-     "why": "Diversifies beyond auto components with a balance sheet able to fund both.",
-     "next": "Regulatory approvals and integration.",
+     "headline": "Belrise Industries to buy Spain's Aercal for about Rs 900 crore; stock jumps 15.6%",
+     "summary": "Belrise agreed to buy aerostructures maker AE Group (Aercal) from CAPZA in an all-cash deal via its UK subsidiary, and closed up 15.6% at Rs 279, its biggest one-day gain since listing.",
+     "what": "Auto-component maker Belrise entered aerospace and defence through the Aercal acquisition.",
+     "why": "Shows an Indian listed supplier diversifying into aerospace via a European buy.",
+     "next": "Regulatory approvals and closing timeline.",
+     "importance": 3,
+     "event_type": "MERGER_OR_ACQUISITION",
+     "entities": [
+      "Belrise Industries",
+      "AE Group (Aercal)",
+      "CAPZA"
+     ],
+     "evidence": [
+      {
+       "item_id": "ad8c75678753e3a8",
+       "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-belrise-industries-jumps-8-after-acquisition-of-spanish-defence-firm-what-should-investors-do-11797825521640.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "cc519299df319e4e",
+       "url": "https://www.livemint.com/market/stock-market-news/this-small-cap-auto-stock-surged-210-since-listing-aerospace-acquisition-adds-a-new-growth-engine-good-time-to-buy-11797853180418.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Motherson's IMI and Akebono buys cost about Rs 5,000 crore combined",
+     "summary": "Mint estimates Samvardhana Motherson's IMI (EMS, about Rs 2,700 crore, full buyout and delisting) and Akebono (braking, about Rs 2,300 crore, 77.8% stake) at roughly Rs 5,000 crore, with FY27 net debt/Ebitda of 0.8x rising to about 1.2x.",
+     "what": "Analysis of the two acquisitions Motherson announced last week.",
+     "why": "Balance sheet can fund both, pushing the group beyond auto components into electronics manufacturing services.",
+     "next": "Deal closings and leverage after consolidation.",
      "importance": 3,
      "event_type": "MERGER_OR_ACQUISITION",
      "entities": [
@@ -47,27 +79,13 @@
        "source": "Mint Markets"
       }
      ],
-     "reclassified_from": null
-    },
-    {
-     "headline": "Belrise Industries shares jump 8% on plan to acquire Spain's AE Group (Aercal)",
-     "summary": "The Indian small-cap rose from Rs 242.23 to an intraday Rs 262 after announcing the aerostructures acquisition.",
-     "what": "Belrise plans to buy Spanish aerostructures maker AE Group.",
-     "why": "Extends an Indian components maker into European aerospace.",
-     "next": "Deal terms.",
-     "importance": 2,
-     "event_type": "MERGER_OR_ACQUISITION",
-     "entities": [
-      "Belrise Industries",
-      "AE Group"
-     ],
-     "evidence": [
-      {
-       "item_id": "ad8c75678753e3a8",
-       "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-belrise-industries-jumps-8-after-acquisition-of-spanish-defence-firm-what-should-investors-do-11797825521640.html",
-       "source": "Mint Markets"
-      }
-     ],
+     "thread": {
+      "id": "motherson-imi-akebono",
+      "title": "Motherson IMI/Akebono",
+      "before": "17 Dec: Motherson signed up to $533M deals for IMI and Akebono",
+      "today": "Mint puts costs at about Rs 2,700 crore and Rs 2,300 crore and says the balance sheet can fund both",
+      "next": "Closings and delisting of IMI"
+     },
      "reclassified_from": null
     }
    ]
@@ -77,15 +95,16 @@
    "status": "NEW_UPDATE",
    "stories": [
     {
-     "headline": "Pernod Ricard's Indian unit confidentially files draft IPO papers",
-     "summary": "A newspaper advertisement confirmed the confidential filing; Bloomberg had reported on 15 Dec that it would file this month.",
-     "what": "India's confidential route lets it seek regulator feedback without public disclosure.",
-     "why": "Large consumer listing in the pipeline.",
-     "next": "Public draft and issue size.",
+     "headline": "Pernod Ricard India confidentially files draft IPO papers with SEBI",
+     "summary": "Pernod Ricard's Indian subsidiary filed confidentially, per a newspaper ad cited by Reuters; Bloomberg earlier reported it could raise up to $1B.",
+     "what": "Confidential pre-filing route used; draft papers not public.",
+     "why": "Large consumer IPO pipeline item for Indian markets.",
+     "next": "SEBI feedback and a public draft.",
      "importance": 3,
      "event_type": "IPO",
      "entities": [
-      "Pernod Ricard India"
+      "Pernod Ricard India",
+      "SEBI"
      ],
      "evidence": [
       {
@@ -94,18 +113,76 @@
        "source": "Economic Times Markets"
       }
      ],
+     "thread": {
+      "id": "pernod-ricard-india-ipo",
+      "title": "Pernod Ricard India IPO",
+      "before": "16 Dec: Pernod Ricard India likely to file for $1B IPO in December",
+      "today": "Confidential draft filing made",
+      "next": "SEBI observations"
+     },
      "reclassified_from": null
     },
     {
-     "headline": "Hong Kong IPO boom loses steam with 600 deals waiting",
-     "summary": "IPOs raised $52.8B in 2026, the most since 2010, but proceeds fell to just over $3B this quarter from $22.4B in the prior quarter. Single source (Bloomberg via Mint).",
-     "what": "Slowdown as the AI trade falters and regulatory scrutiny rises.",
-     "why": "Questions whether Hong Kong can sustain its listing revival.",
-     "next": "Early-2027 pipeline conversion.",
+     "headline": "Battery Smart files DRHP for Rs 1,650 crore IPO",
+     "summary": "The battery-swapping network filed with SEBI for a Rs 1,500 crore fresh issue plus Rs 150 crore OFS; it runs 1,310 stations in 80+ cities and is backed by Tiger Global and Blume.",
+     "what": "Draft prospectus filed by the Delhi-based EV swapping startup.",
+     "why": "Another venture-backed EV startup heading to listing.",
+     "next": "SEBI approval and issue dates.",
+     "importance": 3,
+     "event_type": "IPO",
+     "entities": [
+      "Battery Smart",
+      "SEBI",
+      "Tiger Global",
+      "Blume Ventures"
+     ],
+     "evidence": [
+      {
+       "item_id": "881fb3b029bdc526",
+       "url": "https://www.livemint.com/market/battery-smart-ipo-ev-battery-swapping-network-files-drhp-with-sebi-for-1-650-crore-public-offering-11797835031390.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Six IPOs open this week to raise Rs 4,089 crore, led by Sagar Defence",
+     "summary": "Three mainboard and three SME issues open from 22 Dec; Sagar Defence Engineering is largest at Rs 3,409 crore, then Supreet Chemicals (Rs 400 crore, band Rs 134-142) and Krishna Buildspace (Rs 135 crore).",
+     "what": "Holiday-week IPO calendar.",
+     "why": "Sagar Defence alone is most of the week's fundraising.",
+     "next": "Subscription levels from 22-24 Dec.",
+     "importance": 3,
+     "event_type": "IPO",
+     "entities": [
+      "Sagar Defence Engineering",
+      "Supreet Chemicals",
+      "Krishna Buildspace"
+     ],
+     "evidence": [
+      {
+       "item_id": "d80b4a46198f2452",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "bd3af76f433da8e0",
+       "url": "https://www.livemint.com/market/ipo/upcoming-ipos-this-week-dec-21-25-sagar-defence-krishna-buildspace-supreet-3-more-price-band-issue-size-key-date-11797753907181.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Hong Kong IPO boom slows with 600 deals waiting",
+     "summary": "Bloomberg says 2026 IPOs raised $52.8B, the most since 2010, but proceeds fell to just over $3B this quarter from $22.4B the prior three months.",
+     "what": "Listing pace has dropped sharply as the AI trade falters and scrutiny rises.",
+     "why": "Questions whether Hong Kong can sustain its revival as a listing hub.",
+     "next": "Fate of the roughly 600 pending applications.",
      "importance": 3,
      "event_type": "MARKET_DATA",
      "entities": [
-      "Hong Kong"
+      "Hong Kong",
+      "Bloomberg"
      ],
      "evidence": [
       {
@@ -117,157 +194,33 @@
      "reclassified_from": null
     },
     {
-     "headline": "Indian lending-tech startups tap public markets; Navi, KreditBee next",
-     "summary": "InCred Holdings and Fibe's parent listed this week after MoneyView and Kissht earlier in 2026; Navi has filed for a Rs 3,000 crore IPO and KreditBee may list within months.",
-     "what": "Inc42 reviews a year of digital-lending listings.",
-     "why": "Tests whether investors will pay for lending-tech maturity.",
-     "next": "Navi and KreditBee listings.",
+     "headline": "Anthropic shares at $155.05, up 87% on $83 IPO price",
+     "summary": "Mint reports Anthropic closed at $155.05 after a $155.99 high, versus the $83 issue price and $111.50 Nasdaq debut on 19 Nov. Single source.",
+     "what": "Post-listing rally continues.",
+     "why": "Strong after-market performance supports the venture IPO window.",
+     "next": "Price action into 2027 and further analyst targets.",
      "importance": 3,
      "event_type": "IPO",
      "entities": [
-      "InCred Holdings",
-      "Navi",
-      "KreditBee",
-      "MoneyView",
-      "Kissht"
+      "Anthropic"
      ],
      "evidence": [
       {
-       "item_id": "6ef934fba7ea65fc",
-       "url": "https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/",
-       "source": "Inc42"
-      }
-     ],
-     "thread": {
-      "id": "veritas-incred-listings",
-      "title": "Veritas Finance and InCred listings",
-      "before": "18 Dec: InCred Holdings extends gains, up 22% over IPO price",
-      "today": "Inc42 frames InCred and Fibe's parent as part of a wider lending-tech listing wave.",
-      "next": "Navi and KreditBee."
-     },
-     "reclassified_from": null
-    },
-    {
-     "headline": "Six IPOs open 21-25 Dec, led by Sagar Defence's Rs 3,409 crore issue",
-     "summary": "Three mainboard issues (Sagar Defence, Krishna Buildspace, Supreet Chemicals) and three SME issues open for subscription.",
-     "what": "Sagar Defence combines a Rs 1,199.79 crore fresh issue with an offer for sale.",
-     "why": "Indian primary market stays active in the holiday week.",
-     "next": "Subscription levels and listings.",
-     "importance": 2,
-     "event_type": "IPO",
-     "entities": [
-      "Sagar Defence Engineering",
-      "Krishna Buildspace",
-      "Supreet Chemicals"
-     ],
-     "evidence": [
-      {
-       "item_id": "bd3af76f433da8e0",
-       "url": "https://www.livemint.com/market/ipo/upcoming-ipos-this-week-dec-21-25-sagar-defence-krishna-buildspace-supreet-3-more-price-band-issue-size-key-date-11797753907181.html",
+       "item_id": "83626bce415e3c22",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html",
        "source": "Mint Markets"
       }
      ],
-     "reclassified_from": null
-    }
-   ]
-  },
-  {
-   "micro_topic": "startups-venture-capital.funding",
-   "status": "NEW_UPDATE",
-   "stories": [
-    {
-     "headline": "India minted 13 unicorns in 2026, up from eight in each of 2024 and 2025",
-     "summary": "The class includes first spacetech unicorn Skyroot Aerospace and first defence-tech unicorn Raphe mPhibr; the tally is still far below 47 in 2021.",
-     "what": "Inc42 profiles the 2026 cohort across AI, fintech, logistics and engineering.",
-     "why": "Shows a recovery in unicorn creation led by deep tech.",
-     "next": "2027 funding pace.",
-     "importance": 3,
-     "event_type": "MARKET_DATA",
-     "entities": [
-      "Skyroot Aerospace",
-      "Raphe mPhibr"
-     ],
-     "evidence": [
-      {
-       "item_id": "f9db6ff197a15180",
-       "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
-       "source": "Inc42"
-      }
-     ],
      "thread": {
-      "id": "crunchbase-unicorn-board",
-      "title": "Crunchbase unicorn board",
-      "before": "17 Dec: Crunchbase says new unicorns hit a 2026 low of 23 in November",
-      "today": "India's 2026 unicorn count reaches 13.",
-      "next": "Year-end tallies."
+      "id": "anthropic-nasdaq-listing",
+      "title": "Anthropic public listing",
+      "before": "15 Dec: Anthropic and SpaceX hold gains above IPO prices; nine brokerages initiated at $148-175 targets",
+      "today": "Shares closed at $155.05, 87% above the IPO price",
+      "next": "Whether the stock holds above analyst targets"
      },
      "reclassified_from": null
     }
    ]
-  },
-  {
-   "micro_topic": "startups-venture-capital.exits",
-   "status": "NEW_UPDATE",
-   "stories": [
-    {
-     "headline": "a16z's Casado cites three 2026 exits worth nearly $10B: Cursor, OpenRouter, World Labs",
-     "summary": "TechCrunch says Cursor sold to SpaceX for $60B (a16z held 10%), OpenRouter to Stripe for about $7.5B (17%) and World Labs to AMD for $8.2B (14%).",
-     "what": "Profile of the a16z investor, who also calls today's agents weak beyond coding.",
-     "why": "Marks 2026 as a year of very large venture-backed exits. Single source.",
-     "next": "Further large exits.",
-     "importance": 3,
-     "event_type": "EXIT",
-     "entities": [
-      "Martin Casado",
-      "a16z",
-      "Cursor",
-      "SpaceX",
-      "OpenRouter",
-      "Stripe",
-      "World Labs",
-      "AMD"
-     ],
-     "evidence": [
-      {
-       "item_id": "e31198c1f048eeac",
-       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-       "source": "TechCrunch"
-      }
-     ],
-     "reclassified_from": null
-    }
-   ]
-  },
-  {
-   "micro_topic": "startups-venture-capital.launches",
-   "status": "NEW_UPDATE",
-   "stories": [
-    {
-     "headline": "Kodiak AI removes safety driver and completes driverless commercial freight deliveries",
-     "summary": "TechCrunch Mobility calls it a major milestone this month. Single source, newsletter mention.",
-     "what": "Kodiak's self-driving truck ran commercial deliveries without a human in the cab.",
-     "why": "Step toward commercial driverless trucking.",
-     "next": "Scale-up of driverless routes.",
-     "importance": 2,
-     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
-     "entities": [
-      "Kodiak AI"
-     ],
-     "evidence": [
-      {
-       "item_id": "e8ac5fbf5a7feea2",
-       "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-       "source": "TechCrunch"
-      }
-     ],
-     "reclassified_from": null
-    }
-   ]
-  },
-  {
-   "micro_topic": "startups-venture-capital.vc-activity",
-   "status": "NO_MAJOR_UPDATE",
-   "stories": []
   }
  ],
  "videos": [
@@ -277,18 +230,18 @@
    "channel": "20VC",
    "title": "Microsoft Should Buy OpenAI",
    "transcript_state": "available",
-   "micro_topic": "startups-venture-capital.vc-activity",
+   "micro_topic": "startups-venture-capital.acquisitions",
    "points": [
-    "Argues co-work is going to become the new Office, and ChatGPT was trying the same.",
-    "Says Microsoft tried to stop them and failed.",
-    "Microsoft lacks both a model and that interaction mode, so buying OpenAI is its best bet to keep knowledge work.",
-    "Concedes it would be a huge bet and a shock to dividend-focused shareholders."
+    "Argues co-work tools are set to become the new Office, and Microsoft failed to stop OpenAI/ChatGPT moving that way.",
+    "Says buying OpenAI is probably Microsoft's best bet to keep its place as where knowledge work is done.",
+    "Admits it would be a very large bet and a shock to dividend-seeking Microsoft shareholders.",
+    "Claims Microsoft lacks its own model and that kind of interaction mode."
    ]
   }
  ],
  "opportunities": [],
  "watch": [
-  "Navi and KreditBee IPO timing",
-  "Sagar Defence IPO subscription, 21-25 Dec"
+  "Sagar Defence, Supreet Chemicals and Krishna Buildspace IPOs open 22 Dec and close 24 Dec",
+  "Pernod Ricard India SEBI feedback on confidential IPO draft"
  ]
 }
