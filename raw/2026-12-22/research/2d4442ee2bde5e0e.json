@@ -1,0 +1,26 @@
+{
+ "id": "2d4442ee2bde5e0e",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.32195",
+ "title": "ParameterWord: A Word-like System for Parametric Documents",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-22T05:00:00+00:00",
+ "fetched_at": "2026-12-22T13:30:23+00:00",
+ "summary": "arXiv:2612.32195v1 Announce Type: new Abstract: With advances in document parameterization, parametric knowledge offers new possibilities for knowledge-model interaction. Yet, maintaining parametric documents across revisions remains underexplored, raising an important and key question: can we organize, edit, and manage parameterized knowledge just as we would with Word documents? To this end, we propose Parametric Word (ParameterWord), an interactive word-like system for parametric documents comprising three core components: (i) PW-Document organizes documents into global and local text blocks and schedules their compiled parameter blocks through Adaptive Rank Block Scheduling (ARBS) for selective access and local updates, enabling Word-like operations on parametric documents. (ii) PW-Compiler compiles these text blocks and their revisions into parameter blocks, supporting different knowledge representations (LoRA and KV) and compilation methods (gradient optimization and hypernetwork",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 19 Dec 2026]\nTitle:ParameterWord: A Word-like System for Parametric Documents\nView PDF HTML (experimental)\n            Abstract:With advances in document parameterization, parametric knowledge offers new possibilities for knowledge-model interaction. Yet, maintaining parametric documents across revisions remains underexplored, raising an important and key question: can we organize, edit, and manage parameterized knowledge just as we would with Word documents? To this end, we propose Parametric Word (ParameterWord), an interactive word-like system for parametric documents comprising three core components: (i) PW-Document organizes documents into global and local text blocks and schedules their compiled parameter blocks through Adaptive Rank Block Scheduling (ARBS) for selective access and local updates, enabling Word-like operations on parametric documents. (ii) PW-Compiler compiles these text blocks and their revisions into parameter blocks, supporting different knowledge representations (LoRA and KV) and compilation methods (gradient optimization and hypernetwork generation). (iii) PW-Studio provides an interface for users to directly edit, query, and manage parametric documents. We construct a parametric document operation dataset comprising 190 documents, 1,195 edit events, and 8,365 probes. Across 380 sampled edit events, all locally optimized compiler variants achieve 100% supervised target write accuracy and 64.34%-90.26% lifecycle operations accuracy. Activating the correct knowledge blocks yields 95.83%-100% accuracy on unseen paraphrases, demonstrating the feasibility of ParameterWord and opening new possibilities for interacting with model-side knowledge as editable documents.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "ece17db88ffc02f3",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": "research.preprints",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

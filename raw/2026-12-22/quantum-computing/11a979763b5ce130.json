@@ -1,0 +1,26 @@
+{
+ "id": "11a979763b5ce130",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.31398",
+ "title": "Multiplexed State Preparation by CORDIC Arithmetic for the Periodic Poisson Isometry",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-22T05:00:00+00:00",
+ "fetched_at": "2026-12-22T13:30:23+00:00",
+ "summary": "arXiv:2612.31398v1 Announce Type: new Abstract: In a quantum linear solver for a two-dimensional periodic Poisson problem on an $N \\times N$ mesh of bilinear elements, preconditioned by the Laplacian, the preconditioned operator is block-encoded through a matrix $\\mat V$. Under the Fourier transform, $\\mat V$ is block diagonal, with one unit vector of length $8$ per wavenumber, given in closed form by trigonometric functions of the wavenumber. To block-encode $\\mat V$, we therefore need a multiplexed state preparation: a circuit that prepares this vector for all $N^2$ wavenumbers at once. In the two standard constructions of such a circuit, a multiplexor with $3N^2$ rotations and a lookup in a quantum read-only memory (QROM) with $O(N\\sqrt b)$ Toffoli gates for $b$-bit angles, the angles are tabulated classically, and the cost grows with $N$. In this paper, we give a circuit that computes the vector from the bits of the wavenumber instead of from a table. The circuit works in fixed-poi",
+ "text": "Quantum Physics\n  [Submitted on 2 Nov 2026]\nTitle:Multiplexed State Preparation by CORDIC Arithmetic for the Periodic Poisson Isometry\nView PDF HTML (experimental)\n            Abstract:In a quantum linear solver for a two-dimensional periodic Poisson problem on an $N \\times N$ mesh of bilinear elements, preconditioned by the Laplacian, the preconditioned operator is block-encoded through a matrix $\\mat V$. Under the Fourier transform, $\\mat V$ is block diagonal, with one unit vector of length $8$ per wavenumber, given in closed form by trigonometric functions of the wavenumber. To block-encode $\\mat V$, we therefore need a multiplexed state preparation: a circuit that prepares this vector for all $N^2$ wavenumbers at once. In the two standard constructions of such a circuit, a multiplexor with $3N^2$ rotations and a lookup in a quantum read-only memory (QROM) with $O(N\\sqrt b)$ Toffoli gates for $b$-bit angles, the angles are tabulated classically, and the cost grows with $N$.\nIn this paper, we give a circuit that computes the vector from the bits of the wavenumber instead of from a table. The circuit works in fixed-point arithmetic, in which each real number is represented by an integer $Z$ in a register and read as $Z/2^F$, so that the gate count depends only on the number $F$ of fractional bits, which is chosen for the required accuracy. In Part 1, the entries of the vector are computed as such integers with CORDIC rotation mode, which needs only shifts and additions. In Part 2, these integers are converted into amplitudes with two CORDIC vectorings, whose decision bits control the rotations directly, so that no division, square root, or angle register is needed. At $N = 32$ and $F = 32$, the circuit uses $23{,}089$ Toffoli gates and $65$ controlled rotations, with a measured error of $9.0 \\times 10^{-9}$. In every case we simulate, the error is at most $6N\\,2^{-F}$, and we prove that it is at most a constant times $F N\\,2^{-F}$.\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "8e80c1ea23180caa",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

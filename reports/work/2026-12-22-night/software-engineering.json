@@ -1,0 +1,411 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.sdks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OX Security: official Milvus Python SDK shipped a credential stealer",
+     "summary": "OX Security reports the official Milvus Python SDK, with 3.3M monthly downloads, shipped a credential stealer. Single source; a web search found no independent confirmation.",
+     "what": "Supply-chain compromise claim against an official SDK.",
+     "why": "Heavy downloads make exposure large.",
+     "next": "Maintainer advisory and version details.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Milvus",
+      "OX Security"
+     ],
+     "evidence": [
+      {
+       "item_id": "5f0b2c15dbebdc23",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdEtkOWFyMmtmTUNfN2czSU4wUDhEaWhfNVM2cDAxU1VXQ1pMc185dk94V2JTc0hGSkNFWmp5WkxOVGlnbHBqVFBWQ0ZsQkl0VGRsaGdpUVhwWTg3UTBKN1BMNVFTdVZwR29xekpnNDRGcklmRFd4TWRSVUF1UDJwdzBZbTFBZmN1ZGhMZVlYcEVfTGZPd0ZqVk03UVNqbTlCWkdfRzRlalIxMERsSHpSTGNlVUQ3Y2ctd2M2Z3ZwQU1ZeTN3NkV1eE5FM0FaQ0luWUxtZHBFaUJsajRrdHVqcjUwRQ?oc=5",
+       "source": "OX Security"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic open-sources Rattle, a Rust-like language for verified AI code",
+     "summary": "Rattle is a dependently typed, Rust-like research preview (Apache 2.0) that proves code correct down to machine code; coverage dates release to 17 Dec and flags it as not production-ready.",
+     "what": "Open-source release with Fireship and Digg coverage.",
+     "why": "Tests formal verification as a check on AI-written code.",
+     "next": "Whether the front end gains defined semantics.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Anthropic",
+      "Rattle"
+     ],
+     "evidence": [
+      {
+       "item_id": "32e386a0857782d9",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9PT1lHdngzcFU3NmNFWHFzdzM3V2xvRFBGVTZZc1BheHBBZ2Y2djF3TnJvQUhxOWxLcUI5alZYdWd0dw?oc=5",
+       "source": "Digg"
+      },
+      {
+       "item_id": "yt-04MpTEsSTHE",
+       "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+       "source": "Fireship"
+      },
+      {
+       "item_id": "web-9362135b87d5",
+       "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+       "source": "The New Stack"
+      },
+      {
+       "item_id": "web-1b5802ffcb88",
+       "url": "https://analyticsindiamag.com/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
+       "source": "Analytics India Magazine"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI Voyager preview reaches AWS; GPT-Ada appears in GitHub Copilot",
+     "summary": "AWS opened a gated preview of OpenAI's Voyager program, and a report describes how to get GPT-Ada in Copilot.",
+     "what": "Voyager gated preview on AWS; Copilot access guide.",
+     "why": "Developers get early frontier access.",
+     "next": "Wider availability.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "OpenAI",
+      "AWS",
+      "GitHub Copilot"
+     ],
+     "evidence": [
+      {
+       "item_id": "919b6a51973662e6",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "de1287a01970c416",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41QUZDU1BYaUhQRlY1eWprT3RXNi0tSUx5Qk5tTWZ1ZTlaN2k3emdMejJ5MGxhclB5LUVFb2xCbFpZdzRvOE5EYXNiVDQ3UDMyNjh4OE9hX1QtVHJjWk5SRkJfV2hJVnNkZUV4cDYtMlc?oc=5",
+       "source": "عرب هاردوير"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google Antigravity mobile app needs Android 14+ or iOS 26",
+     "summary": "Report on minimum OS requirements for the Antigravity mobile app.",
+     "what": "Requirements published.",
+     "why": "Signals a mobile Antigravity release.",
+     "next": "Launch.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "2dafb45c9f4c2e35",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQi1aSlRSaDVVSER0WlJMQ0RLVkE4a3NRMkpHZEZvQW1ZZEtrZEw2V284dVlTRnFMeDMxOWdPbnR6eDNmVzFQVVRFV3RzcW5JZWprLXY1Nlp6VzN5M3h3RmVyaEtJWDlQeHhfdmE0MDdmNldFVDl4UHN1X0JZY1ZDTWdRdXRFZ1NpSGc?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.frontend",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Chrome 157 ships HTML-in-Canvas by default",
+     "summary": "After about two years of experiments, the API lets live interactive HTML render inside 2D, WebGL and WebGPU canvas.",
+     "what": "On by default in Chrome 157.",
+     "why": "Easier rich UI in canvas apps.",
+     "next": "Other browsers.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Chrome"
+     ],
+     "evidence": [
+      {
+       "item_id": "04ebfac310be01cd",
+       "url": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      },
+      {
+       "item_id": "00d7fb398cf276b2",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2p3eXk5Q0dRR0sxdXBpaFlsNk4xTkZqRlJmZkRoaHR5eU5tQkVMTlpHMkV3Rl80aXZ6YXl0SHlIM3VmSEdzVUdNanVuQld3dms1YlhOa3dudTIydk4xb2lYYS1XV3Z2RWhUVlI1UVFyV2pxUVg1ME5WenVKd2NwSUMteWpHZ3A5NW9Z?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft ties Ivanti credential abuse to suspected AI-assisted Storm-3429",
+     "summary": "Per The Hacker News, Microsoft says the campaign has targeted Ivanti service principals in Entra ID tenants since 19 Dec. Single source; no web confirmation.",
+     "what": "Microsoft disclosure reported on Monday.",
+     "why": "Service principals are a growing attack path.",
+     "next": "Microsoft guidance.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Microsoft",
+      "Ivanti",
+      "Storm-3429"
+     ],
+     "evidence": [
+      {
+       "item_id": "03e08597edede43f",
+       "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.devops",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "runc fixes volume race letting containers touch host files",
+     "summary": "A newsletter reports a runc fix for a race that lets a container read and write host files. Single source.",
+     "what": "runc patch.",
+     "why": "Container escape risk.",
+     "next": "Patch uptake.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "runc"
+     ],
+     "evidence": [
+      {
+       "item_id": "4ce0b3d998aeccf9",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWVpYk4yXzJhaUFJNkVGWFFEUWUtYmF5bUlDNHBzZ2NsQkhtZkZjUmFpbkxNMlhiYkNjN3NXZ2NvcEloWl80TWVZTjdGbVVtX0paOVB0Uk5xUnk2bHlJblRlZXJ4TXhLakJ2ZEdZYUtyWExXUUdxckN4cVZXSDlwRUhqQ3lXNlFmVkNXTWptanUxdnk5bG9zallZUktuTHBGc2c?oc=5",
+       "source": "Buttondown"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "1Password breach shows fake coding interviews as attack route",
+     "summary": "Dark Reading says a fake live coding challenge let attackers jump from a developer's personal device to the corporate network.",
+     "what": "Case study of fake-interview attacks.",
+     "why": "Complements the FBI TraderTraitor warning.",
+     "next": "More targeting of developers.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "1Password"
+     ],
+     "evidence": [
+      {
+       "item_id": "57929a11fdf47598",
+       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US charges two French nationals over ShinyHunters and BreachForums",
+     "summary": "DOJ charged two 23-year-olds with running the extortion group and the BreachForums forum.",
+     "what": "Charges announced.",
+     "why": "Hits a major data-leak marketplace.",
+     "next": "Extradition.",
+     "importance": 3,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "ShinyHunters",
+      "BreachForums",
+      "DOJ"
+     ],
+     "evidence": [
+      {
+       "item_id": "9cf35704c6e8993b",
+       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Git 2.98.0 released with 83 first-time contributors",
+     "summary": "Release includes a squash subcommand among notable changes, from 161 contributors.",
+     "what": "Git 2.98.0 shipped.",
+     "why": "Routine but widely used tool.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Git"
+     ],
+     "evidence": [
+      {
+       "item_id": "4c1b0ada7afdfd6d",
+       "url": "https://lwn.net/Articles/1115628/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.open-source-releases"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.architecture",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Commentary: architecture still matters when AI writes the code",
+     "summary": "An essay and an InfoQ podcast argue design standards remain needed to curb drift.",
+     "what": "Two discussion pieces.",
+     "why": "Design bar moves up an abstraction level.",
+     "next": "Practice changes.",
+     "importance": 2,
+     "event_type": "OPINION_OR_ANALYSIS",
+     "entities": [
+      "InfoQ"
+     ],
+     "evidence": [
+      {
+       "item_id": "2da866786568ae79",
+       "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "a3ed9e2a968bc6b0",
+       "url": "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Honeycomb moves query compute to Lambda Managed Instances",
+     "summary": "InfoQ recounts Honeycomb shifting most query compute from Lambda to Lambda Managed Instances on EC2.",
+     "what": "Case study.",
+     "why": "Real-world Lambda cost/perf tradeoff.",
+     "next": "More migrations.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Honeycomb",
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "d10eaaf74b610d21",
+       "url": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.backend",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Amazon SQS raises message attributes limit from 10 to 100",
+     "summary": "SQS now allows up to 100 attributes per message.",
+     "what": "AWS update.",
+     "why": "Richer metadata.",
+     "next": "None.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS",
+      "Amazon SQS"
+     ],
+     "evidence": [
+      {
+       "item_id": "7c713bc97a0e6ecc",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-04MpTEsSTHE",
+   "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+   "channel": "Fireship",
+   "title": "Did Anthropic just kill Rust?",
+   "transcript_state": "unavailable",
+   "micro_topic": "software-engineering.programming-languages",
+   "points": [
+    "Fireship: Anthropic open-sourced Rattle, a Rust-like language for AI agents",
+    "It refuses to build code until it is proven correct",
+    "Asks whether it is actually good (from description; transcript unavailable)"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Milvus SDK advisory confirming or denying the credential stealer",
+  "Microsoft Storm-3429 guidance for Ivanti integrations"
+ ]
+}

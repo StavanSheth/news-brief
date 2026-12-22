@@ -1,0 +1,35 @@
+{
+ "id": "a975261c6ae60f38",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+ "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-22T11:11:31+00:00",
+ "fetched_at": "2026-12-22T13:30:23+00:00",
+ "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+ "text": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region.\nAfter Ivanti implemented earlier restrictions (including VPN/service lockouts and access limits) to contain the attack first detected on Thursday, the malicious activity spread to other environments around December 20, prompting the company to take all ITSM cloud landscapes offline on December 21.\n\"Beginning on December 20, Ivanti began observing activity in additional environments which included suspicious login activity initially originating from Hong Kong, China and Singapore, however we believe the threat actor may pivot to using additional regions. As a result, Ivanti has suspended all service to ITSM cloud environments as our security investigation continues,\" it said.\n\"We are only aware of a handful of customers whose data may have been impacted, and we have been in contact with these customers. Currently, we are not aware of any other customer data being impacted. If we determine that additional customer data was affected, we will notify impacted customers directly in line with Ivanti's contractual and legal obligations.\"\nThe company says the attackers used AI tools like the ARTEX penetration testing framework to abuse legitimate ITSM functionality.\nThe incident is isolated to the ITSM service, which Ivanti says is hosted in its own cloud environment. Additionally, the company said that the ITSM codebase is not shared with other Ivanti products, and the CI/CD environments and source code for Ivanti products are isolated from one another.\nIvanti advised customers to suspend Anonymous User functionality to secure their ITSM environment and shared indicators of compromise (IOCs) to help security teams detect and contain potential malicious activity.\n\"We are working to restore functionality as quickly as possible. We do not yet have an estimated time for restoration, and we do not want to give you a date we cannot stand behind,\" Ivanti added. \"The teams are and have been working continuously to resolve the security incident, and we will continue to share information as it is available.\"\nWhile Ivanti believes no zero-day exploit was involved in the incident, it patched a maximum-severity ITSM flaw earlier this month that can be exploited to gain remote code execution on vulnerable systems.\nStolen secrets used in Entra ID attacks\nIvanti customers have also reported that threat actors used stolen client secrets to authenticate to Microsoft Entra ID tenants, search victims' mailboxes, and establish persistence.\nMicrosoft has linked this campaign to a threat group it tracks as Storm-3429, confirming the Ivanti customer reports and that the attackers used an agentic offensive framework (AOF) to automate the attack.\n\"Since December 19, Microsoft has detected a campaign targeting Ivanti's service principals and application integrations normally created under Microsoft Entra ID tenants,\" Microsoft said. \"Tracked as Storm-3429, the activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access.\"\nThis follows a warning from the US Cybersecurity and Infrastructure Security Agency (CISA) earlier this month about threat actors using AI tools to target federal agencies.\nIn a November FLASH advisory, the FBI also warned that malicious actors are using the ARTEX AI-powered penetration testing framework to automate cyberattacks against organizations worldwide.\nSimilar advisories and reports from the United Kingdom National Cyber Security Centre's (NCSC-UK), the Canadian Centre for Cyber Security (Cyber Centre), the Google Threat Intelligence Group, and Microsoft also warned of a surge of AI-enabled cyberattacks in recent months.\nBreaches at the Central Intelligence Agency (CIA), the Office of the Director of National Intelligence (ODNI), and the National Geospatial-Intelligence Agency, and more recently at the US Justice Department, were also linked to ARTEX-powered cyberattacks.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "e62775be7f45e273",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 8,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.threat-actors",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US",
+  "GB"
+ ]
+}

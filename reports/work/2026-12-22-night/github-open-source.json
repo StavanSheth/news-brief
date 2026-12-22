@@ -1,0 +1,368 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Git 2.98 ships after deliberate version jump, signalling Git 3.0 in 2027",
+     "summary": "Git 2.98 has 707 non-merge commits from 161 contributors (83 first-time), adds a `git history squash` subcommand, faster pushes into large repos and new connectivity-check modes; the jump from 2.56.1 is intentional.",
+     "what": "Junio Hamano announced the release; GitHub's blog and LWN both cover it.",
+     "why": "Marks the run-up to Git 3.0.",
+     "next": "Git 3.0 expected in 2027.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Git",
+      "Junio Hamano",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "48857fa8de9b8c02",
+       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+       "source": "GitHub Blog"
+      },
+      {
+       "item_id": "4c1b0ada7afdfd6d",
+       "url": "https://lwn.net/Articles/1115628/",
+       "source": "LWN.net"
+      },
+      {
+       "item_id": "1e4b3eee58bd74d6",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4NTBDcFN2Z1BCN3BDVS1hZnJrYzE0RmJ4bVc5bG9sZXFKM3RjcGdFXy1QT3FjWXVudVlIc2l2RTBIcmk3Q3lEbTd3WG16Z0czb01SU0pmMUdGYzFOWEh4cVpVd1JIUWhFTTBWVlYwOG9URVA1MHpWNUZyVFQ?oc=5",
+       "source": "NeoTeo"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "TechCrunch reports Anthropic Sonnet and Opus 5.6 with '3D build' artifacts",
+     "summary": "Single source: TechCrunch says Monday's 5.6 update keeps pricing and adds safeguards; a web search found no official confirmation.",
+     "what": "Reported model update with 3D modelling capability.",
+     "why": "Would be a major model release if confirmed.",
+     "next": "Look for an Anthropic announcement.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "6838d88b404768ba",
+       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Apple ships macOS 27.3.1 and iOS 27.3.1 security fixes, one exploited in targeted attacks",
+     "summary": "Apple's macOS 27.3.1 notes (21 Dec) include a boringssl fix; SSBCrack says iOS 27.3.1 patches a flaw exploited in targeted attacks.",
+     "what": "Security updates released 21-22 December.",
+     "why": "Actively exploited flaw per secondary report.",
+     "next": "Apply updates.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "Apple"
+     ],
+     "evidence": [
+      {
+       "item_id": "713f7e188f17eb3e",
+       "url": "https://support.apple.com/en-us/150285",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "299efdfa4889db60",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlCNk5Nak01SHZINl9lZGk3aVhDUFZlQ3UzcEFGcnJtN3ZMQzFTdUlfWlFkak9oemcyTmhEQ1p2TFptdTVmZkJ1Q3BaUmRsam9JR3pIV2M1Z0U3cVdIREtyNXBvVGUyOVVMSHZqQjJRbWpzb0xuRm03SEJVdnMxOEx0OVFnenp5NFI2UnhnNUhqVk51MDNidm9WQnBrVXpUTlRnVWpFOVM?oc=5",
+       "source": "SSBCrack"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Meta releases open 30B Muse Glimmer 1.5; AOMedia opens AV2 encoder for testing",
+     "summary": "Technology Org reports Meta's open 30B model for local agents; mediasat reports AOMedia's test version of an open-source AV2 encoder.",
+     "what": "Two open-source releases, both continuing items from 21 Dec.",
+     "why": "Open model and codec options widen.",
+     "next": "Community benchmarks.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Meta",
+      "AOMedia"
+     ],
+     "evidence": [
+      {
+       "item_id": "3a717c2c4bddb093",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTk1rWVhLV1pwT1hxTm15Rk5VN2I3MTVmM05ZTnliaGdKazNlakI4N1ozWTN2VEpNakVsckRrUElqWmhZTUEtbW04VUZidW92SjkxNzRiMzRiLVBBLUJwTnp4WkNyQzUwcndKN2VtVTB5dXZ4TTVJWDh1bUpDc2pvcDJjTkdxOVNMOWJIRDFoelo5bFlKeDVPbm1jYW0?oc=5",
+       "source": "Technology Org"
+      },
+      {
+       "item_id": "6849e0ee270fe885",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWmFOb0tzeU16STVRX05tdHlPT3JHYlBua2pXMlhLVllETmNzbmdYMDBUU29xMFY4ZmNVNFdrZ2RIT1VKZ1NBNU4wcVlkdEFSVVNXMXpLV3hDQ1pZTDYyWDFxQzkwSzFHN1h6MnZFcDNWNmctaFlEYnNyX3ZYZDI1dVVyY0ZONkdndjFKUWFHTkZ3ZjFzaDQxSA?oc=5",
+       "source": "mediasat.info"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Unmerged PRs ran attacker code in Gemini CLI, tRPC builds; second wave follows",
+     "summary": "SafeDep and StepSecurity say account massimotest2028 opened and closed 20 PRs across 11 repos, running code in CI; Gemini CLI's test API key was exposed, no stolen secret confirmed. CSO Online now also covers it.",
+     "what": "A near-identical second wave followed on Sunday.",
+     "why": "Shows CI exposure without any merge.",
+     "next": "Confirmation of any secret misuse; workflow hardening.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Gemini CLI",
+      "tRPC",
+      "SafeDep",
+      "StepSecurity"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf4cbc5b8cc44b00",
+       "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "32a535963a720e8b",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRGtLLTBzNUZkaW1BNlZ2eWZCZExNeENCdkdvUVFkUnpPQnEtWVpLY01Sek11OGMwVl9tYXFRaUNsMkF0SDZuRFJKZkZVNjN2YnZBWEpQcS0yWUFsS2JxNmFZc0VOd0VoMUViQ2kzRVc4cXZRNDA3aTU1ZnZjd0Q2Vm9XX0ZKOHlYOU9Jb242cWJpZi1FVjdHQ2VKRU5oOHRJYkZwa2g0RFdiaGZYNmJRN1BRaXJORlBUTEVWbQ?oc=5",
+       "source": "CSO Online"
+      }
+     ],
+     "thread": {
+      "id": "gemini-cli-unmerged-prs",
+      "title": "Unmerged PR CI attacks",
+      "before": "21 Dec: Unmerged pull requests ran attacker code in Gemini CLI, tRPC and other builds",
+      "today": "CSO Online corroborates; wave two reported",
+      "next": "Secret misuse confirmation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "GitHub staff share the Copilot skills they use daily; Inboxctl goes open source",
+     "summary": "GitHub's blog shows five employees' SKILL.md-based Copilot skills; separately a developer open-sourced Inboxctl after selling zero licences.",
+     "what": "Product guidance and a small project release.",
+     "why": "Shows agent skills practice.",
+     "next": "n/a",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "GitHub",
+      "Copilot",
+      "Inboxctl"
+     ],
+     "evidence": [
+      {
+       "item_id": "7b4968b29b556a7c",
+       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+       "source": "GitHub Blog"
+      },
+      {
+       "item_id": "d91850ef58e028f1",
+       "url": "https://xlii.space/eng/little-gift-inboxctl/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.agent-frameworks",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "OpenHands joins micro1 as open-source agents team",
+     "summary": "Headline-only report from remio; single source, no details.",
+     "what": "OpenHands reportedly joins micro1.",
+     "why": "Possible change of home for a major open-source coding agent.",
+     "next": "Details from either party.",
+     "importance": 2,
+     "event_type": "ACQUISITION_OR_PARTNERSHIP",
+     "entities": [
+      "OpenHands",
+      "micro1"
+     ],
+     "evidence": [
+      {
+       "item_id": "afdc3356ee2a6e25",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXVNZlVJMW5sWTRpejFZek9SZ1VXQjJSSDJnVlJtMXlUZGs3M3R1X21BSGpYbWtYRkNQWnJKRzg5Sl91MHR2Yk9VV3pwa1pRUE9ERjItSXZKYVA4aU52Z3ItR0pXQVhZd2RiRUREZ2N2NkZfUWlfQ3hoY0RlZ2VWNU9HX3Y2QQ?oc=5",
+       "source": "remio"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Assay: gated agents tune LLM inference throughput; kernel win cut throughput 55%",
+     "summary": "arXiv paper reports a kernel 1.10x faster in harness cut end-to-end serving throughput 55% by making the driver reserve 3 GiB of KV-cache memory.",
+     "what": "Assay system gates agent-proposed optimizations by end-to-end tests.",
+     "why": "Cautions against benchmarking kernels in isolation.",
+     "next": "Code release and replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Assay"
+     ],
+     "evidence": [
+      {
+       "item_id": "6702192040dd7f32",
+       "url": "https://arxiv.org/abs/2612.31832",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AutoInference launches Canadian inference service TokCAN; LiveKit opens decision models",
+     "summary": "Unite.AI reports TokCAN; remio reports LiveKit opening decision models via Inference. Headline-level.",
+     "what": "Two inference product launches.",
+     "why": "More hosted inference options.",
+     "next": "Details and pricing.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AutoInference",
+      "LiveKit"
+     ],
+     "evidence": [
+      {
+       "item_id": "291d2e8f3ad36cea",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHT2FvNkdGYnBJQktTQmZucjUwYl9GUy1OcVJYbUJMb2RWLXlScFRvSlRGTDBfclp6ZE1CbHRybTRpNE5IUl9sb3ktUjIxeXJVQUFKdUxtRDhKTDQtb2dYbmJ0NWk3RlVRMG5JRUYxOERKUQ?oc=5",
+       "source": "Unite.AI"
+      },
+      {
+       "item_id": "0595237cccaf243c",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTXFWYmJHNzdDOVJlQWxOSi03VHZVYnJhcVIzNU9MTzFsM2V5RWVlcTJubDZoWFFSYkpGbHoxV1NHQl9EUXVBT0JyQ1RsUTRkVXJkYlJlTDZpanNkN1BCSjhORXFkN2hVYVdGSm94VHJKNExIbUxqTFJBNjNVcUt2bzctRQ?oc=5",
+       "source": "remio"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Stuttometer open-source tool diagnoses why PC games stutter",
+     "summary": "VideoCardz reports the open-source Stuttometer; headline-level, single source.",
+     "what": "New diagnostic tool.",
+     "why": "Niche developer/gamer tooling.",
+     "next": "Repository details.",
+     "importance": 1,
+     "event_type": "OPEN_SOURCE_PROJECT",
+     "entities": [
+      "Stuttometer"
+     ],
+     "evidence": [
+      {
+       "item_id": "319ffe871184219a",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVprMnAzdk13SkxZTHVkX240c2pTVWhpck9paWRNLW81M1JaTkp1eVA1QXNvOU15N1psc2JTVUhqeElYTTN4Y1d4RUMxZjlyRnhUNjJKa1BXTWFSdFFNbmdTdWhWNjBPWnV3UUJqWlN3Ml92UXhiRkdWZ1psdFJKQ2ZYZlE1SVdsV3BzLVFMbXBka2hTb0hOOHJ2ZkN1X2s?oc=5",
+       "source": "VideoCardz.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Zotero 11 adds multiple windows, library tabs and faster search",
+     "summary": "Zotero 11 adds multiple main windows and library tabs, a smarter search bar and automatic page numbers when citing, and uses less memory.",
+     "what": "Release announced on Zotero's blog.",
+     "why": "Major version of a widely used open-source reference manager.",
+     "next": "User feedback.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Zotero"
+     ],
+     "evidence": [
+      {
+       "item_id": "aea970fb6594ecd4",
+       "url": "https://www.zotero.org/blog/zotero-11/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.adoption",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.model-tooling",
+   "status": "NO_RELEVANT_CONTENT",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.high-impact-projects",
+   "status": "NO_RELEVANT_CONTENT",
+   "stories": []
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NO_RELEVANT_CONTENT",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-V2didSQ2Leo",
+   "url": "https://www.youtube.com/watch?v=V2didSQ2Leo",
+   "channel": "GitHub",
+   "title": "How GitHub solves the speed vs. accuracy problem in secret detection",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Description: GitHub Secret Protection's AI-powered scanning extends to push protection, blocking unstructured credentials before they land in a repo.",
+    "Also brought to GitHub Enterprise Server, running fully on-premises with no hosted LLM.",
+    "Presented by Erin Havens at GitHub Universe 2026; transcript unavailable, points from description."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Anthropic confirmation of Sonnet/Opus 5.6",
+  "Gemini CLI unmerged-PR incident follow-up"
+ ]
+}

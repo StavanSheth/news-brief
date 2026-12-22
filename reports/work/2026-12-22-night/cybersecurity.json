@@ -1,0 +1,473 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Apple patches MobileBackup zero-day exploited in targeted iOS attacks",
+     "summary": "Apple fixed CVE-2026-145459, an SQL injection in MobileBackup, exploited in 'extremely sophisticated' attacks; found by Maddie Stone of OpenAI and Bill Marczak of Citizen Lab.",
+     "what": "Security updates released for iPhone and iPad.",
+     "why": "Zero-day used in targeted attacks; reported by multiple outlets.",
+     "next": "Which Apple OS versions and spyware actors.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Apple",
+      "Maddie Stone",
+      "Bill Marczak"
+     ],
+     "evidence": [
+      {
+       "item_id": "274032c4af2c78e3",
+       "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Hong Kong regulator orders brokers to patch IIS by Thursday",
+     "summary": "SFC told firms to patch by Thursday after unauthorised trades in Global Strategic Group on 17 Dec; hackers may have exploited a Microsoft IIS flaw. Single source (Bloomberg via Mint).",
+     "what": "Circulars sent Monday night.",
+     "why": "Regulator-driven patching deadline after market manipulation.",
+     "next": "Whether more brokers are implicated.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "SFC",
+      "Microsoft IIS"
+     ],
+     "evidence": [
+      {
+       "item_id": "8e62675d95df58f5",
+       "url": "https://www.livemint.com/market/hong-kong-orders-brokers-to-patch-defenses-after-suspected-hacks-11797909995799.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "OpenWrt 25.12.7 fixes root RCE in uHTTPd",
+     "summary": "Release fixes unauthenticated command execution as root via the uHTTPd web server for anyone reaching the web interface; WAN blocked by default. Single source.",
+     "what": "Update strongly recommended.",
+     "why": "Router firmware widely deployed.",
+     "next": "Exploit reports.",
+     "importance": 3,
+     "event_type": "PATCH_RELEASE",
+     "entities": [
+      "OpenWrt"
+     ],
+     "evidence": [
+      {
+       "item_id": "6dc9b7e92f2c48a5",
+       "url": "https://lwn.net/Articles/1115634/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Keycloak auth-bypass CVE-2026-127227 reportedly exploited",
+     "summary": "BleepingComputer repeats reports of exploitation for account takeover; earlier editions found no vendor or CISA confirmation. Single source.",
+     "what": "Continues from 21 Dec reporting.",
+     "why": "Identity provider takeover.",
+     "next": "CISA listing or vendor confirmation.",
+     "importance": 2,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Keycloak"
+     ],
+     "evidence": [
+      {
+       "item_id": "3caf7667a0108ef4",
+       "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ASD blames offshore criminals, not states, for Australian attack wave",
+     "summary": "ASD chief Abigail Bradshaw said well-resourced offshore criminals were behind the attacks and not a deliberate strategy against Australia; Woolworths estimates over US$100M lost and Albanese chaired an emergency leaders' meeting.",
+     "what": "Statement made Tuesday; Queensland Health also reported 28,965 people and 6,841 businesses notified of a breach on Maple platform; attacks up 70% on 2025.",
+     "why": "Attribution and scale of the largest national incident wave.",
+     "next": "Second wave warning and national cabinet measures.",
+     "importance": 4,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "ASD",
+      "Abigail Bradshaw",
+      "Woolworths",
+      "Queensland Health"
+     ],
+     "evidence": [
+      {
+       "item_id": "7f58a4c91d22a060",
+       "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "2ba54860c300c72a",
+       "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "c12a3caadd7a97dd",
+       "url": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "07d1551736de0193",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-warns-second-wave-of-cyberattacks-could-be-coming/articleshow/136937788.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "5acfcb63aa094ee9",
+       "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australian cyberattack wave",
+      "before": "21 Dec: Home Affairs hit as attack wave passes 60 businesses",
+      "today": "ASD attributes the wave to offshore criminals; Queensland Health breach affects about 30,000",
+      "next": "Further waves and national cabinet actions"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "US indicts two ShinyHunters members over BreachForums; leader faces murder-for-hire case",
+     "summary": "DOJ charged French nationals Adel Zohair El Mainy and Rafael Lenoir with conspiracy and wire-fraud conspiracy; in a Dutch court the alleged leader is accused of plotting to kill one of them and a Google researcher.",
+     "what": "Indictment unsealed; defendants arrested in France in 2025.",
+     "why": "Major law-enforcement action against a prolific extortion group.",
+     "next": "Extradition and trial dates.",
+     "importance": 4,
+     "event_type": "LAW_ENFORCEMENT",
+     "entities": [
+      "ShinyHunters",
+      "BreachForums",
+      "DOJ"
+     ],
+     "evidence": [
+      {
+       "item_id": "9cf35704c6e8993b",
+       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "b5adacb2321c57a3",
+       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+       "source": "Krebs on Security"
+      },
+      {
+       "item_id": "f3907eeeace10f94",
+       "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+       "source": "Wired"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ivanti takes all ITSM cloud environments offline after AI-assisted attack",
+     "summary": "Ivanti suspended all ITSM cloud landscapes on 21 Dec after an AI-powered attack that began in its Washington region; SecurityWeek says attackers reached stored customer credentials and Ivanti told customers to rotate integration credentials.",
+     "what": "Attack first detected Thursday and spread to other environments around 20 Dec.",
+     "why": "Supplier compromise could cascade into customers' Microsoft 365 tenants.",
+     "next": "Restoration time and customer impact.",
+     "importance": 4,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Ivanti",
+      "Microsoft 365"
+     ],
+     "evidence": [
+      {
+       "item_id": "a975261c6ae60f38",
+       "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-ad39f5c54c9d",
+       "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+       "source": "SecurityWeek"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "HMRC denies cover-up of 2023 hack of 8.5M contact records",
+     "summary": "ICO reprimanded HMRC on Friday; no notification was required as risk was deemed low; Reform UK MP Robert Jenrick alleged a cover-up.",
+     "what": "Single source (BBC).",
+     "why": "Political pressure on notification rules.",
+     "next": "Parliamentary questions.",
+     "importance": 3,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "HMRC",
+      "ICO",
+      "Robert Jenrick"
+     ],
+     "evidence": [
+      {
+       "item_id": "a82145886a5995c2",
+       "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.threat-actors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Suspected Chinese spies hijacked The Intercept's Signal tip line",
+     "summary": "Guardian says an investigation, including a dead drop in Hyde Park, tied the July Signal account takeover to suspected Chinese actors. Single source.",
+     "what": "Account hijack exposed sources' messages.",
+     "why": "Espionage against journalists.",
+     "next": "Attribution by authorities.",
+     "importance": 3,
+     "event_type": "THREAT_RESEARCH",
+     "entities": [
+      "The Intercept",
+      "Signal"
+     ],
+     "evidence": [
+      {
+       "item_id": "06014a6840954f1d",
+       "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.identity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Coinbase customers' KYC data exposed via AU10TIX breach",
+     "summary": "Coinbase said attackers who exploited a vulnerability at verification provider AU10TIX took names, birth dates and ID numbers for a small group of customers; no Coinbase system was breached.",
+     "what": "Notification letters sent Friday.",
+     "why": "Impersonation and phishing risk.",
+     "next": "Number affected.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Coinbase",
+      "AU10TIX"
+     ],
+     "evidence": [
+      {
+       "item_id": "caa805b824a98fa8",
+       "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "d451c32c28c12e60",
+       "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+       "source": "The Verge"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Infostealer from DEUTZ SerDia update channel hit 1,000+ devices",
+     "summary": "Microsoft Threat Intelligence says a supply-chain attack pushed a credential stealer via SerDia updates, affecting hundreds of enterprises; BleepingComputer argues stolen credentials outlive infections.",
+     "what": "Stealer collected browser passwords, cookies, SSH keys and cloud credentials.",
+     "why": "Supply-chain credential theft.",
+     "next": "Credential rotation guidance.",
+     "importance": 3,
+     "event_type": "MALWARE",
+     "entities": [
+      "DEUTZ",
+      "Microsoft Threat Intelligence"
+     ],
+     "evidence": [
+      {
+       "item_id": "656b04257dac10fd",
+       "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI's Daybreak Red GPT-6.2 Cyber arrives on Amazon Bedrock",
+     "summary": "AWS says eligible customers can use GPT-6.2 Cyber to find which vulnerabilities are really exploitable; it beat GPT-6 Cyber on ExploitGym in November's preview.",
+     "what": "Governed access for defenders.",
+     "why": "Frontier cyber models reach cloud marketplace.",
+     "next": "Access criteria.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "OpenAI",
+      "AWS",
+      "GPT-6.2 Cyber"
+     ],
+     "evidence": [
+      {
+       "item_id": "ce39d643ccf0fa94",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    },
+    {
+     "headline": "Tophant's MopMonk offensive LLM solves 24.3% of ExploitGym targets",
+     "summary": "Tophant says its DeepSeek-V4.1-Flash-based model solved 211 of 869 targets. Single source (company claim).",
+     "what": "Detailed for authorised red-teaming.",
+     "why": "Offensive security LLM benchmark.",
+     "next": "Independent verification.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Tophant",
+      "DeepSeek"
+     ],
+     "evidence": [
+      {
+       "item_id": "02c455e249e08c9a",
+       "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    },
+    {
+     "headline": "Paper shows prompt injection can outlast agent recovery",
+     "summary": "Preprint on recovery-aware prompt injection placing harm where recovery cannot reach. Single source (preprint).",
+     "what": "Tests clearing, undo and snapshot recovery.",
+     "why": "Agent defence limits.",
+     "next": "Mitigations.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "LLM agents"
+     ],
+     "evidence": [
+      {
+       "item_id": "ebce135f05fbdb14",
+       "url": "https://arxiv.org/abs/2612.31782",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Albanese chairs emergency leaders' meeting on cyber wave",
+     "summary": "ET Tech says the PM would chair states and territories on Tuesday; Guardian says attacks are up 70% on 2025. Part of Australia wave.",
+     "what": "Meeting held amid Home Affairs incident.",
+     "why": "National coordination response.",
+     "next": "Outcomes of national cabinet.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Anthony Albanese"
+     ],
+     "evidence": [
+      {
+       "item_id": "07d1551736de0193",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-warns-second-wave-of-cyberattacks-could-be-coming/articleshow/136937788.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "5acfcb63aa094ee9",
+       "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australian cyberattack wave",
+      "before": "21 Dec: Home Affairs hit as attack wave passes 60 businesses",
+      "today": "Emergency leaders' meeting",
+      "next": "Measures announced"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.cves",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-4J6sZrAL23w",
+   "url": "https://www.youtube.com/watch?v=4J6sZrAL23w",
+   "channel": "Black Hat",
+   "title": "Tales from the NOC: Behind the Mic",
+   "transcript_state": "unavailable",
+   "micro_topic": "cybersecurity.security-tools",
+   "points": [
+    "Black Hat's Tales from the NOC podcast shares outtakes as it breaks for the holidays.",
+    "Hosts Bart and Grifter reflect on running the Black Hat NOC for decades.",
+    "Transcript unavailable; points come from the description."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Ivanti ITSM restoration",
+  "Australian national cabinet outcomes",
+  "ShinyHunters extradition and trial"
+ ]
+}

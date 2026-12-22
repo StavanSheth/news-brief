@@ -1,0 +1,26 @@
+{
+ "id": "7f90cdd6a0ddd42d",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.31758",
+ "title": "EMS: an entropy microservice management system for attested multi-source randomness",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-22T05:00:00+00:00",
+ "fetched_at": "2026-12-22T13:30:23+00:00",
+ "summary": "arXiv:2612.31758v1 Announce Type: new Abstract: It is well known that random bits close to uniform can be extracted from an imperfect source, provided that the source contains somewhat more unpredictability, measured by its min-entropy, than the number of bits taken out. In this paper we describe the Entropy Microservice Management System (EMS), a service that applies this principle to several quantum and classical sources of randomness at once. EMS collects samples from the sources, checks them with continuous health tests, and releases m random bits once the min-entropy credited to the collected samples reaches m + 160 bits. Each response comes with a digitally signed receipt that names the sources used and the credited min-entropy, so that the origin of the bits can be checked later. We show that, when the samples of several sources are combined in a way that keeps each of them recoverable, the combined input is at least as unpredictable as the best single source. As an application,",
+ "text": "Quantum Physics\n  [Submitted on 18 Dec 2026]\nTitle:EMS: an entropy microservice management system for attested multi-source randomness\nView PDF HTML (experimental)\n            Abstract:It is well known that random bits close to uniform can be extracted from an imperfect source, provided that the source contains somewhat more unpredictability, measured by its min-entropy, than the number of bits taken out. In this paper we describe the Entropy Microservice Management System (EMS), a service that applies this principle to several quantum and classical sources of randomness at once. EMS collects samples from the sources, checks them with continuous health tests, and releases m random bits once the min-entropy credited to the collected samples reaches m + 160 bits. Each response comes with a digitally signed receipt that names the sources used and the credited min-entropy, so that the origin of the bits can be checked later. We show that, when the samples of several sources are combined in a way that keeps each of them recoverable, the combined input is at least as unpredictable as the best single source. As an application, we obtain a simple rule for how many bytes to take from each source so that one uncompromised source is sufficient. We also report measurements of the running service: the time spent on each step of a 32-byte request (about 10 {\\mu}s to produce the bits and 28 {\\mu}s to sign the receipt with a conventional signature scheme, or 0.82 ms with a post-quantum scheme), the min-entropy credited for seven combinations of sources, a check of 1000 consecutive outputs of the public randomness beacon of the service, and samples taken with error-detecting codes on a 54-qubit superconducting quantum processor.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "a2e7df1d73598cad",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.cryptography",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

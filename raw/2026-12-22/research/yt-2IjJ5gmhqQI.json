@@ -1,0 +1,18 @@
+{
+ "id": "yt-2IjJ5gmhqQI",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=2IjJ5gmhqQI",
+ "title": "Why the brain would need a mirror circuit — Jeffrey Seely",
+ "source_id": "yt-UCMLtBahI5DMrt0NPvDSoIRQ",
+ "source": "Machine Learning Street Talk",
+ "tier": 3,
+ "domain": "research",
+ "published_at": "2026-12-22T09:19:46+00:00",
+ "fetched_at": "2026-12-22T13:38:29+00:00",
+ "description": "How would a neuron know what to do on the way back? Jeffrey Seely explains what exact backpropagation would demand of a biological circuit. For a linear map, the return path needs the transposed weights.\n\nJeffrey Seely and Julian Gould on predictive coding:\nhttps://arxiv.org/abs/2605.31022\nhttps://pub.sakana.ai/pc-alm/\n\nEarly access to full episodes always drops first on Patreon: https://www.patreon.com/MLST — subscribe to the channel so you're the first to know when this one comes out.",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "the backward circuit has to be the uh almost like this mirror image of the forward circuit. If I'm doing something like backprop in the brain, I need a forward circuit and a backward circuit. Which is fine. I've got a forward circuit that's doing some like you know, ReLU MLP-ish kind of thing. That's fine. But the backward circuit has to [music] be this like very precisely tuned chain of Jacobians that is a the uh almost like this mirror image of the forward circuit. Um so that means every time I have a ReLU activation going forward, I need a step function a layer of step function neurons going backward. Every sigmoid activation going forward, I need a Gaussian activation [music] going backward. Every time I have a layer norm operation, which the brain probably does, um [music] I need the Jacobian of a layer norm going backwards. Uh and then of course for a a linear map, I need the the transpose of the linear map going backwards. And that kind of exact matching [music] between the forward and backward pass is like it's too it's asking too much architectural coordination of the brain.",
+ "content_hash": "62ea55c59b69e458",
+ "countries": []
+}

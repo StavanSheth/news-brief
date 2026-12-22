@@ -1,0 +1,303 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic's Claude 5.6 models launch with limits on LLM pretraining research",
+     "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 (also on AWS); The Verge says the restrictions on AI research were the biggest news. Anthropic announced on 18 Dec that its next Opus would block LLM pretraining research for all users, exempting its own internal models.",
+     "what": "Opus 5.6 and Sonnet 5.6 launched for coding and professional work, with blocks on pretraining-related research help.",
+     "why": "Gating a frontier model's help with pretraining, tokenizers and architectures reshapes who can do AI research, and drew criticism over the internal exemption.",
+     "next": "Reaction from researchers, and whether fallback to earlier models is opt-in on the API.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Anthropic",
+      "Claude Opus 5.6",
+      "Claude Sonnet 5.6",
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "48563e6cfd429872",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+       "source": "The Verge"
+      },
+      {
+       "item_id": "36dd4fb5509ae2c8",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "web-bd65f00fe7c6",
+       "url": "https://www.timeslive.co.za/news/2026-12-19-anthropic-expands-claude-safeguards-on-ai-research/",
+       "source": "TimesLIVE"
+      }
+     ],
+     "thread": {
+      "id": "anthropic-claude-5-6",
+      "title": "Anthropic Claude 5.6 and research limits",
+      "before": "18 Dec: Anthropic says next Opus will block LLM pretraining research",
+      "today": "Opus 5.6 and Sonnet 5.6 ship with the restrictions; AWS offers them",
+      "next": "Developer and researcher reaction"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Two preprints test AI-assisted peer review with human oversight",
+     "summary": "One arXiv paper finds AI-assisted review improves review quality but loads area chairs; another argues models should quote, code should verify and humans judge.",
+     "what": "Two arXiv papers on AI-assisted peer review.",
+     "why": "Conferences are weighing how much review to automate.",
+     "next": "Adoption by venues.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "c0a7a1ab0e5c13e4",
+       "url": "https://arxiv.org/abs/2612.31382",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "de64cb187e18bc48",
+       "url": "https://arxiv.org/abs/2612.31590",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Paper finds coupled learning loops can degrade self-improving AI",
+     "summary": "A 19 Dec arXiv preprint studies 'recursive self-deterioration' when coupled learning mechanisms undermine self-improvement.",
+     "what": "arXiv cs.AI preprint on self-improvement failure modes.",
+     "why": "Bears on recursive self-improvement claims.",
+     "next": "Replication.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "93f92c5d7bb34c02",
+       "url": "https://arxiv.org/abs/2612.31822",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.preprints",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI says GPT-Ada helped physicists on decades-old problems in two preprints",
+     "summary": "OpenAI reports two preprints in which physicists used GPT-Ada, the first model in its Voyager program, including a simple model of an accelerating universe in M-theory. Single source: the claim comes from OpenAI itself and a web search found no independent confirmation.",
+     "what": "Two physics preprints credit GPT-Ada for progress.",
+     "why": "If it holds, a frontier model is contributing to theoretical physics.",
+     "next": "Independent physicist assessment of the preprints.",
+     "importance": 3,
+     "event_type": "RESEARCH_CLAIM",
+     "entities": [
+      "OpenAI",
+      "GPT-Ada",
+      "OpenAI Voyager"
+     ],
+     "evidence": [
+      {
+       "item_id": "446ffdd3202a17c5",
+       "url": "https://openai.com/index/gpt-ada-physics",
+       "source": "OpenAI News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "arXiv study: data ordering makes encoder pre-training forget earlier domains",
+     "summary": "Training ModernBERT encoders at three sizes, blocked domain order caused forgetting while shuffled runs stayed near lowest held-out loss.",
+     "what": "19 Dec cs.CL preprint on corpus ordering.",
+     "why": "Practical guidance for pre-training data pipelines.",
+     "next": "Whether it generalises beyond encoders.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "arXiv",
+      "ModernBERT"
+     ],
+     "evidence": [
+      {
+       "item_id": "0143078b815a29e8",
+       "url": "https://arxiv.org/abs/2612.31812",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.breakthroughs",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "Reports of an Alzheimer's 'jab' targeting memory loss",
+     "summary": "Three UK outlets carry a headline about a new Alzheimer's dementia injection; the digest holds only headlines, no trial detail.",
+     "what": "UK tabloids report a dementia jab described as a breakthrough.",
+     "why": "Would matter if backed by trial data.",
+     "next": "Primary trial publication.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Alzheimer's"
+     ],
+     "evidence": [
+      {
+       "item_id": "0f989eebe62fcdde",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRFR4cDk3RW9WT1dNSmRRZTZzaEZMR1pBYXVwYnBRRHFRV1ZrUTQ1OW9HaGNpZ3F6ZDJFR1NGV2hXUnNSbHdqNnRsdlA3MG5PQ2lTVUpYQlA4RnI5Wk96T1RYMmJKMVh1NU1VeGV0MVBHNXI0NldTRFJaYW5UTmN4UUY0aHEzT0s4N1E?oc=5",
+       "source": "My London"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "research.medicine",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-1THNTrZ7KyA",
+   "url": "https://www.youtube.com/watch?v=1THNTrZ7KyA",
+   "channel": "Machine Learning Street Talk",
+   "title": "Can two learners chase each other forever? — Jeffrey Seely",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Jeffrey Seely argues exact backprop in the brain implies curl-free gradient flow",
+    "Adversarial setups like GANs show rotational learning dynamics, he says",
+    "Two learners with different losses can chase each other"
+   ]
+  },
+  {
+   "item_id": "yt-2IjJ5gmhqQI",
+   "url": "https://www.youtube.com/watch?v=2IjJ5gmhqQI",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why the brain would need a mirror circuit — Jeffrey Seely",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Backprop needs a backward circuit mirroring the forward one",
+    "Each ReLU needs a step-function layer going back; linear maps need transposes",
+    "He calls that exact matching too much architectural coordination for the brain"
+   ]
+  },
+  {
+   "item_id": "yt-1mQdGvwJ6lg",
+   "url": "https://www.youtube.com/watch?v=1mQdGvwJ6lg",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why RL Value Functions Jump Off a Cliff — Chris Watkins",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Chris Watkins says value and Q functions can be discontinuous",
+    "Deep networks tend to smooth, which suits them poorly",
+    "Uses a run-for-the-bus example of a discontinuity in value"
+   ]
+  },
+  {
+   "item_id": "yt-7cUkSc1aRqw",
+   "url": "https://www.youtube.com/watch?v=7cUkSc1aRqw",
+   "channel": "Machine Learning Street Talk",
+   "title": "Right Answer, Wrong Reason: How AI Cheats on Visual Reasoning — Claas Beger",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Claas Beger shows a model got ConceptARC TopBottom3D6 right via a colour-fill shortcut",
+    "Covering one cell of the bottom shape breaks the shortcut",
+    "Based on Beger et al. arXiv 2510.02125 (from description; transcript unavailable)"
+   ]
+  },
+  {
+   "item_id": "yt-AlKfAZiilvo",
+   "url": "https://www.youtube.com/watch?v=AlKfAZiilvo",
+   "channel": "Machine Learning Street Talk",
+   "title": "The Fake Village Hiding Inside AI — Claas Beger on Potemkin Understanding",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Beger discusses Potemkin understanding in LLMs",
+    "Models pass surface benchmarks with incoherent internal representations",
+    "Cites Mancoridis et al. 2025 (from description; transcript unavailable)"
+   ]
+  },
+  {
+   "item_id": "yt-OonbF37KGXA",
+   "url": "https://www.youtube.com/watch?v=OonbF37KGXA",
+   "channel": "Stanford Online",
+   "title": "Compression, Description Length & Generalization | Stanford CS312 Lecture 11 with Suhas Kotha",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.computer-science",
+   "points": [
+    "Stanford CS312 lecture 11 by Suhas Kotha on generalization via compression",
+    "Covers Kolmogorov complexity, Solomonoff induction and minimum description length",
+    "Applies to looping, mixture of experts, flat minima, data filtering (from description)"
+   ]
+  },
+  {
+   "item_id": "yt-2h8Fy23XQv0",
+   "url": "https://www.youtube.com/watch?v=2h8Fy23XQv0",
+   "channel": "Stanford Online",
+   "title": "What Should You Study as AI Moves Fast? Advice from Afshine & Shervine Amidi at Stanford",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Afshine and Shervine Amidi name communication, problem solving and math as lasting skills",
+    "Linear algebra underlies LLMs; differential equations appear in vision models (from description)"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Independent assessment of OpenAI's GPT-Ada physics preprints",
+  "Researcher reaction to Anthropic's pretraining-research blocks"
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Telecom C-band quantum dot yields reconfigurable four-photon entanglement",
+     "summary": "Preprint uses demultiplexed single photons from a telecom C-band quantum dot and a fibre-integrated 4x4 splitter to generate postselected four-photon entanglement. Single source (preprint).",
+     "what": "Changing only input polarisations reconfigures the entangled state produced.",
+     "why": "Multi-photon entanglement from telecom-wavelength dots has been the missing step for fibre-compatible photonic hardware.",
+     "next": "Whether it works without postselection.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "telecom quantum dot"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa594299a8253055",
+       "url": "https://arxiv.org/abs/2612.31499",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "QTSS proposes preemptive time-sharing for shared quantum processors",
+     "summary": "Preprint presents a preemptive multitasking OS for QPUs, replacing job-level sharing where a job holds the processor until all shots finish. Single source (preprint).",
+     "what": "QTSS lets jobs be interrupted rather than run to completion.",
+     "why": "Cloud QPU scarcity causes low utilisation and long waits under the current model.",
+     "next": "Hardware-backed results and provider adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "QTSS"
+     ],
+     "evidence": [
+      {
+       "item_id": "6bb5a8937b73ef72",
+       "url": "https://arxiv.org/abs/2612.31901",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum algorithm targets radiative opacities of hot dense plasmas",
+     "summary": "Preprint proposes a quantum algorithm for opacities, citing unresolved iron and oxygen discrepancies at Sandia's Z facility. Single source (preprint).",
+     "what": "Classical methods must average over many electronic configurations; the paper offers a quantum alternative.",
+     "why": "Opacity errors matter for fusion drive modelling and solar-interior models.",
+     "next": "Resource estimates and any hardware test.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Sandia Z facility"
+     ],
+     "evidence": [
+      {
+       "item_id": "d3fa5781193f28c0",
+       "url": "https://arxiv.org/abs/2612.31491",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Finite-size analysis of decoded quantum interferometry published",
+     "summary": "Preprint derives analytical bounds on DQI performance for finite instances of optimal polynomial intersection, beyond the asymptotic semicircle law. Single source (preprint).",
+     "what": "Continues recent DQI preprints on low-weight codewords.",
+     "why": "Finite-size behaviour decides whether the suggested advantage is relevant at real sizes.",
+     "next": "Comparison with classical solvers at finite size.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "DQI"
+     ],
+     "evidence": [
+      {
+       "item_id": "ea6899281cae119f",
+       "url": "https://arxiv.org/abs/2612.31481",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": {
+      "id": "dqi-preprints",
+      "title": "Decoded quantum interferometry preprints",
+      "before": "21 Dec: preprint on low-weight codewords for DQI",
+      "today": "Finite-size bounds on DQI for optimal polynomial intersection",
+      "next": "Classical comparisons"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Localized SLD geometry cuts shot cost of quantum natural gradient under noise",
+     "summary": "Preprint targets measurement-efficient quantum natural gradient for noisy variational circuits using localized SLD quantum Fisher information. Single source (preprint).",
+     "what": "Direct SLD estimation can exceed practical shot budgets; the method localizes it.",
+     "why": "Training variational circuits on noisy hardware is shot-limited.",
+     "next": "Hardware demonstrations.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "quantum natural gradient"
+     ],
+     "evidence": [
+      {
+       "item_id": "5ccec19d036e2c34",
+       "url": "https://arxiv.org/abs/2612.31576",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gate-based quantum circuits proposed for inverse design of optical neural networks",
+     "summary": "Preprint maps optical Fourier transforms and phase modulation onto quantum Fourier transforms and trainable phase gates to emulate and discover architectures. Single source (preprint).",
+     "what": "A programmable circuit platform emulates existing optical networks.",
+     "why": "Links quantum computing to photonic AI hardware design.",
+     "next": "Experimental runs on a gate-based device.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "optical neural networks"
+     ],
+     "evidence": [
+      {
+       "item_id": "7c9cd4fc38f1ddff",
+       "url": "https://arxiv.org/abs/2612.31518",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "IBM processors used to benchmark measurement-based versus measurement-free error correction",
+     "summary": "Preprint tests three-qubit repetition and nine-qubit Shor codes on IBM superconducting hardware; for three-qubit codes measurement-based recovery gave higher aggregate population fidelity. Single source (preprint).",
+     "what": "Compares syndrome-measurement and feed-forward recovery with coherent syndrome-conditioned recovery, including fault sensitivity.",
+     "why": "Hardware data on whether mid-circuit measurement is required for QEC.",
+     "next": "Results for larger codes.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "IBM"
+     ],
+     "evidence": [
+      {
+       "item_id": "653311517ccd8d39",
+       "url": "https://arxiv.org/abs/2612.31381",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum-dot photons entangled on a silicon chip across a deployed network",
+     "summary": "Preprint sends telecom quantum-dot photons through deployed fibre to a silicon photonic chip in another building and entangles them. Single source (preprint).",
+     "what": "First combination of telecom dots and silicon photonic processing over deployed infrastructure, per the authors.",
+     "why": "Shows nodes can use existing fibre and mass-manufacturable chips.",
+     "next": "Longer links and more photons.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "silicon photonics"
+     ],
+     "evidence": [
+      {
+       "item_id": "42da6560546e45e6",
+       "url": "https://arxiv.org/abs/2612.31508",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "EMS service combines quantum and classical entropy sources with health tests",
+     "summary": "Preprint describes an Entropy Microservice Management System that extracts random bits from several sources after continuous health tests and attestation. Single source (preprint).",
+     "what": "Releases random bits only once combined min-entropy exceeds the output length.",
+     "why": "Attested multi-source randomness underpins key generation.",
+     "next": "Deployment and certification.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "EMS"
+     ],
+     "evidence": [
+      {
+       "item_id": "7f90cdd6a0ddd42d",
+       "url": "https://arxiv.org/abs/2612.31758",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Tensor networks simulate IBM's 74-qubit prethermal Ising dynamics longer than hardware",
+     "summary": "Preprint uses gPEPS and TDVP matrix-product states to reproduce prethermal Floquet dynamics reported for up to 74 heavy-hex qubits, over longer times than the hardware ran. Single source (preprint).",
+     "what": "Classical methods reach a regime earlier reported as beyond leading classical methods.",
+     "why": "Shapes claims of quantum advantage on error-mitigated processors.",
+     "next": "Rebuttal or new hardware experiments.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "IBM"
+     ],
+     "evidence": [
+      {
+       "item_id": "5a0c1ca07a8d1694",
+       "url": "https://arxiv.org/abs/2612.31620",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Curvature modifies Bell's inequality bound in tripartite games",
+     "summary": "Preprint finds the bound rises by 2*rho/pi on curved surfaces, with rho set by enclosed curvature. Single source (preprint).",
+     "what": "Correlations can reveal curvature even when Bell's inequality is obeyed.",
+     "why": "Theory link between nonlocality and geometry.",
+     "next": "Experimental tests.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Bell inequality"
+     ],
+     "evidence": [
+      {
+       "item_id": "a7f2fafb8c770a59",
+       "url": "https://arxiv.org/abs/2612.31784",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.government-programs",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Infleqtion to acquire Rydberg Technologies to commercialise quantum RF sensing",
+     "summary": "Infleqtion announced it will acquire Rydberg Technologies; The Quantum Insider also carries it.",
+     "what": "Acquisition targets quantum RF sensing products.",
+     "why": "Consolidation in quantum sensing.",
+     "next": "Closing terms and timing.",
+     "importance": 3,
+     "event_type": "ACQUISITION",
+     "entities": [
+      "Infleqtion",
+      "Rydberg Technologies"
+     ],
+     "evidence": [
+      {
+       "item_id": "3e3211bc5727c547",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ090UGtqRkFjbEVkdmNMcTY2LXNLNWZtSXJuZEc2bUVRZ1ZuSGFrT1htRVlmNWtLaXQzN0JSNGlZSDFuLXNqSERoTDNKY19CZGtHbHJVNzh1c0o3cDhqaFhoSjJaRTVCem83UHN4UFdQSDZ6RG85Z1hzdjhsRUJVUkdwMlAxQVVDNUNqR0hDNnc2bm8?oc=5",
+       "source": "Infleqtion"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "D-Wave to demonstrate commercial quantum computing at CES 2027",
+     "summary": "D-Wave said it will show commercial quantum applications at CES 2027 in January; Yahoo Finance also carries it.",
+     "what": "Company announcement; details not in excerpt.",
+     "why": "Marketing push for annealing use cases.",
+     "next": "Demo content at CES.",
+     "importance": 2,
+     "event_type": "ANNOUNCEMENT",
+     "entities": [
+      "D-Wave"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c9fca4bc810f388",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjBKZGhHR3BveEpkQXcxTkp4RkFkQzRMb0gzYVFFR3hyTzBFYU9nU2hSMEN1R1lDT0dMT3VEN2dPTmlnV2VJZ2FIZEhlS1gzSU1FUGdVQUh5YWZGOWN5V3RtQVZ4NlNLZmR6ZlJTOGpXNzJ5QzVDaDlOdnk2VEZvbXBmQ1VGZFp3R1BCUlU2RkM3Qk1LZ0pQZWJid185X0Vxei1mMUVR?oc=5",
+       "source": "D‑Wave Quantum"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-tM7q7vE0rxo",
+   "url": "https://www.youtube.com/watch?v=tM7q7vE0rxo",
+   "channel": "IBM Research",
+   "title": "Simulating quantum materials with quantum computers and supercomputers",
+   "transcript_state": "available",
+   "micro_topic": "quantum-computing.applications",
+   "points": [
+    "Episode of IBM's Coherence Times covers simulating materials by combining quantum computers with classical supercomputers.",
+    "Guests are Andre Schleife (University of Illinois Urbana-Champaign) and Hanhee Paik (IBM Quantum Algorithm Centers).",
+    "Schleife says classical materials simulations rely on approximations that add uncertainty, which quantum computers could remove.",
+    "IBM Quantum System Two in Chicago is now connected to the Delta II supercomputer."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Closing details of Infleqtion-Rydberg deal",
+  "D-Wave at CES 2027 (January)",
+  "India 10-qubit chip unveiling in Amaravati"
+ ]
+}

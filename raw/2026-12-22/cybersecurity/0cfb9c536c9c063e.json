@@ -1,0 +1,34 @@
+{
+ "id": "0cfb9c536c9c063e",
+ "kind": "news",
+ "url": "https://inc42.com/buzz/cert-in-flags-high-severity-vulnerabilities-across-apple-devices/",
+ "title": "CERT-In Flags High-Severity Vulnerabilities Across Apple Devices",
+ "source_id": "inc42",
+ "source": "Inc42",
+ "tier": 3,
+ "published_at": "2026-12-22T10:45:42+00:00",
+ "fetched_at": "2026-12-22T13:30:23+00:00",
+ "summary": "India’s cybersecurity watchdog CERT-In has flagged multiple security vulnerabilities across Apple’s ecosystem, warning users of potential exposure to data theft,…",
+ "text": "India’s cybersecurity watchdog CERT-In has flagged multiple security vulnerabilities across Apple's ecosystem, warning users of potential exposure to data theft, unauthorised access and remote access. The advisory, issued on yesterday (December 21), covers Apple's iPhones, iPads, Mac computers, Apple Watches, Apple TVs and Vision Pro, along with its Safari browser and Xcode software used by developers. Apple CarPlay and HomeView are also among the affected products. CERT-In has flagged several technical flaws across Apple's software, rather than one specific vulnerability. These include: Weak input checks: Software may fail to properly check data it receives, allowing attackers to send harmful instructions. Access control weaknesses: Hackers may gain access to files or functions they are not authorised to use. Memory corruption: Flaws such as out-of-bounds reads/writes and use-after-free may let attackers manipulate device memory and run malicious code. Integer overflows: Incorrect handling of numerical values may cause software errors that attackers can exploit. Race conditions: Hackers may exploit gaps when software processes multiple tasks simultaneously. Type confusion: Software may mistake one kind of data for another, potentially allowing unauthorised actions. CERT-In has urged users to check whether their devices are running affected software versions and install the latest security updates released by Apple. This marks the third time in 2026 that CERT-In has issued a high-severity or critical advisory flagging vulnerabilities across Apple products. The agency had issued a critical-severity warning on August 19, citing flaws that could allow attackers to execute malicious code and gain elevated access to devices. It issued another high-severity advisory on October 27, flagging memory-related and access-control vulnerabilities across Apple's operating systems and software. Cybersecurity Incidents Mount The warnings come amid a series of cybersecurity incidents affecting India's digital businesses and financial institutions. December saw a series of prominent cyber incidents across Indian businesses. The most significant was the ₹92.5 Cr cyber heist at Bank of Maharashtra, where attackers allegedly bypassed payment authorisation controls to route 1,113 transactions across 57 banks. Wockhardt and Dynamatic Technologies reported ransomware attacks, while Intellect Design Arena disclosed unauthorised access to internal IT assets. Nazara Technologies’ subsidiary Paper Boat Apps, which operates Kiddopia, also reported unauthorised cloud access that may have exposed customer information. Separately, the CBI arrested three people over an alleged AI-enabled fintech attack involving losses of more than ₹26 Cr. The Apple warning follows a series of cybersecurity advisories issued by CERT-In in December, covering products from major enterprise technology providers, including Oracle, SAP and Microsoft. The agency also issued a critical-severity warning about vulnerabilities in Oracle products, including its databases, enterprise applications and cloud offerings. A day earlier, CERT-In flagged vulnerabilities in SAP's business applications, cloud services and database management software, warning of risks including unauthorised access, data theft and manipulation of business information. The agency also issued a high-severity advisory covering Microsoft products, including Windows, Office, Microsoft 365, Exchange Server, SharePoint and Azure.",
+ "text_kind": "full",
+ "content_hash": "23931ce102f9ca0f",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 16,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "IN"
+ ]
+}

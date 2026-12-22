@@ -8,11 +8,11 @@
  "tier": 3,
  "domain": "research",
  "published_at": "2026-12-22T06:20:02+00:00",
- "fetched_at": "2026-12-22T06:57:54+00:00",
+ "fetched_at": "2026-12-22T13:38:29+00:00",
  "description": "If you’re both walking downhill, how can you end up going round in circles? Jeffrey Seely on what can happen when two learners each have their own idea of downhill.\n\nJeffrey Seely and Julian Gould on predictive coding\nhttps://arxiv.org/abs/2605.31022\nhttps://pub.sakana.ai/pc-alm/\n\nIan Goodfellow and colleagues introduced generative adversarial networks in 2014.\nhttps://arxiv.org/abs/1406.2661\n\nThe full conversation is coming to Machine Learning Street Talk. Full episodes land first at https://www.patreon.com/MLST. Subscribe on YouTube for the full interview.",
- "transcript_state": "unavailable",
- "transcript_source": null,
- "text": "",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "To say that the brain does exact backprop is sort of equivalent to the absurd claim that in the space of all possible learning trajectories and flows in parameter space, it's following a very particular curl-free [music] gradient flow. Um, you know, vector fields can be can have divergence, they can have curl, they can have both. And then gradient flows are curl-free vector fields. You know, it's just things that go downhill. There's fixed points or saddle points, [music] um but there's no rotational structure. And that seems that seems implausible for many [music] reasons. But one reason in which it's implausible is like anytime you have a [music] sense of adversary in in your system, like two agents are optimizing different loss [music] functions, they so and they don't they're not agreeing on the thing they're trying to optimize. Um the classic example here is a GAN, right? So a a GAN, if you look at the learning trajectories of of the GAN system, it, you know, it rotates. And like maybe it rotates into a saddle point and that's your, you know, saddle point kind of Nash equilibrium you're happy about. You can obviously set the parameters of a GAN in such a way that it just rotates around indefinitely and so there's just a circle of of disagreement.",
  "content_hash": "0df3f95faf32f3ff",
  "countries": []
 }

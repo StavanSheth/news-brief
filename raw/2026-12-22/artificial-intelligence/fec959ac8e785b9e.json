@@ -1,0 +1,32 @@
+{
+ "id": "fec959ac8e785b9e",
+ "kind": "news",
+ "url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+ "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+ "source_id": "infoq",
+ "source": "InfoQ",
+ "tier": 3,
+ "published_at": "2026-12-22T13:00:00+00:00",
+ "fetched_at": "2026-12-22T13:30:23+00:00",
+ "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks. By Anthony Alford",
+ "text": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks.\nAgent harnesses have many tunable parameters, such as instruction prompts and context summarization thresholds. Developers could tune these by hand, but harness optimization offers an automatic method that finds the best combination of parameter values. Users must define a set of experiment tasks that the agent can be evaluated on. They also define an optimization objective and constraints: for example, maximize task pass rate subject to a token budget. AWS used harness optimization on an agent based on Claude Haiku 5.5 to improve performance on several benchmarks: τ²-bench telecom, τ³-bench banking, AppWorld, and Terminal-Bench 2.1. The agent's pass rate improved on all benchmarks, in most cases while also reducing token usage. According to AWS,\nMost teams tune [harnesses] by hand, but that’s hard to do well... Teams rarely have time to explore more than a few options, so the settings that would work best for their agent often go untested. Today we’re releasing harness optimization in Strands Evals, the strands_evals.optimization module, to make this tuning easy. You tell it which components of your harness you want to tune and what to optimize for, and it searches for a better configuration on your own tasks.\nUsers can invoke harness optimization in a variety of ways: using a skill in coding agent, using the Strands CLI in dev mode, or from Python code using the Strands SDK. When invoking it as a skill, users can describe what they want in natural language: for example, \"optimize my support agent’s instructions and effort on the triage experiment, with at most 3,000 tokens per ticket.\"\nThe first step in optimization is to split the experiment cases into training, validation, and test sets. The optimizer uses the training set to explore the parameter space and pick several \"finalist\" parameter value sets. The finalists are then run against the validation set to pick a winner, and then the winner is compared against the baseline agent performance on the test set. The separation of datasets is important to keep the optimizer from over-fitting. AWS also warns that the optimizer outputs \"full transcripts of your test tasks, so keep it out of version control.\"\nOptimization Results on Benchmarks. Image Source: Strands Blog\nAWS conducted several optimization experiments using common benchmarks. On τ²-bench telecom, they optimized their agent to maximize pass rate then minimize cost; the resulting changes improved the pass rate from 60% to 99% while reducing token usage by 16%. On Terminal-Bench 2.1, they optimized cost while keeping pass rate within 5 points of baseline, resulting in a 71% reduction in token usage.\nAWS Scientist Siheng Xiong wrote about harness optimization on LinkedIn, saying:\nBuilding better AI agents isn't just about improving the underlying models. The agent harness, including system prompts, tool descriptions, skills, and configurations, also plays a critical role...This is an exciting step toward more efficient, reliable, and self-improving AI agents.\nHarness optimization is part of the latest Strands Evals SDK version available on GitHub.",
+ "text_kind": "full",
+ "content_hash": "04ddbc37f66f5561",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "score": 9,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

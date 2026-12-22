@@ -1,0 +1,299 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Congress passes sweeping chip export controls 331-0, sending package to Trump",
+     "summary": "The House voted 331-0 on 21 Dec for a package including the MATCH Act, Chip Security Act and AI Overwatch provisions; it now needs Trump's signature.",
+     "what": "Measures restrict AI chips and chipmaking tools to China, require chip tracking against smuggling, and press allies to align controls.",
+     "why": "The strongest export-control package yet, driven by the Nvidia smuggling scandal; it could restrict ASML sales in China and affect Japan.",
+     "next": "Whether Trump signs or vetoes; allied reaction.",
+     "importance": 5,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "US Congress",
+      "Nvidia",
+      "ASML",
+      "Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "422fe8184f254005",
+       "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "8ae9760aafa5f600",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "509b1981b9bef610",
+       "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "6996234a367c4d81",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+       "source": "SCMP China"
+      },
+      {
+       "item_id": "34559da24e505e3f",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVlRlWVl2VU16bGFGcDdHcUg1eVdsNWhIODZvMmlTZnVfaS1iSVZDaWhENnB6WnBwUXFzeEpxdm9YZi1XVGFPQllQZUtmZEpBVHlLeVo0STVSczBka3pOandnUk5Qb3B3YTFCS1YtcDI2SS1HTURaV19QanRCVEJnM1ViU2Y4ZXR2UXcwM1ZtR0JhSE9aNzRRTlo4eUwyMHBvWlp0TkpMSlBhc0Yz?oc=5",
+       "source": "Technology Org"
+      },
+      {
+       "item_id": "107897ccb865051b",
+       "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "990788fb2e535876",
+       "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "21 Dec: Senate unanimously passed three export-control bills",
+      "today": "House passes the package 331-0",
+      "next": "Presidential signature or veto"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Chip stocks fall in Asia and US after export-control bill passes",
+     "summary": "Nvidia and ASML slipped and Asian tech shares fell on Tuesday, with Tokyo chip names and the KOSPI lower.",
+     "what": "The MATCH Act could force allies to tighten controls and limit ASML's less advanced sales to China.",
+     "why": "Market read the bill as a risk for tool makers and Nvidia.",
+     "next": "Reaction if Trump signs.",
+     "importance": 5,
+     "event_type": "MARKET_REACTION",
+     "entities": [
+      "Nvidia",
+      "ASML"
+     ],
+     "evidence": [
+      {
+       "item_id": "68de06a9412db631",
+       "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "bde57ee7c58198ec",
+       "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+       "source": "Nikkei Asia"
+      },
+      {
+       "item_id": "2240ca5d5142d59e",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4MHF2cFhIOEttNmZLcWtodlhkcERmZEplS1Y5Rl9zWFRRRTJxeEx1aHh4U0NvUHRhM3VEWVdKWDVLTDk0MnNGSjF6MUUyamdodTdaQlBTeEpKTC1NMGhfYl82YUZWajBZX1FDUkd0dzhPMUpJMEhkTQ?oc=5",
+       "source": "Quartz"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "21 Dec: Japanese chip-gear stocks fell on Senate bill",
+      "today": "Wider selloff after House vote",
+      "next": "Presidential decision"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "China threatens countermeasures against US AI chip export law",
+     "summary": "Beijing called the US restrictions 'frantic' and warned of measures to protect its companies after Congress passed the bill.",
+     "what": "China's statement followed an earlier threat of 'resolute measures'.",
+     "why": "Raises risk of retaliation in supply chains and trade.",
+     "next": "Specific Chinese countermeasures.",
+     "importance": 4,
+     "event_type": "GEOPOLITICAL_RESPONSE",
+     "entities": [
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "534059334467e205",
+       "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "6055157d4cefa543",
+       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "21 Dec: China threatened 'resolute measures'",
+      "today": "Beijing warns of countermeasures after passage",
+      "next": "Retaliation details"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Singapore appoints inspector to probe Megaspeed, widens probe to three more firms",
+     "summary": "Singapore's Finance Ministry will examine Megaspeed's business, finances and management; the probe now covers three more companies.",
+     "what": "Police and customs have investigated since Feb 2025 over false declarations on server purchases.",
+     "why": "Central to the alleged diversion of Nvidia chips to China.",
+     "next": "Further action against Megaspeed.",
+     "importance": 3,
+     "event_type": "ENFORCEMENT_ACTION",
+     "entities": [
+      "Megaspeed",
+      "Singapore",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "bce90bd0f1893558",
+       "url": "https://economictimes.indiatimes.com/tech/technology/singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal/articleshow/136937374.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "c58bc9b9a29771a7",
+       "url": "https://economictimes.indiatimes.com/tech/technology/singapore-widens-megaspeed-probe-to-three-more-companies/articleshow/136922929.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "1cbdccb466971655",
+       "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang and smuggling probes",
+      "before": "21 Dec: Singapore may take further action within days",
+      "today": "Inspector appointed, probe widened",
+      "next": "Possible legal action"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.supply-chains",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Trump calls Taiwan chips 'made in China', unsettling Taipei",
+     "summary": "Trump's remark raised US policy questions and Taiwanese fears of being a bargaining chip with Beijing.",
+     "what": "NPR and SCMP cover the comment.",
+     "why": "Taiwan produces most advanced chips; rhetoric affects supply-chain risk.",
+     "next": "Clarification from the White House.",
+     "importance": 3,
+     "event_type": "POLITICAL_STATEMENT",
+     "entities": [
+      "Trump",
+      "Taiwan"
+     ],
+     "evidence": [
+      {
+       "item_id": "55178d1cc2a62417",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
+       "source": "NPR"
+      },
+      {
+       "item_id": "7edd53e7879dbad9",
+       "url": "https://www.scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": {
+      "id": "trump-taiwan-chips",
+      "title": "Trump on Taiwan chips",
+      "before": "21 Dec: Trump called Taiwan chips 'made in China'",
+      "today": "Follow-up analysis in Taipei",
+      "next": "US clarification"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Malaysia's chip safe-bet status threatened by politics and US curbs",
+     "summary": "NST Online reports political strains and US curbs put pressure on Malaysia's semiconductor standing.",
+     "what": "Headline-level report.",
+     "why": "Malaysia is a key back-end hub.",
+     "next": "Impact of the MATCH Act.",
+     "importance": 2,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "Malaysia"
+     ],
+     "evidence": [
+      {
+       "item_id": "b4a2f5aeb92da0d0",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUUtS1dvTVVLc2NhR0hZa1gydHd3SElNSm5tbjAxeHdqemV2LWxCeXo4Z1ZZOWFMYTZMQlBONnFVYXotS2ZqczdsZzVyREE0LVp4RDRMVk5QRWc0b2YtaWhXTkNRSnNwWHR4bFVSZm9EbW9EOUpLbXFyVG9fUjFKYmxiZDdlUV9qWmhOMzVXelJWS0xqS0dlTFdjeVlBNEpwVFRHbkdfS3ZyaTJMWG1UdklMbmhzbDhYREFGMdIBwgFBVV95cUxOX2Q3dzFTR1E3UllsNXlpYmpjYkV2elhXXzRWYkl5ZWNIUDVWckhEVDJ3eDRURlhROVdHVGZ2Y2QyYU93dkFGVU8zbG41dVZCZW9ibEVDSzQ5WWQ0b0ZnLTUxOVppSzd4SXF2LXhZemFnSmFtMXFZZ3Q4X2pHMVctSG4yaDlNa3lPNGRROE9QUW1WNVZYSEhNZGlsZFlWNmNtdHJuMUlDRHZYdlVicXBkbXEtSWxlb0ROOHQ1aUY5RzJodw?oc=5",
+       "source": "NST Online"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "PDN Intelligence targets first AI computing revenue in January 2027",
+     "summary": "The Philippine firm is preparing to launch GPU services.",
+     "what": "Manila Times report.",
+     "why": "Small GPU-cloud entrant.",
+     "next": "January 2027 revenue.",
+     "importance": 1,
+     "event_type": "BUSINESS_UPDATE",
+     "entities": [
+      "PDN Intelligence"
+     ],
+     "evidence": [
+      {
+       "item_id": "71b40ac91d8b98c7",
+       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSjRmaDNpUDNqTzdhR1ZzS3lBSlJMeGYtc3RfQVp1Qzg0bS11TWh4N2pLdDg3S1FhQzl5aTFieDVfSW1qTFpGT282YXBVdTR2bVluSXA0amlvR2FPcDdzcUZFYkJXbmhVTmxFSEdDd2JQaGZweERmLUtiWm9GUWp5R29SUGs4MHA3WHYzc05kazNDVmN1Tm9DaUVLTU1MMGZ6clVYX2U5WXd2TndVb1QyNjY0UmowajhPZkhacXZJNkJGWmtGN2piU20yZjFiRXJBUG1ncFlYOEFzVlFQMi1wTmtsRWl0UTNSdmFSdk01UGFDMndscks1bFl6dXZjTzRhT3J3U1FXR0d1YlXSAZACQVVfeXFMTVZRUzJqNnVZeTd1Um1zQ21pU1drcGRFV3FLTHgtci1CZHdDM29nT0M3dnpKYUNBaXZlRVFKQTlmd1QtNzhXdWdpRjF2bnVhTUt0TjZ4SlFyeWZEekN0ekNraWZhY0pjcFRqbU9FbExPRWkzZl9hMExPZmVPUG96cVMxbkxSVlI1emk4X2E1elozSTNZRFhuMkZJOGE2cFNJaFVvYng4YUJONTZlMkx3MlEtV2ZIbDZzX2pTMzNieHZHQmJDUVE4eng5N1pac01GczJ3S0tQbWdMcXFMN2hwV2FEU3hqRDRZUUloSGRsQTQ0czRmVkNKX3RoOHRkRWZiOXNaekdlTzNLX0t2TnFZb3U?oc=5",
+       "source": "The Manila Times"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.fabs",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": [
+    {
+     "headline": "Durham plant produces flexible semiconductors",
+     "summary": "Guardian profile of a UK factory making flexible semiconductors.",
+     "what": "Feature on the facility's clean room.",
+     "why": "Niche manufacturing capability.",
+     "next": "Scale-up plans.",
+     "importance": 1,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "UK"
+     ],
+     "evidence": [
+      {
+       "item_id": "578b376c989f1380",
+       "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Trump signature or veto on the export-control package",
+  "Chinese countermeasures",
+  "Singapore action on Megaspeed",
+  "Senate Banking public Nvidia hearing in January"
+ ]
+}

@@ -8,11 +8,11 @@
  "tier": 3,
  "domain": "research",
  "published_at": "2026-12-21T15:00:51+00:00",
- "fetched_at": "2026-12-22T06:57:54+00:00",
+ "fetched_at": "2026-12-22T13:38:29+00:00",
  "description": "Neural networks love smooth curves, but value functions in reinforcement learning can jump off a cliff.\n\nChris Watkins (Professor of Artificial Intelligence at Royal Holloway, University of London, and inventor of Q-learning) explains why using an old-fashioned London bus.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\nReferences:\n- Watkins & Dayan (1992), Q-Learning: https://doi.org/10.1007/BF00992698\n- Chris Watkins (1989), Learning from Delayed Rewards (PhD thesis): https://www.cs.rhul.ac.uk/~chrisw/new_thesis.pdf\n\nEarly access to full episodes always drops first at https://www.patreon.com/MLST — subscribe here so you're the first to know when the full conversation comes out!\n\n#Shorts #ReinforcementLearning #QLearning #ChrisWatkins #DeepLearning #AI #ArtificialIntelligence #MachineLearning #MLST",
- "transcript_state": "unavailable",
- "transcript_source": null,
- "text": "",
+ "transcript_state": "available",
+ "transcript_source": "youtube-transcript-api",
+ "text": "These value functions and Q functions, are these nice functions to estimate? Deep learning networks, they tend to be, you know, wonderfully clever smoothers. They can they like tend to like smooth functions. Whereas value functions and Q functions, they're they can be discontinuous. Supposing I'm running for a bus and my state is how far away I am from the bus. Oh, I'm talking about an old-fashioned run London bus where you run up behind it and you leap onto the platform clutching the pole. And this the effect of this final action um could have two effects. One, you're grab the pole and you're on the bus and you're triumphant and you're a cool Londoner. You've shown you really know how to live in this city. Or alternatively, the bus driver touches the accelerator, just moving the bus as you jump, and you'll end up sprawled in the gutter. Which happened to me several times. So, you know, there is a kind of discontinuity in your state space of your distance from the bus and the speed at which the bus is moving and so on of value. And and the discontinuities can be much worse than that. And there are both discontinuities and discontinuities of gradient.",
  "content_hash": "8fece731204ba523",
  "countries": [
   "GB"
