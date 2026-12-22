@@ -1,0 +1,714 @@
+{
+ "instructions": "For each item choose up to 2 micro-topic ids from `micro_topics` that the item is materially about, or [] to drop it (sport, celebrity, crime blotter, lifestyle, local trivia, duplicates). `guess` is only the source's hint. Output JSON: {\"<item id>\": [\"<micro-topic id>\", ...], ...} for every item.",
+ "micro_topics": {
+  "artificial-intelligence.foundation-models": "foundation models",
+  "artificial-intelligence.llms": "LLMs",
+  "artificial-intelligence.multimodal-ai": "multimodal AI",
+  "artificial-intelligence.reasoning-models": "reasoning models",
+  "artificial-intelligence.ai-agents": "AI agents",
+  "artificial-intelligence.agentic-workflows": "agentic workflows",
+  "artificial-intelligence.coding-models": "coding models",
+  "artificial-intelligence.rag": "RAG",
+  "artificial-intelligence.embeddings": "embeddings",
+  "artificial-intelligence.training": "training",
+  "artificial-intelligence.inference": "inference",
+  "artificial-intelligence.fine-tuning": "fine-tuning",
+  "artificial-intelligence.ai-infrastructure": "AI infrastructure",
+  "artificial-intelligence.ai-tooling": "AI tooling",
+  "artificial-intelligence.open-source-ai": "open-source AI",
+  "artificial-intelligence.enterprise-ai": "enterprise AI",
+  "artificial-intelligence.ai-applications": "AI applications",
+  "artificial-intelligence.ai-research": "AI research",
+  "artificial-intelligence.ai-safety-alignment": "AI safety / alignment",
+  "artificial-intelligence.ai-evaluation": "AI evaluation",
+  "artificial-intelligence.ai-regulation": "AI regulation",
+  "artificial-intelligence.ai-startups": "AI startups",
+  "software-engineering.programming-languages": "programming languages",
+  "software-engineering.frameworks": "frameworks",
+  "software-engineering.ide-and-developer-tools": "IDE and developer tools",
+  "software-engineering.apis": "APIs",
+  "software-engineering.sdks": "SDKs",
+  "software-engineering.backend": "backend",
+  "software-engineering.frontend": "frontend",
+  "software-engineering.databases": "databases",
+  "software-engineering.architecture": "architecture",
+  "software-engineering.devops": "DevOps",
+  "software-engineering.ci-cd": "CI/CD",
+  "software-engineering.testing": "testing",
+  "software-engineering.observability": "observability",
+  "software-engineering.cloud-infrastructure": "cloud / infrastructure",
+  "software-engineering.open-source-releases": "open-source releases",
+  "github-open-source.repositories": "repositories",
+  "github-open-source.model-tooling": "model tooling",
+  "github-open-source.agent-frameworks": "agent frameworks",
+  "github-open-source.mcp": "MCP",
+  "github-open-source.developer-tools": "developer tools",
+  "github-open-source.inference-serving": "inference / serving",
+  "github-open-source.libraries": "libraries",
+  "github-open-source.adoption": "adoption",
+  "github-open-source.high-impact-projects": "high-impact projects",
+  "github-open-source.releases": "releases",
+  "github-open-source.maintainers": "maintainers",
+  "quantum-computing.hardware": "hardware",
+  "quantum-computing.processors": "processors",
+  "quantum-computing.algorithms": "algorithms",
+  "quantum-computing.error-correction": "error correction",
+  "quantum-computing.networking": "networking",
+  "quantum-computing.cryptography": "cryptography",
+  "quantum-computing.research": "research",
+  "quantum-computing.government-programs": "government programs",
+  "quantum-computing.applications": "applications",
+  "space.launches": "launches",
+  "space.rockets": "rockets",
+  "space.spacecraft": "spacecraft",
+  "space.satellites": "satellites",
+  "space.missions": "missions",
+  "space.earth-observation": "Earth observation",
+  "space.lunar-programs": "lunar programs",
+  "space.mars-deep-space": "Mars / deep space",
+  "space.exploration": "exploration",
+  "space.commercial-space": "commercial space",
+  "space.space-infrastructure": "space infrastructure",
+  "space.space-policy": "space policy",
+  "defence.procurement": "procurement",
+  "defence.military-technology": "military technology",
+  "defence.drones": "drones",
+  "defence.missiles": "missiles",
+  "defence.air-defence": "air defence",
+  "defence.naval-systems": "naval systems",
+  "defence.electronic-warfare": "electronic warfare",
+  "defence.cyber-warfare": "cyber warfare",
+  "defence.military-ai": "military AI",
+  "defence.defence-policy": "defence policy",
+  "defence.strategic-capabilities": "strategic capabilities",
+  "cybersecurity.cves": "CVEs",
+  "cybersecurity.vulnerabilities": "vulnerabilities",
+  "cybersecurity.exploits": "exploits",
+  "cybersecurity.breaches": "breaches",
+  "cybersecurity.ransomware": "ransomware",
+  "cybersecurity.malware": "malware",
+  "cybersecurity.threat-actors": "threat actors",
+  "cybersecurity.campaigns": "campaigns",
+  "cybersecurity.identity": "identity",
+  "cybersecurity.cloud-security": "cloud security",
+  "cybersecurity.application-security": "application security",
+  "cybersecurity.ai-security": "AI security",
+  "cybersecurity.security-tools": "security tools",
+  "cybersecurity.national-cybersecurity-policy": "national cybersecurity policy",
+  "semiconductor-industry.chip-design": "chip design",
+  "semiconductor-industry.fabs": "fabs",
+  "semiconductor-industry.foundries": "foundries",
+  "semiconductor-industry.gpus": "GPUs",
+  "semiconductor-industry.cpus": "CPUs",
+  "semiconductor-industry.accelerators": "accelerators",
+  "semiconductor-industry.memory": "memory",
+  "semiconductor-industry.hbm": "HBM",
+  "semiconductor-industry.manufacturing-equipment": "manufacturing equipment",
+  "semiconductor-industry.packaging": "packaging",
+  "semiconductor-industry.process-nodes": "process nodes",
+  "semiconductor-industry.export-controls": "export controls",
+  "semiconductor-industry.supply-chains": "supply chains",
+  "semiconductor-industry.capacity": "capacity",
+  "startups-venture-capital.funding": "funding",
+  "startups-venture-capital.seed-series-rounds": "seed / Series rounds",
+  "startups-venture-capital.vc-activity": "VC activity",
+  "startups-venture-capital.acquisitions": "acquisitions",
+  "startups-venture-capital.ipos": "IPOs",
+  "startups-venture-capital.accelerators": "accelerators",
+  "startups-venture-capital.valuation": "valuation",
+  "startups-venture-capital.exits": "exits",
+  "startups-venture-capital.launches": "launches",
+  "startups-venture-capital.failures": "failures",
+  "government-policy.regulation": "regulation",
+  "government-policy.legislation": "legislation",
+  "government-policy.ministries": "ministries",
+  "government-policy.digital-policy": "digital policy",
+  "government-policy.ai-policy": "AI policy",
+  "government-policy.semiconductor-policy": "semiconductor policy",
+  "government-policy.industrial-policy": "industrial policy",
+  "government-policy.subsidies": "subsidies",
+  "government-policy.grants": "grants",
+  "government-policy.tenders": "tenders",
+  "government-policy.implementation": "implementation",
+  "regional-subnational-government.state-provincial-policy": "state/provincial policy",
+  "regional-subnational-government.incentives": "incentives",
+  "regional-subnational-government.industrial-parks": "industrial parks",
+  "regional-subnational-government.infrastructure": "infrastructure",
+  "regional-subnational-government.local-regulation": "local regulation",
+  "regional-subnational-government.regional-investment": "regional investment",
+  "regional-subnational-government.regional-technology-policy": "regional technology policy",
+  "geopolitics.bilateral-relations": "bilateral relations",
+  "geopolitics.alliances": "alliances",
+  "geopolitics.sanctions": "sanctions",
+  "geopolitics.wars-conflicts": "wars/conflicts",
+  "geopolitics.diplomacy": "diplomacy",
+  "geopolitics.trade": "trade",
+  "geopolitics.technology-restrictions": "technology restrictions",
+  "geopolitics.strategic-supply-chains": "strategic supply chains",
+  "geopolitics.strategic-competition": "strategic competition",
+  "geopolitics.regional-blocs": "regional blocs",
+  "energy.oil": "oil",
+  "energy.gas": "gas",
+  "energy.electricity": "electricity",
+  "energy.renewables": "renewables",
+  "energy.nuclear": "nuclear",
+  "energy.batteries": "batteries",
+  "energy.grids": "grids",
+  "energy.energy-companies": "energy companies",
+  "energy.energy-markets": "energy markets",
+  "energy.production": "production",
+  "energy.energy-transition": "energy transition",
+  "energy.energy-security": "energy security",
+  "shipping-logistics.ports": "ports",
+  "shipping-logistics.shipping-lines": "shipping lines",
+  "shipping-logistics.freight": "freight",
+  "shipping-logistics.logistics-infrastructure": "logistics infrastructure",
+  "shipping-logistics.chokepoints": "chokepoints",
+  "shipping-logistics.maritime-trade": "maritime trade",
+  "shipping-logistics.container-rates": "container rates",
+  "shipping-logistics.disruptions": "disruptions",
+  "shipping-logistics.resilience": "resilience",
+  "manufacturing-industrial-policy.factories": "factories",
+  "manufacturing-industrial-policy.industrial-corridors": "industrial corridors",
+  "manufacturing-industrial-policy.incentives": "incentives",
+  "manufacturing-industrial-policy.reshoring": "reshoring",
+  "manufacturing-industrial-policy.localization": "localization",
+  "manufacturing-industrial-policy.capacity": "capacity",
+  "manufacturing-industrial-policy.exports": "exports",
+  "manufacturing-industrial-policy.industrial-strategy": "industrial strategy",
+  "leaders-people.executives": "executives",
+  "leaders-people.founders": "founders",
+  "leaders-people.researchers": "researchers",
+  "leaders-people.government-leaders": "government leaders",
+  "leaders-people.appointments": "appointments",
+  "leaders-people.departures": "departures",
+  "leaders-people.statements": "statements",
+  "leaders-people.strategic-decisions": "strategic decisions",
+  "technology-companies.product-launches": "product launches",
+  "technology-companies.strategy": "strategy",
+  "technology-companies.acquisitions": "acquisitions",
+  "technology-companies.partnerships": "partnerships",
+  "technology-companies.earnings": "earnings",
+  "technology-companies.infrastructure": "infrastructure",
+  "technology-companies.platform-changes": "platform changes",
+  "technology-companies.corporate-ai-technology-strategy": "corporate AI / technology strategy",
+  "conferences.google-i-o": "Google I/O",
+  "conferences.gtc": "GTC",
+  "conferences.wwdc": "WWDC",
+  "conferences.neurips": "NeurIPS",
+  "conferences.icml": "ICML",
+  "conferences.cvpr": "CVPR",
+  "conferences.major-industry-events": "major industry events",
+  "conferences.keynotes": "keynotes",
+  "research.ai-research": "AI research",
+  "research.computer-science": "computer science",
+  "research.medicine": "medicine",
+  "research.economics": "economics",
+  "research.physics": "physics",
+  "research.climate": "climate",
+  "research.engineering": "engineering",
+  "research.breakthroughs": "breakthroughs",
+  "research.preprints": "preprints",
+  "research.peer-reviewed-papers": "peer-reviewed papers",
+  "opportunities.grants": "grants",
+  "opportunities.tenders": "tenders",
+  "opportunities.scholarships": "scholarships",
+  "opportunities.fellowships": "fellowships",
+  "opportunities.accelerators": "accelerators",
+  "opportunities.hackathons": "hackathons",
+  "opportunities.funding-programs": "funding programs",
+  "opportunities.government-schemes": "government schemes",
+  "opportunities.calls-for-participation": "calls for participation",
+  "finance.central-banks": "central banks",
+  "finance.interest-rates": "interest rates",
+  "finance.inflation": "inflation",
+  "finance.gdp": "GDP",
+  "finance.employment": "employment",
+  "finance.equities": "equities",
+  "finance.bonds": "bonds",
+  "finance.currencies": "currencies",
+  "finance.commodities": "commodities",
+  "finance.banking": "banking",
+  "finance.credit": "credit",
+  "finance.asset-managers": "asset managers",
+  "finance.macroeconomics": "macroeconomics",
+  "sports.cricket": "cricket",
+  "sports.football": "football",
+  "sports.chess": "chess",
+  "sports.tennis-golf": "tennis and golf",
+  "sports.olympics-athletics": "Olympics and athletics",
+  "sports.motorsport": "motorsport",
+  "disasters-public-safety.accidents-disasters": "accidents and disasters",
+  "disasters-public-safety.crime-justice": "crime and justice",
+  "disasters-public-safety.public-health": "public health",
+  "disasters-public-safety.weather-climate-events": "weather and climate events",
+  "national-politics.elections-campaigns": "elections and campaigns",
+  "national-politics.opposition-parties": "opposition and party politics",
+  "national-politics.prime-ministers-cabinet": "prime ministers and cabinet"
+ },
+ "items": [
+  {
+   "id": "54b25a0b61cc7207",
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "source": "The Hacker News",
+   "guess": [
+    "cybersecurity"
+   ],
+   "snippet": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline w"
+  },
+  {
+   "id": "a0af67818063bd98",
+   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "source": "BBC Business",
+   "guess": [
+    "finance",
+    "energy"
+   ],
+   "snippet": "'They could end up being your boss': The risks and rewards of workplace romances - Published Bumping into your ex might be your worst nightmare, but for some it's their nine to five. A few years ago, James Emmanuel Alo faced a harsh reality"
+  },
+  {
+   "id": "4508596b6e7055a6",
+   "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+   "source": "CNBC Top News",
+   "guess": [
+    "finance",
+    "technology-companies"
+   ],
+   "snippet": "Nike said Monday that it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades that produced 19 signature basketball shoes. \"Nike has terminated its partnership with "
+  },
+  {
+   "id": "b5d40e673c906e0e",
+   "title": "Result of the 28-day Variable Rate Repo (VRR) auction held on December 22, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Tenor        28-day                    Notified Amount (in ₹ crore)        1,25,000                    Total amount of bids received (in ₹ crore)        51,335                    Amount allotted (in ₹ crore)        51,335                   "
+  },
+  {
+   "id": "02c2649f4467d6af",
+   "title": "Battle to protect bushland from bulldozers amid housing crisis",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Erindale Road bushland a step closer to being cleared for housing after years of opposition In short: A controversial housing development in suburban Perth has been recommended for approval by Western Australia's environmental watchdog. The"
+  },
+  {
+   "id": "08e8994875982a16",
+   "title": "Poland detains four suspected of Russia-linked arson plots",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Poland detains four suspected of Russia-linked arson plots Poland thwarts arson plot against a warehouse for Ukrainian army supplies, catching suspects in a prepared ambush. Poland’s intelligence service has arrested four Polish nationals s"
+  },
+  {
+   "id": "134968d86b6f98ac",
+   "title": "Cummins confident he will be 'good to go' in Boxing Day Test",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Fellow quick Josh Hazlewood, who also missed the Adelaide Test because of injury (back), joined Cummins in this morning's training session at the Junction Oval. \"It was fine, just building up to 100 per cent,\" said Cummins, who bowled 12 de"
+  },
+  {
+   "id": "162eaef000724cfe",
+   "title": "SpaceX catches Starship booster, part one of double catch",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "SpaceX catches Starship booster, part one of double catch NewsFeed SpaceX catches Starship booster, part one of double catch SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight, ticking off phase one in"
+  },
+  {
+   "id": "22ed3a325767f05c",
+   "title": "Driver metres away from flames in Riverland fire",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Driver metres away from flames burning grass at Pata In short: A Watch and Act bushfire alert has been issued for people near two fires burning in Pata, around 7km south of Loxton in South Australia's Riverland. A man driving past the fire "
+  },
+  {
+   "id": "2cc05b4422a8f975",
+   "title": "Palestinian man saves puppy after Israeli demolition",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Palestinian man saves puppy after Israeli demolition NewsFeed Palestinian man saves puppy after Israeli demolition Footage captures the moment a Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in Masa"
+  },
+  {
+   "id": "31ea7260083afed9",
+   "title": "Money pours in for Jacky Liang’s family and Asian-American safety after fatal attack",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Money pours in for Jacky Liang’s family and Asian-American safety after fatal attack A GoFundMe campaign to support Liang’s family has more than 160,000 contributors, including from non-profit groups and celebrities around the world A promi"
+  },
+  {
+   "id": "37a3305a753b1795",
+   "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "There is no evidence the Minns government’s tough on youth crime approach has had any effect, an inquiry has found, while politicians “routinely exaggerate” the prevalence of youth crime for “political purposes”. The select committee on you"
+  },
+  {
+   "id": "3d0bbc03040d39a4",
+   "title": "UN appoints caretaker chief as search for Guterres successor stalls",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "UN appoints caretaker chief as search for Guterres successor stalls NewsFeed UN appoints caretaker chief as search for Guterres successor stalls Catherine Pollard will serve as caretaker UN secretary-general from January 1 as the Security C"
+  },
+  {
+   "id": "4246ed7091ca6f4b",
+   "title": "Sirens sound as Kuwait comes under Iranian attack",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Sirens sound as Kuwait comes under Iranian attack NewsFeed Sirens sound as Kuwait comes under Iranian attack Sirens sounded across Kuwait City as the military responded to missile and drone threats. Iran’s Revolutionary Guard said it target"
+  },
+  {
+   "id": "43229a3e8aad1d9c",
+   "title": "Pro-independence parties should face ban after Taiwan reunification: ex-official",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement ExclusivePro-independence parties should face ban after Taiwan reunification: ex-official Former deputy director of mainland China’s Taiwan Affairs Office also says national security legislation must be ‘clearly addressed’ 5-M"
+  },
+  {
+   "id": "450048e6b3f4aa8d",
+   "title": "Bank of Korea staff cry foul over proposed move out of Seoul",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "SEOUL -- A push to relocate South Korea's central bank from the heart of Seoul to the administrative city of Sejong has sparked a staff revolt and fueled accusations of government overreach. Governor warns forced relocation to Sejong could "
+  },
+  {
+   "id": "4a882bfe2a66d21e",
+   "title": "Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026 From Dear You sparking propaganda debate to Chinese turning away from American dream, here are some of SCMP’s defining deep dives from 20"
+  },
+  {
+   "id": "4e1aadd0941844d3",
+   "title": "Handpainted Christmas whales take over coastal town for summer",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Handpainted Christmas whales crafted by men's shed take over Narooma In short: Hundreds of Christmas-themed whale decorations pop up around Narooma every summer. The handcrafted signs are the work of the Narooma Community Men's Shed, which "
+  },
+  {
+   "id": "50229d3d763d3782",
+   "title": "UN Security Council recommends Catherine Pollard as interim chief",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "UN Security Council recommends Catherine Pollard as interim chief Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres. The United Nations Security Council has unanimously recommended senior official"
+  },
+  {
+   "id": "5f113af7dd5704f6",
+   "title": "Eisenkot leaves for first meeting with President Trump",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Eisenkot leaves for first meeting with President Trump NewsFeed Eisenkot leaves for first meeting with President Trump Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting since he "
+  },
+  {
+   "id": "668d5254ba8920af",
+   "title": "China appears to test giant naval supply ship as Liaoning carrier ends record run",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement China appears to test giant naval supply ship as Liaoning carrier ends record run The replenishment ship – potentially the world’s largest – is expected to supply the forthcoming Type 004 aircraft carrier 3-MIN READ3-MIN 2  Li"
+  },
+  {
+   "id": "679e70b64af12bc3",
+   "title": "Residents leave as fires near Ballarat close in and grassfire burns in Melbourne's west",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Communities urged to leave immediately as Dereel fires move south In short: Two fires are burning near Dereel, with communities being urged to leave immediately. The fires are burning in a southerly direction, with strong winds making condi"
+  },
+  {
+   "id": "834afe3e8ed0a0fc",
+   "title": "Choppers tackling bushfire blazes return to Canberra",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Firefighting helicopters return to Canberra ahead of bushfire season In short: Two helicopters have returned to the ACT this week to help battle blazes during the height of the bushfire period. They include a specialist intelligence-gatheri"
+  },
+  {
+   "id": "83d4a40685365804",
+   "title": "This is what recovering from an eating disorder in summer looks like",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "perspective I came into the world as a big baby at the height of summer. Every year after that, I grew from a big toddler to a big kid to a big teen to a big adult. At no point in my life have I been what society would consider thin. And ev"
+  },
+  {
+   "id": "9541ad19cc558b57",
+   "title": "Man charged over alleged axe attack faces court",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A man accused of attacking two people with an axe has appeared in court. He did not apply for bail. What's next? The matter was adjourned until February 22. A Gold Coast man accused of attacking two people with an axe in Gympie has appeared"
+  },
+  {
+   "id": "963b3f953a7f9a56",
+   "title": "Need a last-minute gift? Try these baked and no-bake goodies",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Sharing love doesn't have to cost a lot. In fact, a handmade treat can feel more special than a bought one. From no-bake options such as 20-minute chocolate truffles and six-ingredient rocky road, to shortbread and iconic wagon wheels, we h"
+  },
+  {
+   "id": "c3167c36b3330cc4",
+   "title": "Beijing and Hong Kong turn to pivotal 2027 as Xi gives Lee passing grade",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "TOKYO -- Chinese President Xi Jinping gave Hong Kong Chief Executive John Lee a passing grade during the city leader's annual duty visit to Beijing, as the country and former colony look toward a 2027 calendar with several major events. Chi"
+  },
+  {
+   "id": "c85688bd5d6ba480",
+   "title": "14yo boy who left man convulsing in Hungry Jacks attack spared detention",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "14yo boy who left man convulsing in rock attack outside Hungry Jacks spared detention A 14-year-old boy who threw a rock at Mandurah tradesman, leaving him bleeding and convulsing on the ground, has avoided youth detention. The boy was inst"
+  },
+  {
+   "id": "d0a38e40950af0b6",
+   "title": "Trump, Putin und Europa: Wie sicher wird 2027? Mit Wolfgang Ischinger",
+   "source": "Politico Europe",
+   "guess": [
+    "government-policy",
+    "geopolitics"
+   ],
+   "snippet": "Listen on In der zweiten Weihnachts-Sonderedition des Berlin Playbooks blickt Wolfgang Ischinger, langjähriger Vorsitzender der Münchner Sicherheitskonferenz, auf ein außenpolitisch bedrückendes Jahr und auf das, was 2027 bringt. Seine Bila"
+  },
+  {
+   "id": "d8601a934255d050",
+   "title": "Bushfire flares again on Flinders Island as threatened residents told to evacuate",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Bushfire flares up again on Flinders Island, as some residents told 'leave immediately' An emergency warning has been issued for a bushfire burning on Flinders Island. The uncontrolled fire is burning at Five Mile Jim, Lughrata and surround"
+  },
+  {
+   "id": "e281794bde8e2908",
+   "title": "Sony abandons offer for lens maker Tamron in strategy rethink",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "TOKYO -- Sony Corp. has withdrawn a proposal to acquire camera lens maker Tamron, scuttling a deal that the electronics maker had pursued in an effort to lower manufacturing costs. Japan electronics giant sought to cut camera production cos"
+  },
+  {
+   "id": "ec7facaacf3270b1",
+   "title": "In rural China, young officials get creative to revive hollowed-out villages",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement In rural China, young officials get creative to revive hollowed-out villages With traditional farming rarely profitable, cadres try everything from bohemian tourism to viral stunts in pursuit of revitalisation 5-MIN READ5-MIN "
+  },
+  {
+   "id": "b3e3618022b42d4c",
+   "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Building Real-Time Global Illumination Radiance Sweeping I've been working on a novel approach to 2D global illumination. I present Radiance Sweeping. This work is inspired by and likely wouldn't have happened without my learning about and "
+  },
+  {
+   "id": "e7c82686d6d94cf0",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Hacker News new | past | comments | ask | show | jobs | submit login Anthropic and Opus 5.6 safeguards block researching your own family tree 158 points by epsteingpt 3 hours ago | past | favorite | 22 comments Ran this gist verbatim for my"
+  },
+  {
+   "id": "1d72ce3c3eafcc64",
+   "title": "Malayalam actor Sreenath Bhasi held for alleged drunken driving after car hits median",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Malayalam actor Sreenath Bhasi has been taken into custody for alleged drunken driving after his speeding car hit the median and reportedly overturned near Kannangatt Bridge at Thoppumpady in Kochi, Keralam, on Tuesday (December 22, 2026) a"
+  },
+  {
+   "id": "33886b6d67e31d0b",
+   "title": "Kerala HC dismisses plea to disqualify MLA Mani C. Kappan amid cheque-bounce case convictions",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Kerala High Court has dismissed a plea by a businessman seeking a direction to the Speaker of the Legislative Assembly to disqualify Mani C. Kappan, Pala MLA, who has been convicted in three cheque-bounce cases. Businessman Dinesh Menon"
+  },
+  {
+   "id": "4716175a63f0a6c8",
+   "title": "Telangana cancels registration of six Oasis ART centres linked in Oocyte racket case",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Telangana government on Monday cancelled the registration of six Assisted Reproductive Technology (ART) centres of Oasis Fertility. Citing violation of the provisions of the ART (Regulation) Act, 2021, following an inquiry into the show"
+  },
+  {
+   "id": "743d7533e8d0db5b",
+   "title": "SC refuses to interfere with Karnataka HC order denying termination of 32-week pregnancy",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Supreme Court on Monday (December 21, 2026) declined to allow a 31-year-old unmarried woman to terminate her 32-week pregnancy, relying on medical opinion that there was a 99% chance of the foetus being born alive. The court refused to "
+  },
+  {
+   "id": "897f5372a20ea307",
+   "title": "Karnataka 2026, a year in review",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "In the year 2026, Bengaluru witnessed proactive changes in civic administration with several campaigns and drives to clean up the city, while the policing landscape became decentarlised. While several big infrastructure projects in the city"
+  },
+  {
+   "id": "aa47067c91a3f673",
+   "title": "IMD confirms its websites were malfunctioning over a week due to 'cyber attack'",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "India Meteorological Department (IMD) Director General M. Mohapatra confirmed to The Hindu on Tuesday (December 22, 2026) that its websites had been malfunctioning for over a week due to a “cyber attack”. While data wasn’t compromised, publ"
+  },
+  {
+   "id": "ac2b4bfcbcf842c8",
+   "title": "Gurugram apartment fire: Residents block road demanding builder’s arrest",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Residents of the ILD Grand Tower Housing Society in Gurugram, where a woman fell to her death during a fire, took to the streets demanding the arrest of the builder, blaming him for negligence and a lack of safety standards. They left their"
+  },
+  {
+   "id": "d0626758622fe6a9",
+   "title": "153 militants of KCP factions surrender with 122 firearms in Manipur",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "At least 153 militants belonging to three factions of the proscribed outfit Kangleipak Communist Party (KCP) surrendered before security forces in Manipur on Tuesday (December 22, 2026), police said. The \"homecoming ceremony\" was held at th"
+  },
+  {
+   "id": "da3a768db775fe1c",
+   "title": "Centre bars foreigners from protests against govt, curbs OCI activities",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Damini Nath is an Assistant Editor with the national bureau of The Indian Express. She covers the ho... Read More The Union Government on Monday barred foreigners from taking part in protests, marches, picketing, strikes and agitations agai"
+  },
+  {
+   "id": "e82c594bd410ceb0",
+   "title": "1,319 parks, 5,130 cameras by January 26: Delhi Police plan to boost women’s safety",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Mahender Singh Manral is an Assistant Editor with the national bureau of The Indian Express. He is k... Read More In a move to make Delhi’s public parks safer for women, the Delhi Police plans to install 5,130 CCTV cameras across 1,319 park"
+  },
+  {
+   "id": "f85bf5558de54589",
+   "title": "Kallakurichi sexual harassment case: TVK MLA’s bail petition rejected",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A local court in Kallakurichi on Thursday rejected the bail petition filed by a TVK MLA, who has been booked in a case of sexually harassing an IAS officer. The officer had accused him of making inappropriate advances and comments. He was a"
+  },
+  {
+   "id": "fcd08257c9ff4c1c",
+   "title": "Inside Goa’s vaddos: How food and Christmas keep communities together",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "“I come from Comba Paricotto, a vaddo (neighbourhood) in Cuncolim, where my family has lived for countless generations. The beauty of our neighbourhood is that everyone knows not just each other, but generations of each other’s families. Wh"
+  },
+  {
+   "id": "fce3714b02810318",
+   "title": "Tremors in Kadaba, Sakleshpur and Mudigere",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A view of Sakleshpur. Tremors were felt by residents of Kadaba in Dakshina Kannada district, Sakleshpur in Hassan district, and Mudigere in Chikkamagaluru district of Karnataka on December 22, 2026.                                          "
+  },
+  {
+   "id": "fe8543148fb01181",
+   "title": "Keralam government divided over cause of unprecedented congestion at Sabarimala",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Keralam government on Monday (December 21, 2026) appeared divided over whether a lack of police preparedness or an unprecedented surge in devotees caused the intractable traffic pile-ups and stiflingly long queues that distressed thousa"
+  },
+  {
+   "id": "ab4633fc1c42bd4c",
+   "title": "Cwaude's Constitution",
+   "source": "Hacker News",
+   "guess": [
+    "software-engineering"
+   ],
+   "snippet": "83 points, 26 comments"
+  }
+ ]
+}

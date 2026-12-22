@@ -1,0 +1,278 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6, with expanded AI-research restrictions",
+     "summary": "Anthropic released Opus 5.6 and Sonnet 5.6 on Monday at unchanged pricing, with higher coding and professional-task scores; The Verge says the models carry broader blocks on helping with AI research, which a cofounder expected to be unpopular. AWS lists both models as available.",
+     "what": "New Claude 5.6 models launched with stricter safeguards, including on LLM pretraining and AI research.",
+     "why": "The restrictions limit how labs and researchers can use the model for AI work.",
+     "next": "Watch developer reaction and whether other labs follow.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Anthropic",
+      "Sam McCandlish",
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "48563e6cfd429872",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+       "source": "The Verge"
+      },
+      {
+       "item_id": "36dd4fb5509ae2c8",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": {
+      "id": "anthropic-claude-5-6",
+      "title": "Anthropic Claude 5.6 and AI-research restrictions",
+      "before": "21 Dec: Anthropic's Rattle release and new AI-research safeguards drew developer backlash",
+      "today": "Opus 5.6 and Sonnet 5.6 launch, available on AWS",
+      "next": "Developer response to the restrictions"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "OpenAI's GPT-Ada helps physicists advance decades-old problems in two preprints",
+     "summary": "OpenAI says two preprints use GPT-Ada, the first model in the Voyager program, including a simplest-yet model of an accelerating universe in M-theory. Single-source (OpenAI's own post).",
+     "what": "Physicists report using GPT-Ada on long-standing theory problems.",
+     "why": "A lab claims AI contribution to frontier physics; independent verification is still pending.",
+     "next": "Watch peer review of the preprints.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "OpenAI",
+      "GPT-Ada",
+      "Voyager"
+     ],
+     "evidence": [
+      {
+       "item_id": "446ffdd3202a17c5",
+       "url": "https://openai.com/index/gpt-ada-physics",
+       "source": "OpenAI News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Neuro-symbolic framework has an LLM propose MIP cuts and Lean 4 verify them",
+     "summary": "An arXiv paper builds NSCG: an LLM proposes cut families and separation algorithms while Lean 4 checks their validity.",
+     "what": "Preprint automating cutting-plane development with LLMs plus formal proof.",
+     "why": "Could cut expert effort in building MIP solver cuts.",
+     "next": "Watch solver benchmark results.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv",
+      "Lean 4"
+     ],
+     "evidence": [
+      {
+       "item_id": "f1d0dd48a643806e",
+       "url": "https://arxiv.org/abs/2612.29783",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": {
+      "id": "milp-cut-llm-lean",
+      "title": "LLM cut generation with Lean verification",
+      "before": "21 Dec: arXiv paper used LLMs and formal verification for MILP cuts",
+      "today": "Same paper still in the digest",
+      "next": "Solver benchmarks"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Russian and Chinese scientists dispute credit for record near-room-temperature superconductor",
+     "summary": "SCMP reports Dmitrii Semenok says his Beijing group glimpsed the effect in 2025; the two Chinese teams behind the new world record firmly reject that claim.",
+     "what": "Priority dispute over a record superconductivity result.",
+     "why": "Credit for a milestone material is contested.",
+     "next": "Watch replication and publication details.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Dmitrii Semenok",
+      "SCMP"
+     ],
+     "evidence": [
+      {
+       "item_id": "1bebdb5b009f1273",
+       "url": "https://www.scmp.com/news/china/science/article/3378789/russian-chinese-scientists-exchange-fire-over-milestone-superconductor-material-discovery",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": {
+      "id": "superconductor-credit-dispute",
+      "title": "Record superconductor credit dispute",
+      "before": "21 Dec: Russian and Chinese physicists disputed credit for the record material",
+      "today": "SCMP gives each side's claims",
+      "next": "Replication"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS adds managed Hive-to-Iceberg migration through S3 Tables",
+     "summary": "AWS now migrates Parquet Hive tables registered in Glue to Iceberg via S3 Tables with only a short cutover pause; announced 4 Nov 2026 per InfoQ.",
+     "what": "Managed migration capability for data lakes.",
+     "why": "Removes custom migration pipelines.",
+     "next": "None specific.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS",
+      "Apache Iceberg"
+     ],
+     "evidence": [
+      {
+       "item_id": "88e715908a46af43",
+       "url": "https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": {
+      "id": "aws-hive-iceberg",
+      "title": "AWS Hive-to-Iceberg migration",
+      "before": "21 Dec: AWS added managed Hive-to-Iceberg migration",
+      "today": "InfoQ coverage",
+      "next": "None"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Seoul plans 14.3 billion won quantum industry investment for 2027",
+     "summary": "Seoul will invest 14.3 billion won in 2027 across 11 projects, part of a 63.1 billion won strategy through 2030, focused on biotech, finance, AI and semiconductors.",
+     "what": "City budget for quantum industry.",
+     "why": "Subnational funding for quantum commercialisation.",
+     "next": "Watch project awards.",
+     "importance": 2,
+     "event_type": "FUNDING_OR_GRANT",
+     "entities": [
+      "Seoul"
+     ],
+     "evidence": [
+      {
+       "item_id": "072450e63b9a5c49",
+       "url": "https://thequantuminsider.com/2026/12/21/seoul-14-3-billion-won-quantum-industry-investment-2027/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Netherlands to strengthen national control over water management for climate challenges",
+     "summary": "Anadolu and Mena FN report the Netherlands will expand government oversight of water resources amid climate threats.",
+     "what": "Dutch centralisation of water management.",
+     "why": "Adaptation governance shift.",
+     "next": "Watch legislation details.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Netherlands"
+     ],
+     "evidence": [
+      {
+       "item_id": "5fe4bcde5ef16fa2",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU3lGbXBNQzNiZ1lORkM5NG5uNnozRTlZd2xGY09fRWZzSFFXVWZZZWdGXzBRdFN3WFVtM3FVd1pWWHIwUFQyblhRZlV3bmFpaXlEQ2laVThpa3hITUFTQVpaMHV1WGNiMHNlZ1NFd3NZN1B5VFZiSnl2OU9kZ05JSVpwMHFHZ0pmcEZ2bmw1VjBvVVJYVlMzUGltTzdhVHZFZ0x2Vm1DcWlUTENiWEZQa2lzT2dldjhLQXNRVFpmT1hXUlpURi12RmNDYnhTUQ?oc=5",
+       "source": "Anadolu Ajansı"
+      },
+      {
+       "item_id": "59b47b91c4f26a93",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3EtNGZ4b0ljZjFmbDNaWFNoNGFSa25oQVJ0T0RBVVFobG5sM2ZMTy1WeUlhd183ZjdQcUQwWTQ0b2E2RS0ya0xOU3JfMURTZVcyVjBlSkNwaEEzX2x0ckZQOGI1Qm1vY2ZyV3ZzS015VUtPY3ltbGVHcnlxNWYtaVJjNnkzSXlURFZ4dG5vc1Ztd0xZTXN6S2ZsV1BUdnBYSGZLSExOSHBTNm1WWjlj?oc=5",
+       "source": "Mena FN"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-2h8Fy23XQv0",
+   "url": "https://www.youtube.com/watch?v=2h8Fy23XQv0",
+   "channel": "Stanford Online",
+   "title": "What Should You Study as AI Moves Fast? Advice from Afshine & Shervine Amidi at Stanford",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": []
+  },
+  {
+   "item_id": "yt-7cUkSc1aRqw",
+   "url": "https://www.youtube.com/watch?v=7cUkSc1aRqw",
+   "channel": "Machine Learning Street Talk",
+   "title": "Right Answer, Wrong Reason: How AI Cheats on Visual Reasoning — Claas Beger",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": []
+  },
+  {
+   "item_id": "yt-AlKfAZiilvo",
+   "url": "https://www.youtube.com/watch?v=AlKfAZiilvo",
+   "channel": "Machine Learning Street Talk",
+   "title": "The Fake Village Hiding Inside AI — Claas Beger on Potemkin Understanding",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": []
+  },
+  {
+   "item_id": "yt-Gv65rSC9OxI",
+   "url": "https://www.youtube.com/watch?v=Gv65rSC9OxI",
+   "channel": "Machine Learning Street Talk",
+   "title": "Do Your Beliefs Move Your Mouth? — Richard Swinburne on Physicalism",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": []
+  },
+  {
+   "item_id": "yt-OonbF37KGXA",
+   "url": "https://www.youtube.com/watch?v=OonbF37KGXA",
+   "channel": "Stanford Online",
+   "title": "Compression, Description Length & Generalization | Stanford CS312 Lecture 11 with Suhas Kotha",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.computer-science",
+   "points": []
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Independent checks of OpenAI's GPT-Ada physics preprints",
+  "Reaction to Anthropic's AI-research restrictions"
+ ]
+}

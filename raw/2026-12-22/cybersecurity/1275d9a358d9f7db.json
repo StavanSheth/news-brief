@@ -1,0 +1,32 @@
+{
+ "id": "1275d9a358d9f7db",
+ "kind": "news",
+ "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+ "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+ "source_id": "hackernews-sec",
+ "source": "The Hacker News",
+ "tier": 3,
+ "published_at": "2026-12-22T02:39:40+00:00",
+ "fetched_at": "2026-12-22T05:46:12+00:00",
+ "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+ "text": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.\nThe iPhone maker said the issue was addressed by restricting folders where SQLite databases are processed during backup.\n\"Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3,\" the company said.\nMaddie Stone of OpenAI and Bill Marczak of The Citizen Lab at The University of Toronto's Munk School have been credited with discovering and reporting the flaw.\nAlthough Apple has not disclosed any specifics about these attacks, the fact that it was reported by the Citizen Lab suggests that the security hole may have been exploited as part of mercenary spyware attacks targeting civil society members.\nAlso addressed by Apple in iOS 27.3.1, iPadOS 27.3.1, macOS Golden Gate 27.3.1, and Safari 27.3.1 is a flaw in WebKit (CVE-2026-145443, CVSS score: 6.5) that could be exploited by a website to determine a user's IP address with Private Relay turned on.\nThe patch resolves the vulnerability that security researchers Talal Haj Bakry and Tommy Mysk revealed last week. The defect, originally patched in iOS 26.6.1 and macOS 26.6.2 earlier this August, resurfaced with the release of iOS 27.3 last week.\n\"The IP leak is fixed in iOS 27.3.1 as Apple mentioned in the security release notes,\" Mysk told The Hacker News via email. \"However, the DNS prefetch requests still leak the iPhone's DNS settings.\"\nThe third vulnerability patched by Apple relates to a certificate validation issue in BoringSSL (CVE-2026-114015, CVSS score: 8.1) that an attacker in a privileged network position can exploit to intercept network traffic. The tech giant said the flaw was addressed with improved certificate validation.\nMultiple security teams and researchers, including Substrate, Jeffrey Crowell with OpenAI Codex Security, Tyler Nighswander withAnthropic Research, and Tyler Nighswander, have been acknowledged for reporting the bug.\nThe issue has been patched across all of Apple's products -\nSecurity researcher and Supernetworks founder Alex Radocea said that CVE-2026-114015 joins a number of other flaws in Apple iOS and macOS that could open the door to adversary-in-the-middle (AitM) attacks. These include CVE-2010-1802, CVE-2011-0228, and CVE-2014-1266 (aka Goto Fail).\nCVE-2010-1802, rooted in the macOS libsecurity component, relates to an issue in the handling of certificate host names that could have allowed an attacker in a privileged network position and who can obtain a domain name that differs only in the last characters from the name of a legitimate domain to impersonate hosts in that domain.\n\"For host names containing three or more components, the last characters are not properly compared,\" Apple noted at the time. \"In the case of a name containing exactly three components, only the last character is not checked. For example, if an attacker in a privileged network position could obtain a certificate for www.example.con, the attacker can impersonate www.example.com.\"\nCVE-2011-0228, also described as a certificate chain validation issue, stemmed from Apple's incorrect handling of X.509 certificates. As a result, an attacker with a privileged network position could have captured or modified data in sessions protected by SSL/TLS. The issue was patched by Apple in iOS 4.3.5.\nCybersecurity vendor Trustwave (now part of LevelBlue), which discovered and reported the issue independently alongside Recurity Labs' Gregor Kopf, said the method made it possible to sign an SSL certificate which was viewed as valid by iOS.\n\"Using this technique, an attacker who is able to intercept traffic from a vulnerable iOS device can craft an SSL certificate, and subsequently capture and decrypt the traffic from applications which utilize this certificate,\" Trustwave said. \"No notification is presented to the end user, which allows the attacker to perform this attack without detection.\"\nCVE-2014-1266 is perhaps the most significant of the lot, as it relates to a bug in the TLS implementations in iOS and macOS and could allow an attacker to sit in an AitM position and read all traffic. A fix for the vulnerability was released in February 2014 with iOS 7.0.6, iOS 6.1.6, OS X Mavericks 10.9.2, and Apple TV Software (now tvOS) 6.0.2.\n\"The impact of CVE-2026-114015 is as critical as Goto Fail, perhaps with a longer exposure window,\" Radocea said. \"I'm estimating that this TLS bug has been in production devices since 2018, when BoringSSL became a default.\"\n\"In _boringssl_helper_copy_certificates_from_CRYPTO_BUFFERs, When parsing certificates, if certificate index 0 (the leaf) fails to parse, the loop continues and an invalid certificate is accepted anyway. The fix now aborts on this failure.\"\nIn light of active exploitation, users are advised to apply the latest updates for optimal protection.",
+ "text_kind": "full",
+ "content_hash": "3637f4390a08ee39",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 22,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 8,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "03e08597edede43f",
+ "kind": "news",
+ "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+ "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+ "source_id": "hackernews-sec",
+ "source": "The Hacker News",
+ "tier": 3,
+ "published_at": "2026-12-22T02:28:11+00:00",
+ "fetched_at": "2026-12-22T05:46:12+00:00",
+ "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+ "text": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.\nThe campaign is being tracked by the tech giant under the moniker Storm-3429.\n\"The activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access,\" Microsoft said in an X post.\nThe development comes as Ivanti has taken its cloud-hosted IT Service Management (ITSM) service offline in response to a security incident involving suspicious login activity from Hong Kong, China, and Singapore. As part of its containment process, Ivanti has stopped VPN, BIDS, and Anonymous User service as a proactive measure.\n\"We are only aware of a handful of customers whose data may have been impacted, and we have been in contact with these customers,\" Ivanti said.\nThe company has also corroborated Microsoft's assessment that the attack is automated using artificial intelligence (AI)-driven tooling, including ARTEX, adding there is no evidence of a zero-day vulnerability.\n\"What makes ARTEX significant is how quickly it can connect security gaps, such as exposed passwords, API keys, or misconfigured applications, to reach sensitive data or systems,\" ReliaQuest noted last month, pointing out that \"most users are opportunistic data-extortion groups, not ransomware groups.\"\n\"While a human operator still steers the tool, AI automates the heavy lifting. This gives threat actors the speed and scale to target more organizations at once, allowing them to focus on building new exploits or negotiating with the organizations they are extorting.\"\nIvanti is also recommending that customers immediately rotate credentials to reduce risk to their environment following reports that \"credentials harvested during the attack have been used on a limited number of customers' environments.\"\nThese include the following -\n- Microsoft Exchange (OAuth client secrets, mailbox passwords)\n- Gmail (Service-account private keys), IMAP / POP3 (incoming mailbox passwords)\n- Microsoft Graph (Application client secrets used for email and calendar)\n- Microsoft Teams / Workbot (Bot secrets, ITSM API keys, recipe credentials)\n- SMTP (Outgoing mail-server passwords)\n- ADFS / SAML (Certificate private keys, PFX passwords)\n- Authentication principals (Account passwords, temporary authentication passwords)\n- LDAP / Active Directory (Directory bind-account passwords)\n- Microsoft Entra ID (Application client secrets, OAuth client secrets)\n- OIDC / SSO (Identity-provider OAuth client secrets)\n- Azure DevOps / Jira (Authentication tokens)\n- GitHub (ITSM integration API keys)\n- SAP (Integration passwords, service-account passwords, API keys)\n- Salesforce (Account passwords, security tokens, ITSM API keys)\n- DSM (ITSM API keys, client authentication keys, integration passwords)\n- Ivanti Automation / EPM (Service-account passwords, API keys, client secrets)\n- Ivanti Neurons / Bots / Patch (Application registration client secrets)\n- Rapid7 InsightVM (API keys / credentials)\n- CMDB / Database imports (Database passwords, connection-string credentials, connectors)\n- FTP / SFTP (File-transfer account passwords)\n- Agentic AI (Bot secrets, REST API keys)\n- Custom AI / Translation (Third-party AI provider API keys)\n- Custom integrations / Global constants (Stored passwords, API keys, tokens, and secrets)\n- REST / SOAP / Webhooks (API keys, bearer tokens, service-account passwords)\n- Workflow / Quick Actions (Embedded API keys, bearer tokens, authentication passwords)\n- Remote Host / WinRM (Remote Windows account passwords)\n- Voice / IPCM / VoIP (SIP passwords, trunk passwords, web-service passwords)\n- Wi-Fi / MDI (Stored Wi-Fi passwords)\n- Trusted Agent (Activation keys, SignalR API keys, LDAP passwords, signing private keys)\n\"If you need to sequence the work, start with Email & collaboration and Identity & access management,\" Ivanti said. \"These categories are recommended as the first rotations, followed by the remaining categories in the order listed.\"\nMicrosoft said the use of an agentic offensive framework (AOF) to automate the activity underscores how threat actors can combine compromised application credentials with AI-enabled tooling to speed up reconnaissance and access to organizational resources without requiring interactive user sign-ins.\nThe Windows maker is urging organizations to carry out the following steps -\n- Review service principal sign-ins for unusual activity, especially when originating from network ranges normally not used by Ivanti applications or from the IP addresses attributed to the activity.\n- Investigate unauthorized credential additions to applications.\n- Rotate potentially exposed secrets.\n\"These actions can help identify and contain threats that exploit trusted third-party integrations,\" it said.",
+ "text_kind": "full",
+ "content_hash": "0de9d15a4019ef78",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.campaigns",
+   "score": 5,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.apis",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,385 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Australia's spy agency blames offshore criminals, not states, for attack wave",
+     "summary": "ASD chief Abigail Bradshaw said well-resourced offshore cybercriminals are behind the attacks and that they are opportunistic rather than a deliberate strategy against Australia; Woolworths estimates losses above US$100 million and Albanese chairs an emergency leaders' meeting Tuesday.",
+     "what": "Australian intelligence attributed the wave of attacks to criminals, and warned a second wave could come.",
+     "why": "Rules out state-actor framing and shapes the national response to attacks on banks, retailers and Home Affairs.",
+     "next": "Outcome of the leaders' meeting and any further Home Affairs disclosures.",
+     "importance": 4,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Australian Signals Directorate",
+      "Abigail Bradshaw",
+      "Woolworths",
+      "Anthony Albanese",
+      "Department of Home Affairs"
+     ],
+     "evidence": [
+      {
+       "item_id": "7f58a4c91d22a060",
+       "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "c12a3caadd7a97dd",
+       "url": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "07d1551736de0193",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-warns-second-wave-of-cyberattacks-could-be-coming/articleshow/136937788.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australian cyberattack wave",
+      "before": "21 Dec: Home Affairs hit as attack wave passed 60 businesses",
+      "today": "ASD attributes the wave to offshore criminals; government warns of a second wave.",
+      "next": "National leaders' meeting Tuesday."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Alleged ShinyHunters members indicted; Dutch court hears murder-for-hire claims",
+     "summary": "DOJ unsealed an indictment against two French nationals; in Rotterdam prosecutors named ex-Google researcher Austin Larsen and a former member as targets of a plot allegedly by Pepijn van der Stap, who denies it.",
+     "what": "US charges and a first Dutch hearing hit the ShinyHunters data-extortion group.",
+     "why": "Shows law-enforcement pressure on The Com ecosystem and threats against researchers.",
+     "next": "Further hearings in the Netherlands and the US case against the French suspects.",
+     "importance": 4,
+     "event_type": "LEGAL_OR_LITIGATION",
+     "entities": [
+      "ShinyHunters",
+      "Pepijn van der Stap",
+      "Austin Larsen",
+      "DOJ"
+     ],
+     "evidence": [
+      {
+       "item_id": "b5adacb2321c57a3",
+       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+       "source": "Krebs on Security"
+      },
+      {
+       "item_id": "f3907eeeace10f94",
+       "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+       "source": "Wired"
+      },
+      {
+       "item_id": "337447373090f897",
+       "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AT&T pays $59 million to 43 states over two data breaches",
+     "summary": "A coalition led by New York's attorney general secured $59 million and commitments to strengthen security after breaches including data on about 73 million customers.",
+     "what": "Multistate settlement over AT&T's failure to protect customer data.",
+     "why": "Large regulatory penalty for legacy breaches.",
+     "next": "Compliance with the security commitments.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_LITIGATION",
+     "entities": [
+      "AT&T",
+      "Letitia James"
+     ],
+     "evidence": [
+      {
+       "item_id": "03963270d9a83bc9",
+       "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Coinbase KYC data exposed via AU10TIX vendor breach; Booking.com faces passport-data suit",
+     "summary": "Attackers exploiting a flaw at identity verifier AU10TIX stole some Coinbase customers' KYC data, warning of phishing risk; separately Booking.com faces a lawsuit over an alleged passport-data breach.",
+     "what": "Two incidents involving stored identity-document data.",
+     "why": "Third-party verification vendors hold high-value ID data.",
+     "next": "Number of affected customers and litigation progress.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Coinbase",
+      "AU10TIX",
+      "Booking.com"
+     ],
+     "evidence": [
+      {
+       "item_id": "caa805b824a98fa8",
+       "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "d451c32c28c12e60",
+       "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+       "source": "The Verge"
+      },
+      {
+       "item_id": "385f8343d2ed6ce1",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU3FUaHBBVHFWMVhfeDFNdFI5M25JUXZoNEstdTV6Q1hTSjEwajJWM3ZvRzV0d3BCVTlkcVV4NjlRaFV3Rzc0alNjVEN0WlZqVzVQenRycGFtVEVoaDdBMng3dHdURDF1QU1yUU14ZVA1WE5LMHgyNEcwTVNzRW56OFdaNF9DMVdON2NEU0lONEFrLXRDVTdscF9aazhXVWZoZUHSAacBQVVfeXFMTndta19iM1h6dWlyVVFGcjVvRXczekEzZWQxaGMwdHFHMXNWY0NEdDZqRDNBdnZkdlFsb3dKSlc2VmwwUDVRUEJGdmxkbmExWFMwWG8yeXM1OWZ4elhPZUVlRjBZc056dXdvcTZWZ3J6WDRaLUxwaGg4NG5IYU4yMldSTVhUZjBlQXRJNGFhLVdEaVlFMEtIWEltT012VVB1eHdjZ2hZYXc?oc=5",
+       "source": "KRON4"
+      }
+     ],
+     "thread": {
+      "id": "booking-id-verification",
+      "title": "ID-verification vendor breaches",
+      "before": "18 Dec: Booking.com warned a third-party ID verification breach exposed identity document data",
+      "today": "Booking.com now faces a lawsuit; Coinbase discloses a separate vendor breach at AU10TIX.",
+      "next": "Disclosure of vendor links and affected counts."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Yazio breach exposes personal data of 26.5 million users",
+     "summary": "The calorie-tracking app's internal analytics environment was compromised on 15 Nov and discovered three days later; notification letters were filed in California and Texas.",
+     "what": "Large health-app breach detailed in notification samples.",
+     "why": "Over 26 million users' personal data affected.",
+     "next": "Regulator action in the EU and US.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Yazio"
+     ],
+     "evidence": [
+      {
+       "item_id": "c5e761caf55380e2",
+       "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "India's weather department says websites down over a week due to cyber attack",
+     "summary": "IMD's director general told The Hindu its websites had malfunctioned for over a week due to a cyber attack; data was not compromised but public access is still affected. Single source.",
+     "what": "Official confirmation of an attack on IMD sites.",
+     "why": "Weather information access disrupted.",
+     "next": "More details are awaited.",
+     "importance": 2,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "India Meteorological Department",
+      "M. Mohapatra"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa47067c91a3f673",
+       "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "1Password breach traced to fake live-coding interview",
+     "summary": "A phony coding challenge let attackers compromise an employee's GitHub account, steal source code and some customer data, and reach the CI/CD environment; vault data and passwords were not obtained.",
+     "what": "Dark Reading details how the fake-interview technique led to the breach.",
+     "why": "Fake-interview attacks are increasingly common and jump from personal devices to corporate networks.",
+     "next": "Watch for 1Password's full disclosure.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "1Password"
+     ],
+     "evidence": [
+      {
+       "item_id": "57929a11fdf47598",
+       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Apple patches iOS zero-day possibly exploited in targeted attacks",
+     "summary": "Apple's iOS 27.3 fixes CVE-2026-145459 (CVSS 7.0) in MobileBackup, a SQLite-processing code-execution flaw; Apple says it may have been used against specific individuals. Single source; a web search could not confirm the CVE.",
+     "what": "Apple shipped a fix for a possibly exploited flaw.",
+     "why": "Targeted-attack zero-days warrant prompt updating.",
+     "next": "Watch for Apple's advisory and a CISA KEV listing.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Apple",
+      "CVE-2026-145459",
+      "Maddie Stone",
+      "Bill Marczak"
+     ],
+     "evidence": [
+      {
+       "item_id": "1275d9a358d9f7db",
+       "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Hong Kong orders brokers to patch IIS flaw by Thursday after unauthorised trades",
+     "summary": "SFC circulars say hackers may have exploited a Microsoft IIS vulnerability to reach online trading systems, after brokerages made unauthorised Global Strategic Group trades on 17 Dec; the regulator did not link the two. Single source.",
+     "what": "Regulator-mandated patch deadline for brokers.",
+     "why": "Links suspected IIS exploitation to market-integrity risk.",
+     "next": "Thursday patch deadline.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Hong Kong SFC",
+      "Microsoft IIS",
+      "Global Strategic Group"
+     ],
+     "evidence": [
+      {
+       "item_id": "8e62675d95df58f5",
+       "url": "https://www.livemint.com/market/hong-kong-orders-brokers-to-patch-defenses-after-suspected-hacks-11797909995799.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "OpenWrt 25.12.7 fixes unauthenticated root command execution in uHTTPd",
+     "summary": "Anyone able to reach the web interface could run commands as root; default firewall blocks WAN access but LAN-reachable attackers are exposed.",
+     "what": "Security release for the router distribution.",
+     "why": "Router compromise from internal networks.",
+     "next": "Update affected devices.",
+     "importance": 3,
+     "event_type": "PATCH_RELEASE",
+     "entities": [
+      "OpenWrt",
+      "uHTTPd"
+     ],
+     "evidence": [
+      {
+       "item_id": "6dc9b7e92f2c48a5",
+       "url": "https://lwn.net/Articles/1115634/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Infostealer pushed via DEUTZ SerDia update channel hit over a thousand devices",
+     "summary": "Microsoft Threat Intelligence says an early-December supply-chain attack on the SerDia diagnostic software affected hundreds of enterprises, collecting browser passwords, cookies, SSH keys, cloud credentials and VPN configs.",
+     "what": "BleepingComputer recaps the supply-chain infostealer incident.",
+     "why": "Stolen credentials outlive the infection, so rotation matters.",
+     "next": "Credential rotation guidance.",
+     "importance": 3,
+     "event_type": "MALWARE",
+     "entities": [
+      "DEUTZ AG",
+      "Microsoft Threat Intelligence"
+     ],
+     "evidence": [
+      {
+       "item_id": "656b04257dac10fd",
+       "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI's Daybreak Red GPT-6.2 Cyber now on Amazon Bedrock for eligible customers",
+     "summary": "The model helps defenders determine which vulnerabilities are truly exploitable; OpenAI says it outperformed GPT-6 Cyber on ExploitGym in its November preview.",
+     "what": "AWS made OpenAI's cyber-defence model available.",
+     "why": "Extends governed frontier-AI access to defenders.",
+     "next": "Eligibility expansion.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "OpenAI",
+      "AWS",
+      "Daybreak Red"
+     ],
+     "evidence": [
+      {
+       "item_id": "ce39d643ccf0fa94",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Canada reassures on deposits after CDIC warns insurance excludes cyber-attack losses",
+     "summary": "Finance Minister Champagne issued reassurance after a CDIC notice that deposit insurance does not cover fraud, theft or cyber-attack losses sparked anxiety amid concern over AI-enabled attacks on banks.",
+     "what": "Government response to public worry over bank cyber risk.",
+     "why": "Part of a wider push on household cyber preparedness.",
+     "next": "Further guidance from the government.",
+     "importance": 3,
+     "event_type": "POLICY_STATEMENT",
+     "entities": [
+      "Canada",
+      "CDIC",
+      "François-Philippe Champagne"
+     ],
+     "evidence": [
+      {
+       "item_id": "52c7378456034e47",
+       "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      }
+     ],
+     "thread": {
+      "id": "cyber-preparedness-advisories",
+      "title": "Household cyber preparedness advisories",
+      "before": "18 Dec: Carney urged Canadians to prepare for AI cyberattacks",
+      "today": "Champagne reassures on deposits after CDIC notice.",
+      "next": "More advisories."
+     },
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Australian leaders' emergency meeting on cyberattacks, Tuesday 22 Dec",
+  "Hong Kong brokers' patch deadline, Thursday 24 Dec",
+  "Further ShinyHunters court proceedings"
+ ]
+}

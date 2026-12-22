@@ -1,0 +1,391 @@
+{
+ "domain": "government-policy",
+ "micro_topics": [
+  {
+   "micro_topic": "government-policy.legislation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US House unanimously passes AI chip export-control bill, sends it to Trump",
+     "summary": "The House passed the Senate-approved Export Controls bill unanimously on 21 Dec. It tightens controls on countries making equipment with US AI chips and requires firms to track chips against smuggling, after the Nvidia scandal.",
+     "what": "Congress completed passage of the chip export-control bill; BBC, NPR, Guardian and SCMP report it awaits Trump's signature.",
+     "why": "Rebukes the White House stance on chip sales to China and sets compliance duties for chipmakers.",
+     "next": "Whether Trump signs or vetoes; compliance rules for tracking chips.",
+     "importance": 5,
+     "event_type": "LEGISLATIVE_ACTION",
+     "entities": [
+      "US House",
+      "US Senate",
+      "Nvidia",
+      "China",
+      "Donald Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "6996234a367c4d81",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+       "source": "SCMP China"
+      },
+      {
+       "item_id": "8ae9760aafa5f600",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "107897ccb865051b",
+       "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "509b1981b9bef610",
+       "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": {
+      "id": "megaspeed-chips",
+      "title": "Chip export controls",
+      "before": "21 Dec: US Senate passes AI chip export-control bill; House vote expected",
+      "today": "House passes it unanimously; bill goes to Trump",
+      "next": "Presidential signature"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Congress passes Death Bets Act banning prediction-market contracts on war and terrorism",
+     "summary": "The House passed the bill by voice vote on 21 Dec after Senate passage on 19 Nov. It bars registered venues listing contracts on terrorism, assassination, death, war or military operations.",
+     "what": "The Death Bets Act cleared both chambers and heads to the President.",
+     "why": "First federal limit on a fast-growing prediction-market category.",
+     "next": "Presidential signature; industry reaction.",
+     "importance": 3,
+     "event_type": "LEGISLATIVE_ACTION",
+     "entities": [
+      "Congress",
+      "Death Bets Act",
+      "prediction markets"
+     ],
+     "evidence": [
+      {
+       "item_id": "7a40b7f345709886",
+       "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "1f3626d16490e55f",
+       "url": "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
+       "source": "Defense News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Senate's final session confirms 100+ Trump nominees, passes college-sports bill, extends surveillance six months",
+     "summary": "NPR reports senators worked through the weekend before Democrats take control in the new year, confirming over 100 nominees, passing a college-sports overhaul and extending a foreign surveillance programme by six months.",
+     "what": "Lame-duck Senate cleared its last priorities.",
+     "why": "Sets the policy baseline before the divided Congress begins.",
+     "next": "Democrats take control in January; NDAA left unresolved.",
+     "importance": 3,
+     "event_type": "LEGISLATIVE_ACTION",
+     "entities": [
+      "US Senate",
+      "Donald Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "54504106b77b7494",
+       "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+       "source": "NPR News"
+      }
+     ],
+     "thread": {
+      "id": "ndaa-2026",
+      "title": "NDAA",
+      "before": "21 Dec: Defence bill fails in US Senate despite weekend push",
+      "today": "NPR says the Senate did not advance a measure in its final session while clearing other priorities",
+      "next": "How the new Congress handles defence authorisation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "India's Winter Session opens in deadlock as Opposition demands debate on SIR and tribal rights",
+     "summary": "On day one both Houses were adjourned to 2 pm amid protests; the Government wants to take up six to eight bills while the Opposition demands debate on SIR and tribal issues. The Speaker convened Government-Opposition talks to break the impasse; the Centre refused a Christmas Eve holiday.",
+     "what": "Parliament's Winter Session began with disruptions and a push for 8 bills in 7 days.",
+     "why": "Tight calendar and protests threaten bill passage and debate time.",
+     "next": "Outcome of the Speaker's meeting; which bills pass before the session ends.",
+     "importance": 3,
+     "event_type": "LEGISLATIVE_ACTION",
+     "entities": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Mallikarjun Kharge",
+      "Narendra Modi"
+     ],
+     "evidence": [
+      {
+       "item_id": "2fe485da9ba5a63f",
+       "url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "b77b3b57cf5c34ec",
+       "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+       "source": "The Hindu National"
+      },
+      {
+       "item_id": "61bb80163735d825",
+       "url": "https://indianexpress.com/article/india/parliament-session-christmas-eve-holiday-denied-banking-corporate-governance-reforms-bill-2026-11014782/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "199b655b9db438b8",
+       "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "india-winter-session",
+      "title": "India Winter Session bills",
+      "before": "21 Dec: Sitharaman introduces three GST amendment bills in Lok Sabha",
+      "today": "Session disrupted; Government resists Opposition demands",
+      "next": "Passage of GST and other bills"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Jaishankar and Goyal defend India's new trade deals in Parliament",
+     "summary": "Jaishankar told the Lok Sabha that India's rise changed how other countries treat it after Modi's four-nation tour; Goyal told the Rajya Sabha farmers' interests were protected in deals with the US, Canada and the EU.",
+     "what": "Both ministers made suo motu statements on the recently concluded FTAs.",
+     "why": "Frames the Government's case against Opposition criticism of the agreements.",
+     "next": "Opposition debate on farm protections; draft India-UK FTA amendment on bulk scotch.",
+     "importance": 3,
+     "event_type": "LEGISLATIVE_ACTION",
+     "entities": [
+      "S Jaishankar",
+      "Piyush Goyal",
+      "Lok Sabha",
+      "Rajya Sabha"
+     ],
+     "evidence": [
+      {
+       "item_id": "75d53ce4b4e297dc",
+       "url": "https://indianexpress.com/article/india/jaishankar-lok-sabha-pm-modi-four-nation-tour-ftas-cepa-india-eu-11015182/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "b67371f02a6f493e",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLXp6M0E2MUdta2NCTzFpTzBMUkl0d0ZDZUNBMW1SRXZuNnZnbzNzSUtweWVJQUVQUlRrVndXamtjUDU3NEVCYll1S0VSZTZwc0YwdnhTN1AwRGFoMUlTaDE2UTI0UXJOdjh3Q0NqampFMVZ4ZW11V3JDOC0weVJ3OXZ1cFNNUG9lbDA3NnhUS3lSSTVuYWxka2pfdFNKX05NRUljX21veXl2eFlTUEF4THgxWlhPSlRhSnhjcVU0Zmt6d3htVjNFd3RpREhkSW02N0J4T25EV1NoajJX0gHiAUFVX3lxTE9yZ3hXcE5BdHlwVy1EM3B1dmdGXzNGU1BacFNBd0xjSW9oNExRYTgtelp6X25Ncl9ORVdHXzJoQXBfN21lQllRZ0paR0FUQS1FNTkwTC1lR21oMnZOUWNpQTA2NE9sWnFsYnFOZ0FvT1JsVGR6YjlIdi1MbkI1clZxaktfUmNIVzhfQTdqUzAxU2ZqWnEwZGhFWWNIQnpuTFFQOWx4cDF0QmpoRkRXaDlmVGtPd0pwazB3aTA5T1VFZjJ3a2dEY3p0N2dIaHVTd2dDWjRFZUxYWTRRUW91NnpXTnc?oc=5",
+       "source": "The Times of India"
+      },
+      {
+       "item_id": "85c5effd29ff99da",
+       "url": "https://indianexpress.com/article/india/piyush-goyal-farmers-interests-india-us-eu-canada-trade-deals-rajya-sabha-parliament-winter-session-11015112/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": {
+      "id": "india-winter-session",
+      "title": "India Winter Session bills",
+      "before": "21 Dec: Sitharaman introduces three GST amendment bills in Lok Sabha",
+      "today": "Trade-deal statements delivered on day one",
+      "next": "Debate on the agreements"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.regulation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Hong Kong SFC orders brokers to strengthen cyber defences by Thursday after suspected hacks",
+     "summary": "The SFC sent circulars Monday night after unauthorised trades exposed possible weaknesses in brokers' systems, setting a Thursday deadline.",
+     "what": "Regulator demanded fast cyber fixes at brokers.",
+     "why": "Signals tighter operational-resilience supervision of Hong Kong brokers.",
+     "next": "Compliance by Thursday; any enforcement.",
+     "importance": 3,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "Securities & Futures Commission",
+      "Hong Kong"
+     ],
+     "evidence": [
+      {
+       "item_id": "8e62675d95df58f5",
+       "url": "https://www.livemint.com/market/hong-kong-orders-brokers-to-patch-defenses-after-suspected-hacks-11797909995799.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "US bank regulators shelve plan to overhaul post-crisis liquidity rules",
+     "summary": "Per Economic Times Markets, regulators dropped a project, advanced under Trump, to revamp liquidity rules introduced after 2007-09. Single source.",
+     "what": "Liquidity-rule overhaul set aside.",
+     "why": "Keeps current liquidity requirements for large banks.",
+     "next": "Any revived proposal in 2027.",
+     "importance": 2,
+     "event_type": "REGULATORY_DECISION",
+     "entities": [
+      "Federal Reserve",
+      "US bank regulators"
+     ],
+     "evidence": [
+      {
+       "item_id": "589f10d85987534a",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-regulators-shelve-plan-to-revamp-liquidity-rules/articleshow/136937559.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.ministries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Czech government fires cyber agency chief after interior-ministry hack",
+     "summary": "PM Andrej Babiš said the government dismissed NÚKIB director Lukáš Kintr after a major attack on the interior ministry. Single source.",
+     "what": "Cyber agency head removed after breach.",
+     "why": "Accountability move after a significant state-system compromise.",
+     "next": "Successor and the investigation's findings.",
+     "importance": 3,
+     "event_type": "PERSONNEL_CHANGE",
+     "entities": [
+      "Andrej Babiš",
+      "Lukáš Kintr",
+      "NÚKIB"
+     ],
+     "evidence": [
+      {
+       "item_id": "14f50c7ef1354f15",
+       "url": "https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.tenders",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NTA floats tender to empanel agency for JEE (Main) and CUET computer-based exams",
+     "summary": "The tender seeks an agency for large CBT exams with over one lakh candidates, a week after NTA told the Supreme Court it can run NEET (UG) in CBT mode. Single source.",
+     "what": "Exam-agency empanelment tender issued.",
+     "why": "Shapes how national entrance tests are run.",
+     "next": "Bidder selection; NEET (UG) CBT decision.",
+     "importance": 2,
+     "event_type": "TENDER",
+     "entities": [
+      "NTA",
+      "Supreme Court"
+     ],
+     "evidence": [
+      {
+       "item_id": "6398a340dea66fed",
+       "url": "https://indianexpress.com/article/india/nta-floats-tender-to-empanel-agency-for-conducting-jee-mains-cuet-exams-11015637/",
+       "source": "Indian Express India"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.implementation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Victoria's new government to push six bills before Christmas Eve while rallies defend Treaty",
+     "summary": "Premier Jess Wilson says Parliament will sit to 24 Dec to pass six bills; thousands rallied in Melbourne against the plan to repeal the state Treaty with First Peoples.",
+     "what": "Government legislative blitz and protests on its first sitting day.",
+     "why": "Tests the new Coalition government's mandate.",
+     "next": "Treaty repeal legislation expected early 2027.",
+     "importance": 3,
+     "event_type": "POLICY_CHANGE",
+     "entities": [
+      "Jess Wilson",
+      "Victoria"
+     ],
+     "evidence": [
+      {
+       "item_id": "67a340e32245e5e4",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "1ab8acbb5db0d476",
+       "url": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "victoria-treaty-repeal",
+      "title": "Victoria Treaty repeal",
+      "before": "21 Dec: Victoria's Coalition government to repeal state Treaty as thousands rally",
+      "today": "Wilson's six-bill pre-Christmas agenda and continued rallies",
+      "next": "Repeal bill in early 2027"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.semiconductor-policy",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "government-policy.grants",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-ejOgA_V4hOw",
+   "url": "https://www.youtube.com/watch?v=ejOgA_V4hOw",
+   "channel": "PBS NewsHour",
+   "title": "WATCH LIVE: House expected to vote on AI chip export limits passed by the Senate",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.legislation",
+   "points": [
+    "PBS live stream ahead of the House vote on AI chip export limits already passed by the Senate"
+   ]
+  },
+  {
+   "item_id": "yt-dQ26i4ajduI",
+   "url": "https://www.youtube.com/watch?v=dQ26i4ajduI",
+   "channel": "Sansad TV",
+   "title": "RS | Minister Piyush Goyal's Suo moto Statement in Rajya Sabha on Trade Agreements | 21 Dec 2026",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.legislation",
+   "points": [
+    "Piyush Goyal's suo motu statement in Rajya Sabha on trade agreements, 21 Dec"
+   ]
+  },
+  {
+   "item_id": "yt-0BNHnJw0DIE",
+   "url": "https://www.youtube.com/watch?v=0BNHnJw0DIE",
+   "channel": "Sansad TV",
+   "title": "RS | SUPPLEMENTARY DEMANDS FOR GRANTS | 21 December 2026",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.legislation",
+   "points": [
+    "Supplementary Demands for Grants 2026-27 laid on the Rajya Sabha table by Harsh Malhotra"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Trump signature or veto on the chip export-control bill",
+  "Outcome of Speaker's talks and bill passage in India's Winter Session",
+  "Hong Kong brokers' cyber deadline Thursday 24 Dec",
+  "Democrats take control of Congress 3 Jan"
+ ]
+}

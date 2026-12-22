@@ -1,0 +1,311 @@
+{
+ "domain": "energy",
+ "micro_topics": [
+  {
+   "micro_topic": "energy.oil",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Russian crude output falls to 23-year low as refinery attacks bite",
+     "summary": "Bloomberg data via gCaptain show Russia pumped 8.48 million barrels a day in November, the lowest since 2003 and down about 900,000 b/d in a year, because Ukrainian drone strikes on refineries leave it unable to process, export or store barrels. Single source.",
+     "what": "Output fell even as Russia's OPEC+ quota rose.",
+     "why": "Shows Ukraine's refinery campaign is cutting crude supply, not just fuel output.",
+     "next": "December OPEC and JODI output data.",
+     "importance": 3,
+     "event_type": "PRODUCTION_DATA",
+     "entities": [
+      "Russia",
+      "Ukraine",
+      "OPEC+"
+     ],
+     "evidence": [
+      {
+       "item_id": "08ebda74dabf0ceb",
+       "url": "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Brent holds near $90 as Middle East attacks keep India's rupee and bonds under pressure",
+     "summary": "Brent settled Monday at $89.52 after a 6% weekly jump on Iranian tanker and Houthi attacks; India's November inflation was 6.17%, above the RBI band, and the rupee slipped to 92.54 per dollar on Tuesday.",
+     "what": "Elevated crude is feeding through to Indian markets and the currency.",
+     "why": "India's heavy import dependence on the Gulf makes crude spikes a macro risk.",
+     "next": "Further tanker attacks and RBI policy tightening.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Brent",
+      "India",
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "85bc11955b3b1af7",
+       "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-22-december-11797869818567.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "1a198516e85865b3",
+       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "24e068882e6a2e06",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "21 Dec: Brent rose to about $90.50 after a 6% weekly gain",
+      "today": "Brent closed Monday at $89.52, and India's rupee and bonds felt the pressure.",
+      "next": "More tanker attacks and price moves."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.gas",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Putin launches production at Arctic Kharasavey gas field once eyed for China exports",
+     "summary": "Putin approved the start of gas output at the Yamal field, which will now serve domestic needs; Power of Siberia 2 talks with Beijing still lack a firm agreement on pricing. Single source.",
+     "what": "Production start at a giant Russian field.",
+     "why": "Signals Russia redirecting China-bound gas to domestic use while the pipeline deal stalls.",
+     "next": "Progress on Power of Siberia 2.",
+     "importance": 3,
+     "event_type": "PRODUCTION_START",
+     "entities": [
+      "Vladimir Putin",
+      "Kharasavey",
+      "Power of Siberia 2"
+     ],
+     "evidence": [
+      {
+       "item_id": "8a76feea865f02ad",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378901/russias-putin-praises-giant-arctic-gas-field-once-intended-exports-china",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.renewables",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Japan unveils strategy to meet data-center power demand with offshore wind, nuclear and perovskite solar",
+     "summary": "Tokyo's plan encourages public and private investment in renewables and grid upgrades to meet projected data-center electricity demand.",
+     "what": "New national energy strategy for AI-driven demand.",
+     "why": "Shows governments tying renewables buildout to AI power needs.",
+     "next": "Funding details and grid investment targets.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "d0256650bac55a68",
+       "url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Banpu targets solar demand from Thai industrial parks and data centers",
+     "summary": "A Banpu executive told Nikkei the group is expanding renewables for industrial parks and is in talks with US tech firms looking to move data centers to Asia.",
+     "what": "Thai energy major expands solar offerings.",
+     "why": "Corporate demand for green power at factories and data centers is rising.",
+     "next": "Data-center deals.",
+     "importance": 2,
+     "event_type": "CORPORATE_ACTION",
+     "entities": [
+      "Banpu"
+     ],
+     "evidence": [
+      {
+       "item_id": "25de32bfa803f5f1",
+       "url": "https://asia.nikkei.com/business/energy/thailand-energy-major-banpu-aims-to-meet-solar-demand-from-industrial-parks",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Goldman and two other banks forecast a 2027 solar rebound",
+     "summary": "CNBC's Power Point newsletter highlights bank outlooks for solar stocks in 2027, a possible Congress-driven change for solar investors and a Dallas Fed energy survey on capex.",
+     "what": "Analyst solar outlook roundup.",
+     "why": "Frames investor expectations after a weak period.",
+     "next": "Congressional changes in January.",
+     "importance": 2,
+     "event_type": "ANALYST_FORECAST",
+     "entities": [
+      "Goldman Sachs",
+      "Dallas Fed"
+     ],
+     "evidence": [
+      {
+       "item_id": "03ce33a51ed2b317",
+       "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.batteries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "EU and UK suspend 10% tariffs on each other's EV exports until end-2028",
+     "summary": "The Commission delayed the tariff, which was due 1 January under the Brexit trade deal's sourcing rules for vehicles and batteries, by two years to 31 December 2028; industry said it was needed to curb Chinese rivals.",
+     "what": "Second suspension of the EV tariff after a 2024 three-year delay.",
+     "why": "Avoids a cliff edge for EVs and batteries crossing the Channel.",
+     "next": "Whether sourcing rules are renegotiated before 2028.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "European Commission",
+      "UK",
+      "EU-UK Partnership Council"
+     ],
+     "evidence": [
+      {
+       "item_id": "beaf8d95c4131e00",
+       "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "e63507c59455f288",
+       "url": "https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.grids",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Power cut for 11,000 South Australian premises as catastrophic bushfire conditions hit",
+     "summary": "Almost 11,000 homes and businesses lost power as a precaution while millions in Victoria, South Australia and Tasmania faced the third major heatwave of the summer; emergency warnings were issued near Ballarat.",
+     "what": "Pre-emptive supply cuts ahead of extreme fire danger.",
+     "why": "Heat and fire risk are forcing network-level safety shutoffs.",
+     "next": "Restoration and conditions easing Wednesday.",
+     "importance": 3,
+     "event_type": "OUTAGE",
+     "entities": [
+      "South Australia",
+      "Victoria"
+     ],
+     "evidence": [
+      {
+       "item_id": "326d8454a35b9fc2",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "energy.batteries"
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.nuclear",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "The Hindu e-book examines India's path from 8.78 GW to 100 GW nuclear by 2047",
+     "summary": "The analysis links the Nuclear Energy Mission target and the SHANTI Act 2025 to air quality, rising power demand and climate commitments.",
+     "what": "Policy analysis rather than a new announcement.",
+     "why": "Frames the expansion's requirements.",
+     "next": "Implementation under the SHANTI Act.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "India",
+      "SHANTI Act"
+     ],
+     "evidence": [
+      {
+       "item_id": "7aee76cc11034802",
+       "url": "https://www.thehindu.com/news/national/indias-nuclear-ambition-the-road-to-100-gw-by-2047/article71841386.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.production",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Slate Auto starts production of its $24,950 analog electric pickup",
+     "summary": "Bezos-backed Slate began building its stripped-down unpainted electric truck less than two years after emerging from stealth.",
+     "what": "Start of vehicle production.",
+     "why": "Tests demand for a low-cost, basic EV.",
+     "next": "Order opening and delivery timing.",
+     "importance": 3,
+     "event_type": "PRODUCTION_START",
+     "entities": [
+      "Slate Auto",
+      "Jeff Bezos"
+     ],
+     "evidence": [
+      {
+       "item_id": "4b23715598a5dd83",
+       "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-yHaVAQB-NCY",
+   "url": "https://www.youtube.com/watch?v=yHaVAQB-NCY",
+   "channel": "Engineering with Rosie",
+   "title": "A Wind Turbine Tower Made of Wood?",
+   "transcript_state": "available",
+   "micro_topic": "energy.renewables",
+   "points": [
+    "Swedish company Modbian makes wind turbine towers from wood",
+    "The presenter, a composite-materials engineer, notes aligned cellulose fibres could give a strong, stiff, lightweight tower",
+    "She visited Sweden to test concerns about rain, lightning, fire and rot"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Further Houthi and Iranian attacks on Gulf tankers and Saudi energy sites",
+  "Brent around $90 and India's rupee and RBI response",
+  "Australian heatwave fire conditions through Wednesday"
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "1Password breach shows fake coding interviews as route into corporate GitHub accounts",
+     "summary": "Dark Reading says an attacker stole 1Password source code and some customer data after compromising an employee GitHub account via a phony live coding challenge; vault data and passwords were not obtained.",
+     "what": "Fake-interview social engineering led to a corporate GitHub compromise.",
+     "why": "Developers' personal devices are a path into source repositories.",
+     "next": "Watch for similar fake-interview campaigns.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "1Password"
+     ],
+     "evidence": [
+      {
+       "item_id": "57929a11fdf47598",
+       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+       "source": "Dark Reading"
+      },
+      {
+       "item_id": "7a9ba1d8f3358dff",
+       "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "fake-interview-attacks",
+      "title": "Fake interview and fake firm attacks on developers",
+      "before": "21 Dec: FBI said TraderTraitor used fake firm CITA Lab to target DevOps staff",
+      "today": "Dark Reading ties the 1Password breach to the same fake-interview technique",
+      "next": "New campaigns"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft links Ivanti credential abuse to suspected AI-assisted Storm-3429 campaign",
+     "summary": "Microsoft disclosed a campaign against Ivanti's Entra ID service principals since 19 Dec, abusing credentials to reach Microsoft Graph, search mailboxes and persist; Ivanti has taken its cloud ITSM offline.",
+     "what": "Credential abuse of Ivanti app integrations in Entra ID.",
+     "why": "Shows attackers abusing application credentials against Graph access.",
+     "next": "Watch Ivanti's restoration and further disclosures.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Microsoft",
+      "Ivanti",
+      "Storm-3429"
+     ],
+     "evidence": [
+      {
+       "item_id": "03e08597edede43f",
+       "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Oracle OpenGrok flaws allow Mercurial argument injection and API authorization bypass",
+     "summary": "Rescana says OpenGrok has Mercurial argument injection and a REST API authorization bypass exposing source repositories; upgrade to 1.15.1.",
+     "what": "Vulnerabilities in OpenGrok.",
+     "why": "Exposes source repos.",
+     "next": "Upgrade to 1.15.1.",
+     "importance": 2,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "Oracle",
+      "OpenGrok"
+     ],
+     "evidence": [
+      {
+       "item_id": "1ea762b7aff2b214",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc0twY1FpTE5DMTJ5UjcyeVVXbmRjTktlZkk2YU5NSmI4Z2Z4MndQdlpuejJXaC1YYllwbkMwWGdHcTE4MlZlRTBoV1JnSE1FM01tX1kzWnJTNjhqUy10d05EQ0s3cmt3MEVhei1pSWl5OENGZGxFcXVYTEM3NHQ0MS1HMUlTVnVMRXVIOTFMYnE4c0JfZlk1UnNoNVFtOUVaTkc4TVVtRHhsQk1fVGl1VktJc1pwZU00OE4yazI0c2UyT3NqNmUyU1JfSzNsdw?oc=5",
+       "source": "Rescana"
+      }
+     ],
+     "thread": {
+      "id": "opengrok-flaws",
+      "title": "OpenGrok vulnerabilities",
+      "before": "21 Dec: OpenGrok flaws allowed Mercurial argument injection and REST API bypass",
+      "today": "Same advisory",
+      "next": "Patch uptake"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Andhra Pradesh High Court sets Google data-centre PIL for final hearing on 21 January",
+     "summary": "The court declined an urgent hearing on a PIL challenging Google's hyperscale data centre; the petitioner says AdaniConneX filed that no registered lease deed was executed.",
+     "what": "Court scheduling of a PIL on Google's data centre.",
+     "why": "Legal challenge to a major India cloud project.",
+     "next": "Final hearing 21 Jan 2027.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_COURT",
+     "entities": [
+      "Google",
+      "AdaniConneX",
+      "Andhra Pradesh High Court"
+     ],
+     "evidence": [
+      {
+       "item_id": "c65fda6c8d8b82e2",
+       "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-high-court-posts-google-data-centre-pil-for-final-hearing-on-january-21/article71841119.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Netherlands to decide on public-sector sovereign cloud platform in Q2 2027",
+     "summary": "Telecompaper reports a decision on the platform is expected in Q2 2027; CloudPe also launched CloudPe 2.0 at Yotta Noida.",
+     "what": "Sovereign cloud timeline and an Indian cloud launch.",
+     "why": "Signals European sovereign-cloud procurement timing.",
+     "next": "Q2 2027 decision.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Netherlands",
+      "CloudPe"
+     ],
+     "evidence": [
+      {
+       "item_id": "cfcb3e3dc4dc6dca",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFBCZURmeXdhRGhPOGRQQjFlV0xpVExTVmJTT09JWUd4N3Ixc2s3UXR0WVBVaXpPNW5KWm43bTJFOU5GZURscm9mOWgxSDZYTGQtUElKRlhZQ3RYTnFGQmpzS3lVTDQ5RjJsbmEtM3FxZ1BUZnRHa25rZTg1N0hkMjNrcDYwUGlxcXUtaGlqU2xwMW9FejBnZ29ZZDI3dmk0eXVrbXVZYjlfOTRkZlRITGUzUlhybi1UTWM5Yi13?oc=5",
+       "source": "Telecompaper"
+      },
+      {
+       "item_id": "c3b2d5b92495da2c",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOclMxZnJDQUFaRnpSVWtnY0J2YTRZbURTQXNlOU95T25saTBaRGpJWXNDVnBwX3VMTzRVVmVPQ1pzREVtN3R3VXVrOG5oZkRlYUxCRlhOR1BLa0gyV1drdlk4cjU4T2xXbHowejhONEd0TEV4TzJCellPTjhBYzVMOVMxYUNma1FIRUF1bldPblNESUJPM1RtcU56bDdRXzlOcmdnYWpXdTBQQnFXSXVmRDRheWN0cjI5Vmtoc01KdV90U1NqdWdlVlRyMUk4dFZuX1YxWWRSb3hIN2xkOEpWZmRYZXFtcVNETVZkYnBmSWxrcFo1dTQ00gH3AUFVX3lxTE5yUzFmckNBQVpGelJVa2djQnZhNFltRFNBc2U5T3lPbmxpMFpEaklZc0NWcHBfdUxPNFVWZU9DWnNERW03dHdVdWs4bmhmRGVhTEJGWE5HUEtrSDJXV2t2WThyNThPbFdsejB6OE40R3RMRXhPMkJ6WU9OOEFjNUw5UzFhQ2ZrUUhFQXVuV09uU0RJQk8zVG1xTnpsN1FfOU5yZ2dhald1MFBCcVdJdWZENGF5Y3RyMjlWa2hzTUp1X3RTU2p1Z2VWVHIxSTh0Vm5fVjFZZFJveEg3bGQ4SlZmZFhlcW1xU0RNVmRicGZJbGtwWjV1NDQ?oc=5",
+       "source": "ET Datacenters"
+      }
+     ],
+     "thread": {
+      "id": "sovereign-cloud-offers",
+      "title": "Sovereign cloud offers",
+      "before": "21 Dec: Netherlands expected a sovereign cloud decision in Q2 2027",
+      "today": "Same report",
+      "next": "Decision"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.architecture",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Pinterest rebuilds Guardian abuse platform, cutting indexed columns from 20K to 1K",
+     "summary": "InfoQ says Pinterest split Guardian into independent paths on StarRocks, Flink and Iceberg, bringing some feature-discovery queries to sub-second latency.",
+     "what": "Architecture rebuild of a real-time abuse platform.",
+     "why": "A concrete large-scale redesign.",
+     "next": "None.",
+     "importance": 2,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "Pinterest",
+      "StarRocks",
+      "Flink",
+      "Iceberg"
+     ],
+     "evidence": [
+      {
+       "item_id": "6f7ea7d9571ab72f",
+       "url": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google Antigravity arrives on Android and iOS",
+     "summary": "Hacker News carries Google's announcement that Antigravity is available on Android and iOS.",
+     "what": "Mobile launch.",
+     "why": "Extends the coding agent to phones.",
+     "next": "Watch adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Antigravity"
+     ],
+     "evidence": [
+      {
+       "item_id": "3fc99634c5c67d06",
+       "url": "https://antigravity.google/blog/antigravity-mobile/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Fireship covers Anthropic's open-sourced Rattle, a Rust-like language proving code correct",
+     "summary": "Fireship describes Rattle as a Rust-like language for AI agents that refuses to build code until it is proven correct; Opus 5.6 restrictions on number theory research also circulate on Hacker News (X link, weak).",
+     "what": "Coverage of Rattle.",
+     "why": "A new language aimed at agent-written code.",
+     "next": "Watch developer reaction.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Anthropic",
+      "Rattle"
+     ],
+     "evidence": [
+      {
+       "item_id": "yt-04MpTEsSTHE",
+       "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+       "source": "Fireship"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-04MpTEsSTHE",
+   "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+   "channel": "Fireship",
+   "title": "Did Anthropic just kill Rust?",
+   "transcript_state": "unavailable",
+   "micro_topic": "software-engineering.programming-languages",
+   "points": [
+    "Anthropic open-sourced Rattle, a Rust-like language for AI agents",
+    "It refuses to build code until it is mathematically proven correct"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Ivanti Storm-3429 follow-up",
+  "Google data-centre PIL hearing 21 Jan 2027"
+ ]
+}

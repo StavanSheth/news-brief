@@ -1,0 +1,32 @@
+{
+ "id": "54b25a0b61cc7207",
+ "kind": "news",
+ "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+ "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+ "source_id": "hackernews-sec",
+ "source": "The Hacker News",
+ "tier": 3,
+ "published_at": "2026-12-22T02:26:28+00:00",
+ "fetched_at": "2026-12-22T05:46:12+00:00",
+ "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+ "text": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert.\n\"We are treating this matter as a high priority and are working to restore services as soon as it is safe and appropriate to do so.\"\nOut of an abundance of caution, the company is asking customers to perform the following actions -\n- Online customers: Remove the client secret (password) associated with the Click application registration in Microsoft Entra ID. Do not create or enter a replacement secret into Click until further notice.\n- On-premises customers: Change the service account password associated with the Click application.\nThe development comes as Huntress said it observed a threat actor engaging in a \"pattern of unauthorized abuse of ClickDimensions customer application secrets\" across multiple organizations.\nThe managed security provider said it detected this unauthorized abuse across 18 Microsoft 365 or Google Workspace tenants monitored by it.\n\"Apps use these secrets to prove their identity to Microsoft Entra ID; therefore, if attackers obtain a secret they can authenticate as the Service Principal and get tokens with whatever permissions the app has been granted,\" Huntress added.\nAcross the impacted tenants, it observed the secret being used to obtain tokens for Dataverse, Azure Resource Manager, and Microsoft Graph. In one of the tenants, the attacker has also been found to take over the app owner's password-only identity and add six new secrets across three apps.\nHuntress has since revoked the secrets on behalf of those affected customers where the activity has been detected. The following indicators have been identified as associated with the secret abuse -\n- \n    IP addresses\n    \n  - 38.179.74[.]0/24\n  - 149.126.93[.]0/24\n  - 154.64.155[.]0/24\n- \n    User-Agent strings\n    \n  - Python-urllib/3.12\n  - python-requests/2.34.2\n\"If you're impacted, review the affected app's sign-in activity for unrecognized accounts, permissions, or secrets; and make sure to secure the app owner account and review its access (including MFA),\" Huntress said.",
+ "text_kind": "full",
+ "content_hash": "1835a1565d2ef2b9",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 0,
+   "confidence": "AI"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.identity",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

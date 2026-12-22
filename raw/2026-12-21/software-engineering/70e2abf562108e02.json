@@ -1,0 +1,28 @@
+{
+ "id": "70e2abf562108e02",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+ "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-21T20:00:00+00:00",
+ "fetched_at": "2026-12-22T05:46:12+00:00",
+ "summary": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica Region. Profile data replicates in both directions, so representatives in either Region have a consistent view of the same customer profiles in the agent workspace. For example, when a representative in US East (N. Virginia) updates a customer's contact information, that change is available to representatives in US West (Oregon). This consistency is maintained whether both Regions carry live traffic or one Region handles the full workload supporting business continuity. This feature is available in the US East (N. Virginia) and US West (Oregon) linked Regions. To get started, contact your AWS account team or an AWS representative. To learn more, see the Amazon Connect Administrator Guide an",
+ "text": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency\nAmazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica Region. Profile data replicates in both directions, so representatives in either Region have a consistent view of the same customer profiles in the agent workspace. For example, when a representative in US East (N. Virginia) updates a customer's contact information, that change is available to representatives in US West (Oregon). This consistency is maintained whether both Regions carry live traffic or one Region handles the full workload supporting business continuity.\nThis feature is available in the US East (N. Virginia) and US West (Oregon) linked Regions. To get started, contact your AWS account team or an AWS representative. To learn more, see the Amazon Connect Administrator Guide and the Amazon Connect Customer Profiles API Reference.",
+ "text_kind": "full",
+ "content_hash": "cd6289d93f501eb3",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US"
+ ]
+}

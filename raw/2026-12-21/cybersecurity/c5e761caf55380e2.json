@@ -1,0 +1,26 @@
+{
+ "id": "c5e761caf55380e2",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+ "title": "Yazio data breach exposes personal data of 26.5 million users",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-21T23:00:16+00:00",
+ "fetched_at": "2026-12-22T05:46:12+00:00",
+ "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+ "text": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.\nThe platform first disclosed the incident on December 2, explaining that the compromise occurred on November 15 and was discovered three days later.\nYazio GmbH is a German health and fitness software company that creates the same-name nutrition tracker app available in over 150 countries, with over 50 million downloads on Google Play alone.\nLate last week, more details emerged about the incident as Yazio submitted notification samples to affected users in California and Texas.\nAccording to the letters, potentially compromised information for at least 26.5 million users may include the following data types:\n- Full names\n- Email addresses\n- Dates of birth\n- Weight, height, and dietary goals\n- Subscription and invoice information\n- City and postal code\n- Data associated with connected services such as Polar\nYazio says passwords, full credit card numbers, and bank account numbers were not compromised, and no user data was modified or deleted.\nThe company says it has blocked unauthorized access, replaced compromised credentials and keys, revoked Polar integration tokens, and notified the relevant data protection authorities.\nIt has also implemented additional security measures, improved system monitoring, and contracted external cybersecurity experts to help with remediation.\nWhile Yazio says it has found no evidence that the exposed data was published online or misused, it warned potentially impacted users to remain vigilant against unsolicited communications.\nThe exposed information could be used in convincing phishing and fraud attempts, with malicious messages referencing genuine transaction or invoicing details.\nUsers who receive suspicious communications are requested to forward them to help@yazio.com.\nYazio said it would notify all affected users via email in the coming days. However, users who use the app without an account or have deleted their account may be unreachable.\nRight now, there is no recommendation to reset passwords; however, those using Polar integrations should reconnect them to re-synchronize.\nThe company did not specify exactly how it was breached or identify the threat actors.\nBleepingComputer has contacted Yazio for more details about the incident, and we will update this post once we hear back.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "5f589a9884c3b44d",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 8,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

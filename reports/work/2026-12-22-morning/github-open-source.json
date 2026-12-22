@@ -1,0 +1,292 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Unmerged pull requests run attacker code in Gemini CLI, tRPC builds; second wave follows",
+     "summary": "SafeDep and StepSecurity say PRs nobody merged ran attacker code in builds of Gemini CLI, Genesis, tRPC and others; a near-identical wave followed, and no stolen secret is confirmed. Gemini CLI's test API key was captured in a downloadable encrypted file.",
+     "what": "CI workflows executed code from unmerged PRs opened by one account against 11 repos.",
+     "why": "Exposes CI secrets in popular open-source projects via pull_request-triggered jobs.",
+     "next": "Watch for confirmed secret theft and workflow fixes.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Gemini CLI",
+      "tRPC",
+      "SafeDep",
+      "StepSecurity"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf4cbc5b8cc44b00",
+       "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "unmerged-pr-ci-attacks",
+      "title": "Unmerged PRs running attacker code in CI",
+      "before": "21 Dec: SafeDep and StepSecurity reported 20 PRs against 11 repos running code in CI",
+      "today": "The Hacker News reports a second near-identical wave yesterday, no confirmed secret theft",
+      "next": "Confirmation of leaked keys"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Anthropic Rattle backlash: 'No Thanks' PR claimed GitHub's most liked",
+     "summary": "Hacker News threads and Digg carry claims that a 'No Thanks' PR targeting Anthropic's Rattle is GitHub's most liked; the claim comes from user dummerspast39 and the Rattle posts are on X, so details are weakly sourced.",
+     "what": "Developer backlash over Anthropic's Rattle release centred on a GitHub PR.",
+     "why": "Shows developer sentiment spilling onto GitHub engagement metrics.",
+     "next": "Watch for an Anthropic response.",
+     "importance": 2,
+     "event_type": "COMMUNITY_REACTION",
+     "entities": [
+      "Anthropic",
+      "Rattle"
+     ],
+     "evidence": [
+      {
+       "item_id": "221d99809838886b",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51RjloQ3VycFd5TmtlbnRSYzJDOHFVMU5CbFNtTnMzUEpUV2hJMlR0dFB0eUpoNVp0Y2V2RkkyOUJxQQ?oc=5",
+       "source": "Digg"
+      },
+      {
+       "item_id": "c4a09bbe00e8fdee",
+       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+       "source": "Hacker News front page"
+      },
+      {
+       "item_id": "064df1c6b74dc3cc",
+       "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "rattle-backlash",
+      "title": "Anthropic Rattle backlash",
+      "before": "21 Dec: Rattle release drew backlash with a 'No Thanks' PR",
+      "today": "Claims it is GitHub's most liked PR keep circulating",
+      "next": "Anthropic response"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Free the Firmware launches to reverse-engineer binary-only firmware released under free licences",
+     "summary": "FreeTheFirmware.org is an organized effort to reverse-engineer binary-only firmware shipped under licences that promise free source.",
+     "what": "A new campaign to rebuild missing firmware sources.",
+     "why": "Targets the gap between licence terms and absent source.",
+     "next": "Watch for first targets.",
+     "importance": 2,
+     "event_type": "PROJECT_LAUNCH",
+     "entities": [
+      "FreeTheFirmware"
+     ],
+     "evidence": [
+      {
+       "item_id": "273df75bff817bfc",
+       "url": "https://freethefirmware.org/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "free-the-firmware",
+      "title": "Free the Firmware",
+      "before": "21 Dec: Free the Firmware launched",
+      "today": "Still circulating on Hacker News",
+      "next": "First reverse-engineered targets"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Darktable 5.8 ships MCP server; cTrader MCP server listed in GitHub MCP Registry",
+     "summary": "Darktable 5.8 adds an MCP server and cTrader's MCP server appears in the GitHub MCP Registry.",
+     "what": "More applications expose MCP servers.",
+     "why": "MCP is spreading to creative and trading tools.",
+     "next": "Watch registry growth.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Darktable",
+      "cTrader",
+      "GitHub MCP Registry"
+     ],
+     "evidence": [
+      {
+       "item_id": "438743a616c76ba4",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9laFQ0UEJoVVRsREdmNGRpdklHWWQwdzZQRFpKeU50LXVyT1NJdENPalAzMURYcm1ZM3ZCT2d1cGV5SEFwQTlMODdEUDVnVmtUYzd4VHdfLWx5ZkJiYmQwNTlR?oc=5",
+       "source": "Phoronix"
+      },
+      {
+       "item_id": "68b8bdfa448a60ba",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOblA1TFVjNXd3TDNHVWR2bjBBeXdMWFFpeWoyWm8wRk1TUTNHc1F6UkVDblFHMkdkYlF5blpRNW5LTnc3NEIzMDNoN08wa09jTUpab1RKSkZDZVV3Q3pCdWhDWTZPbnFLRUUwaVRVa3ZKamNYSUV6dzB5SVVIOVdrTlpvR0d6NE9YalNsUWx2LVRVNV94cVZiOHlTNnk?oc=5",
+       "source": "FX News Group"
+      }
+     ],
+     "thread": {
+      "id": "mcp-adoption-spreads",
+      "title": "MCP servers in apps",
+      "before": "21 Dec: Darktable 5.8 added an MCP server; cTrader joined the registry",
+      "today": "Same items carried again",
+      "next": "New registry entries"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Git 2.98 released with git history squash, faster pushes; Git 3.0 due 2027",
+     "summary": "Git 2.98.0 has 161 contributors (83 first-time), adds a git history squash subcommand and speeds pushes to large repositories; the version jump from 2.56 was deliberate ahead of 3.0 in 2027.",
+     "what": "Git 2.98.0 released.",
+     "why": "Major release of core developer tooling that sets up Git 3.0.",
+     "next": "Git 3.0 in 2027.",
+     "importance": 3,
+     "event_type": "SOFTWARE_RELEASE",
+     "entities": [
+      "Git",
+      "Junio Hamano"
+     ],
+     "evidence": [
+      {
+       "item_id": "4c1b0ada7afdfd6d",
+       "url": "https://lwn.net/Articles/1115628/",
+       "source": "LWN.net"
+      },
+      {
+       "item_id": "48857fa8de9b8c02",
+       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Meta releases Muse Glimmer 1.5, an open 30B model for local agents",
+     "summary": "Technology Org reports Meta released Muse Glimmer 1.5, an open 30B model aimed at local AI agents; no details in the excerpt.",
+     "what": "Meta open-sourced a 30B model.",
+     "why": "Adds an open option for local agent workloads.",
+     "next": "Watch licence and benchmarks.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "3a717c2c4bddb093",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTk1rWVhLV1pwT1hxTm15Rk5VN2I3MTVmM05ZTnliaGdKazNlakI4N1ozWTN2VEpNakVsckRrUElqWmhZTUEtbW04VUZidW92SjkxNzRiMzRiLVBBLUJwTnp4WkNyQzUwcndKN2VtVTB5dXZ4TTVJWDh1bUpDc2pvcDJjTkdxOVNMOWJIRDFoelo5bFlKeDVPbm1jYW0?oc=5",
+       "source": "Technology Org"
+      }
+     ],
+     "thread": {
+      "id": "meta-muse-glimmer",
+      "title": "Meta Muse Glimmer 1.5",
+      "before": "21 Dec: Meta released Muse Glimmer 1.5, an open 30B model",
+      "today": "Single source, no new detail",
+      "next": "Benchmarks"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Linux 7.4 kernel stats: 23,816 changesets in busiest cycle ever",
+     "summary": "LWN says 7.4 shipped 20 Dec with 23,816 non-merge changesets and a net 755,000 lines added in 63 days.",
+     "what": "Kernel 7.4 development statistics.",
+     "why": "Record development pace.",
+     "next": "7.5 merge window.",
+     "importance": 2,
+     "event_type": "SOFTWARE_RELEASE",
+     "entities": [
+      "Linux kernel",
+      "LWN"
+     ],
+     "evidence": [
+      {
+       "item_id": "049df40ca9a1c024",
+       "url": "https://lwn.net/Articles/1114209/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": {
+      "id": "linux-7-4",
+      "title": "Linux 7.4",
+      "before": "21 Dec: Linux 7.4 released with sched-ext, BPF and TCP changes",
+      "today": "LWN gives record cycle statistics",
+      "next": "7.5 merge window"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Mixxx 2.6 and Hedgewars 1.1.0 open-source desktop releases ship",
+     "summary": "Mixxx 2.6 adds STEM file and AppImage support and Hedgewars 1.1.0 brings major new features.",
+     "what": "Desktop open-source releases.",
+     "why": "Routine ecosystem updates.",
+     "next": "None.",
+     "importance": 1,
+     "event_type": "SOFTWARE_RELEASE",
+     "entities": [
+      "Mixxx",
+      "Hedgewars"
+     ],
+     "evidence": [
+      {
+       "item_id": "363884c1fb3b3db2",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEJ3aXJOa3FwVEY5cFdsd2lIaTBOUVRxMklxSkV3MzVDaG93YzROaExsZi1JV1pJTGZsLUZfelVzTUVmZ0ZxVjFSMWlaeFZlQzR4Vmc5WmhJa0JmTi16Tlk5cmluVU9TUE4ta193X0VHU3ZhaFRENDEyR0NSekd6MW1DcnFySWcwbFNKVDZaSnRycmtqa0k2a3oxRQ?oc=5",
+       "source": "9to5Linux"
+      },
+      {
+       "item_id": "18f8dbf17fe37e45",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdTZKLTBZTlpua0NtdmNLVHBkUGFramJJS003cXI4blhYWTlya2taWHptbU1JVktoLTRkUU5QMGdQc1piYWFiR3hfaG1Vb2hnZFJHVkstYWFDUXFFUUY2dWsxeUQ2WnJWLTdrOFdrTkFoN2hwTHQzMmVmZVVEejBxekpfMmNyR3R2cnhmWjlHQUpjZ3JDeG1JNU1NNzRPeVhINTVrOVU0d2NlVWZMSUhWUjJQbzhIUy1OR1M2MEdn?oc=5",
+       "source": "GamingOnLinux"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google Antigravity arrives on Android and iOS",
+     "summary": "Google announced Antigravity availability on Android and iOS.",
+     "what": "Mobile launch of Antigravity.",
+     "why": "Extends a coding agent product to phones.",
+     "next": "Watch adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Antigravity"
+     ],
+     "evidence": [
+      {
+       "item_id": "3fc99634c5c67d06",
+       "url": "https://antigravity.google/blog/antigravity-mobile/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Confirmation of any stolen secrets from CI PR attacks",
+  "Git 3.0 in 2027"
+ ]
+}

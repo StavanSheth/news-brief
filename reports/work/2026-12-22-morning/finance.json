@@ -1,0 +1,300 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gold hits near three-week low as markets price a January Fed hike",
+     "summary": "Spot gold slipped to about $3,614.83, its weakest since 2 December, with traders seeing an 85% chance of a Fed hike in January and at least one more after, keeping Treasury yields elevated.",
+     "what": "Rate-hike expectations are pressuring non-yielding gold ahead of US inflation data.",
+     "why": "Shows markets pricing a continued tightening path into 2027.",
+     "next": "US November PCE inflation data later this week.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Federal Reserve",
+      "gold"
+     ],
+     "evidence": [
+      {
+       "item_id": "bdf800bc52ffd496",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "9b654dcb4b0e685c",
+       "url": "https://indianexpress.com/article/india/gold-rate-today-december-22-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11015899/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed hikes and gold",
+      "before": "21 Dec: Gold near $3,660 after a weekly loss",
+      "today": "Gold fell to about $3,615, its lowest since 2 December.",
+      "next": "PCE inflation data and Fed minutes."
+     },
+     "reclassified_from": "finance.central-banks"
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "China's 10-year yield hits record low near 1.5%, stoking Japan-style stagnation fears",
+     "summary": "Some forecasts see 1.2% in 2027, with households reluctant to spend, businesses to borrow and a property slump eroding confidence.",
+     "what": "Chinese government bond rally flashes a deflation-risk signal.",
+     "why": "Contrasts with higher-for-longer rates elsewhere.",
+     "next": "Further PBOC easing or fiscal support.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "China",
+      "People's Bank of China"
+     ],
+     "evidence": [
+      {
+       "item_id": "d919549f76beedff",
+       "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bond traders eye January jobs and inflation data with 10-year Treasury near 5%",
+     "summary": "With inflation above 2%, markets see some chance of another hike after September and this month; falling tech shares have revived Treasuries as a hedge.",
+     "what": "Bloomberg outlook for Treasuries into January.",
+     "why": "Sets the rates backdrop for equities and EM debt.",
+     "next": "January jobs and CPI releases.",
+     "importance": 2,
+     "event_type": "ANALYST_FORECAST",
+     "entities": [
+      "US Treasuries"
+     ],
+     "evidence": [
+      {
+       "item_id": "8650c0502d45c9ed",
+       "url": "https://economictimes.indiatimes.com/markets/rssfeeds/Michael MacKenzie",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dollar steadies near 21-month high; rupee slips to 92.54",
+     "summary": "The dollar index held near 106 ahead of US inflation data, with the euro at $1.0698 and sterling at $1.2771 off year-plus lows; the rupee fell 14 paise on weak equities and crude near $90. A Bloomberg piece notes subdued EM trades as the Fed hikes.",
+     "what": "Dollar strength weighs on emerging-market currencies.",
+     "why": "A strong dollar and high oil raise import costs for India.",
+     "next": "US inflation reading later in the week.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "US dollar",
+      "rupee",
+      "euro"
+     ],
+     "evidence": [
+      {
+       "item_id": "0bb2cec91c730e3b",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-ahead-of-key-us-inflation-reading/articleshow/136936710.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "24e068882e6a2e06",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "0752a0f14249e496",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/from-pimco-to-blackrock-top-em-trades-for-2027/articleshow/136936675.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "global-central-bank-hikes",
+      "title": "Global central bank hikes",
+      "before": "21 Dec: Dollar eased off highs, euro near a 21-month low",
+      "today": "Dollar steadies within reach of a 21-month top; rupee at 92.54.",
+      "next": "US PCE data and central bank minutes."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "S&P 500 posts best four-day rally since April 2025; Anthropic falls 4% before Nasdaq-100 entry",
+     "summary": "US stocks extended gains as AI-buildout worries eased, with the Dow up 0.45% and S&P 500 up 0.66%; Anthropic dropped 4.2% to $148.50 after surging 33% in six sessions ahead of joining the Nasdaq-100, while Alphabet gained nearly 4%.",
+     "what": "Broad US rebound led by AI-linked heavyweights.",
+     "why": "Volatility eased after an early-December selloff on AI durability concerns.",
+     "next": "Year-end trading and US inflation data.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "S&P 500",
+      "Anthropic",
+      "Alphabet",
+      "Nasdaq-100"
+     ],
+     "evidence": [
+      {
+       "item_id": "abca9b27a8289775",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "62fa9219bc8ddd44",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-anthropic-stock-plunge-4-while-nvidia-broadcom-and-other-ai-stocks-rallied-explained-11797905366888.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "ai-tech-selloff",
+      "title": "AI and tech selloff",
+      "before": "21 Dec: Asian stocks rallied on AI and Anthropic was set to join the Nasdaq 100",
+      "today": "US stocks posted their best four-day run since April 2025; Anthropic fell 4.2%.",
+      "next": "Nasdaq-100 inclusion and year-end flows."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Indian IT stocks slide: Nifty IT down 7.5% in nine sessions, worst year since the financial crisis",
+     "summary": "Fears of AI replacing IT services, persistent inflation and foreign outflows hit Infosys, Wipro and others; LTM is down 31% in 2026 and the Sensex fell over 400 points Tuesday as crude stayed above $90.",
+     "what": "Continued selling in Indian IT amid a weak broader market.",
+     "why": "Sector is among the year's worst performers.",
+     "next": "Q3 results from mid-January.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nifty IT",
+      "Infosys",
+      "Wipro"
+     ],
+     "evidence": [
+      {
+       "item_id": "bd7cc1c58443f37b",
+       "url": "https://www.livemint.com/market/stock-market-news/it-stocks-crash-again-mphasis-coforge-wipro-infosys-tcs-fall-as-nifty-it-sheds-7-5-in-9-sessions-key-reasons-why-11797912691259.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "4c51103ff718e1b0",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "296662e92939cc99",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "India's IPO market could top ₹2 trillion in 2027 after record ₹1.84 trillion in 2026",
+     "summary": "Axis Capital's Pratik Loonker cites a pipeline including PhonePe, Razorpay and Hindustan Coca-Cola, though no major IPO is expected soon.",
+     "what": "Bankers' outlook for next year's issuance.",
+     "why": "Indicates sustained primary-market activity.",
+     "next": "Timing of mega deals.",
+     "importance": 3,
+     "event_type": "ANALYST_FORECAST",
+     "entities": [
+      "Axis Capital",
+      "PhonePe",
+      "Razorpay"
+     ],
+     "evidence": [
+      {
+       "item_id": "e9e81aa9d1e63629",
+       "url": "https://www.livemint.com/market/ipo/ipo-boom-may-hit-2-trillion-in-2027-minus-mega-deals-11797576855766.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.credit",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "City Union Bank plunges 7.7% on gold-loan scrutiny as Sitharaman says RBI monitors NBFC portfolios",
+     "summary": "The finance minister told the Lok Sabha the RBI has asked lenders to give borrowers time to add security when they struggle to repay; the stock rebounded about 4% Tuesday.",
+     "what": "Regulatory focus on gold-backed lending hit bank shares.",
+     "why": "Gold price swings could strain gold-loan lenders.",
+     "next": "RBI guidance on gold loans.",
+     "importance": 3,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "City Union Bank",
+      "Nirmala Sitharaman",
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "74bd822db46ad935",
+       "url": "https://www.livemint.com/market/stock-market-news/bank-stock-under-rs-200-city-union-bank-shares-recover-after-biggest-fall-since-feb-2023-rbi-gold-loan-rules-in-focus-11797916023083.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "finance.equities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-aNzHy3h4OLw",
+   "url": "https://www.youtube.com/watch?v=aNzHy3h4OLw",
+   "channel": "Bloomberg Television",
+   "title": "US Chip Curb Bill Heads to Trump After House Passage",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Per the chapter list, the programme covers US Congress passing sweeping China chip curbs and the S&P 500's best four-day rally since April 2025",
+    "It also covers China signalling a possible response to the curbs and Brent heading for its biggest annual gain since 2022",
+    "Albanese's emergency meeting on Australia's hacking crisis is also covered"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "US November PCE inflation data this week",
+  "RBA December minutes and central bank minutes ahead of the Christmas break",
+  "Whether Trump signs the China chip-curb bill and China's response"
+ ]
+}

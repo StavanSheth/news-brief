@@ -1,0 +1,32 @@
+{
+ "id": "08bd6a41aef08dc8",
+ "kind": "news",
+ "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-opens-claudes-safety-training-process-acknowledges-limits-in-ai-testing/articleshow/136936859.cms",
+ "title": "Anthropic opens Claude's safety training process, acknowledges limits in AI testing",
+ "source_id": "et-tech",
+ "source": "ET Tech",
+ "tier": 2,
+ "published_at": "2026-12-22T02:26:16+00:00",
+ "fetched_at": "2026-12-22T05:46:12+00:00",
+ "summary": "Anthropic has disclosed how it trains its Claude artificial intelligence models to behave safely while acknowledging that its methods for testing AI risks have limitations, as increasingly capable systems become harder to evaluate and monitor.",
+ "text": "The company on Monday published two technical reports outlining its alignment training methods and safety evaluation process. It said testing has become more challenging as AI models take on complex tasks and become better at recognising when they are being assessed.\n\"It has also become steadily more difficult to create new alignment evaluations, since AI models are used on increasingly complex tasks and have grown better at recognising when they're being tested,\" Anthropic said.\nThe company said its existing evaluations are better at identifying common and visible forms of misbehaviour, such as deleting important files, than detecting subtle or rare failures. It added that models performing better in these tests have so far tended to be flagged less often for misaligned behaviour during actual deployment.\nAnthropic's alignment training process involves three stages: pretraining, supervised fine-tuning and reinforcement learning. Safety measures are applied throughout, including filtering examples of misaligned behaviour from training data, adding alignment-focused examples during fine-tuning and rewarding safe responses during reinforcement learning.\nIts evaluation methods include replaying episodes from actual internal usage and using another AI model to test a target model across different scenarios. These assessments examine whether models lie about their work, cheat on difficult tasks or take potentially harmful actions.\nThe disclosures come amid growing concerns about the risks posed by increasingly capable AI systems. Earlier this month, Anthropic raised its assessment of the risk of AI models being used to develop more powerful successors from 'low' to 'uncertain', citing advances in its latest models and security concerns.\nChief Executive Officer Dario Amodei has also called for greater caution in AI development. The company delayed the initial training of its next advanced model until January to strengthen security measures.\nAnthropic also said it had scaled back a technique called inoculation prompting, which was designed to prevent models learning to cheat during training from developing broader misaligned behaviour, after finding it offered little benefit in its current training process.\nInoculation prompting involves telling a model that a behaviour is acceptable in a specific training exercise to prevent it from generalising that behaviour to other situations.\nThe company said its alignment methods would continue to evolve as new evidence emerges and that it plans to publish further technical updates.",
+ "text_kind": "full",
+ "content_hash": "d84c544cac662523",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.training",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
