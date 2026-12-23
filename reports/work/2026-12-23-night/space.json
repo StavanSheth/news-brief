@@ -1,0 +1,420 @@
+{
+ "domain": "space",
+ "micro_topics": [
+  {
+   "micro_topic": "space.launches",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "space.rockets",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SpaceX catches both Starship stages in first full orbital-rocket recovery",
+     "summary": "Flight 16's Super Heavy booster was caught at Starbase after launch, and the upper stage landed at the Texas site a day later after deploying 24 Starlink satellites. SpaceX calls it the first full recovery of an orbital rocket.",
+     "what": "Starship Flight 16 launched Monday; the booster returned to the pad within minutes and the ship landed back at Starbase on Tuesday after about 22 hours in orbit.",
+     "why": "Full, rapid reuse of both stages is the key step toward SpaceX's fully reusable launch and Starlink/orbital-data plans.",
+     "next": "Whether SpaceX refly the recovered hardware and what the next flight adds.",
+     "importance": 5,
+     "event_type": "LAUNCH",
+     "entities": [
+      "SpaceX",
+      "Starship",
+      "Super Heavy",
+      "Elon Musk"
+     ],
+     "evidence": [
+      {
+       "item_id": "6e7783f34ffab886",
+       "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "74ad51a706f73c8a",
+       "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "51bbf9b791202b94",
+       "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      },
+      {
+       "item_id": "df3bd0d5ba7f4fff",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "07ff0a8136b8c334",
+       "url": "https://economictimes.indiatimes.com/tech/technology/spacex-launches-starship-in-bid-for-first-full-rocket-recovery/articleshow/136938808.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "starship-florida",
+      "title": "Starship Flight 16",
+      "before": "22 Dec: Flight 16 launched and the Super Heavy booster was caught; the ship was to attempt a catch after about 22 hours in orbit.",
+      "today": "The upper stage was also recovered, completing the first double catch.",
+      "next": "Reuse of the recovered vehicles and the next flight."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ars: Congress no longer reaffirming support for the SLS rocket",
+     "summary": "Ars Technica reports that Congress's long-standing backing for NASA's Space Launch System is no longer being restated in legislation. Single source.",
+     "what": "Ars says recent NASA legislation drops the reaffirmation of SLS that earlier reauthorisation laws carried.",
+     "why": "SLS has been protected by a strong lobby; weaker congressional language could affect its future.",
+     "next": "Details of NASA authorisation text and SLS funding.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "NASA",
+      "Space Launch System",
+      "Congress"
+     ],
+     "evidence": [
+      {
+       "item_id": "d5fbd19cef1d8536",
+       "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+       "source": "Ars Technica"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.satellites",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US clears possible $12bn missile-warning satellite sale to Saudi Arabia",
+     "summary": "The State Department approved a potential $12bn sale of a ballistic missile warning and satellite communications system to Saudi Arabia; a prime contractor is still to be chosen by competition.",
+     "what": "The notice covers a satellite constellation, ground control stations and secure communications devices; Congress has 30 days to object.",
+     "why": "It is a large missile-warning space deal as Riyadh faces Houthi attacks.",
+     "next": "Congressional review window and the prime-contractor competition.",
+     "importance": 4,
+     "event_type": "CONTRACT_AWARD",
+     "entities": [
+      "Saudi Arabia",
+      "US State Department"
+     ],
+     "evidence": [
+      {
+       "item_id": "3ca9e203de961354",
+       "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "d831e66484f0ee74",
+       "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
+       "source": "Breaking Defense"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Japan to launch first space-domain-awareness satellite in February 2027",
+     "summary": "Japan's Defense Ministry says the satellite will fly on an H3 to watch Chinese and Russian 'killer satellites'. Single source (Nikkei).",
+     "what": "First Japanese satellite built to monitor other countries' satellites, set for February 2027.",
+     "why": "Shows Japan building its own tracking of counterspace threats.",
+     "next": "February 2027 H3 launch.",
+     "importance": 3,
+     "event_type": "EVENT_ANNOUNCEMENT",
+     "entities": [
+      "Japan Ministry of Defense",
+      "H3"
+     ],
+     "evidence": [
+      {
+       "item_id": "24909f6bddeb3c42",
+       "url": "https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Defense News: Chinese Shiyan-33 orbital missile test a 'Sputnik moment'",
+     "summary": "Analysis says the Shiyan-33 satellite fired a missile from orbit in October; it burned up without hitting ground-launched test targets. Single source (Defense News).",
+     "what": "China demonstrated orbit-launched missile technology that the US Golden Dome programme aims to develop.",
+     "why": "Highlights US-China competition in space weapons.",
+     "next": "US Golden Dome plans.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "China",
+      "Shiyan-33",
+      "Golden Dome"
+     ],
+     "evidence": [
+      {
+       "item_id": "a758873b83c9cd05",
+       "url": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
+       "source": "Defense News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sparkwing completes first GEO flight wing for SWISSto12 HummingSat",
+     "summary": "Airbus Netherlands' Sparkwing smallsat solar array finished its first geostationary flight wing and a first deployment test.",
+     "what": "Sparkwing extends from LEO heritage to GEO for SWISSto12's HummingSat.",
+     "why": "Shows commercial-off-the-shelf arrays moving to harsher GEO telecom satellites.",
+     "next": "HummingSat flight.",
+     "importance": 2,
+     "event_type": "TECHNOLOGY_UPDATE",
+     "entities": [
+      "Airbus Netherlands",
+      "SWISSto12",
+      "Sparkwing"
+     ],
+     "evidence": [
+      {
+       "item_id": "f9411c4ae2fcf0c1",
+       "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+       "source": "SpaceNews"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.missions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ISS loses a cooling loop; NASA schedules repair spacewalks from 24 Dec",
+     "summary": "One of the ISS's two external cooling loops shut down on 21 Dec; the crew is safe on Loop A. The first US spacewalk is set for 24 Dec at 7:30 a.m. EST.",
+     "what": "NASA will run US spacewalks to restore the failed loop, including replacing a pump module.",
+     "why": "Restoring both loops returns the redundancy needed for safe station operations.",
+     "next": "First spacewalk 24 Dec; the pump swap is planned in a later spacewalk.",
+     "importance": 4,
+     "event_type": "MISSION_UPDATE",
+     "entities": [
+      "NASA",
+      "International Space Station"
+     ],
+     "evidence": [
+      {
+       "item_id": "32735b7ec05b5da9",
+       "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+       "source": "NASA News"
+      },
+      {
+       "item_id": "web-a98426bebe09",
+       "url": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/",
+       "source": "SpacePolicyOnline"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.lunar-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NASA sets Artemis III SLS short-stack rollout for 28 Dec tanking test",
+     "summary": "The SLS core stage and boosters (without upper stage) roll to Pad 39B no earlier than 6 a.m. EST on 28 Dec for a tanking test.",
+     "what": "NASA scheduled rollout and a multi-hour tanking test with a follow-on news conference.",
+     "why": "A step in Artemis III preparation. Single source (NASA).",
+     "next": "Rollout 28 Dec, subject to change.",
+     "importance": 3,
+     "event_type": "EVENT_ANNOUNCEMENT",
+     "entities": [
+      "NASA",
+      "SLS",
+      "Artemis III"
+     ],
+     "evidence": [
+      {
+       "item_id": "b4cd195f2183a050",
+       "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+       "source": "NASA News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Isaacman: Moon missions need Space Force protection from 'threatening assets'",
+     "summary": "At Johnson Space Center, the NASA administrator said operating from LEO to the lunar surface is impossible without Space Force 'guardians' on watch.",
+     "what": "Isaacman cited a race with China to build a Moon base and 'unsettling things' in space.",
+     "why": "Frames lunar programme security as a Space Force task.",
+     "next": "Moon Base operations planning, including a unified mission control in Houston.",
+     "importance": 3,
+     "event_type": "STATEMENT_OR_REMARKS",
+     "entities": [
+      "Jared Isaacman",
+      "NASA",
+      "US Space Force"
+     ],
+     "evidence": [
+      {
+       "item_id": "99985317ca70c872",
+       "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "148bda374feee161",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WVm1tdkR2NVp5bXV1TDYzRXlRMzFITS13MEtFbFhxXzJRSEgxb2ptaW52SU9KSnFjLThGZTNSUE56R1p2RHNZaHpOc1RMTUltZlR1N2FWaUNvRDVqejAyXzFNclpvUQ?oc=5",
+       "source": "cwibc.co.id"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.mars-deep-space",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "space.exploration",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ESA extends Hera to fly past asteroid Benguella in May 2028",
+     "summary": "ESA's Space Safety Programme Board approved an extension: Hera will fly past the 12-km asteroid Benguella on 8 May 2028, then return to Didymos and Dimorphos. Single source (ESA).",
+     "what": "Hera visits a third asteroid after its Didymos-Dimorphos work ends next year.",
+     "why": "Extends a planetary-defence mission and lets it check changes in the binary system.",
+     "next": "8 May 2028 flyby.",
+     "importance": 3,
+     "event_type": "MISSION_UPDATE",
+     "entities": [
+      "ESA",
+      "Hera",
+      "Benguella"
+     ],
+     "evidence": [
+      {
+       "item_id": "5d195345029c788c",
+       "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+       "source": "ESA Top News"
+      }
+     ],
+     "thread": {
+      "id": "hera-dimorphos",
+      "title": "ESA Hera",
+      "before": "18 Dec: Hera imaged Didymos and Dimorphos from 17 km.",
+      "today": "Mission extended to Benguella.",
+      "next": "Flyby 8 May 2028."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.commercial-space",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Italian startup Space Industries opens EUR20m Stellar HUB satellite factory",
+     "summary": "The 8,000 sq m Turin factory opened in October, built in 15 months for components and satellites and spare test space for primes. Single source (SpaceNews).",
+     "what": "Space Industries outlined growth plans for the plant.",
+     "why": "Adds European manufacturing capacity.",
+     "next": "Client programmes at the plant.",
+     "importance": 2,
+     "event_type": "FACILITY_OR_EXPANSION",
+     "entities": [
+      "Space Industries",
+      "Alberto Dosio"
+     ],
+     "evidence": [
+      {
+       "item_id": "baefbd050bd5a54a",
+       "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+       "source": "SpaceNews"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.space-policy",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "US reportedly streamlines space export controls for satellites and launch",
+     "summary": "A Legal 500 headline says US export controls for commercial satellites and launch were streamlined; no detail in the item. Single source.",
+     "what": "Reported easing of space export rules.",
+     "why": "Could ease commercial space exports.",
+     "next": "Rule text.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "US"
+     ],
+     "evidence": [
+      {
+       "item_id": "f59a279fc96888f3",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdG5KcUppdXJHczVlOWZRcEFvdTExaXY2aWlQWVRURHhKdElZc2M4cUpRQzljVlZpajh5YVl3MlZwUVlodlRjaHlvM21SVU10dnV6cFZXSUJIVWFXeDYzcTFSeEpiS1hXc1duQ0F6QUNWOWYwY2UtYXBVa003MFRKWEZtTkN4ZmxpNmVhZkxpNThpekJuOGloc3RWY1VSWkREZXdPaXd2Rlc4dWhScDVhMlc5V3RPN1pib0pXel9tNWpWaHVKN056M2FuR0Zab19mbkJoTUJMc0Y2R210cmp5anlzaHFmakFYenc?oc=5",
+       "source": "Legal 500"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-vYFO65M_uUY",
+   "url": "https://www.youtube.com/watch?v=vYFO65M_uUY",
+   "channel": "Scott Manley",
+   "title": "First Full Recovery Of Orbital Rocket! SpaceX Catch Them All",
+   "transcript_state": "unavailable",
+   "micro_topic": "space.rockets",
+   "points": [
+    "Covers SpaceX's first full recovery of an orbital rocket (title; transcript unavailable)",
+    "Posted 22 Dec after the Starship upper-stage catch"
+   ]
+  },
+  {
+   "item_id": "yt-lCZOrZDBMM4",
+   "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4",
+   "channel": "Scott Manley",
+   "title": "Historic! SpaceX Bring Everything Home",
+   "transcript_state": "unavailable",
+   "micro_topic": "space.rockets",
+   "points": [
+    "Description: SpaceX pulled off the double recovery of Starship and Super Heavy",
+    "Calls it a key demonstration for a fully reusable future on Flight 16"
+   ]
+  },
+  {
+   "item_id": "yt-blvm-NcYuoA",
+   "url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+   "channel": "NASA",
+   "title": "NASA: Best of 2026",
+   "transcript_state": "unavailable",
+   "micro_topic": "space.lunar-programs",
+   "points": [
+    "Year-end reel lists Artemis missions, Moon Base plans and Space Reactor-1 Freedom",
+    "Also features Roman Space Telescope launch, Perseverance distance record and X-59 breaking the sound barrier"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "24 Dec: first US spacewalk for the ISS cooling loop repair, 7:30 a.m. EST",
+  "28 Dec: Artemis III SLS short-stack rollout to Pad 39B, no earlier than 6 a.m. EST",
+  "Congress's 30-day review of the $12bn Saudi missile-warning sale",
+  "February 2027: Japan's first space-domain-awareness satellite on H3"
+ ]
+}

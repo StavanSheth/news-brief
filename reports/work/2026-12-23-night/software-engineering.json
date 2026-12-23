@@ -1,0 +1,400 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Elda gives Erlang simpler syntax and a live-reloading toolchain",
+     "summary": "news.lavx.hu reports Elda, a layer offering Erlang a simpler syntax and live-reload tooling; headline-level, single source.",
+     "what": "New Erlang front-end syntax and toolchain.",
+     "why": "Lowers the entry barrier to the BEAM ecosystem.",
+     "next": "Community uptake.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Erlang",
+      "Elda"
+     ],
+     "evidence": [
+      {
+       "item_id": "462e12dd61d7cdc0",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGJUalhpRF84YVQyQUNlcVVFejlBTjhZTFE5Y1c3cGRnM0t4TVlELW93RlZITDRBTU9Rb3EzNUxFaGM5bVRJLThDUUFjMDZrT3J1aEV3TV95UjlGOFUtSDdtVTBDbnRiRzc5R0p6cXozWmVoRUw4Mm16bDRqaEZmaFdreUJ6MkJXOHR4bC1kSm5OVFZKNURJ?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.sdks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Tether's QVAC SDK 0.28 adds robot control and speech models",
+     "summary": "Crypto Briefing reports QVAC SDK 0.28 with robot control and speech models, and the repo passing 1,000 GitHub stars. Single source.",
+     "what": "SDK release.",
+     "why": "Shows Tether's on-device AI toolkit gaining traction.",
+     "next": "Further releases.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Tether",
+      "QVAC"
+     ],
+     "evidence": [
+      {
+       "item_id": "623d784a13c1ec0b",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpWFFQQzZDa2JWdzZFcXVTVERUV2tfcHJVdmduSHh3ZVc1WmM2a1poVFVoSnpIUThMS2dETlUwLXR3V19naVhRZGlMZEdVQVNXODRvb2xBLTNSQU5IOGtHRkxJa1JFdzlneGhoSmFB?oc=5",
+       "source": "Crypto Briefing"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Redis confirms stolen credentials from last week's breach were used for unauthorized access",
+     "summary": "Redis says it restricted access gained with some exposed credentials, still sees attempts, and has found no additional affected customers or modified software; affected systems and timing remain undisclosed. Single source.",
+     "what": "Follow-up to the breach that took backups from 26 customer databases.",
+     "why": "Credentials stolen via hijacked engineer GitHub accounts remain live attack surface.",
+     "next": "Disclosure of which systems were reached.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Redis"
+     ],
+     "evidence": [
+      {
+       "item_id": "d8c3119d64c6f2b4",
+       "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "redis-breach",
+      "title": "Redis breach",
+      "before": "17 Dec: Redis confirms backups from 26 customer databases taken and replaces its package signing key",
+      "today": "Redis confirms exposed credentials were used to gain unauthorized access",
+      "next": "Scope and attribution"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "PostgreSQL core member says open source gives an edge in vulnerability detection",
+     "summary": "The Register reports a PostgreSQL core team member arguing open source is a big advantage for finding vulnerabilities. Headline-level, single source.",
+     "what": "Commentary on AI-era vulnerability discovery.",
+     "why": "Bears on the open versus closed security debate.",
+     "next": "More maintainer commentary.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "PostgreSQL"
+     ],
+     "evidence": [
+      {
+       "item_id": "2782cdacce979333",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZWVINE1EbHBVd0VWeURnMXBRSEtaMjZ1cFgzN3Vxb0w5djc3dW1VOHl1N2hUT01zaklpRVFScWxBdkx3bE4tejhlMG45dTBtOWQzcVpCNGdsVVVoekxpM0RaTVA4NDN1R2hKXzRrdUhtOFFjcmpYQkg0MWNqTjR6NTRPTHRVRU45RWEyQlluV0h3ejFuZl9vNXBnVlMwU1pOR2gzRjhFUHIya21FbWJTakhoNFZtTzNqM1pibnZrZUJRZVJ3U1VaTGdrWFFjR2otSzBYS19B?oc=5",
+       "source": "The Register"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "HashiCorp CI credential theft exposed release-signing material; HCP Terraform stays suspended",
+     "summary": "InfoQ says compromised HashiCorp automation accounts ran credential-stealing code across a dozen repos, exposing release-signing keys and cloud credentials, with no malicious code found in published releases. BleepingComputer and SecurityWeek covered the earlier incident; HashiCorp disputes that the Signore key leaked.",
+     "what": "Releases restricted and credentials rotated; HCP Terraform suspended after a separate incident.",
+     "why": "Stolen signing capability raises supply-chain risk for Terraform, Vault, Packer and Consul.",
+     "next": "HashiCorp bulletin HCSEC-2026-64 updates and HCP Terraform restoration.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "HashiCorp",
+      "Terraform",
+      "Vault"
+     ],
+     "evidence": [
+      {
+       "item_id": "d34fedf37621ed50",
+       "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      },
+      {
+       "item_id": "2dd78760d86ce71a",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGdWdnlsU1djaFM2Z0x1WlZYcHZfUC1YZ3FoaWN3QWw3Y2RDbEh1b25KM0pLSVJUOWhnQ0t3akU1MEFTOHctOGctRXgwenJZMllXcWlfLVFBUU5CZmlwQlVDZUhpU1gybVJrTF9ydkNuTFVfUlJlT2pienUwQXJxdGI2bmpHVXdwTGVXRWdYZW1RaGdxdXhhLU1ONURtblRnTmZLUUEwdjZWTEs3?oc=5",
+       "source": "news.lavx.hu"
+      },
+      {
+       "item_id": "web-baccc2f46055",
+       "url": "https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-f91714fa5821",
+       "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/amp/",
+       "source": "SecurityWeek"
+      }
+     ],
+     "thread": {
+      "id": "ci-secrets-supply-chain",
+      "title": "CI secret theft campaigns",
+      "before": "17 Dec: attackers steal AWS keys and PyPI tokens from Julia CI systems",
+      "today": "HashiCorp CI credential theft detailed, HCP Terraform still suspended",
+      "next": "Signing-key rotation confirmation"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ivanti takes cloud ITSM offline after AI-driven attack on its Entra ID integrations",
+     "summary": "BleepingComputer says Ivanti shut its cloud ITSM service after the campaign Microsoft tracks as Storm-3429; The Hacker News covered Microsoft's disclosure of credential abuse since 19 Dec.",
+     "what": "Ivanti service principals in Entra ID tenants abused to reach Microsoft Graph and mailboxes.",
+     "why": "SaaS integration credentials give attackers tenant-level reach.",
+     "next": "Ivanti restoration timeline and customer notices.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Ivanti",
+      "Microsoft",
+      "Storm-3429"
+     ],
+     "evidence": [
+      {
+       "item_id": "f10ea774edc8f751",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDRuaFMzdTFsZ1RXbzJoSXJTa3lsbVFMVTltenFvQzN0eVRfZU04T0k5dDNMMHZYbVJEcUJQWkJDUzJQb0wtbXg4UWxJZkFyV0hZa3NhUUQyeUtkckRWek1HWW9vNk9lbGNLLXhIYVpvQjVycEJVQ05feWF3Q0ZRdmtwR0hDb1VyZEtVWUxFamp4dHFtS09uS1pLeWJDbXBQV19NZ2gyb0hUcFpndHgyN2RfZVlHRjTSAbwBQVVfeXFMUGZWbDBteEFsX2p5TzBZMnBsV2lvNkVrdTRERllpV1hOMXR0RDhrVkVacE8zUWxzUW9HczFkQ1NkajRsMVdxaXVxaDgyNGUyWFRMb3V3SGdiTnF5VElMUzJuOWtxcTRndl8teU9QZWJ5ZVFab1VlNkRsZnpDQVZmQ0VYUE5kZ2tGQW5mUnJJN2E1R1E3ZEc0WWZXS3BMVXBMZVl5N0xIaXotUnBWaTRMQkdDbVVNZHlyejg3cTM?oc=5",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "03e08597edede43f",
+       "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "ivanti-storm-3429",
+      "title": "Ivanti Storm-3429 campaign",
+      "before": "22 Dec: Microsoft links Ivanti credential abuse to suspected AI-assisted Storm-3429",
+      "today": "Ivanti shuts down cloud ITSM services",
+      "next": "Service restoration"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Japan plans export controls on cloud computing for AI",
+     "summary": "CASRAI reports Japan will add export controls on cloud computing for AI and wider checks on technology shared with residents. Headline-level, single source.",
+     "what": "Planned controls on remote AI compute access.",
+     "why": "Follows US moves against remote GPU access from China.",
+     "next": "Draft rules and effective date.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "9931969352657306",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMjloMG1SM3dFZ3ZTdlpuUG4xS0thWE95Mmw3ZF9LQTRWT29uSUpBV1ZHYWljN2pmaWt4MzFsZ0s0YWJoVDdaQ25EOUdQaE93aTRzeHlQOHJaZFFkNExZS3JHbFlxbktLcFRQa21hNy1YVGp3LUdsd2FYS2gxUVhBX3NXUTFLVnRRVWswQVVzaw?oc=5",
+       "source": "CASRAI"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS adds self-service reopening of closed accounts",
+     "summary": "Root users can now reopen a self-closed standalone, management or member account in the post-closure period without contacting Support; an SCP can block member reopening.",
+     "what": "Account Management feature.",
+     "why": "Removes a Support dependency for recovering closed accounts.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS"
+     ],
+     "evidence": [
+      {
+       "item_id": "bdcad7ef360c846e",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS Organizations requires multi-party approval to change management-account primary email",
+     "summary": "Changes can be started by root or a permitted IAM role and need approval from a configured Identity Center team before applying.",
+     "what": "New protection for the management account email.",
+     "why": "Stops a lone root credential holder from changing it.",
+     "next": "Extension to other root actions.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS Organizations"
+     ],
+     "evidence": [
+      {
+       "item_id": "f857c06e2f4898c3",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Node.js 27 alpha ships V8 15.6 and starts annual release cadence",
+     "summary": "InfoQ says 27.0.0-alpha.0.0.0 is first under the new one-major-a-year cadence, with every major reaching LTS and semver-major changes allowed during alpha; news.lavx.hu also carries it.",
+     "what": "Alpha with V8 15.6, new ECMAScript features and breaking changes for early testing.",
+     "why": "Changes the Node.js release model.",
+     "next": "Later alpha builds and ecosystem breakage reports.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Node.js",
+      "V8"
+     ],
+     "evidence": [
+      {
+       "item_id": "e7bbd9e8040b2168",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdGlwWWo3U2tCYkthZk1DNl8xSlRncFhLNENtbGRmVEF0dGpCOFpDOGlBRmJoNE9tSFVmZ1BJcE5kRkxMdlhzMHB3bFVUTUZHMjhxUDl4aEstaVZ0Q0FkcVJZcExFNkdFWWxBbmZ1T2VpdVlBaU5Td1MydmNxQjFOQmRPZkNxbTBPbGdPMmRhcnJDNGRCSl9aNWxB?oc=5",
+       "source": "news.lavx.hu"
+      },
+      {
+       "item_id": "24b135925a2a4df3",
+       "url": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": "software-engineering.programming-languages"
+    },
+    {
+     "headline": "Google open-sources VROOOM, a CPU-based Vulkan 1.4 driver written in Rust",
+     "summary": "VideoCardz reports Google released VROOOM as open source. Headline-level, single source.",
+     "what": "Software Vulkan 1.4 driver in Rust.",
+     "why": "Gives developers a CPU rendering path with a memory-safe driver.",
+     "next": "Repository details and conformance status.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Google",
+      "Vulkan"
+     ],
+     "evidence": [
+      {
+       "item_id": "1e2109821f253f6e",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONEJiTGtDdlc1YmxNbUttNFhLUDNZX0J5SDVhWjZ2dmpIQ3UxMlZkdC1taGZuSmlMSm5jV0VEcURfb0pEOGlfa0dFajBxN1dQSU5uaHVKQVdKQ0s1dVRBbGpNejNIT0hhcHVYb0dqdGIyR29tOVpHWjBtbG8wSkJDZlFBNWRlaFEtN1VqRkxVVkM3akNkd2hLTlluVkhOSl8zcmc?oc=5",
+       "source": "VideoCardz.com"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "UTM 5.0.8 adds snapshots, DirectX and Vulkan 1.3 guest graphics",
+     "summary": "Release notes list snapshots for QEMU VMs on macOS and iOS 26, experimental DirectX for Windows 11 guests and Vulkan 1.3 for Linux guests via Venus.",
+     "what": "Virtualization app release.",
+     "why": "Brings disposable VMs and accelerated graphics to Apple hardware.",
+     "next": "Game compatibility.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "UTM"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c3f3ae82138f379",
+       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Mesa 26.3.3 lands nearly 300 fixes for AMD, Intel and gaming issues",
+     "summary": "KarloBag.eu reports the point release with close to 300 Linux graphics fixes. Headline-level, single source.",
+     "what": "Mesa maintenance release.",
+     "why": "Stability for Linux gaming drivers.",
+     "next": "Next 26.3.x.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Mesa"
+     ],
+     "evidence": [
+      {
+       "item_id": "747c3d73e6bd5ddb",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQmZ3S2ZjNG51NzFNYUpzbnNwd1NfZDBHRGV1enJmakNmWFNHcjhMSXo3VW5rZUpwUUJzR0JmZy16V20ybWczVVJ2RDVnTGlESGZIa1FybW1iVEFBMnR2TXpNUDhyU2dnRHdPYnp1NnNqWUNxQkowaXpTbWV5Sm51em93b1NiOEkxMGZzZzdjdXlpUmt1MUJTS0wyaFN5TlFBRS05ejd5OGpBYldLSVNCNG5UT3ltTlJOUG1LUHR3?oc=5",
+       "source": "KarloBag.eu"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-aPqG5OIbiJo",
+   "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+   "channel": "Fireship",
+   "title": "Anthropic's best model now comes with a very long naughty list...",
+   "transcript_state": "unavailable",
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "points": [
+    "Per the description: covers Anthropic's Opus 5.6 and Sonnet 5.6 release",
+    "Looks at the growing list of things the models refuse to do",
+    "Tests whether the model can build a horse; transcript unavailable"
+   ]
+  },
+  {
+   "item_id": "yt-v5Uqw_HnVL4",
+   "url": "https://www.youtube.com/watch?v=v5Uqw_HnVL4",
+   "channel": "ByteByteGo",
+   "title": "What Is Harness Engineering?",
+   "transcript_state": "unavailable",
+   "micro_topic": "software-engineering.architecture",
+   "points": [
+    "Chapters list six harness parts: agent loop, context management, tools, memory, permissions and verification",
+    "Compares prompt, context and harness engineering and covers improving a harness",
+    "Transcript unavailable; points come from the chapter list"
+   ]
+  },
+  {
+   "item_id": "yt-z00kdqnPkmw",
+   "url": "https://www.youtube.com/watch?v=z00kdqnPkmw",
+   "channel": "ThePrimeTime",
+   "title": "XQC is better at prompting than you",
+   "transcript_state": "unavailable",
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "points": [
+    "Reacts to posts about streamer xQc's prompting; transcript unavailable and the description lists only source links"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "HashiCorp bulletin HCSEC-2026-64 and HCP Terraform restoration",
+  "Redis disclosure of systems reached by exposed credentials",
+  "Ivanti cloud ITSM restoration"
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "PyMilvus 3.0.6 on PyPI shipped a credential stealer via the project's own release pipeline",
+     "summary": "The Hacker News, citing Aikido, Endor Labs, JFrog, SafeDep, Socket and StepSecurity, says the malicious version was live about 30 minutes on 22 Dec; last safe version is 3.0.5. CSO Online also carries it.",
+     "what": "Release workflow was abused to push a stealer that runs on import and targets cloud and AI developer credentials.",
+     "why": "Official SDK for a major open-source vector database, with millions of downloads.",
+     "next": "Zilliz post-mortem and credential rotation.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "PyMilvus",
+      "Zilliz",
+      "PyPI"
+     ],
+     "evidence": [
+      {
+       "item_id": "cff8b466aade372b",
+       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "pymilvus-supply-chain",
+      "title": "PyMilvus supply-chain attack",
+      "before": "22 Dec: OX Security reported the official Milvus Python SDK shipped a credential stealer (single source then)",
+      "today": "Multiple security firms and CSO Online confirm; 3.0.6 live ~30 minutes",
+      "next": "Root cause of release pipeline compromise"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "HashiCorp CI credential theft exposed release-signing material across a dozen repos",
+     "summary": "InfoQ says compromised automation accounts ran credential-stealing code, with no malicious code found in published releases; BleepingComputer and SecurityWeek covered the incident earlier.",
+     "what": "Releases restricted and credentials rotated; HCP Terraform suspended after a separate incident.",
+     "why": "Signing credentials could enable supply-chain attacks via future releases.",
+     "next": "HashiCorp bulletin HCSEC-2026-64 updates.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "HashiCorp",
+      "Terraform"
+     ],
+     "evidence": [
+      {
+       "item_id": "d34fedf37621ed50",
+       "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      },
+      {
+       "item_id": "web-baccc2f46055",
+       "url": "https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-f91714fa5821",
+       "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/amp/",
+       "source": "SecurityWeek"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Forgejo source repository compromised by disgruntled contributor, Codeberg says",
+     "summary": "A Codeberg post surfaced on Hacker News says the Forgejo source repository was compromised by a disgruntled contributor; the page needs JavaScript, so details are not visible. Single source.",
+     "what": "Reported repository compromise at a major self-hosted forge project.",
+     "why": "Forgejo underpins Codeberg and many self-hosted forges.",
+     "next": "Official incident report and release integrity statement.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Forgejo",
+      "Codeberg"
+     ],
+     "evidence": [
+      {
+       "item_id": "45e4a3969f336847",
+       "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google open-sources VROOOM, a CPU-based Vulkan 1.4 driver written in Rust",
+     "summary": "VideoCardz reports the release. Headline-level, single source.",
+     "what": "Software Vulkan 1.4 driver.",
+     "why": "Memory-safe CPU rendering path for developers.",
+     "next": "Repository details.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Google",
+      "Vulkan"
+     ],
+     "evidence": [
+      {
+       "item_id": "1e2109821f253f6e",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONEJiTGtDdlc1YmxNbUttNFhLUDNZX0J5SDVhWjZ2dmpIQ3UxMlZkdC1taGZuSmlMSm5jV0VEcURfb0pEOGlfa0dFajBxN1dQSU5uaHVKQVdKQ0s1dVRBbGpNejNIT0hhcHVYb0dqdGIyR29tOVpHWjBtbG8wSkJDZlFBNWRlaFEtN1VqRkxVVkM3akNkd2hLTlluVkhOSl8zcmc?oc=5",
+       "source": "VideoCardz.com"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Endor Labs finds two flaws in PewDiePie's open-source Odysseus AI assistant",
+     "summary": "Endor Labs says a single news headline could trick Odysseus's daily check-in into running commands on the user's computer while they slept. Single source.",
+     "what": "Prompt-injection route to command execution in a self-hosted assistant that reads email, calendar and files.",
+     "why": "Illustrates risk in autonomous self-hosted agents.",
+     "next": "Fix release and disclosure details.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "Odysseus",
+      "Endor Labs",
+      "PewDiePie"
+     ],
+     "evidence": [
+      {
+       "item_id": "340449fcf9e01bfd",
+       "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GitHub's Qubot analytics agent learns between requests from queries and session logs",
+     "summary": "GitHub's blog says the Copilot-powered agent uses analysts' daily queries and its own logs, where the same errors and retries recurred, as a first step to self-improvement.",
+     "what": "Season-two post on Qubot after the curated context layer made answers more accurate and three times faster.",
+     "why": "Concrete in-house example of self-improving agents.",
+     "next": "Whether GitHub productizes the approach.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "GitHub",
+      "Copilot",
+      "Qubot"
+     ],
+     "evidence": [
+      {
+       "item_id": "c0c57f6011b7b19b",
+       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+       "source": "GitHub Blog"
+      }
+     ],
+     "reclassified_from": "github-open-source.libraries"
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenRouter launches Verified ZDR tier across 127 models",
+     "summary": "Verified ZDR routes requests only to providers meeting requirements beyond contractual zero-data-retention, with each endpoint showing which it meets.",
+     "what": "New zero-data-retention tier at launch.",
+     "why": "Gives enterprises checkable privacy rather than promises.",
+     "next": "Provider coverage growth.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "OpenRouter"
+     ],
+     "evidence": [
+      {
+       "item_id": "0f2bafe3b2d017af",
+       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "DemandKV pairs learned sparse attention with tiered KV caching",
+     "summary": "Preprint tackles KV caches overflowing GPU HBM in multi-turn coding and agent workloads, avoiding PCIe stalls of dense attention on offloaded history. Single source (preprint).",
+     "what": "Serving system for multi-turn LLM applications.",
+     "why": "Agent contexts routinely outgrow GPU memory.",
+     "next": "Open-source release.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "DemandKV"
+     ],
+     "evidence": [
+      {
+       "item_id": "37de81411e233cfa",
+       "url": "https://arxiv.org/abs/2612.35756",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Assay gates agent-written GPU kernels on end-to-end serving throughput",
+     "summary": "Preprint reports a kernel 1.10x faster in its harness cut serving throughput 55% by making the driver reserve 3 GiB of KV-cache memory. Single source (preprint).",
+     "what": "Agents propose optimizations; code decides acceptance.",
+     "why": "Isolated kernel wins can hurt real serving.",
+     "next": "Release of the framework.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Assay"
+     ],
+     "evidence": [
+      {
+       "item_id": "6702192040dd7f32",
+       "url": "https://arxiv.org/abs/2612.31832",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Audit claims 70% of Anthropic's Rattle derives from open source, under 6% net-new code",
+     "summary": "A blog audit of 57,870 files against 68 repos says 70.3% translates or reimplements 204+ projects, 20.4% is AI-generated proofs and 5.8% (~773k lines) is net-new. Single-author source.",
+     "what": "Lineage audit of the 13.28M-line language released 17 Dec.",
+     "why": "Adds to licensing and credit questions around Rattle.",
+     "next": "Anthropic or upstream maintainers' response.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Anthropic",
+      "Rattle"
+     ],
+     "evidence": [
+      {
+       "item_id": "19380a840a97e1a8",
+       "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "rattle-backlash",
+      "title": "Anthropic Rattle backlash",
+      "before": "22 Dec: Hacker News and Digg claim a 'No Thanks' PR against Rattle is GitHub's most liked",
+      "today": "Independent audit alleges most of Rattle derives from open-source code",
+      "next": "Maintainer or Anthropic response"
+     },
+     "reclassified_from": "github-open-source.repositories"
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Node.js 27 alpha starts annual release cadence with V8 15.6",
+     "summary": "InfoQ says the first Node.js 27 alpha adds new ECMAScript features and breaking changes, moving from two majors a year to one, each reaching LTS.",
+     "what": "Alpha channel allows semver-major changes for early testing.",
+     "why": "Changes how the project ships.",
+     "next": "Later alphas.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Node.js",
+      "V8"
+     ],
+     "evidence": [
+      {
+       "item_id": "24b135925a2a4df3",
+       "url": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "UTM 5.0.8 adds VM snapshots, experimental DirectX and Vulkan 1.3 guests",
+     "summary": "Snapshots work with QEMU VMs on macOS and iOS 26 and Apple Virtualization VMs on macOS 27.",
+     "what": "Virtualization app release.",
+     "why": "Disposable VMs on Apple hardware.",
+     "next": "Game compatibility.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "UTM"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c3f3ae82138f379",
+       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft ships LiteBox 0.2 with better Linux compatibility",
+     "summary": "Linuxiac reports the 0.2 release of Microsoft's LiteBox. Headline-level, single source.",
+     "what": "New version of a Microsoft open-source project.",
+     "why": "Signals continued investment.",
+     "next": "Release notes.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Microsoft",
+      "LiteBox"
+     ],
+     "evidence": [
+      {
+       "item_id": "291fde97830ea2bf",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUURmYllabWNOcnBVdUJxa2NVWWlrRlVMR3BRU0lSdEpKNnhjZWpjbjJvalptemVBVG9rZ0J6TF94Q19aTzFuenNtWGM1bnpteE5mUHRJRm9OUi1zTjA1d2pDLUNQMkxZT25ycFc5REgzdVF2NHlNUWJENnNFOTA4UjVVdEN6UlhENl9OS2Y1bw?oc=5",
+       "source": "Linuxiac"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Wired: Anthropic says OSS Scanner sent 85,077 reports to 594 projects and can propose effective patches",
+     "summary": "Per Wired, from October to 15 December the free opt-in tool enrolled 594 projects and sent 85,077 vulnerability reports; single source, a web search confirmed the program but not these figures.",
+     "what": "New statistics on both findings and patch proposals, with triage limits.",
+     "why": "Maintainers face a flood of AI-found reports.",
+     "next": "Patch acceptance rates.",
+     "importance": 3,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Anthropic",
+      "OSS Scanner"
+     ],
+     "evidence": [
+      {
+       "item_id": "b2f025da2f39c953",
+       "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+       "source": "Wired"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "DNSSEC validation flaw let BIND, Knot Resolver and PowerDNS return forged authenticated answers",
+     "summary": "The Hacker News says Unit 42 and university researchers showed forged addresses for nonexistent names marked authenticated; the article says all four affected projects, including Unbound, shipped fixes on 22 July. Single source.",
+     "what": "Attacker needs only its own DNSSEC-signed domain.",
+     "why": "Undermines DNSSEC trust in major resolvers.",
+     "next": "Operator patch status.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "BIND",
+      "Knot Resolver",
+      "PowerDNS",
+      "Unbound",
+      "Unit 42"
+     ],
+     "evidence": [
+      {
+       "item_id": "c15c7b0015660e5a",
+       "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "GIMP team forms WLBR non-profit in France and opens donation drive",
+     "summary": "Twelve members founded the association loi 1901 after a 7 Nov meeting, announced in the Official Journal on 24 Nov, to support creative free software.",
+     "what": "Formal legal entity for GIMP funding.",
+     "why": "Gives the project a way to hold funds and hire.",
+     "next": "Donation and sponsorship results.",
+     "importance": 3,
+     "event_type": "ORGANIZATION_UPDATE",
+     "entities": [
+      "GIMP",
+      "WLBR"
+     ],
+     "evidence": [
+      {
+       "item_id": "c80eb2c7fcf71314",
+       "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [
+  {
+   "text": "GIMP's WLBR non-profit donation drive is open (no deadline stated)",
+   "evidence": [
+    {
+     "item_id": "c80eb2c7fcf71314",
+     "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+     "source": "Hacker News front page"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  "Zilliz post-mortem on PyMilvus 3.0.6",
+  "Forgejo official statement on the repository compromise",
+  "Git 3.0 expected in 2027"
+ ]
+}

@@ -7,7 +7,7 @@
  "source": "arXiv cs.AI",
  "tier": 1,
  "published_at": "2026-12-23T05:00:00+00:00",
- "fetched_at": "2026-12-23T06:26:36+00:00",
+ "fetched_at": "2026-12-23T13:30:28+00:00",
  "summary": "arXiv:2612.35964v1 Announce Type: new Abstract: Pretrained representations of people can support personalization by encoding stable individual characteristics. When an agent uses such a representation to act, its errors can affect the person it represents. We ask which decisions a pretrained human representation influences, whether those effects align with human behavior, and how mismatches affect interaction. In real-time verbal coaching for high-performance driving, we train a hierarchical policy conditioned on a skill embedding learned independently of coaching data and frozen during policy training. In participant-held-out evaluation, skill conditioning yielded little improvement in moment-level instruction-onset discrimination, but reduced participant-level coaching-rate error by 46% and improved instruction-category prediction over both a no-skill ablation and a scalar lap-time baseline. Swapping skill embeddings across drivers while holding driving context fixed changed coaching",
  "text": "Computer Science > Artificial Intelligence\n  [Submitted on 21 Dec 2026]\nTitle:From Skill Representations to Coaching Decisions: A Skill-Conditioned Policy for Real-Time Instruction\nView PDF HTML (experimental)\n            Abstract:Pretrained representations of people can support personalization by encoding stable individual characteristics. When an agent uses such a representation to act, its errors can affect the person it represents. We ask which decisions a pretrained human representation influences, whether those effects align with human behavior, and how mismatches affect interaction. In real-time verbal coaching for high-performance driving, we train a hierarchical policy conditioned on a skill embedding learned independently of coaching data and frozen during policy training. In participant-held-out evaluation, skill conditioning yielded little improvement in moment-level instruction-onset discrimination, but reduced participant-level coaching-rate error by 46% and improved instruction-category prediction over both a no-skill ablation and a scalar lap-time baseline. Swapping skill embeddings across drivers while holding driving context fixed changed coaching frequency and three of six instruction categories. Other categories showed skill-related patterns in held-out predictions but were unaffected by the swaps. In a 36-participant within-subject study, matched skill conditioning yielded greater above-chance compliance, greater end-of-block lap-time improvement, and better perceived skill calibration than deliberately mismatched conditioning. Compared with no skill conditioning, matched conditioning most clearly improved perceived calibration, with no statistically significant gains in compliance or lap-time improvement. These findings motivate evaluating human representations by the decisions they influence and the effects of representational errors on the people who experience those decisions.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
  "text_kind": "full",
@@ -15,15 +15,15 @@
  "classification": [
   {
    "domain": "research",
-   "micro_topic": null,
+   "micro_topic": "research.preprints",
    "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   },
   {
    "domain": "artificial-intelligence",
-   "micro_topic": null,
+   "micro_topic": "artificial-intelligence.ai-research",
    "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   }
  ],
  "collector": "rss",

@@ -1,0 +1,379 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Preprints probe LLM safety training, debate protocols and weight-space editing",
+     "summary": "arXiv preprints this cycle include HILT (hazard-informed localized teaching for safer tool-using models), an executable construction for prover-estimator debate, an exploratory study of agents editing model weights gradient-free, and an analysis of what a Doc-to-LoRA adapter stores in weights versus answers. Abstracts only; none peer reviewed.",
+     "what": "Four arXiv papers on LLM safety, oversight and interpretability.",
+     "why": "Alignment-oriented methods are moving from theory to executable constructions.",
+     "next": "Replication and citations.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "72dc40cadae3da96",
+       "url": "https://arxiv.org/abs/2612.35995",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "d7b01f7f0463536c",
+       "url": "https://arxiv.org/abs/2612.35987",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "9614b493afa2450b",
+       "url": "https://arxiv.org/abs/2612.36214",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "b447d2fa5a509b31",
+       "url": "https://arxiv.org/abs/2612.35664",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AI Harms map and 'AI-resistance' of materials science papers posted",
+     "summary": "One arXiv paper presents the first automated global AI Harm Map built on a taxonomy anchored to 56 verified cases; another introduces 'AI-resistance' to describe materials-science problems no known algorithm is guaranteed to solve.",
+     "what": "Two arXiv papers on AI's societal footprint and scientific limits.",
+     "why": "Gives a way to track harms and to bound AI's role in experimental science.",
+     "next": "Uptake of the harm map.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv",
+      "Ethical AI Alliance"
+     ],
+     "evidence": [
+      {
+       "item_id": "2077213345026017",
+       "url": "https://arxiv.org/abs/2612.31466",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "3e45f4d8727ff3a8",
+       "url": "https://arxiv.org/abs/2612.31364",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AI wargaming preprint argues the automated adversary matters most for planners",
+     "summary": "An arXiv cs.AI article argues that using a language model as an opposing force in wargames is the more consequential half of automating operational planning.",
+     "what": "Position paper on LLM-driven wargame adversaries.",
+     "why": "Signals military-planning interest in LLM red-team opponents.",
+     "next": "Responses from defence analysts.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "079ee172850b40b9",
+       "url": "https://arxiv.org/abs/2612.35591",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.preprints",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "New preprints cover KV-cache compression, simultaneous translation and flow-matching forecasting",
+     "summary": "BridgeChain proposes training-free KV cache recovery for multi-hop reasoning; Confucius4-T3PO trains a simultaneous translation model with Pareto policy optimisation; HCFM does hierarchical probabilistic forecasting with conditional flow matching; a RIPPLE paper and an asynchronous recursive LM paper address self-improvement and latency.",
+     "what": "Method preprints from arXiv cs.AI and cs.CL.",
+     "why": "Efficiency and streaming methods for LLM deployment.",
+     "next": "Benchmarks and code releases.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "5b0ebcbb0ec284d9",
+       "url": "https://arxiv.org/abs/2612.36074",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "207e2f539335f2dd",
+       "url": "https://arxiv.org/abs/2612.36232",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "7782fd1255632236",
+       "url": "https://arxiv.org/abs/2612.35874",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "7474223c92637fc9",
+       "url": "https://arxiv.org/abs/2612.31742",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "69415b0830de9d9d",
+       "url": "https://arxiv.org/abs/2612.31834",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Benchmark and detection preprints: SpeechDecisionBench, bot and cyberbullying detection",
+     "summary": "SpeechDecisionBench maps speech to structured decisions on synthetic data; OMNI-A detects social bots without labelled bot accounts; another paper detects cyberbullying roles; one asks whether small models can detect hate speech where humans and models disagree.",
+     "what": "Evaluation and detection papers.",
+     "why": "New benchmarks for speech agents and moderation.",
+     "next": "Adoption of the benchmark.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "2f81b93b8b21a4e0",
+       "url": "https://arxiv.org/abs/2612.36113",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "34c4f1be53f936ba",
+       "url": "https://arxiv.org/abs/2612.35937",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "4f117bbef1907818",
+       "url": "https://arxiv.org/abs/2612.35741",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "106045b1061f7907",
+       "url": "https://arxiv.org/abs/2612.32045",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Applied preprints: reaction-arrow flow matching, brain-graph MoE, Talmud formalisation, Indonesian script reader",
+     "summary": "Arrow Flow Matching models electron-pair arrows in reactions; BRIDGE routes experts by brain-region identity for psychiatric graph learning; one paper formalises the Babylonian Talmud in a proof-checker kernel; TOBA Aksara turns a language model into a reader of Indonesian regional scripts.",
+     "what": "Domain-application preprints.",
+     "why": "Shows LLM and generative methods spreading into chemistry, neuroscience, law and heritage.",
+     "next": "Peer review.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "64ae0d7792a28ff7",
+       "url": "https://arxiv.org/abs/2612.35855",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "0a38498951ab209e",
+       "url": "https://arxiv.org/abs/2612.35823",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "e367cab13840d29a",
+       "url": "https://arxiv.org/abs/2612.35870",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "72de4f9e1cd6d078",
+       "url": "https://arxiv.org/abs/2612.35766",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Jump Point Search extended to enumerate one shortest path per homotopy class",
+     "summary": "An arXiv paper shows that under strict no-corner-cutting, JPS pruning keeps exactly one minimum-cost walk in each homotopy class, and builds Multi-Solution JPS on it.",
+     "what": "Theoretical result plus algorithm for k-route pathfinding.",
+     "why": "Avoids returning near-duplicate routes.",
+     "next": "Robotics and game uptake.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "71e546db1b21bc68",
+       "url": "https://arxiv.org/abs/2612.36028",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Siemens Transform Innovation Day showcases industrial AI and Eigen Engineering Agent",
+     "summary": "ET Tech reports Siemens executives, including AG CTO Dirk Didascalou, discussed industrial AI, digital twins and the Eigen Engineering Agent, stressing hardware-software integration for resilience.",
+     "what": "Siemens event coverage in India.",
+     "why": "Industrial AI agents are being pitched for engineering workflows.",
+     "next": "Product availability.",
+     "importance": 2,
+     "event_type": "CONFERENCE_EVENT",
+     "entities": [
+      "Siemens",
+      "Dirk Didascalou"
+     ],
+     "evidence": [
+      {
+       "item_id": "4f397c752486a9a9",
+       "url": "https://economictimes.indiatimes.com/tech/technology/ai-for-the-real-world-industrial-ai-digital-twins-and-the-eigen-engineering-agent-at-siemens-transform-innovation-day-2026/articleshow/136973337.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Heralded linear optics preprint targets optimal two-photon states",
+     "summary": "A quant-ph paper analyses the fidelity-versus-probability trade-off when engineering two-photon bosonic states with heralded linear optics.",
+     "what": "Quantum photonics theory preprint.",
+     "why": "Relevant to photonic quantum hardware.",
+     "next": "Experimental demonstration.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "6c6d54f866f3db40",
+       "url": "https://arxiv.org/abs/2612.35688",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Semiconductor Engineering: physics-based EDA engines matter more as AI generates designs",
+     "summary": "The piece says physical-viability evaluation becomes the bottleneck as AI speeds design generation, and AI physics models vary in suitability by phenomenon and maturity.",
+     "what": "Industry analysis of AI and EDA.",
+     "why": "Validation, not generation, limits AI chip design.",
+     "next": "EDA vendor tooling.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Semiconductor Engineering"
+     ],
+     "evidence": [
+      {
+       "item_id": "09dd4150a0ec3843",
+       "url": "https://semiengineering.com/physics-matters-more-in-ai-driven-eda/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "Egypt to unveil 2027-2030 economic transformation programme Thursday",
+     "summary": "Ahram Online and Egyptian Gazette say PM Madbouly will present the programme; contents are not in the items.",
+     "what": "Announcement of an economic programme.",
+     "why": "Sets Egypt's medium-term policy direction.",
+     "next": "Thursday unveiling.",
+     "importance": 2,
+     "event_type": "POLICY_OR_PROGRAM",
+     "entities": [
+      "Egypt",
+      "Mostafa Madbouly"
+     ],
+     "evidence": [
+      {
+       "item_id": "268b69e199473919",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbVN5RVNFOUhSS2duSmprV3VHeEFhVFRlbHN5dU1mcnE1NHA4dlNWUmMza1I2Mno3OE9sbUkyTWE4VVByWlZNdE1Hdk1ZQ1U2aW9IUUxhMWVRUHpUTnI5NHJMQ0V5WFpfeWY4eEFlVE1NdkhueWdYZEFDc3R3N3YzZlZubWs1YmQ0Y2FiSUNLSzEzRG94dlVPUGt5UGQyeWJKWGxaWnRhVG5GdDNWRDRJaENSRUVSZ1JYS2tKb1Z6Y0hSaUU?oc=5",
+       "source": "Ahram Online"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-1THNTrZ7KyA",
+   "url": "https://www.youtube.com/watch?v=1THNTrZ7KyA",
+   "channel": "Machine Learning Street Talk",
+   "title": "Can two learners chase each other forever? — Jeffrey Seely",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Jeffrey Seely argues the brain doing exact backprop would imply curl-free gradient flow",
+    "Notes adversarial setups like GANs rotate in parameter space rather than descending",
+    "Says competing agents with different loss functions show non-gradient dynamics"
+   ]
+  },
+  {
+   "item_id": "yt-2IjJ5gmhqQI",
+   "url": "https://www.youtube.com/watch?v=2IjJ5gmhqQI",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why the brain would need a mirror circuit — Jeffrey Seely",
+   "transcript_state": "available",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Seely: backprop in the brain needs a backward circuit mirroring the forward one",
+    "Each ReLU forward would need a step-function layer backward; layer norm needs its Jacobian",
+    "Concludes exact forward-backward matching demands too much architectural coordination"
+   ]
+  },
+  {
+   "item_id": "yt-PNyhoHuoVSo",
+   "url": "https://www.youtube.com/watch?v=PNyhoHuoVSo",
+   "channel": "Stanford Online",
+   "title": "Dropout, Learning Rate Schedules & EMA Predictions | Stanford CS312 Quiz 6 Review with Suhas Kotha",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Stanford CS312 quiz review on dropout, learning-rate schedules and EMA predictions",
+    "Speaker Suhas Kotha researches LM pre-training; lecture recorded 19 Nov 2026 (from title and description; no transcript)"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Peer-review fate of AI-safety debate and oversight preprints",
+  "Egypt 2027-2030 programme unveiling, Thursday"
+ ]
+}

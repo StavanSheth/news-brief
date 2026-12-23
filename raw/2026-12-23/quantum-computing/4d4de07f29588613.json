@@ -7,7 +7,7 @@
  "source": "arXiv quant-ph",
  "tier": 1,
  "published_at": "2026-12-23T05:00:00+00:00",
- "fetched_at": "2026-12-23T06:26:36+00:00",
+ "fetched_at": "2026-12-23T13:30:28+00:00",
  "summary": "arXiv:2612.35649v1 Announce Type: new Abstract: Quantum computers provide direct access to the real-time evolution of strongly correlated impurity models, allowing extraction of the Green's functions required by dynamical mean-field theory. On current quantum platforms, gate errors and finite sampling limit accuracy, raising the question of which Green's function solver is most robust. We compare two quantum impurity solvers: (i) Fourier transformation of the real-time Green's function and (ii) a subspace expansion using only overlaps between time-evolved states. We benchmark both with circuits compiled for a neutral-atom processor under realistic gate-level noise including atom loss and with finite shot statistics. As a material-specific test case, we consider the strongly correlated transition-metal oxide La${_2}$CuO${_4}$, whose nontrivial correlations are captured by a physically motivated single-orbital impurity model with few bath sites allowing exact reference solutions. After p",
  "text": "Quantum Physics\n  [Submitted on 21 Dec 2026]\nTitle:Green's function quantum impurity solvers for dynamical mean-field theory on neutral-atom arrays with realistic noise\nView PDF HTML (experimental)\n            Abstract:Quantum computers provide direct access to the real-time evolution of strongly correlated impurity models, allowing extraction of the Green's functions required by dynamical mean-field theory. On current quantum platforms, gate errors and finite sampling limit accuracy, raising the question of which Green's function solver is most robust. We compare two quantum impurity solvers: (i) Fourier transformation of the real-time Green's function and (ii) a subspace expansion using only overlaps between time-evolved states. We benchmark both with circuits compiled for a neutral-atom processor under realistic gate-level noise including atom loss and with finite shot statistics. As a material-specific test case, we consider the strongly correlated transition-metal oxide La${_2}$CuO${_4}$, whose nontrivial correlations are captured by a physically motivated single-orbital impurity model with few bath sites allowing exact reference solutions. After particle-number post-selection, sum-rule normalization and correction for noise-induced damping, both protocols reconstruct the insulating model's spectral function with errors below half the bath-discretization error, even above baseline gate-error levels. For the bath sizes and noise levels studied, accuracy is limited mainly by the Trotter step and finite time window rather than gate noise. The self-energy is harder to reconstruct. On the Matsubara axis, its error exceeds the bath-discretization error, and in a metallic test case, damping correction degrades the reconstruction. On the real-frequency axis, its error falls below half the discretization error only when applying the matrix pencil method to the real-time Green's function measured with protocol (i) over a sufficiently long time window. Accuracy is thus governed primarily by the time window and reconstruction method rather than the measurement circuit, calling for their joint optimization.\n    \nCurrent browse context:\nquant-ph\n    Change to browse by:\n    \n  \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
  "text_kind": "full",
@@ -15,15 +15,15 @@
  "classification": [
   {
    "domain": "quantum-computing",
-   "micro_topic": null,
+   "micro_topic": "quantum-computing.algorithms",
    "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   },
   {
-   "domain": "research",
-   "micro_topic": null,
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.research",
    "score": 0,
-   "confidence": "LOW"
+   "confidence": "AI"
   }
  ],
  "collector": "rss",

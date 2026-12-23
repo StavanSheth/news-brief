@@ -1,0 +1,325 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Neutral-atom study compares Green's-function solvers for dynamical mean-field theory under realistic noise",
+     "summary": "Preprint compares Fourier transform of the real-time Green's function against a subspace-expansion solver on neutral-atom arrays with gate errors and finite sampling. Single source (preprint).",
+     "what": "arXiv preprint tests which quantum impurity solver is more robust to noise for DMFT on neutral-atom arrays.",
+     "why": "Shows how noise limits near-term quantum simulation of strongly correlated materials.",
+     "next": "Whether experiments on neutral-atom hardware follow.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "neutral-atom arrays",
+      "dynamical mean-field theory"
+     ],
+     "evidence": [
+      {
+       "item_id": "4d4de07f29588613",
+       "url": "https://arxiv.org/abs/2612.35649",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "OrcheQ eight-agent system generates, optimizes and verifies quantum circuit code",
+     "summary": "Preprint presents an eight-agent CrewAI system taking a natural-language request through code generation, gate optimization, QEC analysis, verification and simulation. Single source (preprint).",
+     "what": "OrcheQ chains LLM agents for quantum program generation plus self-checking.",
+     "why": "Targets the gap where LLM quantum-code tools handle one subtask and rarely verify output.",
+     "next": "Independent benchmarks of its verification step.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "OrcheQ",
+      "CrewAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "f92ceef956c4b7d3",
+       "url": "https://arxiv.org/abs/2612.35827",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Hierarchical post-selection lets distance-d RHG lattice beat distance d+2",
+     "summary": "Preprint says replacing resource states based on syndrome counts outperforms a standard implementation at distance d+2 with fewer live qubits and the same preparation budget. Single source (preprint).",
+     "what": "Hierarchical post-selection for measurement-based computation on the Raussendorf-Harrington-Goyal lattice, under circuit-level depolarizing noise.",
+     "why": "Could cut qubit overhead for photonic and measurement-based fault tolerance.",
+     "next": "Tests with realistic noise models and hardware.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "RHG lattice"
+     ],
+     "evidence": [
+      {
+       "item_id": "db82af9e38473ee6",
+       "url": "https://arxiv.org/abs/2612.35651",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "GKP codes shown to reach coherent-information rates for Gaussian-dilatable channels",
+     "summary": "Preprint proves GKP codes attain the positive part of infinite-energy coherent information, reaching quantum capacity for thermal loss and amplification at low noise. Single source (preprint).",
+     "what": "Theory result bounding finite-energy GKP recovery infidelity under thermal loss.",
+     "why": "Supports GKP bosonic codes as capacity-achieving for realistic loss channels.",
+     "next": "Experimental GKP demonstrations near these limits.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "GKP codes"
+     ],
+     "evidence": [
+      {
+       "item_id": "847e517373e050e1",
+       "url": "https://arxiv.org/abs/2612.35859",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Random matrix product codes from sequential photon emission protect against heralded loss",
+     "summary": "Preprint encodes k logical qubits into an n-photon matrix product state from emitter registers and characterizes robustness to heralded qubit loss. Single source (preprint).",
+     "what": "Photonic encoding via alternating random emitter unitaries and photon emission.",
+     "why": "Photon loss is the dominant error in photonic communication.",
+     "next": "Emitter-based experimental realizations.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "matrix product states"
+     ],
+     "evidence": [
+      {
+       "item_id": "5b998e1d2267cbbd",
+       "url": "https://arxiv.org/abs/2612.35617",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gigahertz-clocked BB84 QKD run with quantum-dot single-photon sources in two bands",
+     "summary": "Preprint implements polarization-encoded BB84 at gigahertz clock rates with quantum dots, versus about 200 MHz previously under active state encoding. Single source (preprint).",
+     "what": "Dual-band quantum-dot QKD at GHz system clock.",
+     "why": "Closes the order-of-magnitude rate gap with laser-based QKD while keeping the single-photon advantage.",
+     "next": "Field tests over deployed fibre.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "quantum dots",
+      "BB84"
+     ],
+     "evidence": [
+      {
+       "item_id": "c66bb9e09e5bcc25",
+       "url": "https://arxiv.org/abs/2612.35733",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Mint ties 8% Bitcoin jump to Anthropic's GitHub cryptography notes",
+     "summary": "Mint Markets says Bitcoin rose 8% to $48,411 after Anthropic posted cryptography research notes on GitHub easing quantum-wallet fears; single source, a web search found coverage of Anthropic's 30 Nov lattice papers but not this price move.",
+     "what": "Mint reports Zcash up as much as 18% and Strategy and Strive up 4-5% in extended trading.",
+     "why": "Shows markets pricing AI-and-quantum threats to wallet cryptography.",
+     "next": "Whether NIST and Chrome migration deadlines shift further.",
+     "importance": 3,
+     "event_type": "MARKET_REACTION",
+     "entities": [
+      "Anthropic",
+      "Bitcoin",
+      "Zcash"
+     ],
+     "evidence": [
+      {
+       "item_id": "c116ce40ad789f61",
+       "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-jumps-8-as-anthropic-explores-quantum-proof-cryptography-what-investors-need-to-know-11797988794299.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Crypto and quantum risk",
+      "before": "21 Dec: NIST and Chrome set earlier post-quantum dates after Anthropic's 30 Nov theoretical attack, which breaks neither ML-KEM nor ML-DSA",
+      "today": "Mint links an 8% Bitcoin rebound to Anthropic's GitHub crypto notes",
+      "next": "Chrome's 15 Mar 2027 deadline and NIST's revised date"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nanophotonic squeezers and fast photodetectors proposed for ultrafast all-optical quantum computation",
+     "summary": "Preprint argues all-optical continuous-variable architectures avoid the photodetection and feedforward bandwidth bottleneck of photonic processors. Single source (preprint).",
+     "what": "Parametric interactions used for state generation, gates, measurement and feedforward.",
+     "why": "Would let photonic processors run at optical rather than electronic clock rates.",
+     "next": "Device demonstrations.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "photonic quantum computing"
+     ],
+     "evidence": [
+      {
+       "item_id": "0081c7250e6e41ed",
+       "url": "https://arxiv.org/abs/2612.35712",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Proof: eigenstates approaching thermal limit must have extensive nonstabilizerness",
+     "summary": "Preprint shows a nonintegrable-model eigenstate nearing the energy-variance limit needs stabilizer nullity proportional to N and constructs exact examples. Single source (preprint).",
+     "what": "Theory result linking infinite-temperature eigenstates to magic resources.",
+     "why": "Ties thermalization to non-Clifford resources relevant to classical simulability.",
+     "next": "Numerical checks on specific models.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "nonstabilizerness"
+     ],
+     "evidence": [
+      {
+       "item_id": "b9c6c14332c3f6e7",
+       "url": "https://arxiv.org/abs/2612.35684",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.government-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Israel puts $75 million into national quantum computing center",
+     "summary": "CTech reports Israel will invest $75 million in a national quantum computing center; Globes also carries it.",
+     "what": "Government funding commitment for a national center.",
+     "why": "Adds Israel to states funding shared quantum infrastructure.",
+     "next": "Operator selection and hardware vendors.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_PROGRAM",
+     "entities": [
+      "Israel"
+     ],
+     "evidence": [
+      {
+       "item_id": "043f862a989544fa",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uMmQ5eFlHbVZ4dUJZTjNsMHhTMHNxeTdoX2pnWGRWSWx2OGVmWGh2a196QWNJcGtxcFQ0Q2pxVzRMU0JRcDJyQ1A2d1FXYlB0MVVvWDd4ejh1T0lkZVc1QzVDYVVISVlf?oc=5",
+       "source": "CTech"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Study asks whether quantum kernel advantage survives tuned classical baselines on ECG and collider data",
+     "summary": "Preprint tests an eight-qubit fidelity kernel in a one-class SVM on MIT-BIH and PTB-XL ECG data against tuned classical baselines. Single source (preprint).",
+     "what": "Benchmark challenges untuned-baseline and random-split comparisons.",
+     "why": "Tests the credibility of reported quantum machine-learning advantage.",
+     "next": "Replication on other datasets.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "MIT-BIH",
+      "PTB-XL"
+     ],
+     "evidence": [
+      {
+       "item_id": "b45624a48e653880",
+       "url": "https://arxiv.org/abs/2612.35740",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-tM7q7vE0rxo",
+   "url": "https://www.youtube.com/watch?v=tM7q7vE0rxo",
+   "channel": "IBM Research",
+   "title": "Simulating quantum materials with quantum computers and supercomputers",
+   "transcript_state": "available",
+   "micro_topic": "quantum-computing.applications",
+   "points": [
+    "Final episode of season two of The Coherence Times, hosted by Ryan Mandelbaum, on hybrid quantum-HPC materials simulation",
+    "Andre Schleife (UIUC) says classical materials simulation relies on approximations that add uncertainty, which quantum computers may avoid",
+    "IBM Quantum System Two in Chicago is now connected to the Delta II supercomputer",
+    "Hanhee Paik of IBM works with Illinois researchers; the episode frames Illinois as a quantum ecosystem"
+   ]
+  },
+  {
+   "item_id": "yt-Pv1J7eaj8ho",
+   "url": "https://www.youtube.com/watch?v=Pv1J7eaj8ho",
+   "channel": "Sabine Hossenfelder",
+   "title": "Physicists Break The Most Famous Rule Of Quantum Physics",
+   "transcript_state": "unavailable",
+   "micro_topic": "quantum-computing.research",
+   "points": [
+    "Per the description: a team claims to beat the Heisenberg uncertainty limit by 21%",
+    "Description correction: atom spin is measured about 2 million times a second, not 20 million",
+    "Cites arXiv 2611.08104; transcript unavailable so points come from the description"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "D-Wave commercial quantum demo at CES 2027 (January)",
+  "NSA CNSA 2.0 requirements apply to new national security acquisitions from 1 Jan 2027",
+  "Chrome post-quantum deadline 15 Mar 2027 and NIST's earlier migration date"
+ ]
+}

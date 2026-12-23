@@ -1,0 +1,35 @@
+{
+ "id": "4dd3bd62ddb05d27",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+ "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-23T08:30:49+00:00",
+ "fetched_at": "2026-12-23T13:30:28+00:00",
+ "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+ "text": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.\n49-year-old Alexander Gurevich was arrested in May 2025 at Ben Gurion Airport in Tel Aviv while boarding a flight from Israel to Russia, according to court documents.\nOn 1 August 2022, a swarm of attackers exploited a critical security vulnerability in the Replica smart contract of the Nomad Bridge cross-chain communication system, draining more than $190 million in ETH, USDC, WBTC, and ERC-20 tokens.\nThe Replica contract was designed to verify message proofs before releasing funds, but an incorrect configuration caused it to accept messages with a correct root hash without checking the related proof, letting attackers submit messages with invalid proofs and cause the contract to release funds.\nBlockchain intelligence platform TRM Labs said the vulnerability was very easy to exploit, allowing anyone, including people with no hacking skills or deep blockchain knowledge (including experienced North Korean actors), to join in.\nWhile Gurevich is not believed to have discovered the flaw or developed the exploit code itself, he played a central role in the attack and was identified using information provided by TRM Labs, which also investigated the attack.\nProsecutors said he exploited the Nomad bridge flaw, withdrew about $2.89 million in digital tokens, and tried to conceal the funds' origin by converting them between multiple cryptocurrencies.\nAs part of the laundering process, Gurevich used OTC brokers, non-custodial exchanges, and offshore bank accounts tied to opaque or fake legal entities, and also converted some of the stolen cryptocurrency to fiat through providers that didn't follow Know Your Customer (KYC) standards.\nIsraeli news outlets also reported that on August 4, 2022, days after the attack, Gurevich reached out to Nomad Bridge's Chief Technology Officer and admitted he had been probing the platform for security weaknesses, apologizing for the trouble and demanding a $500,000 reward for identifying the vulnerability exploited in the attack.\n\"On or about Aug. 1, 2022, Gurevich executed four non-authenticated transactions to transfer a total of 103 WBTC (Wrapped Bitcoin) and 300 WETH (Wrapped Ether) from Nomad’s virtual currency address to a virtual currency address controlled by Gurevich. The estimated value of this virtual currency was approximately $2,894,390 at the time of the transactions,\" the Department of Justice said in a Tuesday press release.\n\"Shortly after he stole this virtual currency, Gurevich conducted a number of financial transactions to convert the virtual currency to other types of virtual currency, including Bitcoin, and continued to transfer the funds to multiple virtual currency addresses in order to conceal and disguise the nature, location, source, ownership, and control of the proceeds of his unlawful activity.\"\nGurevich has pleaded guilty to three counts of money laundering related to his exploitation of Nomad Bridge and is scheduled to be sentenced in March 2027, when he faces a maximum penalty of 20 years in prison for each count.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "201f31ef4a41b9b1",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 8,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "IL",
+  "RU"
+ ]
+}

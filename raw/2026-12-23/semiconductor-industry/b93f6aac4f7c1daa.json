@@ -1,0 +1,35 @@
+{
+ "id": "b93f6aac4f7c1daa",
+ "kind": "news",
+ "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+ "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-23T08:01:51+00:00",
+ "fetched_at": "2026-12-23T13:30:28+00:00",
+ "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+ "text": "Full-chip inverse lithography technology (ILT) and manual retargeting rules create substantial mask-synthesis bottlenecks as advanced-node layouts become more complex.\nThis paper explains how Siemens Calibre Monotonic Machine Learning (MML) uses supervised clustering of optical, density and geometric features to learn deterministic corrections from rigorous ILT references or wafer metrology. It covers representative-pattern selection, main-feature and sub-resolution assist feature prediction, curvilinear contour retargeting, compound models for coverage, and selective model updates that preserve validated behavior in unchanged clusters. Reported application results include 30X to 100X acceleration versus rigorous full-chip ILT and 38% critical dimension uniformity improvement in a validated retargeting case, alongside process-compensation and hotspot-screening applications. The paper also outlines production integration, coverage checks and independent accuracy validation.\nWhat you’ll learn:\n- How clustering predicts deterministic mask corrections from ILT and wafer references\n- How MML accelerates full-chip ILT and predicts curvilinear targets and SRAFs\n- How contour-based retargeting improves CDU and addresses localized hotspots\n- How coverage checks, model appending and accuracy validation support deployment\nWho should read this:\n- Computational lithography and OPC engineers\n- Mask synthesis and mask data preparation engineers\n- Semiconductor process integration and retargeting engineers\n- Lithography R&D and manufacturing technology leaders\nUpdated 11/8: Nvidia CEO under investigation; HBM smuggling routes into China; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semiconductors; S. Korea boosts AI and chip spending; Marvell-Lumentum deal draws scrutiny; more acquisitions, market reports and earnings.\n2D Tunnel FET; in-memory photonic computing; India's $13.4B Semicon 2.0; SEMICON Taiwan; PCIe 6/7 test; MediaTek deal; 300mm Si photonics; InP expansion; $75M to recycle rare earths; GF PDKs; Gain-Cell RAM; edge AI developer tools; heterogeneous HBM; safe AI in SDVs.\nAutonomous workflow design; CFETs push scaling beyond 10 angstroms; onsemi-Synaptics deal revised; physical AI M&A and funding; AI data centers drive new power/packaging investments; new Spectre-v2 attack targets JIT compilers; photonics moves closer to compute; quantum HW; false base station risks; 88k engineers needed.\nAI agents move deeper into chip design; China doubles down on AI compute and memory; chip supply chains tighten for equipment and critical materials; TSMC partners accelerate; ICs head to space; optics advances, neural super resolution, auto PQC; Purdue-UIUC workforce training.\nCHIPS Act $389M to power chips, vertical GaN, materials; Micron's memory roadmap; Nvidia expands supply chain capacity; Tenstorrent raises $1.5B; China NAND fabs; 800V power for AI data centers; Intel advances Arizona fab; China orders +$35B in Nvidia GPUs.",
+ "text_kind": "full",
+ "content_hash": "de4998a012cd3568",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.fabs",
+   "score": 5,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.gpus",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "CN",
+  "TW"
+ ]
+}

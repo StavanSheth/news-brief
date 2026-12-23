@@ -1,0 +1,526 @@
+{
+ "domain": "shipping-logistics",
+ "micro_topics": [
+  {
+   "micro_topic": "shipping-logistics.chokepoints",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Seven vessels struck since Sunday as Iran reports third Hormuz mine incident in 24 hours",
+     "summary": "UKMTO issued four new attack warnings on Tuesday, taking newly reported attacks to seven since the 20 Dec JMIC advisory, including an LNG tanker off the UAE and a tanker at Saudi Arabia's Jizan terminal. Iran's navy said another tanker hit a mine east of Hormuz early Wednesday, its third such claim in 24 hours; the mine claims are Iranian statements.",
+     "what": "Attacks on shipping widened across Hormuz, the Gulf of Oman and Saudi Red Sea terminals.",
+     "why": "Gulf-of-Oman and Jizan hubs were part of the workaround to Hormuz, so attacks there raise war-risk costs and rerouting.",
+     "next": "More UKMTO warnings; insurer and tanker-rate response; any move on the Iran-US blockade.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "UKMTO",
+      "JMIC",
+      "IRGC",
+      "Strait of Hormuz",
+      "Jizan"
+     ],
+     "evidence": [
+      {
+       "item_id": "655cc95eb181846f",
+       "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/",
+       "source": "gCaptain"
+      },
+      {
+       "item_id": "7316073b0b89ee81",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+       "source": "OilPrice.com"
+      },
+      {
+       "item_id": "d8a87a77e131c9e0",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+       "source": "OilPrice.com"
+      },
+      {
+       "item_id": "3fb0886f848413ee",
+       "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-blockade",
+      "title": "Hormuz blockade",
+      "before": "22 Dec: three more ships hit in Hormuz and Gulf of Oman; Iran claimed two tankers mined",
+      "today": "Seven attacks since 20 Dec; third Iranian mine claim in 24 hours",
+      "next": "Further attacks and insurer response"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "US forces disable Panama-flagged Ken G in Gulf of Oman, eighth blockade strike since July",
+     "summary": "CENTCOM footage cited by gCaptain shows a strike on the Ken G on 22 Dec after the crew ignored warnings while trying to evade the US blockade of Iran. Single source; a web search found no report of this specific incident.",
+     "what": "US military disabled a merchant ship enforcing the blockade of Iran.",
+     "why": "Shows the blockade is still being enforced by force while Iran and its opponents attack other shipping.",
+     "next": "CENTCOM release and any crew or flag-state reaction.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "CENTCOM",
+      "Ken G",
+      "Panama"
+     ],
+     "evidence": [
+      {
+       "item_id": "7aab35dfd203dc8b",
+       "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-blockade",
+      "title": "Hormuz blockade",
+      "before": "18 Dec: Iran hit at least eight tankers in a day, targeting vessels using Omani-side channels in response to the US blockade",
+      "today": "US strike on Ken G enforces the blockade",
+      "next": "More enforcement strikes"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.freight",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UniUni halts US pickups, stranding parcels days before Christmas",
+     "summary": "FreightWaves says over 1 million parcels are stuck after UniUni effectively ceased US operations; Supply Chain Dive and Transport Topics also report the halt, and other reports put stranded parcels lower (about 100,000 per Bloomberg) and describe a suspension of new shipments, not a confirmed closure.",
+     "what": "The low-cost parcel carrier suspended US shipments and pickups in peak season with no tracking updates to retailers.",
+     "why": "Retailers using cross-border low-cost carriers face missed holiday deliveries and must reship.",
+     "next": "Whether UniUni resumes or secures creditor financing; parcel recovery and reshipping.",
+     "importance": 4,
+     "event_type": "COMPANY_DISTRESS",
+     "entities": [
+      "UniUni"
+     ],
+     "evidence": [
+      {
+       "item_id": "44ddd31363801bd7",
+       "url": "https://www.freightwaves.com/news/uniuni-shutdown-strands-1m-parcels-freightwaves-today",
+       "source": "FreightWaves"
+      },
+      {
+       "item_id": "web-868735a6a0a1",
+       "url": "https://www.supplychaindive.com/news/uniuni-halts-us-pickups-in-thick-of-peak-season/886110/",
+       "source": "Supply Chain Dive"
+      },
+      {
+       "item_id": "web-28009a887108",
+       "url": "https://www.ttnews.com/articles/uniuni-suspends-deliveries",
+       "source": "Transport Topics"
+      }
+     ],
+     "thread": {
+      "id": "uniuni-us-shutdown",
+      "title": "UniUni US shutdown",
+      "before": "22 Dec: UniUni on brink of US shutdown, stranding over a million Christmas parcels",
+      "today": "Independent outlets confirm the halt; stranded-parcel counts differ",
+      "next": "Resumption or formal closure"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "WA signs $3.1 billion deal to buy back its freight rail network",
+     "summary": "Western Australia will buy back the 5,500 km network privatised 26 years ago, with some lines needing further spending to restore; the deal still has regulatory hurdles. Single source.",
+     "what": "State government agreed to reverse the privatisation of regional freight rail.",
+     "why": "Gives the state control over grain-belt lines criticised for poor service.",
+     "next": "Regulatory approvals and a repair budget.",
+     "importance": 3,
+     "event_type": "ACQUISITION",
+     "entities": [
+      "Western Australia government"
+     ],
+     "evidence": [
+      {
+       "item_id": "6af8a2a6586a5d16",
+       "url": "https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954",
+       "source": "ABC News Australia"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "FRA finalizes rule allowing crew changes up to 10 miles inside Mexico border",
+     "summary": "Mexican railway crews must take inbound trains to a US yard within 10 rail miles of the border; effective 22 Feb 2027. It aims to cut crossing delays and cargo theft. Single source.",
+     "what": "Final federal rule on cross-border rail crew changes.",
+     "why": "Targets congestion and theft at US-Mexico rail crossings.",
+     "next": "Effective 22 Feb 2027.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Federal Railroad Administration"
+     ],
+     "evidence": [
+      {
+       "item_id": "0c019dd11f9bff50",
+       "url": "https://www.freightwaves.com/news/fra-finalizes-crew-rule-targeting-mexico-border-rail-delays-cargo-theft",
+       "source": "FreightWaves"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "US diesel falls 22.9 cents to $4.786, eighth straight weekly drop",
+     "summary": "DOE weekly retail diesel fell below $5, widening small-carrier margins as bid season starts while spot rates stay high. Single source.",
+     "what": "Retail diesel continued its slide.",
+     "why": "Falling fuel helps carriers' margins into contract bids.",
+     "next": "Weekly DOE price and bid-season rates.",
+     "importance": 3,
+     "event_type": "MARKET_DATA",
+     "entities": [
+      "Department of Energy",
+      "FreightWaves"
+     ],
+     "evidence": [
+      {
+       "item_id": "d620ad6d8dfcd05e",
+       "url": "https://www.freightwaves.com/news/diesel-drops-under-5-what-it-means-for-carriers",
+       "source": "FreightWaves"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.container-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Truckload spot rates reach $3.81 a mile as tender rejections hit 16.47%",
+     "summary": "FreightWaves SONAR shows spot rates at $3.81 a mile and rejections at 16.47%, highest since July, as accepted volume fell on the holiday shutdown. Single source: a web search found rejections near 15.9% and the National Truckload Index near $3.77, and did not support calling it an all-time record.",
+     "what": "Weekly SONAR reading shows tight trucking capacity into Christmas.",
+     "why": "Higher spot rates with falling diesel favour carriers in coming contract talks.",
+     "next": "Post-holiday normalisation of rejections.",
+     "importance": 3,
+     "event_type": "MARKET_DATA",
+     "entities": [
+      "FreightWaves SONAR"
+     ],
+     "evidence": [
+      {
+       "item_id": "f5f2568b22591028",
+       "url": "https://www.freightwaves.com/news/truckload-spot-rates-hit-record-3-81-as-rejections-surge",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": {
+      "id": "us-tender-rejections",
+      "title": "US tender rejections",
+      "before": "22 Dec: tender rejections head toward 18-19% holiday peak",
+      "today": "Rejections 16.47%, spot $3.81",
+      "next": "Holiday peak"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.disruptions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Coles estimates $360 million sales boost from Woolworths cyber-attack",
+     "summary": "Coles told the ASX it gained about $360 million in supermarket sales between 8 and 22 December after the cyber-attack on Woolworths, whose online platform has been offline since 8 Dec and will stay down through Christmas into 2027. Single source.",
+     "what": "Coles updated earnings guidance because of the competitor disruption.",
+     "why": "A cyber-attack crippled a major retailer's online ordering and distribution for weeks.",
+     "next": "Woolworths recovery timeline.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Coles",
+      "Woolworths"
+     ],
+     "evidence": [
+      {
+       "item_id": "fbcb6b7c3f6016fe",
+       "url": "https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820",
+       "source": "ABC News Australia"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.maritime-trade",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Jones Act waiver cargoes top 103 million barrels across 377 voyages",
+     "summary": "A Cato Institute tracker of MARAD data counts 273 foreign-flagged vessels carrying 103.2 million barrels through 16 Dec, about 98% energy products; the waiver expires 14 Feb 2027. Single source.",
+     "what": "New analysis of the emergency Jones Act waiver issued in March.",
+     "why": "Quantifies how far the Iran war has pushed US coastal energy shipping onto foreign vessels as the debate over extension grows.",
+     "next": "Decision on extending beyond 14 Feb 2027.",
+     "importance": 3,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "Cato Institute",
+      "MARAD"
+     ],
+     "evidence": [
+      {
+       "item_id": "6fa8bacf398c2910",
+       "url": "https://gcaptain.com/jones-act-waiver-shipments-top-100-million-barrels-as-debate-intensifies/",
+       "source": "gCaptain"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.ports",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Port Houston sets November record with 379,407 TEUs, loaded imports up 28%",
+     "summary": "Container volume rose 13% year on year, loaded imports hit 183,817 TEUs and tonnage rose 21% to 5.06 million on steel and infrastructure cargo. Single source.",
+     "what": "Monthly port report.",
+     "why": "Strong Gulf Coast import demand and inventory replenishment.",
+     "next": "December data and Pier 300 style expansions.",
+     "importance": 3,
+     "event_type": "MARKET_DATA",
+     "entities": [
+      "Port Houston"
+     ],
+     "evidence": [
+      {
+       "item_id": "1fdf041c60ef02e4",
+       "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28",
+       "source": "FreightWaves"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Lebanon's ex-president Aoun slams referral to Parliament over Beirut port blast",
+     "summary": "Judge Tarek Bitar referred Michel Aoun to Parliament on Monday after the prosecutor found grounds for criminal liability; Aoun responded angrily. Parliament alone can charge a former president. Single source.",
+     "what": "Beirut port blast probe reached a former head of state.",
+     "why": "Extends the investigation of the 2020 blast that killed over 220 people.",
+     "next": "Parliament's handling of the referral.",
+     "importance": 4,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "Michel Aoun",
+      "Tarek Bitar"
+     ],
+     "evidence": [
+      {
+       "item_id": "4bb6c0e98f9aa0c3",
+       "url": "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": {
+      "id": "beirut-port-blast-indictment",
+      "title": "Beirut port blast indictment",
+      "before": "22 Dec: Judge Bitar issued the indictment and arrest warrants for ex-military officials",
+      "today": "Aoun referred to Parliament and objects",
+      "next": "Parliament vote"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Asian port congestion limits capacity freed by Suez returns, Loadstar says",
+     "summary": "Headline-level report that congestion at Asian ports is restricting the capacity released as ships return to Suez routing. Single source, no detail in the digest.",
+     "what": "Port congestion offsets Suez-return capacity.",
+     "why": "Limits any rate relief from returning to the Suez route.",
+     "next": "Rate and schedule-reliability data.",
+     "importance": 2,
+     "event_type": "MARKET_TREND",
+     "entities": [
+      "Suez Canal",
+      "The Loadstar"
+     ],
+     "evidence": [
+      {
+       "item_id": "8631d90ec4e239be",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnZadTlBZTN2NzZxeEd5MzQyLWdPRTY1WkNoMFhJN0NPcEFzRHBmS0R5dnctQkszZ3BudzFqVnhkMlhIZl9KYm5Oa1AtbnBnaUhnaE1YbVUtLW5CMXI2QmM3cURmSDBqNDhpaE82VHZqRE5EeTVPbnl4RU9lYjQ4bkZLMFplSUNHcFp0cWVsZFdZYUtENzRKemV4NVFabDQ?oc=5",
+       "source": "The Loadstar"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.shipping-lines",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ONE names its first methanol dual-fuel 13,000 TEU ship One Green in Shanghai",
+     "summary": "The naming ceremony took place Tuesday at Jiangnan Shipyard; it is the first of a series of dual-fuel methanol ships on order. Single source.",
+     "what": "ONE took naming of its first owned methanol dual-fuel newbuild.",
+     "why": "Marks ONE's step toward its ONE2030 emissions goals.",
+     "next": "Delivery and methanol bunkering.",
+     "importance": 2,
+     "event_type": "FLEET_UPDATE",
+     "entities": [
+      "Ocean Network Express",
+      "Jiangnan Shipyard"
+     ],
+     "evidence": [
+      {
+       "item_id": "9da44ff033ef84d7",
+       "url": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel",
+       "source": "FreightWaves"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.logistics-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Kazakhstan, Uzbekistan and UAE form working group on Trans-Afghan railway",
+     "summary": "Afghanistan International and Kabul Tribune report the three countries set up a working group for the rail corridor; details are not in the digest.",
+     "what": "New trilateral working group.",
+     "why": "Advances a Central Asia-South Asia rail route.",
+     "next": "Financing and route decisions.",
+     "importance": 2,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "Kazakhstan",
+      "Uzbekistan",
+      "UAE"
+     ],
+     "evidence": [
+      {
+       "item_id": "0388888e80050799",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xdlRhRVVWblAxZlNNN2c3Ti1qX0Z1YmhkNS14M1FzaDNuVGJOeENJVXRUMTJhNTBZdVJwT3lxYWRlVHB2bTZfcEpnYXhKc28?oc=5",
+       "source": "Afghanistan International"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt--GBeJ9Os3ZU",
+   "url": "https://www.youtube.com/watch?v=-GBeJ9Os3ZU",
+   "channel": "FreightWaves",
+   "title": "Why Tender Rejections Are Hitting New Highs Right Now",
+   "transcript_state": "unavailable",
+   "micro_topic": "shipping-logistics.container-rates",
+   "points": [
+    "Tender rejections have climbed to 16.47 percent",
+    "Description links this to tightening capacity and holiday market shifts (transcript unavailable; from description)"
+   ]
+  },
+  {
+   "item_id": "yt-bVwXUD6FSgw",
+   "url": "https://www.youtube.com/watch?v=bVwXUD6FSgw",
+   "channel": "FreightWaves",
+   "title": "Diesel Drops Under $5: What It Means For Carriers",
+   "transcript_state": "unavailable",
+   "micro_topic": "shipping-logistics.freight",
+   "points": [
+    "Diesel dropped 22.9 cents in a week to below $5 a gallon",
+    "John Kingston covers effects on spot rates, small-carrier profitability and contract bid season (from description)"
+   ]
+  },
+  {
+   "item_id": "yt-7z73Teabq_k",
+   "url": "https://www.youtube.com/watch?v=7z73Teabq_k",
+   "channel": "FreightWaves",
+   "title": "Diesel Down 7 Weeks: Christmas Miracle or False Profit?",
+   "transcript_state": "unavailable",
+   "micro_topic": "shipping-logistics.freight",
+   "points": [
+    "Benchmark diesel fell seven weeks in a row, down $1.33 a gallon to $5.015",
+    "Asks whether falling fuel masks deeper crude and refining capacity pressure (from description)"
+   ]
+  },
+  {
+   "item_id": "yt-A-93m431-gc",
+   "url": "https://www.youtube.com/watch?v=A-93m431-gc",
+   "channel": "What's Going On With Shipping?",
+   "title": "Why Ocean Carriers Can No Longer Bully U.S. Shippers",
+   "transcript_state": "unavailable",
+   "micro_topic": "shipping-logistics.maritime-trade",
+   "points": [
+    "DC Circuit upheld a $17.56 million reparations award against Maersk's Hamburg Süd in the OJ Commerce case",
+    "Hamburg Süd prioritised higher-paying 2020 spot cargo over a 200-container contract, then refused space after the shipper threatened litigation",
+    "Court rejected its Article III and Seventh Amendment challenges (from description)"
+   ]
+  },
+  {
+   "item_id": "yt-R4zsWcYEbko",
+   "url": "https://www.youtube.com/watch?v=R4zsWcYEbko",
+   "channel": "FreightWaves",
+   "title": "UP Retaliation Probe, UniUni Shutdown Strands Gifts & $30B Tariff Refunds | Morning Minute",
+   "transcript_state": "unavailable",
+   "micro_topic": "shipping-logistics.freight",
+   "points": [
+    "STB ordered Union Pacific to finish its probe into CEO Jim Vena's alleged retaliation comments in the $85B Norfolk Southern merger, with a 8 January deadline",
+    "A federal trade court expanded access to up to $30B of IEEPA tariff refunds, with CBP to update its portal within 60 days (from description)"
+   ]
+  },
+  {
+   "item_id": "yt-jlxkb29F7Ug",
+   "url": "https://www.youtube.com/watch?v=jlxkb29F7Ug",
+   "channel": "FreightWaves",
+   "title": "FreightWaves Today | December 22",
+   "transcript_state": "unavailable",
+   "micro_topic": "shipping-logistics.freight",
+   "points": [
+    "Covers UniUni's US shutdown with over a million packages reported stuck",
+    "Also covers SONAR record spot rates, rising tender rejections and New York City's Delivery Protection Act for Amazon (from description)"
+   ]
+  },
+  {
+   "item_id": "yt-Y4CJCz-joP0",
+   "url": "https://www.youtube.com/watch?v=Y4CJCz-joP0",
+   "channel": "FreightWaves",
+   "title": "UniUni Shutdown Strands 1M+ Parcels",
+   "transcript_state": "unavailable",
+   "micro_topic": "shipping-logistics.freight",
+   "points": [
+    "Eric Kulisch discusses over 1 million parcels stranded in warehouses",
+    "Fallout for retailers and cross-border e-commerce shippers (from description)"
+   ]
+  },
+  {
+   "item_id": "yt-MpnhlLidcT8",
+   "url": "https://www.youtube.com/watch?v=MpnhlLidcT8",
+   "channel": "FreightWaves",
+   "title": "28.7% Fewer Collisions? How Fleets Cut Risk Fast",
+   "transcript_state": "unavailable",
+   "micro_topic": "shipping-logistics.freight",
+   "points": [
+    "Geotab's Willem Petersen cites 37 trillion data points from 6 million connected vehicles",
+    "Says 10% of drivers account for 7.4x crash risk (from description)"
+   ]
+  },
+  {
+   "item_id": "yt-Tw3sbjMOarg",
+   "url": "https://www.youtube.com/watch?v=Tw3sbjMOarg",
+   "channel": "FreightWaves",
+   "title": "Santa's Sleigh, Diesel's Slide & Trucking's Naughty List! | BRAKE CHECK",
+   "transcript_state": "unavailable",
+   "micro_topic": "shipping-logistics.freight",
+   "points": [
+    "Brake Check Christmas edition with Geotab's Willem Petersen on predicting collision risk",
+    "John Kingston covers falling diesel, fuel surcharges, broker transparency and CDL enforcement (from description)"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Further UKMTO warnings and Iranian mine claims in Hormuz and the Gulf of Oman",
+  "UniUni resumption or formal closure",
+  "STB deadline of 8 Jan for Union Pacific's retaliation probe",
+  "Jones Act waiver expiry 14 Feb 2027",
+  "FRA border crew rule effective 22 Feb 2027"
+ ]
+}
