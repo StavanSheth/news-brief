@@ -1,0 +1,32 @@
+{
+ "id": "b539034ff74f34d0",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.35901",
+ "title": "Seeing Beyond the Target: Guiding Multimodal Lifelong Navigation with Visual Context",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-23T05:00:00+00:00",
+ "fetched_at": "2026-12-23T06:26:36+00:00",
+ "summary": "arXiv:2612.35901v1 Announce Type: new Abstract: Multimodal lifelong navigation requires an agent to find successive targets in the same environment by reusing historical observations alongside the current observation. These observations provide spatial-semantic context that can guide search even when the target is not visible. However, retrieving observations through detected objects or room labels can overlook regional context or differences within a room. Relevant observations are then used mainly for target matching or geometric frontier scoring, leaving useful cues untapped for proposing new search locations. Once these candidates are exhausted, relevant but insufficiently observed areas may remain unchecked. We propose TreeNav to use spatial-semantic context throughout retrieval, exploration, and reinspection. Its adaptive Spatial-Semantic Hierarchical Index organizes historical observations by regional spatial context and retrieves representative observations from target-relevant",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 21 Dec 2026]\nTitle:Seeing Beyond the Target: Guiding Multimodal Lifelong Navigation with Visual Context\nView PDF HTML (experimental)\n            Abstract:Multimodal lifelong navigation requires an agent to find successive targets in the same environment by reusing historical observations alongside the current observation. These observations provide spatial-semantic context that can guide search even when the target is not visible. However, retrieving observations through detected objects or room labels can overlook regional context or differences within a room. Relevant observations are then used mainly for target matching or geometric frontier scoring, leaving useful cues untapped for proposing new search locations. Once these candidates are exhausted, relevant but insufficiently observed areas may remain unchecked. We propose TreeNav to use spatial-semantic context throughout retrieval, exploration, and reinspection. Its adaptive Spatial-Semantic Hierarchical Index organizes historical observations by regional spatial context and retrieves representative observations from target-relevant regions. Visual Semantic Frontiers use cues from the retrieved observations and the current observation to propose reachable search locations that supplement geometric frontiers. When no executable candidates remain, Coverage-Aware Active Reinspection combines regional relevance with observation sufficiency to prioritize locations that need further observation. Without task-specific model training, TreeNav achieves a success rate (SR) of 73.14% and success weighted by path length (SPL) of 50.14% on the full GOAT-Bench val-unseen split, exceeding the best compared baseline for each metric under the same evaluation protocol by 6.62 and 5.44 percentage points, respectively.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "6d522692e2c5b0bc",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

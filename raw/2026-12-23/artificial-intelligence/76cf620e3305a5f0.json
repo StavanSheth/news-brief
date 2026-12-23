@@ -1,0 +1,32 @@
+{
+ "id": "76cf620e3305a5f0",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.35807",
+ "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-23T05:00:00+00:00",
+ "fetched_at": "2026-12-23T06:26:36+00:00",
+ "summary": "arXiv:2612.35807v1 Announce Type: new Abstract: How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use, from LLM judges to outcome-conditioned likelihood ratios, are validated only indirectly through downstream task success. We construct counterfactual ground truth for real tool-using agents: a recorded trajectory is replayed at the boundary between the agent harness and the language model, branched after a chosen step, and continued live by the same policy, so the empirical success rate of the continuations estimates the value of the state after that step and the difference between consecutive steps estimates the advantage of the action taken. We release CreditBench, a component-level evaluation of credit assignment methods. It comprises 980 trajectories over three benchmarks of data analysis, data-lake question an",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 21 Dec 2026]\nTitle:Counterfactual Ground Truth for Credit Assignment in Agent Trajectories\nView PDF HTML (experimental)\n            Abstract:How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use, from LLM judges to outcome-conditioned likelihood ratios, are validated only indirectly through downstream task success. We construct counterfactual ground truth for real tool-using agents: a recorded trajectory is replayed at the boundary between the agent harness and the language model, branched after a chosen step, and continued live by the same policy, so the empirical success rate of the continuations estimates the value of the state after that step and the difference between consecutive steps estimates the advantage of the action taken. We release CreditBench, a component-level evaluation of credit assignment methods. It comprises 980 trajectories over three benchmarks of data analysis, data-lake question answering and spreadsheet manipulation, with value, advantage and cost labels on 2,589 steps and confidence intervals. We evaluate twelve credit assigners, including nine LLM judges, and compare the resulting method ranking with the ranking induced by the human step-correctness labels of AgentProcessBench. Given the outcome, the best judges recover the sign of a decisive step's advantage on 77-79% of the steps they commit to and locate the step that decided the run in 39% of trajectories, but no judge recovers the size of an advantage, and without the outcome sign accuracy falls to chance for most judges. Human correctness labels rank the judges like our attribution metrics (Kendall 0.6) and unlike our sign-accuracy metric (0.06). Human labels are a fair proxy for choosing a culprit finder and a poor one for choosing a training signal.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "c2c451444fe2bf61",
+ "classification": [
+  {
+   "domain": "finance",
+   "micro_topic": "finance.credit",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.llms",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
