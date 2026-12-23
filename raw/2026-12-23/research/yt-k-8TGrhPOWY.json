@@ -1,0 +1,18 @@
+{
+ "id": "yt-k-8TGrhPOWY",
+ "kind": "video",
+ "url": "https://www.youtube.com/watch?v=k-8TGrhPOWY",
+ "title": "Reinforcement Learning: Deep Policy Gradients | Stanford CS312 Lecture 12 with Suhas Kotha",
+ "source_id": "yt-UCBa5G_ESCn8Yd4vw5U-gIcg",
+ "source": "Stanford Online",
+ "tier": 3,
+ "domain": "research",
+ "published_at": "2026-12-23T18:00:11+00:00",
+ "fetched_at": "2026-12-23T19:14:36+00:00",
+ "description": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow do you train a model when all you get is a reward instead of the right answer? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers reinforcement learning with deep policy gradients: how RL differs from supervised learning, the policy gradient derivation, variance reduction with baselines, value functions, and generalized advantage estimation, off-policy corrections like importance sampling and clipping, exploration, and reward hacking.\n\nKey questions answered in this lecture:\nQ: How is reinforcement learning different from supervised pre-training?\nA: The policy samples its own outputs, so the data it learns from depends on the policy, and it learns from a reward rather than a ground-truth target. Kotha notes this makes gradients much higher variance, lets a mismatch between sampler and learner collapse a run, and means the train reward can differ from the reward you care about.\n\nQ: How is the policy gradient derived?\nA: Because the reward function is not differentiable, you rewrite the gradient of a policy as the policy times the gradient of its log probability, which turns the sum back into an expectation. The result raises the log probability of actions in proportion to the reward that remains after them.\n\nQ: How can you reduce the variance of the policy gradient?\nA: Subtracting a baseline that does not depend on the action leaves the expected gradient unchanged, and the best choice is close to the expected reward. Leave-one-out uses the other rollouts as the baseline, which Kotha says is usually sufficient for language model RL, and GRPO adds standard deviation and length normalization. Bootstrapping and generalized advantage estimation trade some bias for lower variance.\n\nQ: What do you do when the sampling model differs from the learner?\nA: Mismatches come from multiple updates per batch, stale weights, and different precision or inference libraries. Importance sampling corrects the expectation but has very high variance, so PPO-style clipping bounds the weights. Kotha also describes score centering, which accepts some bias in exchange for baseline invariance and no importance weights.\n\nQ: Why does exploration matter and how can it be encouraged?\nA: RL tends to minimize reverse KL divergence, which pushes a policy to exploit one mode. Count-based bonuses, intrinsic motivation, and diversity objectives encourage exploration, but the noisy TV problem shows how they can be fooled. Kotha argues that better pre-training is one of the most effective forms of exploration.\n\nQ: What is reward hacking and can it be prevented?\nA: Policies can exploit flaws in proxy rewards, learned reward models, or evaluators, such as the length bias found in reward models trained on human feedback. In a synthetic gold reward setup, proxy and true rewards eventually diverge, and KL regularization only changes how far the policy drifts. Kotha points to ",
+ "transcript_state": "unavailable",
+ "transcript_source": null,
+ "text": "",
+ "content_hash": "c3ef03721adc9493",
+ "countries": []
+}

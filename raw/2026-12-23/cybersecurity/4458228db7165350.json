@@ -1,0 +1,32 @@
+{
+ "id": "4458228db7165350",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+ "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-23T15:00:10+00:00",
+ "fetched_at": "2026-12-23T19:13:53+00:00",
+ "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+ "text": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.\nThe December report tracks 141 new security advisories published by 18 infrastructure vendors between November 20 and December 15, covering 4,499 distinct vulnerabilities.\nOf these advisories, 49 were rated critical, and 92 addressed vulnerabilities that attackers could exploit remotely without authentication.\nThis month's report also highlights the growing use of AI agents to discover and exploit vulnerabilities with little or no human intervention.\nOf the 22 vulnerabilities added to CISA's Known Exploited Vulnerabilities (KEV) catalog on December 16, 15 were previously identified by Italy's national computer security incident response team (CSIRT Italia) as being targeted in attack campaigns using AI agents.\nAmazon Web Services also recently reported that threat actors used AI agents to independently discover and exploit a zero-day vulnerability in MONAI Label, an open-source medical imaging tool.\nAs highlighted in last month's InfraTrust report, many exploited vulnerabilities continue to affect third-party software bundled into infrastructure products.\nThis month, 16 security advisories addressed exploited flaws in bundled software components, most commonly the Linux kernel and VMware vCenter in Dell products.\nThis forces enterprises to wait for hardware vendors to include third-party security fixes in their firmware.\nInfraTrust recommends that administrators prioritize the following vulnerabilities for patching this month:\n- Fortinet FortiManager and FortiAnalyzer: CVE-2026-147577, a critical authentication bypass vulnerability affecting administrative interfaces and exploited in attacks.\n- F5 BIG-IP APM: CVE-2026-145717 is a critical, exploited code injection vulnerability affecting devices configured with a virtual desktop infrastructure (VDI) profile.\n- Cisco Secure Email Gateway: CVE-2026-131530 is another actively exploited vulnerability that uses specially crafted emails to gain root access.\n- Fortinet FortiWeb: CVE-2026-142383 is a critical path traversal vulnerability that Fortinet discovered using Anthropic's Claude Mythos AI model. A week after the vulnerability was disclosed, hackers were exploiting the flaw to create rogue admin accounts on exposed devices.\n- Cisco ASA and FTD: CVE-2026-131524, an exploited maximum-severity vulnerability affecting devices configured for remote-access VPNs. The flaw is exploited in attacks to take over devices.\n- Citrix NetScaler: CVE-2026-141110, a critical vulnerability affecting the management virtual machine, with exploitation reported against a decoy system.\n- Palo Alto Networks PAN-OS: CVE-2026-0342, a vulnerability affecting devices configured with SAML authentication that has been targeted in attacks.\nInfraTrust also mentioned how vendor hardening updates can address vulnerabilities months before they are publicly disclosed.\nFor example, Cisco's December 16 disclosure of CVE-2026-131524 revealed that the vulnerability had already been addressed in hardening updates released in September.\nWith AI making it easier to discover and exploit vulnerabilities, InfraTrust recommends that organizations remove administrative panels from the Internet and install vendor hardening releases as soon as they are released.\nAdministrators should also analyze previously exposed devices for backdoors or unauthorized accounts that may remain after patches are installed and rotate credentials and private keys stored on potentially compromised devices.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "0ca090cd58172ed6",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 14,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 11,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

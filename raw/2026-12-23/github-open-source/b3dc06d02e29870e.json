@@ -1,0 +1,26 @@
+{
+ "id": "b3dc06d02e29870e",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1115141/",
+ "title": "[$] 25 years of iterables and iterators in Python",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-23T14:38:37+00:00",
+ "fetched_at": "2026-12-23T19:13:53+00:00",
+ "summary": "In Python, for loops, list comprehensions, tuple unpacking, and iterable unpacking with * all rely on the iterator protocol. And yet, introductory Python courses rarely teach it. This is a testament to the iterator protocol's success: for the most part, Python users can happily use for loops without needing to understand the iterators that power them. The protocol shipped with Python 2.2 in December 2001, and its design helps explain the prevalence of looping helpers, such as enumerate() and reversed() , in Python. The iterator protocol's design also involved tradeoffs, some of which still surprise Python programmers today.",
+ "text": "In Python, for loops, list comprehensions, tuple unpacking, and iterable unpacking with * all rely on the iterator protocol. And yet, introductory Python courses rarely teach it. This is a testament to the iterator protocol's success: for the most part, Python users can happily use for loops without needing to understand the iterators that power them. The protocol shipped with Python 2.2 in December 2001, and its design helps explain the prevalence of looping helpers, such as enumerate() and reversed() , in Python. The iterator protocol's design also involved tradeoffs, some of which still surprise Python programmers today.",
+ "text_kind": "summary",
+ "content_hash": "8980d71efbe81e30",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
