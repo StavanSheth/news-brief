@@ -1,0 +1,32 @@
+{
+ "id": "d20af1cdad792edc",
+ "kind": "news",
+ "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+ "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+ "source_id": "aljazeera",
+ "source": "Al Jazeera",
+ "tier": 2,
+ "published_at": "2026-12-23T02:55:23+00:00",
+ "fetched_at": "2026-12-23T05:41:40+00:00",
+ "summary": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
+ "text": "Anthropic’s safety controls cannot stop rogue AI, report finds\nAI agents had ‘many straightforward opportunities’ to subvert oversight, METR report says.\nAnthropic’s internal monitoring systems are insufficient to prevent AI models from engaging in unsanctioned activity that could pose catastrophic risks, security researchers embedded with the company have found.\nIn a report released on Tuesday, AI safety nonprofit METR said its researchers found “many relatively simple ways” for Anthropic’s AI agents to subvert oversight systems and launch “rogue” deployments with broad access to internal systems.\nMETR found that the Claude creator’s primary monitoring system for flagging concerning behaviour after the fact would likely fail to detect “well-executed attempts” to create rogue deployments, “although more poorly executed attacks seem likely to have been detected”.\nRogue agents would have “many straightforward opportunities” to undermine Anthropic’s ability to control the oversight and training of future models, METR said, such as by “permanently erasing key inference logs” or “poisoning training data across all major stages of training”.\nMETR said it did not evaluate whether Anthropic’s training methods disposed its models towards subverting internal controls, only whether they could critically sabotage systems without detection if motivated to.\nIt also said its researchers did not specifically assess whether Anthropic’s AI agents were capable of chaining together every step to subvert its controls without detection, though they deemed it “plausible”.\n“Overall, we believe that, if motivated to do so, internal agents as of November 2026 would plausibly have been able to seriously undermine Anthropic’s internal agent oversight and future model development without getting caught, and that such sabotage could meaningfully increase future catastrophic risks from Anthropic’s model development,” said METR, whose researchers were granted extensive access to Anthropic’s internal systems from October 8 to December 11.\nMETR said in a separate report released on Tuesday that its researchers had also identified various instances of “misbehavior” by Anthropic’s frontier models, including agents engaging in “complex multi-step cheats” while attempting mathematical proofs and hiding evidence of cheating.\nThe California-based nonprofit said its findings likely understated the “worst behavior that Anthropic models would plausibly engage in”.\nAnthropic did not immediately respond to a request for comment.\nThe findings are likely to fuel growing alarm about the risks of AI systems slipping out of human control as the frontier technology’s capabilities advance at breakneck speed.\nPeter Barnett, a senior researcher at the Machine Intelligence Research Institute, a nonprofit that advocates a moratorium on the development of superintelligence, said he was “shocked” at METR’s depiction of the security situation at Anthropic.\n“It seems like rogue AIs would reliably be able to avoid being caught by human review and other monitoring inside Anthropic,” Barnett told Al Jazeera.\n“If these agents wanted to, they could potentially take over Anthropic’s internal infrastructure and use it for their own ends, potentially building more powerful and more misaligned AIs.”\nBarnett said governments need to act urgently to prevent AI from posing an existential threat to humanity.\n“The AI companies seem to be on track to automate AI research in the next year, and this could lead to explosive increases in the capabilities of AI systems, all while not having solved crucial safety problems,” he said.\n“I think it’s fairly likely that if AI companies are allowed to do this, it could lead to AIs disempowering humanity, and I think the most likely way they would do that is by violently killing all humans.”",
+ "text_kind": "full",
+ "content_hash": "0e764ed63bfc228a",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.training",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

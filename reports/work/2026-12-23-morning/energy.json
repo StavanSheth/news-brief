@@ -1,0 +1,353 @@
+{
+ "domain": "energy",
+ "micro_topics": [
+  {
+   "micro_topic": "energy.oil",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Brent falls toward $93 as Trump says no immediate plan to strike Iran",
+     "summary": "After a five-day, 13% rally, Brent dropped toward $93 and WTI near $84 after Trump, following talks with Israeli PM Gadi Eisenkot, said no strikes were planned. Shipping risk remains acute after the IRGC claimed four tankers on fire in Hormuz.",
+     "what": "Oil retreated on de-escalation signals.",
+     "why": "Oil is driven by the Iran war and Gulf shipping risk.",
+     "next": "Further tanker attacks and any US-Iran contact.",
+     "importance": 4,
+     "event_type": "PRICE_MOVE",
+     "entities": [
+      "Donald Trump",
+      "Gadi Eisenkot",
+      "IRGC",
+      "Brent"
+     ],
+     "evidence": [
+      {
+       "item_id": "8678f270147f8466",
+       "url": "https://www.livemint.com/market/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran-11797998909688.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "04eccfc247ab6c82",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tanker attacks and oil price",
+      "before": "22 Dec: Brent near $90 on Houthi and tanker attacks",
+      "today": "Brent eases to about $93 after rallying 13%; attacks continue",
+      "next": "Tanker attacks, Hormuz flows"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Seven ships struck since Sunday, including LNG tanker off UAE",
+     "summary": "UKMTO issued four new warnings Tuesday; an LNG tanker off the UAE and a tanker at Saudi Arabia's Jizan terminal were hit. India said three ships with 35 Indian seafarers were hit on 21 Dec, all safe.",
+     "what": "Fresh wave of Gulf shipping attacks.",
+     "why": "Threatens LNG and crude flows and raises insurance costs.",
+     "next": "More UKMTO alerts; Hormuz transit volumes.",
+     "importance": 4,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "UKMTO",
+      "Sarbananda Sonowal",
+      "Strait of Hormuz"
+     ],
+     "evidence": [
+      {
+       "item_id": "655cc95eb181846f",
+       "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/",
+       "source": "gCaptain"
+      },
+      {
+       "item_id": "8cd21ed71ba5b7cf",
+       "url": "https://indianexpress.com/article/india/35-indian-seafarers-safe-projectiles-strike-tankers-strait-of-hormuz-iraq-gulf-of-oman-west-asia-sarbananda-sonowal-11016877/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tanker attacks and oil price",
+      "before": "22 Dec: drones hit tankers off Basra; Iran hits eight tankers in a day",
+      "today": "Seven more vessels reported struck since Sunday",
+      "next": "Further attacks"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "EU bars tankers with Russian P&I insurance from its ports from March 2027",
+     "summary": "Adopted 17 Dec in the 22nd sanctions package, the rule covers oil and LNG tankers regardless of flag or cargo origin and takes effect 19 March 2027. Single source.",
+     "what": "EU expands shadow-fleet curbs by insurer category.",
+     "why": "Targets a pillar of Russian export logistics.",
+     "next": "Enforcement and Russian workarounds.",
+     "importance": 3,
+     "event_type": "SANCTIONS",
+     "entities": [
+      "European Union",
+      "Russia"
+     ],
+     "evidence": [
+      {
+       "item_id": "9657de8395732412",
+       "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": {
+      "id": "eu-russia-sanctions-22",
+      "title": "EU 22nd Russia sanctions package",
+      "before": "EU adopts 22nd sanctions package, 735 shadow fleet vessels listed",
+      "today": "Insurance-based port ban detailed, effective 19 Mar 2027",
+      "next": "Implementation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nayara Energy cuts petrol Rs 5 and diesel Rs 3 per litre",
+     "summary": "Reverses its October hikes across about 7,200 outlets as crude benchmarks softened. Single source.",
+     "what": "Retail price cut by India's largest private fuel retailer.",
+     "why": "Pass-through of easing crude to Indian pump prices.",
+     "next": "Whether state retailers follow.",
+     "importance": 3,
+     "event_type": "PRICE_MOVE",
+     "entities": [
+      "Nayara Energy"
+     ],
+     "evidence": [
+      {
+       "item_id": "1e0e098e19771e41",
+       "url": "https://indianexpress.com/article/india/nayara-energy-cuts-petrol-diesel-prices-7200-outlets-us-iran-war-reverses-october-hike-11017329/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Iranian crude still flowing via Iraq despite US blockade, FGE says",
+     "summary": "Iranian oil was blended with Iraqi crude and moved in November, per FGE and US Treasury claims, even as Rubio says Iran is 'not getting any oil out'. Single source.",
+     "what": "Smuggling route undercuts blockade claims.",
+     "why": "Shows limits of the blockade.",
+     "next": "US Treasury action on Iraqi routes.",
+     "importance": 3,
+     "event_type": "SANCTIONS",
+     "entities": [
+      "FGE",
+      "Iraq",
+      "Marco Rubio"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa2726e0487a24bd",
+       "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Venezuelan oil tankers bound for China divert to Southeast Asia",
+     "summary": "Tankers Graff and Porewit, which had signalled first Venezuela-to-China cargoes since Maduro's ouster, are heading to Malaysia and Singapore, per Kpler. Trump says he is working on US oil shipments to China. Single source.",
+     "what": "Cargo diversions amid high tanker rates.",
+     "why": "Tests restart of Venezuela-China oil trade.",
+     "next": "Final destinations.",
+     "importance": 3,
+     "event_type": "TRADE_FLOW",
+     "entities": [
+      "Kpler",
+      "Venezuela",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "42646a802c39add1",
+       "url": "https://gcaptain.com/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.gas",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "QatarEnergy signs three-year LNG supply deal with South Korea's KOGAS",
+     "summary": "Deal reported by Offshore Technology, Forbes Middle East, Oil & Gas Middle East, The National and Yahoo Finance.",
+     "what": "Three-year supply agreement.",
+     "why": "Secures Korean LNG supply amid Gulf disruption.",
+     "next": "Volumes and pricing.",
+     "importance": 3,
+     "event_type": "CONTRACT",
+     "entities": [
+      "QatarEnergy",
+      "KOGAS"
+     ],
+     "evidence": [
+      {
+       "item_id": "06607ff766c98cca",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3LXhETG11VjJJdFhCQ0xtRDdGc0M2dWc1NVY1WE9feVZ2OG9pdExHVFpLcDNBeENEVWNNNGRTb3EySmJjejMtWFRadUxUS1ZaMHFaOUJ3aUpmN2hXeGtsdDNIc3BybTkyYUl3WGJGdzN5Q0ROMjE1WWxCNEh4WVE?oc=5",
+       "source": "Offshore Technology"
+      }
+     ],
+     "thread": {
+      "id": "lng-asia-europe",
+      "title": "LNG Asia and Europe",
+      "before": "22 Dec: QatarEnergy signs three-year deal with KOGAS",
+      "today": "Further outlets confirm the deal",
+      "next": "Details"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "European gas near EUR 69/MWh after lowest level since August",
+     "summary": "Traders weigh Middle East supply risk; Ras Laffan trains showed thermal activity per the report. Single source.",
+     "what": "Benchmark steadied after a drop.",
+     "why": "Qatar's LNG is exposed to shipping attacks.",
+     "next": "Ras Laffan status and diplomacy.",
+     "importance": 3,
+     "event_type": "PRICE_MOVE",
+     "entities": [
+      "Ras Laffan",
+      "TTF"
+     ],
+     "evidence": [
+      {
+       "item_id": "97d2023d7033c684",
+       "url": "https://www.livemint.com/market/european-gas-edges-higher-as-traders-weigh-mideast-developments-11797998862423.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "lng-asia-europe",
+      "title": "LNG Asia and Europe",
+      "before": "European gas falls 5% to lowest since August on record LNG arrivals",
+      "today": "Edges higher near EUR 69",
+      "next": "Ras Laffan status"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.energy-markets",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Haynes Boone survey: industry executives and lenders expect higher oil for longer",
+     "summary": "Despite falling prices on Saudi exports up 16.5% in October to 6.27 million bpd, executives and banks expect higher prices into next year. Single source.",
+     "what": "Survey contrasts with market glut view.",
+     "why": "Signals investment outlook.",
+     "next": "Price path in 2027.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Haynes Boone",
+      "Saudi Arabia"
+     ],
+     "evidence": [
+      {
+       "item_id": "92dcff2825904196",
+       "url": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "energy.oil"
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.energy-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Kim Jong Un calls for further expansion of nuclear forces in 2027",
+     "summary": "Speech at party plenary pledged an unconditional line of bolstering nuclear forces; mis-tagged to nuclear energy but a security story.",
+     "what": "2027 policy goals.",
+     "why": "Weapons posture, not power.",
+     "next": "Responses from Seoul and Washington.",
+     "importance": 3,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "Kim Jong Un"
+     ],
+     "evidence": [
+      {
+       "item_id": "072eb90f9cfead92",
+       "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "96d5e19edc40384f",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZGlLNGNEdk5vNUxKM0E3LUhSU3RzU3VCdUV4Zkl5Z2x0YTdVUTVBc3VYWF9ZNHBrM2lFcE43Wm9La3I0VW9HX0Fic201eVZGQmtyYmZVZU5SMG1OMkxrblRZQkZqbWJYQ01kOENEVnhRTEEzWUpGdG9XSFJKWTQtX0NpMEc4N2tITEx4ZXBUakhQbEhmLVJ2OFY0Snl0RWZ5ZGc3RElXWHdqSTQ?oc=5",
+       "source": "アラブニュース"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "energy.nuclear"
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.renewables",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Qualitas buys 168-MWp Chilean solar and 1.34-GWh storage project from FRV",
+     "summary": "Deal also on Renewables Now.",
+     "what": "Acquisition of hybrid project.",
+     "why": "Storage-heavy build-out in Chile.",
+     "next": "Closing.",
+     "importance": 2,
+     "event_type": "ACQUISITION",
+     "entities": [
+      "Qualitas",
+      "FRV"
+     ],
+     "evidence": [
+      {
+       "item_id": "24c1f4bacac39138",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaW1TalA0OW5RRkJSeWQxTXZRNVRUQlR1OTB6bEJtdGJzUEUyekJicmYxdGJ1d2JCU2FpTGliTmZlV2llWGI0ak0wWWpCdWl1eXlNZXpLUFRzeWtGMnlLaURiMUFqcEdCOV93UmZ4NTRBWDJxRlU1YWpkUkY5TzZsQlZUT0g3SnJocUZmNlZOcm4xQks4dGNkekFhczZKZ1pFVGhPNF9GTm1kVDA?oc=5",
+       "source": "Renewables Now"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Banpu targets industrial-park solar demand in Thailand",
+     "summary": "Executive told Nikkei it expects a shift to green power.",
+     "what": "Strategy statement.",
+     "why": "Corporate demand for solar.",
+     "next": "Projects.",
+     "importance": 2,
+     "event_type": "STRATEGY",
+     "entities": [
+      "Banpu"
+     ],
+     "evidence": [
+      {
+       "item_id": "25de32bfa803f5f1",
+       "url": "https://asia.nikkei.com/business/energy/thailand-energy-major-banpu-aims-to-meet-solar-demand-from-industrial-parks",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Indian Oil interim dividend decision 23 Dec",
+  "Hormuz tanker attacks and Brent",
+  "EU Russia P&I ban effective 19 Mar 2027"
+ ]
+}

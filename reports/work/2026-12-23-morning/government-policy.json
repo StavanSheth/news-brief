@@ -1,0 +1,312 @@
+{
+ "domain": "government-policy",
+ "micro_topics": [
+  {
+   "micro_topic": "government-policy.semiconductor-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Congress unanimously passes AI chip export controls; Trump must sign",
+     "summary": "The bill controls countries making equipment with US AI chips and requires chip tracking against smuggling, after the Nvidia scandal; Ars says it threatens Trump's China truce.",
+     "what": "Congress sent the package to Trump on Monday.",
+     "why": "Conflicts with the truce under which Washington would avoid new tech restrictions in exchange for Chinese critical minerals.",
+     "next": "Whether Trump signs, and China's countermeasures.",
+     "importance": 4,
+     "event_type": "LEGISLATION",
+     "entities": [
+      "US Congress",
+      "Donald Trump",
+      "Nvidia",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "8ae9760aafa5f600",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "384e74fe9caac43a",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWE9CZ3FBSkhzcGNJM3dZb0VUZWVNSWlQRzVuTTdkanBJanJiRFR3S2JPNnlLMFZkZUl3ZTdsRlFWemFGTVNQQlBnMkJiSUI5Szd6NmwxbW1oVWVhakRKblVMOXJkSGlkQWUwQXNtMHJ4YmNtU2laZXhQNTJ4UHhMc1NKVzVYcS12MzkweDlEanFoU1F6N0dHbFItYm10ZThCUVh3Rks3WXRiak9oS3ZsUFRvVQ?oc=5",
+       "source": "WSJ"
+      },
+      {
+       "item_id": "71c683c4ef2f7c32",
+       "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+       "source": "Ars Technica"
+      }
+     ],
+     "thread": {
+      "id": "megaspeed-chips",
+      "title": "US AI chip export controls",
+      "before": "22 Dec: US Congress passed sweeping AI chip export controls and sent the bill to Trump",
+      "today": "Coverage focuses on the bill's collision with the US-China trade truce.",
+      "next": "Presidential signature or veto."
+     },
+     "reclassified_from": "government-policy.legislation"
+    },
+    {
+     "headline": "China threatens countermeasures; EU runs short of options against US chip curbs",
+     "summary": "Beijing called the US restrictions 'frantic' and warned of countermeasures; Politico says the EU has few ways to respond.",
+     "what": "Chinese Foreign Ministry reaction on Tuesday plus European analysis.",
+     "why": "Raises odds of Chinese retaliation on minerals or tech.",
+     "next": "Chinese retaliation after signature.",
+     "importance": 4,
+     "event_type": "RETALIATION_WARNING",
+     "entities": [
+      "China",
+      "European Union"
+     ],
+     "evidence": [
+      {
+       "item_id": "534059334467e205",
+       "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "057a541497f660aa",
+       "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": {
+      "id": "megaspeed-chips",
+      "title": "US AI chip export controls",
+      "before": "22 Dec: China threatened countermeasures; EU also unhappy",
+      "today": "NPR and Politico elaborate on options.",
+      "next": "Trump decision."
+     },
+     "reclassified_from": "government-policy.legislation"
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.ai-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI companies lobby to shape US rules before Democrats take Congress",
+     "summary": "Incoming Speaker Hakeem Jeffries endorsed mandatory independent safety testing of advanced AI models; none of the proposed bills has become law.",
+     "what": "Tech firms push to influence rules ahead of the 2027 Democratic House.",
+     "why": "Safety testing and incident reporting likely top the 2027 agenda, subject to Trump's approval.",
+     "next": "Bills introduced in the new Congress.",
+     "importance": 3,
+     "event_type": "POLICY_LOBBYING",
+     "entities": [
+      "Hakeem Jeffries",
+      "US Congress"
+     ],
+     "evidence": [
+      {
+       "item_id": "022c0e9176d0eced",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress/articleshow/136951084.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "us-ai-regulation",
+      "title": "US AI regulation",
+      "before": "22 Dec: AI companies seek to shape US rules before Democrats take Congress",
+      "today": "Further coverage of lobbying.",
+      "next": "2027 legislative agenda."
+     },
+     "reclassified_from": "government-policy.legislation"
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.legislation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Indian Parliament logjam ends as Centre agrees to tribal affairs debate next week",
+     "summary": "Speaker Om Birla intervened; the SIR debate is deferred to the Budget session.",
+     "what": "Government conceded one Opposition demand after two days of stalled proceedings.",
+     "why": "Restores business, with GST, anti-doping and Delhi bills on the agenda.",
+     "next": "Tribal affairs debate next week.",
+     "importance": 4,
+     "event_type": "PARLIAMENTARY_PROCESS",
+     "entities": [
+      "Om Birla",
+      "Lok Sabha",
+      "Opposition"
+     ],
+     "evidence": [
+      {
+       "item_id": "3a82c5f5666d6a42",
+       "url": "https://indianexpress.com/article/india/parliament-opposition-centre-tribal-affairs-debate-11017293/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "3f37b0297d5187db",
+       "url": "https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "india-winter-session",
+      "title": "India winter session",
+      "before": "22 Dec: Indian Parliament winter session stalled; Rajya Sabha adjourned to 23 Dec",
+      "today": "Deadlock ended.",
+      "next": "Debate on tribal affairs."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rajya Sabha passes bill shielding unauthorised Delhi developments from punitive action",
+     "summary": "Single source (Indian Express); the excerpt gives few details.",
+     "what": "Upper House passed the Delhi bill.",
+     "why": "Affects residents of unauthorised colonies.",
+     "next": "Lok Sabha and presidential assent.",
+     "importance": 3,
+     "event_type": "LEGISLATION",
+     "entities": [
+      "Rajya Sabha",
+      "Delhi"
+     ],
+     "evidence": [
+      {
+       "item_id": "daaae924406b19f8",
+       "url": "https://indianexpress.com/article/india/rs-passes-bill-to-protect-unauthorised-developments-in-delhi-from-punitive-action-11017200/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": {
+      "id": "india-winter-session",
+      "title": "India winter session",
+      "before": "21 Dec: Sitharaman introduced three GST amendment bills in Lok Sabha",
+      "today": "Delhi bill clears Rajya Sabha.",
+      "next": "Remaining bills this week."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Victoria's protest move-on laws delayed to February by Greens, Labor and One Nation",
+     "summary": "The bill aimed at the 26 January Invasion Day rally stalled; tougher bail laws also lack support.",
+     "what": "Premier Jess Wilson's government lost a vote on one of six pre-Christmas bills.",
+     "why": "Early test of the new Coalition government without a majority in the upper house.",
+     "next": "Bail law votes and the Christmas Eve sitting.",
+     "importance": 3,
+     "event_type": "LEGISLATIVE_SETBACK",
+     "entities": [
+      "Jess Wilson",
+      "Victorian Greens",
+      "One Nation"
+     ],
+     "evidence": [
+      {
+       "item_id": "f986b35e19cc0516",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "67a340e32245e5e4",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": {
+      "id": "victoria-liberal-win",
+      "title": "Victoria's new Coalition government",
+      "before": "22 Dec: Victoria's new government plans six bills before Christmas Eve",
+      "today": "Protest bill derailed.",
+      "next": "Christmas Eve sitting."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Congress passes Death Bets Act banning prediction-market contracts on war and death",
+     "summary": "The bill covers CFTC-regulated platforms like Kalshi and Polymarket; Trump must sign.",
+     "what": "Congress approved the ban on contracts on terrorism, death, war and military operations.",
+     "why": "Follows controversy over bets on the Maduro capture operation.",
+     "next": "Trump's signature.",
+     "importance": 3,
+     "event_type": "LEGISLATION",
+     "entities": [
+      "Kalshi",
+      "Polymarket",
+      "CFTC"
+     ],
+     "evidence": [
+      {
+       "item_id": "7a40b7f345709886",
+       "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.ministries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Home Ministry: Siang dam pre-feasibility study is not a decision to build",
+     "summary": "The MHA said a central team told protesters in Arunachal Pradesh the study is a preliminary assessment.",
+     "what": "Clarification amid protests over displacement and ecological impact.",
+     "why": "Tries to defuse opposition to the Siang Upper Multipurpose Project.",
+     "next": "Continued protests or study progress.",
+     "importance": 3,
+     "event_type": "POLICY_CLARIFICATION",
+     "entities": [
+      "Ministry of Home Affairs",
+      "Siang Upper Multipurpose Project"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf279eaad9e6f342",
+       "url": "https://indianexpress.com/article/india/pre-feasibility-study-for-siang-project-is-assessment-not-decision-to-construct-dam-home-ministry-11017461/",
+       "source": "Indian Express India"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "government-policy.tenders",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "government-policy.regulation",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-7y-HY0m0lAc",
+   "url": "https://www.youtube.com/watch?v=7y-HY0m0lAc",
+   "channel": "PBS NewsHour",
+   "title": "PBS News Hour full episode, Dec. 22, 2026",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.semiconductor-policy",
+   "points": [
+    "Congress unanimously passes legislation restricting export of AI chips",
+    "Israel's new PM meets Trump, opening a new chapter in US-Israeli relations",
+    "Episode description only; transcript unavailable, with a correction about Iraq/Iran imagery"
+   ]
+  },
+  {
+   "item_id": "yt-8hIJWGTaXcY",
+   "url": "https://www.youtube.com/watch?v=8hIJWGTaXcY",
+   "channel": "PBS NewsHour",
+   "title": "WATCH: Johnson gave Trump this advice about Epstein veto",
+   "transcript_state": "unavailable",
+   "micro_topic": "government-policy.legislation",
+   "points": [
+    "Speaker Mike Johnson says he spoke to Trump at length before his veto of Congress's latest Epstein transparency bill",
+    "Johnson says with '100% certainty' scrutiny of Trump's motives was not his concern (from description; transcript unavailable)"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Trump decision on the AI chip export-control bill and the Death Bets Act",
+  "Indian Parliament tribal affairs debate next week; GST amendment bills",
+  "Victoria Christmas Eve sitting on protest and bail bills"
+ ]
+}

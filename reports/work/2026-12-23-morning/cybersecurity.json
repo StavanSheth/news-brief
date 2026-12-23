@@ -1,0 +1,723 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Apple patches MobileBackup zero-day CVE-2026-145459 used in targeted iOS attacks",
+     "summary": "Apple fixed an SQL injection in MobileBackup exploited in 'extremely sophisticated' attacks, found by OpenAI's Maddie Stone and Citizen Lab's Bill Marczak; India's CERT-In issued an advisory covering Apple devices.",
+     "what": "Reported by BleepingComputer, The Hacker News and others.",
+     "why": "Actively exploited, so patching is urgent.",
+     "next": "Attribution of the exploit.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Apple",
+      "Maddie Stone",
+      "Bill Marczak",
+      "CERT-In"
+     ],
+     "evidence": [
+      {
+       "item_id": "274032c4af2c78e3",
+       "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "0cfb9c536c9c063e",
+       "url": "https://inc42.com/buzz/cert-in-flags-high-severity-vulnerabilities-across-apple-devices/",
+       "source": "Inc42"
+      }
+     ],
+     "thread": {
+      "id": "apple-mobilebackup-zero-day",
+      "title": "Apple MobileBackup zero-day",
+      "before": "22 Dec: Apple patches MobileBackup zero-day exploited in targeted attacks",
+      "today": "CERT-In flags high-severity Apple device vulnerabilities",
+      "next": "Attribution"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "W3C resets all passwords after attacker used HTML validator flaw",
+     "summary": "An attacker entered through the public HTML validator and copied hashed account passwords; W3C reset every account password. Single source.",
+     "what": "Attacker moved through internal systems after getting in late last week.",
+     "why": "Standards body's accounts exposed.",
+     "next": "Details of the validator flaw.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "W3C"
+     ],
+     "evidence": [
+      {
+       "item_id": "103d800d193f97bd",
+       "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Hong Kong regulator orders brokers to harden defences by Thursday",
+     "summary": "SFC circulars followed unauthorised trades that exposed weaknesses in firms' systems.",
+     "what": "Firms must strengthen cybersecurity by Thursday.",
+     "why": "Fast regulatory response to market-facing intrusions.",
+     "next": "Compliance and attribution.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Hong Kong SFC"
+     ],
+     "evidence": [
+      {
+       "item_id": "8e62675d95df58f5",
+       "url": "https://www.livemint.com/market/hong-kong-orders-brokers-to-patch-defenses-after-suspected-hacks-11797909995799.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "hk-brokers-iis-patch",
+      "title": "Hong Kong brokers patch order",
+      "before": "22 Dec: regulator orders brokers to patch IIS by Thursday",
+      "today": "Bloomberg-sourced detail on the SFC circulars",
+      "next": "Thursday deadline"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Wired: Anthropic's OSS Scanner shows patch-proposing ability, with caveats",
+     "summary": "Anthropic says its free, opt-in OSS Scanner has helped open-source projects find flaws and can propose effective patches. Single source.",
+     "what": "New statistics on scanner patch quality.",
+     "why": "Could close the fix gap in open-source defence.",
+     "next": "Maintainer uptake.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Anthropic",
+      "OSS Scanner"
+     ],
+     "evidence": [
+      {
+       "item_id": "b2f025da2f39c953",
+       "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+       "source": "Wired"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Forgejo discloses unpatched flaw exploitable through Forgejo Actions",
+     "summary": "Logged-in users can exploit the CI system; the project advises disabling Forgejo Actions.",
+     "what": "Few details are available yet.",
+     "why": "Affects self-hosted code forges.",
+     "next": "A patch.",
+     "importance": 2,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Forgejo"
+     ],
+     "evidence": [
+      {
+       "item_id": "cbe74a44eee06972",
+       "url": "https://lwn.net/Articles/1115798/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    },
+    {
+     "headline": "Google patches zero-click RCE chain in Google Messages",
+     "summary": "A researcher chained a path traversal with other flaws for remote code execution with no user interaction; Google has patched. Single source.",
+     "what": "The chain needed no victim action.",
+     "why": "Messaging zero-click.",
+     "next": "Researcher write-up.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Google Messages"
+     ],
+     "evidence": [
+      {
+       "item_id": "320c4a6b64f254af",
+       "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Australia says offshore criminals, not states, behind attack wave; warns of second wave",
+     "summary": "ASD head Abigail Bradshaw blamed offshore criminals; Woolworths estimates it lost over US$100m and officials warn more attacks may come.",
+     "what": "Dozens of Australian organisations were hit this month.",
+     "why": "The biggest national incident wave in the country this year.",
+     "next": "Second-wave attempts.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Australian Signals Directorate",
+      "Abigail Bradshaw",
+      "Woolworths"
+     ],
+     "evidence": [
+      {
+       "item_id": "2ba54860c300c72a",
+       "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "7f58a4c91d22a060",
+       "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "c12a3caadd7a97dd",
+       "url": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "07d1551736de0193",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-warns-second-wave-of-cyberattacks-could-be-coming/articleshow/136937788.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australian attack wave",
+      "before": "22 Dec: ASD blames offshore criminals, not states",
+      "today": "Outlets add the second-wave warning",
+      "next": "More victims"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sompo Japan says breach may expose 27.6 million records",
+     "summary": "A leak at third-party Scala Communications' i-entry survey system may have exposed up to 27.57 million records. Single source: a web search found no matching figure.",
+     "what": "Unauthorised access at the vendor.",
+     "why": "Large insurer exposure if confirmed.",
+     "next": "Regulator filings.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Sompo Japan Insurance",
+      "Scala Communications"
+     ],
+     "evidence": [
+      {
+       "item_id": "f3449fcf073e300b",
+       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "HMRC denies cover-up of 2023 hack of 8.5 million records",
+     "summary": "The ICO reprimanded HMRC on Friday; HMRC says it did not cover up the breach of customer contact records.",
+     "what": "Hackers accessed 8.5 million people's contact records in 2023.",
+     "why": "Tests disclosure duties.",
+     "next": "Follow-up.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "HMRC",
+      "ICO"
+     ],
+     "evidence": [
+      {
+       "item_id": "a82145886a5995c2",
+       "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "6771c4018ca42318",
+       "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "USPS confirms cyber incident after 'The Cabal' claims data theft",
+     "summary": "USPS says the incident is contained and systems operate normally. Single source: a web search found only 2014 incidents.",
+     "what": "Extortion group The Cabal claims customer, employee and financial data.",
+     "why": "A major federal agency.",
+     "next": "Proof of the leak.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "USPS",
+      "The Cabal"
+     ],
+     "evidence": [
+      {
+       "item_id": "2b58a55869d5c2f8",
+       "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "US charges two French nationals over ShinyHunters and BreachForums",
+     "summary": "The DOJ charged Adel Zohair El Mainy and Rafael Lenoir over the extortion group and the forum.",
+     "what": "Reported by BleepingComputer and Dark Reading.",
+     "why": "Law enforcement action on a major actor.",
+     "next": "Trial.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_LITIGATION",
+     "entities": [
+      "ShinyHunters",
+      "BreachForums",
+      "DOJ"
+     ],
+     "evidence": [
+      {
+       "item_id": "9cf35704c6e8993b",
+       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "a9e7537bd023a9b5",
+       "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+       "source": "Dark Reading"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Vercel removes 9,100 malicious AI skills that stole Windows credentials",
+     "summary": "Skills impersonating legitimate ones topped skills.sh rankings. Single source.",
+     "what": "They delivered stealers for browser data, crypto wallets and game sessions.",
+     "why": "Agent-skill marketplaces are a malware channel.",
+     "next": "Ranking safeguards.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Vercel",
+      "skills.sh"
+     ],
+     "evidence": [
+      {
+       "item_id": "bf5cae539fd59ecf",
+       "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Greek spyware case: resignation calls hit Mitsotakis",
+     "summary": "New evidence in an Athens court links the national intelligence service to purchase and use of illegal spyware.",
+     "what": "Politico Europe reports.",
+     "why": "Political crisis over surveillance.",
+     "next": "Court proceedings.",
+     "importance": 4,
+     "event_type": "LEGAL_OR_LITIGATION",
+     "entities": [
+      "Kyriakos Mitsotakis"
+     ],
+     "evidence": [
+      {
+       "item_id": "b9399e58979970eb",
+       "url": "https://www.politico.eu/article/greek-prime-minister-mitsotakis-faces-new-calls-to-resign-as-spyware-case-heats-up/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.threat-actors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ivanti takes ITSM cloud environments offline after AI-driven attack",
+     "summary": "BleepingComputer says Ivanti suspended all ITSM cloud environments. Single source: a web search found only an earlier critical-flaw story.",
+     "what": "The attack first hit the Washington region on Thursday.",
+     "why": "Vendor outage.",
+     "next": "Restoration.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Ivanti"
+     ],
+     "evidence": [
+      {
+       "item_id": "a975261c6ae60f38",
+       "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Suspected Chinese spies hijacked a news site's Signal tip line",
+     "summary": "The Guardian reports control of a confidential tip line at a US national-security outlet.",
+     "what": "Cyber espionage against journalism.",
+     "why": "Source safety.",
+     "next": "Outlet response.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Signal"
+     ],
+     "evidence": [
+      {
+       "item_id": "06014a6840954f1d",
+       "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": {
+      "id": "intercept-signal-tipline",
+      "title": "Intercept Signal tip line hijack",
+      "before": "22 Dec: suspected Chinese spies hijacked The Intercept's Signal tip line",
+      "today": "Guardian adds detail",
+      "next": "Attribution"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "North Korean hackers stole a record $7.41bn in crypto in 2026",
+     "summary": "TRM Labs reported the record, via DW.",
+     "what": "Single outlet.",
+     "why": "Funds state programmes.",
+     "next": "Defensive measures.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "TRM Labs",
+      "North Korea"
+     ],
+     "evidence": [
+      {
+       "item_id": "d2a221130fa61391",
+       "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.identity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Albanese urges Australians to switch to passkeys",
+     "summary": "Experts back passkeys after the attack wave; the PM urged dropping passwords.",
+     "what": "ABC reports.",
+     "why": "Mass-adoption push.",
+     "next": "Rollout.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Anthony Albanese"
+     ],
+     "evidence": [
+      {
+       "item_id": "a6db8c8e9035b654",
+       "url": "https://www.abc.net.au/news/2026-12-23/why-passkeys-are-used-to-protect-online-accounts/107531014",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.cloud-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Hackers breach Dicker Data's Microsoft CSP environments",
+     "summary": "The intrusion on 19-20 Dec hit 62 tenancies managed by 53 partners. Single source.",
+     "what": "Dicker Data confirmed access to several tenancies.",
+     "why": "Supply-chain access.",
+     "next": "Customer impact.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Dicker Data",
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "f3f81b378d71d086",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.application-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "curl's Stenberg reviews 2026 and its vulnerability counts",
+     "summary": "30th-anniversary post covering releases, commits and 2026's vulnerability metric.",
+     "what": "LWN summary of the blog post.",
+     "why": "Open-source security trend.",
+     "next": "Next year's trend.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Daniel Stenberg",
+      "curl"
+     ],
+     "evidence": [
+      {
+       "item_id": "13c0818364c933be",
+       "url": "https://lwn.net/Articles/1115783/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Australia ties attack surge to Chinese-developed AI tool ARTEX",
+     "summary": "Minister Tony Burke called ARTEX the principal vector; at least 60 Australian organisations were targeted.",
+     "what": "Confirmed by SmartCompany and Fast Company.",
+     "why": "AI-driven attacks compress time to exploit.",
+     "next": "Government investigation.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "ARTEX",
+      "Tony Burke"
+     ],
+     "evidence": [
+      {
+       "item_id": "d12d089b4168fce3",
+       "url": "https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "web-54da104ec005",
+       "url": "https://www.smartcompany.com.au/information-technology/artex-explained-ai-powered-tool-linked-to-australia-cyber-attacks/",
+       "source": "SmartCompany"
+      },
+      {
+       "item_id": "web-c4af9b301e85",
+       "url": "https://fastcompany.com/91655107/artex-cybersecurity-explained",
+       "source": "Fast Company"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    },
+    {
+     "headline": "Anthropic and OpenAI release models with stronger offensive cyber abilities",
+     "summary": "The Hacker News says both launched days after Google's Gemini Titanium. Single source: a web search did not confirm.",
+     "what": "Opus 5.6 and Sonnet 5.6 are described as major improvements.",
+     "why": "Dual-use risk.",
+     "next": "Safeguards.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Anthropic",
+      "OpenAI",
+      "Google"
+     ],
+     "evidence": [
+      {
+       "item_id": "333b82c6454640ef",
+       "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    },
+    {
+     "headline": "Preprint: prompt injection built to survive agent recovery",
+     "summary": "Harm is placed where recovery strategies cannot reach. Single source (preprint).",
+     "what": "Same preprint as in the AI domain.",
+     "why": "Agent recovery is doubtful.",
+     "next": "Replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "ebce135f05fbdb14",
+       "url": "https://arxiv.org/abs/2612.31782",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Tophant's MopMonk offensive LLM lifts DeepSeek ExploitGym score 58%",
+     "summary": "The Shanghai firm details architecture and dual-use safeguards. Vendor claim.",
+     "what": "Single vendor source.",
+     "why": "Dual-use.",
+     "next": "Independent tests.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Tophant"
+     ],
+     "evidence": [
+      {
+       "item_id": "02c455e249e08c9a",
+       "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Australian agencies shut online services for Christmas; Queensland Health hack hits 30,000",
+     "summary": "The corporate regulator is among bodies going offline; attacks rose over 70% in a year.",
+     "what": "The Guardian reports the shutdowns and a Queensland Health breach.",
+     "why": "The wave is deepening.",
+     "next": "Reopening.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Queensland Health"
+     ],
+     "evidence": [
+      {
+       "item_id": "071286c8449d375c",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "5acfcb63aa094ee9",
+       "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australian attack wave",
+      "before": "22 Dec: ASD blames offshore criminals",
+      "today": "Agencies shut services over Christmas",
+      "next": "Reopening"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bank of Maharashtra probe: attack IPs were flagged in November",
+     "summary": "Some IPs used in the Rs 92.52 crore theft were red-flagged at a November meeting.",
+     "what": "Indian Express reports. Single source.",
+     "why": "Warnings unheeded.",
+     "next": "Probe findings.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Bank of Maharashtra"
+     ],
+     "evidence": [
+      {
+       "item_id": "8145a4ca7c3e260c",
+       "url": "https://indianexpress.com/article/india/probe-ip-addresses-used-in-cyberattack-on-bank-of-maharashtra-were-red-flagged-a-month-ago-11017256/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "IMD confirms week of website faults was a cyber attack",
+     "summary": "Data was not compromised but public access remains affected.",
+     "what": "The Hindu reports.",
+     "why": "Public weather access.",
+     "next": "Restoration.",
+     "importance": 2,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "IMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa47067c91a3f673",
+       "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.cves",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Australia second-wave attempts and reopening after Christmas",
+  "Apple exploit attribution",
+  "Ivanti restoration",
+  "Bank of Maharashtra probe"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "320c4a6b64f254af",
+ "kind": "news",
+ "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+ "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+ "source_id": "dark-reading",
+ "source": "Dark Reading",
+ "tier": 3,
+ "published_at": "2026-12-22T19:22:06+00:00",
+ "fetched_at": "2026-12-23T05:41:40+00:00",
+ "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+ "text": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages\nA researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.\nGoogle recently patched an exploit chain in Google Messages that could enable remote code execution if exploited. This week, Gabriele Digregorio, who works with research collective Tower of Hanoi, published new research concerning a path traversal flaw in Google Messages that would let a remote attacker use a crafted rich Rich Communication Services (RCS) message to place controlled files outside the intended attachment directory.\nThrough the abuse of multiple internal app mechanisms, the attacker could make Google Messages trust those files and execute attacker code within the instance of TinyScheme — a lightweight interpreter for the Scheme programming language — embedded in the Messages app. This could then be chained further with a heap out-of-bounds write to become what Digregorio described in a research blog as a \"zero-click native remote code execution inside the Google Messages process.\"\nGoogle awarded Digregorio a $5,000 bounty for the exploitation technique and changed how Google Messages works to address the issue.\n\"The Google Security Team also told me that it took remediation action based on the TinyScheme part of the chain, and that TinyScheme was removed as a result of this report,\" noted Digregorio, who said he is keeping the proof-of-concept exploit private for now but has plans to release it in the coming weeks.\nHow the RCS Message Exploit Chain Works\nThe research is highly technical, concerning multiple components of how Google Messages processes files. In short, attackers begin by sending an RCS message with a series of different attachments (including payloads) named in such a way that Google Messages saves them outside the standard attachment folder and is tricked into trusting the files' content. The planted attachments include forged backup preference files, so that when the Messages process restarts, the attackers' preference configuration is loaded instead of the legitimate one.\nAttackers then send an ordinary text/plain RCS message from a sender, who is treated as a noncontact; that's basically all it takes to activate the new configuration. Messages then run a series of attacker-planted components, including a TinyScheme component that prepares the victim's environment for a second component that abuses a bug in a custom operator. Once attackers do this and corrupt the victim device's memory in the exact right way, that corruption is used to redirect execution into loading the attackers' native shared library, giving them native code execution inside the Google Messages process.\nA Serious, Though Not Immediately Urgent, Vulnerability\nIf attackers pulled this off, they would potentially be able to gain complete control over a target device; removing exploit data would require clearing Google Messages' application data.\nRobert Coles, senior manager of threat intelligence security at application security provider Black Duck, tells Dark Reading that he would consider this to be a serious exploit chain because it demonstrates the ability to execute code without user interaction.\n\"[However], the exploit required several weaknesses to be chained together, which makes it more complex to carry out,\" he says.\nIn other words, though Coles believes the research looks credible and that Google took the exploit seriously, he argues that \"it's very important to distinguish between the severity of a vulnerability and the likelihood of it being exploited in the wild.\"\nSerious doesn't always mean immediately urgent, and with vulnerabilities coming from all directions, it's important to prioritize bugs based on how imminent a threat they pose.\nWhile the vulnerability has been addressed and users need only update their devices, the bigger lesson is that phishing training alone is not enough to stop such an attack, says Krishna Vishnubhotla, vice president of product strategy at mobile security provider Zimperium.\n\"Enterprises should treat mobile phones like any other endpoint. That means enforcing app updates, watching for risky or compromised devices, and detecting threats on the device itself,\" he says.\nGoogle did not respond to Dark Reading's request for comment by press time.",
+ "text_kind": "full",
+ "content_hash": "5416bbe72c57b0e4",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 8,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 7,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

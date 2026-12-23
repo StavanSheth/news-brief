@@ -1,0 +1,325 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS adds self-service reopening of closed accounts",
+     "summary": "Standalone, management or member accounts closed by the owner can be reopened by the root user during the post-closure period, without contacting Support. A linked GovCloud account reopens too.",
+     "what": "Announced 23 Dec.",
+     "why": "Removes a Support dependency after accidental closures.",
+     "next": "Rollout across accounts.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS Account Management"
+     ],
+     "evidence": [
+      {
+       "item_id": "bdcad7ef360c846e",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS Organizations adds multi-party approval for primary email changes",
+     "summary": "Management-account email changes can require approval from an IAM Identity Center team instead of the root user alone.",
+     "what": "Launched 22 Dec.",
+     "why": "Closes a single-credential takeover path.",
+     "next": "Customer adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS Organizations"
+     ],
+     "evidence": [
+      {
+       "item_id": "f857c06e2f4898c3",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Amazon S3 Files reaches the AWS European Sovereign Cloud",
+     "summary": "The shared file system over S3, built on EFS, is now available in the sovereign region.",
+     "what": "Announced 22 Dec.",
+     "why": "Extends file access for agents and apps to sovereign workloads.",
+     "next": "More sovereign-region services.",
+     "importance": 2,
+     "event_type": "REGIONAL_EXPANSION",
+     "entities": [
+      "Amazon S3",
+      "AWS European Sovereign Cloud"
+     ],
+     "evidence": [
+      {
+       "item_id": "8dcfb70fa3aa2e02",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": {
+      "id": "sovereign-cloud-offers",
+      "title": "Sovereign cloud offers",
+      "before": "22 Dec: Netherlands to decide on public-sector sovereign cloud platform in Q2 2027",
+      "today": "S3 Files lands in AWS European Sovereign Cloud",
+      "next": "Dutch Q2 2027 decision"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US charges two French nationals over ShinyHunters and BreachForums",
+     "summary": "DOJ charged Adel Zohair El Mainy and Rafael Lenoir with conspiracy and wire-fraud conspiracy; both were arrested in France in 2025.",
+     "what": "BleepingComputer reports the indictment.",
+     "why": "Targets operators of a major breached-data marketplace.",
+     "next": "French prosecution and extradition.",
+     "importance": 3,
+     "event_type": "ENFORCEMENT_ACTION",
+     "entities": [
+      "ShinyHunters",
+      "BreachForums",
+      "US DOJ"
+     ],
+     "evidence": [
+      {
+       "item_id": "9cf35704c6e8993b",
+       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "shinyhunters-breachforums",
+      "title": "ShinyHunters and BreachForums charges",
+      "before": "22 Dec: US charges two French nationals over ShinyHunters and BreachForums",
+      "today": "Indictment details published",
+      "next": "Court steps"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "PostgreSQL core member says open source helps vulnerability detection",
+     "summary": "The Register reports the argument in the context of AI-driven bug finding. Headline only.",
+     "what": "Commentary from a core team member.",
+     "why": "Bears on open-source security debates.",
+     "next": "Further analysis.",
+     "importance": 2,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "PostgreSQL"
+     ],
+     "evidence": [
+      {
+       "item_id": "2782cdacce979333",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZWVINE1EbHBVd0VWeURnMXBRSEtaMjZ1cFgzN3Vxb0w5djc3dW1VOHl1N2hUT01zaklpRVFScWxBdkx3bE4tejhlMG45dTBtOWQzcVpCNGdsVVVoekxpM0RaTVA4NDN1R2hKXzRrdUhtOFFjcmpYQkg0MWNqTjR6NTRPTHRVRU45RWEyQlluV0h3ejFuZl9vNXBnVlMwU1pOR2gzRjhFUHIya21FbWJTakhoNFZtTzNqM1pibnZrZUJRZVJ3U1VaTGdrWFFjR2otSzBYS19B?oc=5",
+       "source": "The Register"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "S3 Tables adds direct Iceberg row writes in 9 more regions; RDS PostgreSQL extended-support minors",
+     "summary": "PutRows streaming ingestion reaches nine more regions and can cut costs up to 80%. RDS for PostgreSQL adds Extended Support minors 13.23, 12.22 and 11.22.",
+     "what": "Both AWS notices dated 22 Dec.",
+     "why": "Wider availability for lakehouse ingestion and legacy Postgres.",
+     "next": "Upgrade planning.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon S3 Tables",
+      "Amazon RDS"
+     ],
+     "evidence": [
+      {
+       "item_id": "aec60bddfdd2fbd3",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+       "source": "AWS What's New"
+      },
+      {
+       "item_id": "e086d262277ffbc0",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Bosch launches official heat pump APIs",
+     "summary": "Bosch Home Comfort offers an Open Web API (REST, 1,000 calls/day, non-commercial), a Partner API and a local API.",
+     "what": "Developer portal live.",
+     "why": "Official access replaces reverse-engineered integrations.",
+     "next": "Community uptake.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Bosch Home Comfort Group"
+     ],
+     "evidence": [
+      {
+       "item_id": "7968179aa1bb1178",
+       "url": "https://developer.bosch-homecomfortgroup.com/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Amazon Cognito allows shared managed-login branding across app clients",
+     "summary": "One style and set of terms documents can now apply to many app clients in a user pool.",
+     "what": "Announced 22 Dec.",
+     "why": "Removes copy-paste configuration.",
+     "next": "None.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon Cognito"
+     ],
+     "evidence": [
+      {
+       "item_id": "0d9cc95f814a0ea1",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UTM 5.0.8 adds snapshots, Vulkan 1.3 on Linux and experimental DirectX for Windows",
+     "summary": "Snapshots work with QEMU VMs on macOS and iOS 26; DirectX acceleration is experimental.",
+     "what": "Release notes on GitHub.",
+     "why": "Brings disposable-VM workflows to Apple platforms.",
+     "next": "Compatibility reports.",
+     "importance": 2,
+     "event_type": "SOFTWARE_RELEASE",
+     "entities": [
+      "UTM"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c3f3ae82138f379",
+       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.architecture",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Hillel Wayne: 22 TLA+ model checkers now exist, mostly vibe-coded",
+     "summary": "Writes that there were two at the start of 2026; some claim 100x or 4,500x speedups over TLC.",
+     "what": "Blog post challenging builders to do more than speed.",
+     "why": "Shows agents hill-climbing on performance.",
+     "next": "Reaction from the TLA+ community.",
+     "importance": 2,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "Hillel Wayne",
+      "TLA+"
+     ],
+     "evidence": [
+      {
+       "item_id": "ddc79daef4490be2",
+       "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Honeycomb cuts query compute costs up to 56% moving to Lambda Managed Instances",
+     "summary": "Liz Fong-Jones describes moving mapper workers from Lambda Functions to Managed Instances running on EC2 capacity.",
+     "what": "InfoQ summary of 'Outgrowing Lambda Functions, Not Lambda'.",
+     "why": "Real cost data for a serverless trade-off.",
+     "next": "Other teams repeating the move.",
+     "importance": 3,
+     "event_type": "CASE_STUDY",
+     "entities": [
+      "Honeycomb",
+      "AWS Lambda"
+     ],
+     "evidence": [
+      {
+       "item_id": "d10eaaf74b610d21",
+       "url": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-aPqG5OIbiJo",
+   "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+   "channel": "Fireship",
+   "title": "Anthropic's best model now comes with a very long naughty list...",
+   "transcript_state": "unavailable",
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "points": [
+    "Covers Anthropic's Opus and Sonnet 5.6 release (per description)",
+    "Looks at the growing list of things the models refuse to do"
+   ]
+  },
+  {
+   "item_id": "yt-v5Uqw_HnVL4",
+   "url": "https://www.youtube.com/watch?v=v5Uqw_HnVL4",
+   "channel": "ByteByteGo",
+   "title": "What Is Harness Engineering?",
+   "transcript_state": "unavailable",
+   "micro_topic": "software-engineering.architecture",
+   "points": [
+    "Defines a harness around an agent: agent loop, context management, tools, memory, permissions, verification",
+    "Distinguishes prompt, context and harness engineering",
+    "Ends with how to improve a harness"
+   ]
+  },
+  {
+   "item_id": "yt-z00kdqnPkmw",
+   "url": "https://www.youtube.com/watch?v=z00kdqnPkmw",
+   "channel": "ThePrimeTime",
+   "title": "XQC is better at prompting than you",
+   "transcript_state": "unavailable",
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "points": [
+    "Reacts to streamer xQc's prompting of AI tools",
+    "Cites several social posts as sources (per description)"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Reaction to Opus and Sonnet 5.6 guardrails",
+  "Court steps for ShinyHunters defendants",
+  "Netherlands sovereign cloud decision Q2 2027"
+ ]
+}

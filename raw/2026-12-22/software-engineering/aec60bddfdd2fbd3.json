@@ -1,0 +1,26 @@
+{
+ "id": "aec60bddfdd2fbd3",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+ "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-22T20:00:00+00:00",
+ "fetched_at": "2026-12-23T05:41:40+00:00",
+ "summary": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain). With direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower costs by up to 80% compared to building and managing your own streaming ingestion. You can send rows in JSON or Avro OCF format, and any number of producers can write to the same table at once. S3 Tables validate every row against your table schema, write your rows into Parquet format, and compact files automatically. Rows become queryable in about a minute by any Iceberg-compatible engine, including Amazon Athena, Amazon Redshift, Apache Spark, and DuckDB. To see where direct streaming ingestio",
+ "text": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions\nYou can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain).\nWith direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower costs by up to 80% compared to building and managing your own streaming ingestion. You can send rows in JSON or Avro OCF format, and any number of producers can write to the same table at once. S3 Tables validate every row against your table schema, write your rows into Parquet format, and compact files automatically. Rows become queryable in about a minute by any Iceberg-compatible engine, including Amazon Athena, Amazon Redshift, Apache Spark, and DuckDB.\nTo see where direct streaming ingestion is available, visit the S3 Tables documentation. You can get started using the AWS CLI, AWS SDKs, or the S3 Tables API. For pricing details, visit the S3 pricing page. To learn more, visit the S3 Tables overview page and documentation.",
+ "text_kind": "full",
+ "content_hash": "9fd6fcaea47753ce",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

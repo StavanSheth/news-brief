@@ -1,0 +1,495 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US chip-export curbs hit AI stocks: Nvidia -5.3%, AMD -8%, Anthropic -7.2%",
+     "summary": "After Congress approved tighter AI chip export limits on China, Nvidia fell 5.3%, AMD 8% and Broadcom 5.2%; Anthropic shares fell 7.2% for a second day. Bloomberg TV also covered the vote, Europe's pushback and China's retaliation threat; the bill is on Trump's desk with 10 days to sign or veto.",
+     "what": "Chip stocks sold off, snapping the S&P 500's four-day rally.",
+     "why": "Hits the AI trade that powered the year-end rally.",
+     "next": "Trump's sign-or-veto decision and China's countermeasures.",
+     "importance": 4,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "AMD",
+      "Broadcom",
+      "Anthropic",
+      "US Congress",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "017313e930ccf3d4",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-stock-crashes-11-in-two-days-nvidia-amd-and-other-ai-shares-tumble-up-to-8-heres-why-11797991650684.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "yt-xihsr6qACCA",
+       "url": "https://www.youtube.com/watch?v=xihsr6qACCA",
+       "source": "Bloomberg Television"
+      }
+     ],
+     "thread": {
+      "id": "ai-tech-selloff",
+      "title": "AI and chip selloff",
+      "before": "22 Dec: chip stocks slide on US export curbs, halting year-end rally",
+      "today": "Detailed moves; bill heads to Trump",
+      "next": "Trump decision within 10 days"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nifty IT extends slide, down 7.5% in nine sessions",
+     "summary": "IT stocks stayed weak on foreign outflows and global tech demand worries; Nifty IT hit 32,515.95 intraday.",
+     "what": "Mphasis, Coforge, Wipro, Infosys and TCS fell.",
+     "why": "Worst stretch for the sector in a long time.",
+     "next": "Q3 results from HCL Tech.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nifty IT",
+      "TCS",
+      "Infosys"
+     ],
+     "evidence": [
+      {
+       "item_id": "bd7cc1c58443f37b",
+       "url": "https://www.livemint.com/market/stock-market-news/it-stocks-crash-again-mphasis-coforge-wipro-infosys-tcs-fall-as-nifty-it-sheds-7-5-in-9-sessions-key-reasons-why-11797912691259.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Indian shares seen opening flat after one-month lows as oil spikes",
+     "summary": "Muted start expected after the previous session's slide, with crude weighing on sentiment.",
+     "what": "Pre-market outlook for Sensex and Nifty.",
+     "why": "Oil-linked inflation and rupee worries.",
+     "next": "Oil's retreat on Iran comments.",
+     "importance": 3,
+     "event_type": "MARKET_OUTLOOK",
+     "entities": [
+      "Sensex",
+      "Nifty"
+     ],
+     "evidence": [
+      {
+       "item_id": "8446abdb28bf6fab",
+       "url": "https://www.livemint.com/market/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-11797992646409.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Vedanta Aluminium sets Rs 3,400 crore buyback, record date 29 Dec",
+     "summary": "Anil Agarwal-led firm announced the buyback; shares fell 3% from the day's high.",
+     "what": "Buyback announced.",
+     "why": "Capital return signal.",
+     "next": "Record date 29 Dec.",
+     "importance": 2,
+     "event_type": "CORPORATE_ACTION",
+     "entities": [
+      "Vedanta Aluminium"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c2fef8aa88949fe",
+       "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-3-400-cr-buyback-anil-agarwal-led-firms-shares-fall-3-from-days-high-offer-price-record-date-11797998604589.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "16ade4d0b7296454",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-announces-rs-3400-crore-share-buyback-fixes-december-29-as-record-date/articleshow/136949130.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US 10-year yield holds above 5% ahead of PCE inflation data",
+     "summary": "The 10-year was 5.011%, the 30-year 5.409% and the 2-year 4.848%, with investors awaiting November PCE.",
+     "what": "Yields flat before the data.",
+     "why": "Fed hike bets keep yields elevated.",
+     "next": "PCE reading.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "US Treasury",
+      "Fed"
+     ],
+     "evidence": [
+      {
+       "item_id": "57f60a0a7fe6a362",
+       "url": "https://www.livemint.com/market/bonds/us-10-year-treasury-yield-holds-above-5-what-upcoming-inflation-data-could-mean-for-fed-rate-decisions-11797994456032.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed hike expectations",
+      "before": "22 Dec: US yields flat, 10-year 4.981%",
+      "today": "10-year back above 5%",
+      "next": "PCE data"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Oil falls toward $93 after Trump says no immediate plan to strike Iran",
+     "summary": "Brent snapped a five-day 13% gain after talks with Israel's PM Eisenkot, though Hormuz shipping risk persists.",
+     "what": "Brent near $93, WTI near $84.",
+     "why": "Drives inflation and rate expectations.",
+     "next": "Tanker attacks.",
+     "importance": 4,
+     "event_type": "PRICE_MOVE",
+     "entities": [
+      "Brent",
+      "Donald Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "8678f270147f8466",
+       "url": "https://www.livemint.com/market/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran-11797998909688.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gold near three-week low around $3,615 on Fed hike bets",
+     "summary": "Spot gold fell 0.1% to $3,614.83, lowest since 2 Dec, with markets pricing a January hike and at least one more.",
+     "what": "Dollar steadied before US inflation data.",
+     "why": "Hike expectations pressure gold.",
+     "next": "US PCE data.",
+     "importance": 3,
+     "event_type": "PRICE_MOVE",
+     "entities": [
+      "Gold",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "102168e671cbe8b1",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaERRV2pTQUR2SEFZXzdTRkd3c0RjbGZBaGhHa2cxVDRFb2huODFKN1BYWm5CY2VwRW1rRjkzd3IzaDI3VWpSY2NUVmRQYkxqdGRmbjNYdXRRbm4wdG5DdDRsb21ZclRUV0ItU3R4NklWQUVnbWJxc0VsX0dLMEx1RFhqb3MxaUYyMlktZlN1WENRaHZsc0c5bU1pRDJQeGtMUHNmdTJJQXZZM1lhcXo0UGM2VnFfUGdKMHVNTDNEajQzZ1YzUWk5ME9QcXN1VEVYUUlR?oc=5",
+       "source": "Investing.com"
+      },
+      {
+       "item_id": "bdf800bc52ffd496",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed hike expectations",
+      "before": "22 Dec: gold near three-week low on Fed hike bets",
+      "today": "Gold at $3,615, lowest since 2 Dec",
+      "next": "PCE data"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Chile charges Anglo American Sur executives over copper mine spill",
+     "summary": "Chile's State Defense Council filed charges against two executives and summoned the CEO; the regulator also charged the Los Bronces mine on 17 Dec. Executive charges single source.",
+     "what": "Legal action over spill threatening Santiago's water.",
+     "why": "Pressure on copper supply.",
+     "next": "Company response; fines.",
+     "importance": 3,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "Anglo American",
+      "Chile"
+     ],
+     "evidence": [
+      {
+       "item_id": "f7bcbda7918ef9d0",
+       "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "web-25dc4b4edc90",
+       "url": "https://riotimesonline.com/chile-charges-anglo-american-mine-santiago-water",
+       "source": "Rio Times"
+      }
+     ],
+     "thread": {
+      "id": "anglo-chile-spill",
+      "title": "Anglo American Chile spill",
+      "before": "Chile copper mine suspended 10 days over spill",
+      "today": "Executives charged; CEO summoned",
+      "next": "Fines and permit decision"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dollar holds ground ahead of key US inflation reading",
+     "summary": "Dollar steadied near highs while traders awaited the data.",
+     "what": "Currencies range-bound.",
+     "why": "Sets tone for Fed path.",
+     "next": "Inflation print.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "US dollar"
+     ],
+     "evidence": [
+      {
+       "item_id": "0bb2cec91c730e3b",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-ahead-of-key-us-inflation-reading/articleshow/136936710.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "South African rand slips as traders wait for US inflation data",
+     "summary": "Rand weakness reported by Finimize and others.",
+     "what": "Rand softer.",
+     "why": "EM currencies sensitive to Fed hikes.",
+     "next": "Inflation print.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Rand"
+     ],
+     "evidence": [
+      {
+       "item_id": "46b2b966bab3703a",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGJGTE1TNVdnbFNiREsxWnpKRTlYUXZ0TjRhWENOcjVsMEZUUkhZNk9GNi0zTk0wUXUxcFl6NzFjZ1QzNlRNcDBzWnJ0RUNIQ2k3U0ZGMnR6SEJlVkR1aDJWejdtOGFYcUhYLWlVYTZlV08tSlJ4T0FLMHJFVmNDNGRnLXJ0bTVGbUVEdWhBNFpjVlN4ZXc?oc=5",
+       "source": "Finimize"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "finance.inflation"
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RBI 14-day repo auction draws Rs 45,590 crore at 6.01%",
+     "summary": "Against a notified Rs 50,000 crore, all bids were allotted at a 6.01% cut-off.",
+     "what": "RBI liquidity operation.",
+     "why": "Liquidity signal.",
+     "next": "Next auction.",
+     "importance": 2,
+     "event_type": "POLICY_OPERATION",
+     "entities": [
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "e550e7bce1a2e573",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.credit",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Japan's megabanks bet billions on India's credit boom",
+     "summary": "Japan invested over $7 billion in India April-September, third-largest FDI source. Single source.",
+     "what": "Japanese banks buy into Indian lenders.",
+     "why": "Capital flows into India's financial sector.",
+     "next": "More deals.",
+     "importance": 3,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "Japan megabanks",
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "121580c5d3ec7044",
+       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.gdp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "HSBC: Philippines growth may be past its low point",
+     "summary": "HSBC view on recovery. Single source.",
+     "what": "Analyst outlook.",
+     "why": "Growth turnaround.",
+     "next": "Next GDP.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "HSBC",
+      "Philippines"
+     ],
+     "evidence": [
+      {
+       "item_id": "0a575eb5714eb748",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeGpFYXp1VnFHUzl3RlBfTkFnWUtjUl9jb1RmdFFiQlozV1VGOWV0WjJnaDAwM1hqdjlzNE9aQlhTa0JCS0dkU2VjRVNyNHZhNXA0cXBOeTE3cS1xYlFjUUp5MFI1TlJtbzczazNBczZscTlDQnc3dXhiMVRjNEhkWjFvNWpNRmI5ZW5MZ2lTZk5VcnZpcnAzN08zeXRhT1hac0NqekpzbUtQVVdBd1kyUUR2bUF4YnNLWlhxMDBR?oc=5",
+       "source": "www.tmgm.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.asset-managers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Pimco and BlackRock outline top emerging-market trades for 2027",
+     "summary": "Mood is more subdued as the Fed shifts back to rate hikes. Single source.",
+     "what": "EM positioning for 2027.",
+     "why": "Guides investor flows.",
+     "next": "Fed path.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Pimco",
+      "BlackRock"
+     ],
+     "evidence": [
+      {
+       "item_id": "0752a0f14249e496",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/from-pimco-to-blackrock-top-em-trades-for-2027/articleshow/136936675.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "finance.currencies"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-Dua_UE-pWJI",
+   "url": "https://www.youtube.com/watch?v=Dua_UE-pWJI",
+   "channel": "Bloomberg Television",
+   "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+   "transcript_state": "available",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Congress passed its most stringent AI chip export controls yet",
+    "Europe is unhappy and China threatens retaliation",
+    "ASML warned new restrictions could worsen global chip shortages",
+    "Rotation away from chip stocks"
+   ]
+  },
+  {
+   "item_id": "yt-xihsr6qACCA",
+   "url": "https://www.youtube.com/watch?v=xihsr6qACCA",
+   "channel": "Bloomberg Television",
+   "title": "Chip Selloff Stalls Year-End Rally; Congress Passes China Chip Curbs; Trump to Meet Eisenkot",
+   "transcript_state": "available",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Chipmaker selloff snapped the S&P 500's four-day winning streak",
+    "Asia-Pacific stocks down about 0.9%, Kospi down over 2%",
+    "Eisenkot to meet Trump with military aid on the agenda"
+   ]
+  },
+  {
+   "item_id": "yt-V-QPeD4EIqI",
+   "url": "https://www.youtube.com/watch?v=V-QPeD4EIqI",
+   "channel": "Bloomberg Television",
+   "title": "Europe & China Push Back Against US Chip Curbs | The Pulse 12/22/2026",
+   "transcript_state": "available",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Europe hits back on the vote; ASML warns of worse shortages",
+    "Chip stocks down over 1%; Brent about $91",
+    "Dollar up almost 2% so far this month"
+   ]
+  },
+  {
+   "item_id": "yt-IiQpsV5s2HU",
+   "url": "https://www.youtube.com/watch?v=IiQpsV5s2HU",
+   "channel": "CNBC-TV18",
+   "title": "Debt, Drought, Despair Maharashtra Farmers' Dark Reality",
+   "transcript_state": "available",
+   "micro_topic": "finance.macroeconomics",
+   "points": [
+    "More than 14,200 farmers and farm labourers have died by suicide in Maharashtra since 2022",
+    "Over 1,200 took their lives in the first six months of this year",
+    "Drought declared across 86% of the state's talukas",
+    "Marathwada water levels 54.84% vs 86.06% a year ago"
+   ]
+  },
+  {
+   "item_id": "yt-dQORzOU4uaM",
+   "url": "https://www.youtube.com/watch?v=dQORzOU4uaM",
+   "channel": "Bloomberg Television",
+   "title": "Trump Signals Skepticism With 10 Days to Sign or Veto US Chip Bill",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Description chapters: Trump looking at bill curbing chip exports to China",
+    "Asian stocks set to fall on chip curbs",
+    "China threatens countermeasures over proposed curbs"
+   ]
+  },
+  {
+   "item_id": "yt-y30In341p88",
+   "url": "https://www.youtube.com/watch?v=y30In341p88",
+   "channel": "Bloomberg Television",
+   "title": "US Passes Sweeping Chip Curbs Aimed at China",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.equities",
+   "points": [
+    "Description chapters: Congress passes tougher China chip curbs",
+    "China warns against a 'Silicon Curtain'",
+    "South Korea raises 2027 GDP growth outlook amid chip boom"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "US November PCE inflation data",
+  "Trump sign-or-veto on chip export bill within 10 days",
+  "Indian Oil interim dividend 23 Dec",
+  "Vedanta Aluminium buyback record date 29 Dec"
+ ]
+}

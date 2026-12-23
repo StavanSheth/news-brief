@@ -1,0 +1,374 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Trump won't commit to signing chip export bill; pocket veto possible",
+     "summary": "Trump said 'We'll see' when asked if he would sign the Export Controls Modernization Act, passed 331-0. Both chambers have left for the year, so inaction could kill it. Single source (CNBC); web search found no confirmation.",
+     "what": "Trump declined to commit at Mar-a-Lago; Ars Technica says the bills threaten his trade truce with China.",
+     "why": "The bills passed unanimously, yet the president can let them lapse without a formal veto.",
+     "next": "Whether Trump signs before the current Congress ends in under two weeks.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Donald Trump",
+      "US Congress"
+     ],
+     "evidence": [
+      {
+       "item_id": "73b4505f275a0364",
+       "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "71c683c4ef2f7c32",
+       "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+       "source": "Ars Technica"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "22 Dec: Congress passes chip export controls 331-0, sending package to Trump",
+      "today": "Trump says 'We'll see' on signing; pocket veto risk",
+      "next": "Signature or lapse before Congress ends"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "EU rebuffs retaliation but warns it may act over US chip export law",
+     "summary": "The Commission will seek talks with Washington, reserve countermeasures, and Trade Commissioner Sefcovic is expected in Washington in January. The MATCH Act would compel allies to align tool controls.",
+     "what": "EU spokesman Olof Gill said Brussels will engage Congress to avoid the alignment provision; Politico says the EU has few options.",
+     "why": "Allied pushback on ASML-related curbs could open a new US-EU rift.",
+     "next": "Sefcovic's January Washington trip.",
+     "importance": 4,
+     "event_type": "GEOPOLITICAL_RESPONSE",
+     "entities": [
+      "European Commission",
+      "Maros Sefcovic",
+      "ASML"
+     ],
+     "evidence": [
+      {
+       "item_id": "af1fec6a3c51e5de",
+       "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "057a541497f660aa",
+       "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/",
+       "source": "Politico Europe"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "22 Dec: Congress passes chip export controls, MATCH Act pushes allies",
+      "today": "EU says it will talk but reserve countermeasures",
+      "next": "January Sefcovic visit"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "China warns of countermeasures against 'frantic' US AI chip restrictions",
+     "summary": "Beijing said the US is imposing 'frantic restrictions' on AI cooperation after Congress passed the bill, and warned of measures to protect its firms.",
+     "what": "China's response came Tuesday after the House vote; AP and NPR carried it.",
+     "why": "Retaliation could threaten the US-China truce and critical-mineral flows.",
+     "next": "Any concrete Chinese measures; a CNBC op-ed flags 2027 volatility.",
+     "importance": 4,
+     "event_type": "GEOPOLITICAL_RESPONSE",
+     "entities": [
+      "China",
+      "US Congress"
+     ],
+     "evidence": [
+      {
+       "item_id": "534059334467e205",
+       "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "f1b75bf4447fe93a",
+       "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "china-countermeasures",
+      "title": "China response to chip export laws",
+      "before": "21 Dec: China threatens 'resolute measures' ahead of the vote",
+      "today": "Beijing calls US curbs 'frantic', warns of countermeasures",
+      "next": "Concrete retaliation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Chip stocks slide as export bill passes: Nvidia -5%, AMD -8%, Nasdaq 100 -2%",
+     "summary": "Nvidia fell 5.3%, AMD 8%, Broadcom 5.2% on Tuesday; Intel and Marvell dropped up to 9%. Asian tech shares fell earlier, and ASML slipped.",
+     "what": "The selloff ended Wall Street's four-session winning streak.",
+     "why": "Investors price in lost China sales and tighter tool controls on ASML and Japanese firms.",
+     "next": "Further reaction if Trump signs or the bill lapses.",
+     "importance": 4,
+     "event_type": "MARKET_REACTION",
+     "entities": [
+      "Nvidia",
+      "AMD",
+      "Broadcom",
+      "ASML"
+     ],
+     "evidence": [
+      {
+       "item_id": "68de06a9412db631",
+       "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "3ca8f12fe1991e23",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "bde57ee7c58198ec",
+       "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "22 Dec: Chip stocks fall in Asia and US after the bill passes",
+      "today": "US session closes with Nvidia -5%, AMD -8%",
+      "next": "Trump decision"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "S&P cuts Nvidia credit rating to AA- on export-control risk, negative outlook",
+     "summary": "S&P lowered Nvidia one notch from AA, citing potential export-control violations and executive oversight deficiencies. Single source (CNBC); a web search found only the 25 Nov CreditWatch placement.",
+     "what": "The cut follows S&P's earlier CreditWatch negative placement.",
+     "why": "Could affect the wider AI credit market.",
+     "next": "Findings from ongoing investigations.",
+     "importance": 3,
+     "event_type": "CREDIT_RATING",
+     "entities": [
+      "Nvidia",
+      "S&P Global Ratings"
+     ],
+     "evidence": [
+      {
+       "item_id": "d4093173f9136cbe",
+       "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "faab7d92060e1409",
+       "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang scandal and probes",
+      "before": "17 Dec: Nvidia stock down about 50% from peak amid Huang scrutiny",
+      "today": "S&P downgrades Nvidia to AA-",
+      "next": "Probe findings, possible further cut"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Investors file Nvidia proposals on board accountability and lobbying",
+     "summary": "Activists filed two proposals targeting board oversight of Huang and lobbying transparency. Single source (ET).",
+     "what": "Filed amid scrutiny of Huang and China national-security concerns.",
+     "why": "Adds shareholder pressure on directors.",
+     "next": "Vote at the next annual meeting.",
+     "importance": 2,
+     "event_type": "CORPORATE_GOVERNANCE",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "14464e90bfd05ce9",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-troubles-spur-shareholder-push-for-board-accountability-and-lobbying/articleshow/136936827.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang scandal and probes",
+      "before": "18 Dec: Senate Banking asks Nvidia chairman to testify in January",
+      "today": "Activist proposals filed",
+      "next": "January testimony request"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Israel signs $780M Nebius deal for AI compute",
+     "summary": "Nebius is among firms to deploy over 200,000 Nvidia GPUs in Israeli AI factories through 2030, first available November 2027.",
+     "what": "The state gets compute without buying chips.",
+     "why": "Shows sovereign GPU demand continuing.",
+     "next": "Rollout from November 2027.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP_OR_AGREEMENT",
+     "entities": [
+      "Nebius",
+      "Israel",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "500505f711e77732",
+       "url": "https://economictimes.indiatimes.com/tech/startups/israel-signs-780-million-deal-with-nebius-for-ai-computing-power/articleshow/136953697.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "15 indicted over $8.2M computer-component cargo theft ring",
+     "summary": "DOJ says the ring stole $8.2M of components from California warehouses and trucks over six years and failed to take $5.2M in Chicago.",
+     "what": "Charges include cargo theft and Hobbs Act robbery conspiracy.",
+     "why": "Hardware theft is a live theme after Nvidia chip thefts.",
+     "next": "Court proceedings.",
+     "importance": 2,
+     "event_type": "ENFORCEMENT_ACTION",
+     "entities": [
+      "US Department of Justice"
+     ],
+     "evidence": [
+      {
+       "item_id": "9f7cba195136485e",
+       "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.accelerators",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Custom AI chips projected to outsell AI GPUs in 2027",
+     "summary": "DigiTimes Research says custom accelerator shipments pass GPUs in 2027; Nvidia and Google would use 71.9% of HBM demand. Single source (Tom's Hardware).",
+     "what": "Google TPUs close in on Nvidia in HBM consumption; AMD gains little share.",
+     "why": "Signals hyperscaler silicon eroding GPU dominance.",
+     "next": "Hyperscaler ramps through 2027.",
+     "importance": 2,
+     "event_type": "MARKET_FORECAST",
+     "entities": [
+      "DigiTimes Research",
+      "Google",
+      "Nvidia",
+      "AMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "2097a115df66a00b",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Longsys launches LPDIMM putting LPDDR5X in SODIMM form",
+     "summary": "The module combines low-power memory with a replaceable SODIMM format, aimed at laptops amid memory shortages.",
+     "what": "Launched Tuesday.",
+     "why": "Offers an upgradable low-power option during shortages.",
+     "next": "Laptop adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Longsys"
+     ],
+     "evidence": [
+      {
+       "item_id": "09bc4f45664006b7",
+       "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.chip-design",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Semiconductor Engineering asks whether AI can capture chip design expertise",
+     "summary": "The piece argues AI lacks the reasons behind design decisions and must reconcile many formats and tools.",
+     "what": "Analysis, not a launch.",
+     "why": "Limits of AI in EDA.",
+     "next": "Agentic design flows.",
+     "importance": 2,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "Semiconductor Engineering"
+     ],
+     "evidence": [
+      {
+       "item_id": "6f1ccca579d42681",
+       "url": "https://semiengineering.com/can-ai-capture-chip-design-expertise/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.fabs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Monotonic ML approach aims to speed full-chip inverse lithography",
+     "summary": "Research replaces manual retargeting rule tables with monotonic ML for better wafer uniformity.",
+     "what": "Mask synthesis increasingly delays production.",
+     "why": "Could cut compute cost.",
+     "next": "Industry adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH",
+     "entities": [
+      "Semiconductor Engineering"
+     ],
+     "evidence": [
+      {
+       "item_id": "f0c9ee18246f89b6",
+       "url": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Trump decision on the export bill before Congress ends (early Jan)",
+  "Sefcovic Washington trip in January on MATCH Act",
+  "Chinese countermeasures"
+ ]
+}

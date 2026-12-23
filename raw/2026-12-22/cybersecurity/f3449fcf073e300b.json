@@ -1,0 +1,28 @@
+{
+ "id": "f3449fcf073e300b",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+ "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-22T22:32:06+00:00",
+ "fetched_at": "2026-12-23T05:41:40+00:00",
+ "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+ "text": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.\nThe customer data was leaked after unauthorized access to servers hosting its “i-entry” survey system, operated by the third-party service provider Scala Communications.\nThe breach at Scala occurred on December 4. Sompo first announced a potential leak of customer information on December 7.\nThis is a separate security incident from the one announced on October 7, which also involved Scala. However, in that case, the “i-ask” customer inquiry system was breached.\nAccording to the latest update from Sompo, the following data types have been confirmed as potentially affected:\n- 11.62 million data records containing policyholder names, contact information, dates of birth, and insurance policy numbers.\n- 2.39 million data records containing policyholder names, contact information, and policy numbers.\n- 2.28 million data records containing insured individuals' names, contact information, and policy numbers.\n- 960,000 data records containing free-text survey responses, potentially including health information.\n- 3,000 containing other combinations of personal information.\n- 620,000 with unknown policy numbers.\n- 9.7 million data records containing information that cannot identify individuals without cross-referencing Sompo Japan's database.\nThe company noted that no bank account information, credit card details, or Japanese national identification numbers were exposed in the incident.\nSompo Japan Insurance is one of Japan's largest property and casualty insurance companies, providing automobile, property, liability, and other non-life insurance products.\nThe company employs 20,000 people and works with 37,000 insurance agencies. It declares total assets of $46 billion, and reportedly holds 24% of Japan’s non-life insurance market.\nSompo Japan says its internal systems were not compromised and that its investigation has, so far, found no evidence that the exposed data has been publicly disclosed or misused.\nThe investigation is still ongoing, and customers confirmed to be impacted will be notified directly by the company.\nSompo says the October 2026 incident prompted them to reconsider their security practices and asked Scala Communications to strengthen its security framework too; however, despite these efforts, another incident occurred.\n“We will make every effort to strengthen further the security management frameworks of all external services we use and prevent recurrence,” assured Sompo.\nAt the time of writing, no ransomware group has claimed responsibility for the attack on Sompo or Scala Communications.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "94b620c637be56d3",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 8,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "JP"
+ ]
+}

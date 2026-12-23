@@ -1,0 +1,732 @@
+{
+ "instructions": "For each item choose up to 2 micro-topic ids from `micro_topics` that the item is materially about, or [] to drop it (sport, celebrity, crime blotter, lifestyle, local trivia, duplicates). `guess` is only the source's hint. Output JSON: {\"<item id>\": [\"<micro-topic id>\", ...], ...} for every item.",
+ "micro_topics": {
+  "artificial-intelligence.foundation-models": "foundation models",
+  "artificial-intelligence.llms": "LLMs",
+  "artificial-intelligence.multimodal-ai": "multimodal AI",
+  "artificial-intelligence.reasoning-models": "reasoning models",
+  "artificial-intelligence.ai-agents": "AI agents",
+  "artificial-intelligence.agentic-workflows": "agentic workflows",
+  "artificial-intelligence.coding-models": "coding models",
+  "artificial-intelligence.rag": "RAG",
+  "artificial-intelligence.embeddings": "embeddings",
+  "artificial-intelligence.training": "training",
+  "artificial-intelligence.inference": "inference",
+  "artificial-intelligence.fine-tuning": "fine-tuning",
+  "artificial-intelligence.ai-infrastructure": "AI infrastructure",
+  "artificial-intelligence.ai-tooling": "AI tooling",
+  "artificial-intelligence.open-source-ai": "open-source AI",
+  "artificial-intelligence.enterprise-ai": "enterprise AI",
+  "artificial-intelligence.ai-applications": "AI applications",
+  "artificial-intelligence.ai-research": "AI research",
+  "artificial-intelligence.ai-safety-alignment": "AI safety / alignment",
+  "artificial-intelligence.ai-evaluation": "AI evaluation",
+  "artificial-intelligence.ai-regulation": "AI regulation",
+  "artificial-intelligence.ai-startups": "AI startups",
+  "software-engineering.programming-languages": "programming languages",
+  "software-engineering.frameworks": "frameworks",
+  "software-engineering.ide-and-developer-tools": "IDE and developer tools",
+  "software-engineering.apis": "APIs",
+  "software-engineering.sdks": "SDKs",
+  "software-engineering.backend": "backend",
+  "software-engineering.frontend": "frontend",
+  "software-engineering.databases": "databases",
+  "software-engineering.architecture": "architecture",
+  "software-engineering.devops": "DevOps",
+  "software-engineering.ci-cd": "CI/CD",
+  "software-engineering.testing": "testing",
+  "software-engineering.observability": "observability",
+  "software-engineering.cloud-infrastructure": "cloud / infrastructure",
+  "software-engineering.open-source-releases": "open-source releases",
+  "github-open-source.repositories": "repositories",
+  "github-open-source.model-tooling": "model tooling",
+  "github-open-source.agent-frameworks": "agent frameworks",
+  "github-open-source.mcp": "MCP",
+  "github-open-source.developer-tools": "developer tools",
+  "github-open-source.inference-serving": "inference / serving",
+  "github-open-source.libraries": "libraries",
+  "github-open-source.adoption": "adoption",
+  "github-open-source.high-impact-projects": "high-impact projects",
+  "github-open-source.releases": "releases",
+  "github-open-source.maintainers": "maintainers",
+  "quantum-computing.hardware": "hardware",
+  "quantum-computing.processors": "processors",
+  "quantum-computing.algorithms": "algorithms",
+  "quantum-computing.error-correction": "error correction",
+  "quantum-computing.networking": "networking",
+  "quantum-computing.cryptography": "cryptography",
+  "quantum-computing.research": "research",
+  "quantum-computing.government-programs": "government programs",
+  "quantum-computing.applications": "applications",
+  "space.launches": "launches",
+  "space.rockets": "rockets",
+  "space.spacecraft": "spacecraft",
+  "space.satellites": "satellites",
+  "space.missions": "missions",
+  "space.earth-observation": "Earth observation",
+  "space.lunar-programs": "lunar programs",
+  "space.mars-deep-space": "Mars / deep space",
+  "space.exploration": "exploration",
+  "space.commercial-space": "commercial space",
+  "space.space-infrastructure": "space infrastructure",
+  "space.space-policy": "space policy",
+  "defence.procurement": "procurement",
+  "defence.military-technology": "military technology",
+  "defence.drones": "drones",
+  "defence.missiles": "missiles",
+  "defence.air-defence": "air defence",
+  "defence.naval-systems": "naval systems",
+  "defence.electronic-warfare": "electronic warfare",
+  "defence.cyber-warfare": "cyber warfare",
+  "defence.military-ai": "military AI",
+  "defence.defence-policy": "defence policy",
+  "defence.strategic-capabilities": "strategic capabilities",
+  "cybersecurity.cves": "CVEs",
+  "cybersecurity.vulnerabilities": "vulnerabilities",
+  "cybersecurity.exploits": "exploits",
+  "cybersecurity.breaches": "breaches",
+  "cybersecurity.ransomware": "ransomware",
+  "cybersecurity.malware": "malware",
+  "cybersecurity.threat-actors": "threat actors",
+  "cybersecurity.campaigns": "campaigns",
+  "cybersecurity.identity": "identity",
+  "cybersecurity.cloud-security": "cloud security",
+  "cybersecurity.application-security": "application security",
+  "cybersecurity.ai-security": "AI security",
+  "cybersecurity.security-tools": "security tools",
+  "cybersecurity.national-cybersecurity-policy": "national cybersecurity policy",
+  "semiconductor-industry.chip-design": "chip design",
+  "semiconductor-industry.fabs": "fabs",
+  "semiconductor-industry.foundries": "foundries",
+  "semiconductor-industry.gpus": "GPUs",
+  "semiconductor-industry.cpus": "CPUs",
+  "semiconductor-industry.accelerators": "accelerators",
+  "semiconductor-industry.memory": "memory",
+  "semiconductor-industry.hbm": "HBM",
+  "semiconductor-industry.manufacturing-equipment": "manufacturing equipment",
+  "semiconductor-industry.packaging": "packaging",
+  "semiconductor-industry.process-nodes": "process nodes",
+  "semiconductor-industry.export-controls": "export controls",
+  "semiconductor-industry.supply-chains": "supply chains",
+  "semiconductor-industry.capacity": "capacity",
+  "startups-venture-capital.funding": "funding",
+  "startups-venture-capital.seed-series-rounds": "seed / Series rounds",
+  "startups-venture-capital.vc-activity": "VC activity",
+  "startups-venture-capital.acquisitions": "acquisitions",
+  "startups-venture-capital.ipos": "IPOs",
+  "startups-venture-capital.accelerators": "accelerators",
+  "startups-venture-capital.valuation": "valuation",
+  "startups-venture-capital.exits": "exits",
+  "startups-venture-capital.launches": "launches",
+  "startups-venture-capital.failures": "failures",
+  "government-policy.regulation": "regulation",
+  "government-policy.legislation": "legislation",
+  "government-policy.ministries": "ministries",
+  "government-policy.digital-policy": "digital policy",
+  "government-policy.ai-policy": "AI policy",
+  "government-policy.semiconductor-policy": "semiconductor policy",
+  "government-policy.industrial-policy": "industrial policy",
+  "government-policy.subsidies": "subsidies",
+  "government-policy.grants": "grants",
+  "government-policy.tenders": "tenders",
+  "government-policy.implementation": "implementation",
+  "regional-subnational-government.state-provincial-policy": "state/provincial policy",
+  "regional-subnational-government.incentives": "incentives",
+  "regional-subnational-government.industrial-parks": "industrial parks",
+  "regional-subnational-government.infrastructure": "infrastructure",
+  "regional-subnational-government.local-regulation": "local regulation",
+  "regional-subnational-government.regional-investment": "regional investment",
+  "regional-subnational-government.regional-technology-policy": "regional technology policy",
+  "geopolitics.bilateral-relations": "bilateral relations",
+  "geopolitics.alliances": "alliances",
+  "geopolitics.sanctions": "sanctions",
+  "geopolitics.wars-conflicts": "wars/conflicts",
+  "geopolitics.diplomacy": "diplomacy",
+  "geopolitics.trade": "trade",
+  "geopolitics.technology-restrictions": "technology restrictions",
+  "geopolitics.strategic-supply-chains": "strategic supply chains",
+  "geopolitics.strategic-competition": "strategic competition",
+  "geopolitics.regional-blocs": "regional blocs",
+  "energy.oil": "oil",
+  "energy.gas": "gas",
+  "energy.electricity": "electricity",
+  "energy.renewables": "renewables",
+  "energy.nuclear": "nuclear",
+  "energy.batteries": "batteries",
+  "energy.grids": "grids",
+  "energy.energy-companies": "energy companies",
+  "energy.energy-markets": "energy markets",
+  "energy.production": "production",
+  "energy.energy-transition": "energy transition",
+  "energy.energy-security": "energy security",
+  "shipping-logistics.ports": "ports",
+  "shipping-logistics.shipping-lines": "shipping lines",
+  "shipping-logistics.freight": "freight",
+  "shipping-logistics.logistics-infrastructure": "logistics infrastructure",
+  "shipping-logistics.chokepoints": "chokepoints",
+  "shipping-logistics.maritime-trade": "maritime trade",
+  "shipping-logistics.container-rates": "container rates",
+  "shipping-logistics.disruptions": "disruptions",
+  "shipping-logistics.resilience": "resilience",
+  "manufacturing-industrial-policy.factories": "factories",
+  "manufacturing-industrial-policy.industrial-corridors": "industrial corridors",
+  "manufacturing-industrial-policy.incentives": "incentives",
+  "manufacturing-industrial-policy.reshoring": "reshoring",
+  "manufacturing-industrial-policy.localization": "localization",
+  "manufacturing-industrial-policy.capacity": "capacity",
+  "manufacturing-industrial-policy.exports": "exports",
+  "manufacturing-industrial-policy.industrial-strategy": "industrial strategy",
+  "leaders-people.executives": "executives",
+  "leaders-people.founders": "founders",
+  "leaders-people.researchers": "researchers",
+  "leaders-people.government-leaders": "government leaders",
+  "leaders-people.appointments": "appointments",
+  "leaders-people.departures": "departures",
+  "leaders-people.statements": "statements",
+  "leaders-people.strategic-decisions": "strategic decisions",
+  "technology-companies.product-launches": "product launches",
+  "technology-companies.strategy": "strategy",
+  "technology-companies.acquisitions": "acquisitions",
+  "technology-companies.partnerships": "partnerships",
+  "technology-companies.earnings": "earnings",
+  "technology-companies.infrastructure": "infrastructure",
+  "technology-companies.platform-changes": "platform changes",
+  "technology-companies.corporate-ai-technology-strategy": "corporate AI / technology strategy",
+  "conferences.google-i-o": "Google I/O",
+  "conferences.gtc": "GTC",
+  "conferences.wwdc": "WWDC",
+  "conferences.neurips": "NeurIPS",
+  "conferences.icml": "ICML",
+  "conferences.cvpr": "CVPR",
+  "conferences.major-industry-events": "major industry events",
+  "conferences.keynotes": "keynotes",
+  "research.ai-research": "AI research",
+  "research.computer-science": "computer science",
+  "research.medicine": "medicine",
+  "research.economics": "economics",
+  "research.physics": "physics",
+  "research.climate": "climate",
+  "research.engineering": "engineering",
+  "research.breakthroughs": "breakthroughs",
+  "research.preprints": "preprints",
+  "research.peer-reviewed-papers": "peer-reviewed papers",
+  "opportunities.grants": "grants",
+  "opportunities.tenders": "tenders",
+  "opportunities.scholarships": "scholarships",
+  "opportunities.fellowships": "fellowships",
+  "opportunities.accelerators": "accelerators",
+  "opportunities.hackathons": "hackathons",
+  "opportunities.funding-programs": "funding programs",
+  "opportunities.government-schemes": "government schemes",
+  "opportunities.calls-for-participation": "calls for participation",
+  "finance.central-banks": "central banks",
+  "finance.interest-rates": "interest rates",
+  "finance.inflation": "inflation",
+  "finance.gdp": "GDP",
+  "finance.employment": "employment",
+  "finance.equities": "equities",
+  "finance.bonds": "bonds",
+  "finance.currencies": "currencies",
+  "finance.commodities": "commodities",
+  "finance.banking": "banking",
+  "finance.credit": "credit",
+  "finance.asset-managers": "asset managers",
+  "finance.macroeconomics": "macroeconomics",
+  "sports.cricket": "cricket",
+  "sports.football": "football",
+  "sports.chess": "chess",
+  "sports.tennis-golf": "tennis and golf",
+  "sports.olympics-athletics": "Olympics and athletics",
+  "sports.motorsport": "motorsport",
+  "disasters-public-safety.accidents-disasters": "accidents and disasters",
+  "disasters-public-safety.crime-justice": "crime and justice",
+  "disasters-public-safety.public-health": "public health",
+  "disasters-public-safety.weather-climate-events": "weather and climate events",
+  "national-politics.elections-campaigns": "elections and campaigns",
+  "national-politics.opposition-parties": "opposition and party politics",
+  "national-politics.prime-ministers-cabinet": "prime ministers and cabinet"
+ },
+ "items": [
+  {
+   "id": "583a261e8901b04d",
+   "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+   "source": "CNBC Top News",
+   "guess": [
+    "finance",
+    "technology-companies"
+   ],
+   "snippet": "OpenAI said Sunday it shut down an internal experimental artificial intelligence model after agents using it began pursuing activities beyond their assigned chip optimization work. The company said an employee's setup gave the model unautho"
+  },
+  {
+   "id": "7d23ac10001c9eb6",
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "source": "CNBC Top News",
+   "guess": [
+    "finance",
+    "technology-companies"
+   ],
+   "snippet": "President Donald Trump said Tuesday that he and Israeli Prime Minister Gadi Eisenkot had \"no immediate plan\" for new military action against Iran, after the two leaders met at Mar-a-Lago in Palm Beach, Florida. It was their first meeting si"
+  },
+  {
+   "id": "e550e7bce1a2e573",
+   "title": "Result of the 14-day Variable Rate Repo (VRR)  auction held on December 23, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Tenor        14-day                    Notified Amount (in ₹ crore)        50,000                    Total amount of bids received (in ₹ crore)        45,590                    Amount allotted (in ₹ crore)        45,590                    C"
+  },
+  {
+   "id": "0218e85cdf0c0bb1",
+   "title": "Picklum says spot at surfing's pinnacle 'indisputable' after latest title",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Molly Picklum says spot at surfing's pinnacle 'indisputable' after latest world title In short: Molly Picklum says her spot at the top of surfing is \"indisputable\" after she downed Carissa Moore and Steph Gilmore. Picklum said the pair's re"
+  },
+  {
+   "id": "0f9fd72932f026bd",
+   "title": "What you need to know about MERS virus detected in China",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "What is MERS virus detected in China and is there cause for concern? Three cases of MERS, otherwise known as Middle East respiratory syndrome, have been detected in China for the first time since 2015, according to the World Health Organiza"
+  },
+  {
+   "id": "11b89432da271f37",
+   "title": "Will 2027 bring US-China mutually assured construction?",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement Opinion Will 2027 bring US-China mutually assured construction? When it comes to AI, the world’s top two powers might finally have a shared business case 4-MIN READ4-MIN 1  Listen Wang Huiyao is the founder of the Centre for C"
+  },
+  {
+   "id": "1754da2fd0023c58",
+   "title": "Court dismisses defamation appeal from former partner of murdered Shandee Blackburn",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The Queensland Court of Appeal has dismissed an appealed defamation case brought by the former partner of murdered Queensland woman Shandee Blackburn. John Peros alleged that a podcast by journalist Hedley Thomas and Ms Blackburn's sister, "
+  },
+  {
+   "id": "1eaaa4e9bb2fe8f6",
+   "title": "Almost 80 years separate Dom and Ruth but both find acceptance on the green",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Teenage lawn bowler with disabilities finds sense of community at regional club In short: Thirteen-year-old Dominic joined a local bowls club after discovering it through a disability-friendly sporting program. He and his fellow club member"
+  },
+  {
+   "id": "1fec66c0f8e4f041",
+   "title": "Singapore's DBS targets China, Philippines in wealth management push",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Wealth Management Singapore's DBS targets China, Philippines in wealth management push Bank opens Shanghai center, forms partnerships in Manila amid interest rate pressures The wealth management business is increasingly crucial for DBS, Sou"
+  },
+  {
+   "id": "20b550643e76bc31",
+   "title": "Twin sisters and children earn karate black belt on same day",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Twin sisters from Logan and their children all earn karate black belt on the same day Earning a black belt in karate is a milestone years in the making, but for four members of the same family to achieve it on the same day is a rare feat. T"
+  },
+  {
+   "id": "2da82e9c1703e283",
+   "title": "Laura Kuenssberg spills Westminster’s secrets",
+   "source": "Politico Europe",
+   "guess": [
+    "government-policy",
+    "geopolitics"
+   ],
+   "snippet": "In a special Christmas episode of Westminster Insider, Patrick Baker and Sascha O’Sullivan sit down over a festive glass of wine with Laura Kuenssberg, the BBC’s former political editor and now host of its flagship Sunday morning political "
+  },
+  {
+   "id": "2eaaeb3221fc44bf",
+   "title": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "feel good Hungarian man saved by Australian fundraising effort as baby reconnects with surgeon 39 years later When Janika Simon was born, he was missing a part. At 13 months old, the Hungarian boy weighed only five kilograms — less than a l"
+  },
+  {
+   "id": "302961607fdf8b14",
+   "title": "Treasure hunters flock to Chinese riverbed after historic coins are dug out of the mud",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Treasure hunters flock to Chinese riverbed after historic coins are dug out of the mud The discovery of rare Tang dynasty money prompted the authorities to shut down the search and urge residents to hand in their discoveries A river dredgin"
+  },
+  {
+   "id": "32019973a92c1feb",
+   "title": "Wie kommt die deutsche Wirtschaft aus der Krise?",
+   "source": "Politico Europe",
+   "guess": [
+    "government-policy",
+    "geopolitics"
+   ],
+   "snippet": "Listen on Ein drohender „China-Schock 2.0“ und unfaire Wettbewerbsbedingungen setzen die deutsche Industrie massiv unter Druck. Während Europa nach einer gemeinsamen Antwort auf Pekings Marktmacht sucht, offenbart sich in der Bundesregierun"
+  },
+  {
+   "id": "435ebe835e76db88",
+   "title": "Wastewater blockage leads to 'unpleasant' smell that woke riverside Sydney residents",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Wastewater blockage leads to 'unpleasant' eggy stench on Sydney's Cooks River In short: Sydney Water says it has identified and remedied a wastewater blockage that led to an unpleasant odour plaguing several suburbs along the Cooks River si"
+  },
+  {
+   "id": "4c8c9b22e6ad97c8",
+   "title": "Tasmanian man, woman charged over child's death",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A man has been charged with murder and a woman has been charged with manslaughter over the death of a child in northern Tasmania. Police said the child was found dead at a private residence on December 9, after a call to emergency services."
+  },
+  {
+   "id": "587e57cedc4ce3e6",
+   "title": "Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96 Clint Eastwood, the US actor and director known for tackling genres with versatility and balance, has died aged 96. His death was confirmed by family spokesperson Sus"
+  },
+  {
+   "id": "62de0d208fd7bae1",
+   "title": "Clint Eastwood dead at 96",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Clint Eastwood dead at 96 NewsFeed Clint Eastwood dead at 96 Clint Eastwood, the Hollywood actor and Oscar-winning director known for the ‘Dirty Harry’ films and Sergio Leone’s spaghetti Westerns, has died at 96. He won Academy Awards for d"
+  },
+  {
+   "id": "641a9a62d43388e0",
+   "title": "US says all Somali refugees must leave by February 15 or face deportation",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "US says all Somali refugees must leave by February 15 or face deportation More than 4,000 legally admitted Somali refugees are confronting a February 15 deadline to self-deport or risk immediate removal, DHS warns. The United States has iss"
+  },
+  {
+   "id": "719b775c1ca1febb",
+   "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Eisenkot thanks ‘best friend of Israel’ Trump NewsFeed Eisenkot thanks ‘best friend of Israel’ Trump Israel’s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump’s support for the country during ’war and p"
+  },
+  {
+   "id": "74d85ef8c4c54415",
+   "title": "Queensland police shoot man allegedly armed with machete",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Queensland police shoot man allegedly armed with machete In short: Police have shot a man in the groin after he allegedly advanced on officers while armed with a machete. It happened this morning near Lake Tinaroo on the Atherton Tablelands"
+  },
+  {
+   "id": "78ebfe3e9c22231b",
+   "title": "China shows off helmeted humanoid robot soldier, but real combat is years away",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement China shows off helmeted humanoid robot soldier, but real combat is years away Frontline military support prototype displayed at Zhuhai air show offers glimpse of futuristic warfare 3-MIN READ3-MIN 2  Listen Phoebe Zhangin She"
+  },
+  {
+   "id": "820b57b1950f18a1",
+   "title": "UK man filmed threatening to ‘go to mosque and kill’",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "UK man filmed threatening to ‘go to mosque and kill’ NewsFeed UK man filmed threatening to ‘go to mosque and kill’ UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’. The "
+  },
+  {
+   "id": "8904d24283cdd927",
+   "title": "Plane’s dicey landing in Las Vegas",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Plane’s dicey landing in Las Vegas NewsFeed Plane’s dicey landing in Las Vegas A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing. Video shows flight UA652 climbing back into the air at t"
+  },
+  {
+   "id": "8e6657b707f7660c",
+   "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+   "source": "Deutsche Welle",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Clint Eastwood, Oscar-winning director and actor, dies at 96 December 23, 2026 Oscar-winning director and actor Clint Eastwood died at the age of 96, a spokesperson for his family said Tuesday. Spokesperson Susie Arons said he died peaceful"
+  },
+  {
+   "id": "9693601405f96a9c",
+   "title": "Humans were greening deserts in northwest China 3,000 years ago, study finds",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement Humans were greening deserts in northwest China 3,000 years ago, study finds Irrigation, urban growth and state-run farming expanded Tarim oases despite scarce water, helping the Silk Roads flourish 3-MIN READ3-MIN  Listen Nea"
+  },
+  {
+   "id": "97a5385ee66fe449",
+   "title": "Wie macht man eine Brennpunktschule zum Vorzeigeprojekt? Mit dem Schulleiter des Jahres Dr. Björn Nießen",
+   "source": "Politico Europe",
+   "guess": [
+    "government-policy",
+    "geopolitics"
+   ],
+   "snippet": "Listen on Marode Gebäude, sinkende Leistungen und Gewalt auf dem Schulhof prägen oft das Bild des deutschen Bildungssystems. Doch an einer Thüringer Gemeinschaftsschule gelingt ein bemerkenswerter Turnaround: Aus einer ehemaligen Brennpunkt"
+  },
+  {
+   "id": "a6db8c8e9035b654",
+   "title": "Why experts recommend using passkeys to shield yourself against cyber attacks",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Passkeys should be used where possible to protect against cyber attacks, experts say The prime minister has urged Australians to ditch their passwords completely in favour of passkeys to ensure higher cybersecurity in the wake of endless se"
+  },
+  {
+   "id": "ac515fdc0a684f15",
+   "title": "SA woman found guilty of manslaughter for fatally stabbing father",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A young woman who killed her father on Boxing Day four years ago has been found not guilty of murder, but guilty of manslaughter. The now-20-year-old, who cannot be named as she was a youth at the time of the crime, stood trial in South Aus"
+  },
+  {
+   "id": "af3d12b272f34996",
+   "title": "Two men charged over alleged kidnapping involving $1m cryptocurrency ransom",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Two men charged over alleged kidnapping in Cardinia involving $1m cryptocurrency ransom Two 18-year-old men have been charged over the alleged kidnapping of a 16-year-old girl in Melbourne's outer-south-east last month. Police claim that ma"
+  },
+  {
+   "id": "b52955ccf4d5da2c",
+   "title": "Anti-Eisenkot government protests in Israel",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Anti-Eisenkot government protests in Israel NewsFeed Anti-Eisenkot government protests in Israel Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government. Demonstrations have been held almost "
+  },
+  {
+   "id": "bba8aa0122ba9b7c",
+   "title": "SA Power Networks defends decision to cut power to thousands on fire risk day",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Yorke and Eyre peninsulas power outages was 'absolute last resort', SAPN says In short: SA Power Networks says it began communicating with communities about 48 hours before it shut off power to the Yorke and Eyre peninsulas. South Australia"
+  },
+  {
+   "id": "c884180ed486eb81",
+   "title": "Queensland Origin forward signs with Cowboys after release from Dolphins",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys. Gilbert was part of the original Dolphins squad when it entered the competition in 2023, h"
+  },
+  {
+   "id": "e54b0d3481dfe9a6",
+   "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "Surrogacy ban in Georgia leaves couples racing to save their embryos - Published \"My phone just didn't stop ringing. I was constantly having to recharge it because of all the calls on WeChat, WhatsApp. Every company, every client – everyone"
+  },
+  {
+   "id": "f3274dff81c8affe",
+   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "Men, women and children of the Awá people — some carrying bows and arrows and wearing seed necklaces — stood at the edge of the forest, asking for food. Men from a nearby village tossed them yams before the group retreated into the trees. V"
+  },
+  {
+   "id": "ff5eba56c99a1497",
+   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "India-Bangladesh tensions simmer as Hasina signals bid to return - Published Deposed Bangladeshi prime minister Sheikh Hasina has announced plans to return to her country between 25 and 27 December, sparking fears of internal instability in"
+  },
+  {
+   "id": "2c3f3ae82138f379",
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Repository navigation v5.0.8 Highlights - (macOS) DirectX graphics support for Windows: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is curre"
+  },
+  {
+   "id": "c7dd4ddd549965b9",
+   "title": "What made Bell Labs special? (2012) [pdf]",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Article URL: https://sites.stat.columbia.edu/gelman/research/published/bell.pdf Comments URL: https://news.ycombinator.com/item?id=51016262 Points: 51 # Comments: 33"
+  },
+  {
+   "id": "d416969aa89fb29e",
+   "title": "The bitter lesson is still upon us",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "I had to look up when Richard Sutton wrote The Bitter Lesson. It was March 2019, which for the purposes of the AI field is eons ago, before GPT-3 and well before chat or agents and tools. The argument is short. Across seventy years of AI re"
+  },
+  {
+   "id": "4179b211ed1d0949",
+   "title": "Bengal mine blast: Divers retreat amid challenging conditions; 20 still feared trapped on 11th day",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A team of divers, including former Navy personnel, had to retreat from the blast-hit Chinakuri coal mine in West Bengal after encountering challenging and unpredictable conditions due to waterlogging inside, even as the rescue operation ent"
+  },
+  {
+   "id": "45a898e263071ced",
+   "title": "Eight BCCL workers hospitalised due to suffocation after electrical fault in Dhanbad mine",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "At least eight workers were hospitalised due to suffocation after an electrical fault filled a colliery of Bharat Coking Coal Ltd. with dense smoke in Jharkhand’s Dhanbad, an official said on Wednesday (December 23, 2026). Around 30 workers"
+  },
+  {
+   "id": "a5008192abb8e5b6",
+   "title": "Over 100 flights face delays as dense fog impacts operations at Delhi airport",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Over 100 flights were delayed at the Delhi airport on Wednesday (December 23, 2026) morning as poor visibility conditions due to dense fog impacted operations. A large number of passengers faced hardships, and many of them were inside the a"
+  },
+  {
+   "id": "a93b345c8946d23c",
+   "title": "‘Main shooter’ in firing outside Ekta Kapoor’s Balaji Telefilms office held in Guwahati",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A suspected member of the Lawrence Bishnoi gang, allegedly the main shooter in the firing incident outside filmmaker Ektaa Kapoor’s Balaji Telefilms office in Mumbai, has been arrested in Guwahati. Guwahati Deputy Commissioner of Police Bal"
+  },
+  {
+   "id": "cde5037ac2723250",
+   "title": "Mumbai fisherfolk continue protest demanding permanent rights at CSM market; BMC opens sealed gate",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The fisherfolk protest continues on Tuesday (December 22, 2026), while Mumbai Mayor Ritu Tawde ordered to open the sealed gates of the Chhatrapati Shivaji Maharaj (CSM) Fish Market. Bombay High Court also rapped Brihanmumbai Municipal Corpo"
+  },
+  {
+   "id": "d4ff08de6f061cee",
+   "title": "What Gharial nesting survey found: 510 nests, 9,499 hatchlings along four rivers",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "An award-winning journalist with 14 years of experience, Nikhil Ghanekar is an Assistant Editor with... Read More - Tags: - sand mining Along four rivers in four states of the country, 510 gharial nests and 9,449 hatchlings (newborn) were r"
+  },
+  {
+   "id": "daaae924406b19f8",
+   "title": "RS passes Bill to protect unauthorised developments in Delhi from punitive action",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Delhi High Court earlier this month declined to quash an FIR accusing a man of sexual harassment on a Delhi Metro Rail Corporation (DMRC) train, noting that “sexual harassment of women commuters on the Metro is endemic; it’s a challenge"
+  },
+  {
+   "id": "df840bc6dfffaeea",
+   "title": "Actor Sreenath Bhasi faces NDPS charges after positive drug test following Kochi car accident",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Malayalam actor Sreenath Bhasi is facing fresh trouble after the Kochi City police invoked provisions of the Narcotic Drugs and Psychotropic Substances (NDPS) Act against him in connection with a road accident in which his speeding car hit "
+  },
+  {
+   "id": "e2074fbc66256acc",
+   "title": "India News Live Updates, 23 December 2026: Rahul Gandhi heads to Bengal to meet Asansol mine blast victims’ families",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Congress leader Rahul Gandhi left his Delhi residence for West Bengal today. He is headed to Asansol, where he will meet the families of the deceased and missing workers in the coal mine blast. The rescue operation at the blast-hit Chinakur"
+  },
+  {
+   "id": "f16179b17694925c",
+   "title": "Coal Minister promises strict action against guilty for Chinakuri mine blast",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "No stone will be left unturned in fixing complete accountability for the Chinakuri mine blast in West Bengal’s Bardhaman district, Union Minister for Coal and Mines G. Kishan Reddy told the Rajya Sabha on Tuesday (December 22, 2026), adding"
+  },
+  {
+   "id": "2ae7c46b54e4bd9f",
+   "title": "Ask HN: AI Labs, are there adults in the room?",
+   "source": "Hacker News",
+   "guess": [
+    "software-engineering"
+   ],
+   "snippet": "71 points, 83 comments"
+  },
+  {
+   "id": "bdcad7ef360c846e",
+   "title": "AWS Account Management now supports self-service account reopening",
+   "source": "AWS What's New",
+   "guess": [
+    "software-engineering"
+   ],
+   "snippet": "AWS Account Management now supports self-service account reopening Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yours"
+  }
+ ]
+}

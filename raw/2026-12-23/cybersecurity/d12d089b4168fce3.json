@@ -1,0 +1,36 @@
+{
+ "id": "d12d089b4168fce3",
+ "kind": "news",
+ "url": "https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438",
+ "title": "Cyber attacks have put Chinese-developed ARTEX in the spotlight",
+ "source_id": "abc-au",
+ "source": "ABC News Australia",
+ "tier": 2,
+ "published_at": "2026-12-23T02:14:12+00:00",
+ "fetched_at": "2026-12-23T05:41:40+00:00",
+ "summary": "Online platform ARTEX was built to test cyber defences but criminals are using it to attack websites at speed, experts and government officials say.",
+ "text": "How Chinese-developed online platform ARTEX became a hacking tool for criminal gangs\nAustralia's Cyber Security Minister Tony Burke has said cyber attacks have been \"supercharged\" this year by criminal gangs using ARTEX, a Chinese-developed online tool harnessing artificial intelligence (AI).\nAs the federal government investigates the recent wave of cyber incidents, Mr Burke has described ARTEX as \"the principal vector that we're dealing with\".\nAt least 60 Australian organisations have been targeted in recent weeks, including federal and state bodies such as the Attorney-General's Department and New South Wales and Queensland government agencies.\nFederal, state and territory leaders met virtually yesterday to discuss the threat of further attacks over the holiday season, while federal agencies investigated possible links to criminal groups.\nAn Australian Signals Directorate spokesperson said malicious cyber actors were using AI to identify vulnerabilities and launch attacks faster and at scale.\nOpenAI has also highlighted ARTEX and similar tools capable of automating cyber attacks.\nWhat is ARTEX?\nARTEX is an online tool that autonomously tests the vulnerabilities of website cyber defences, and was initially intended for identifying security weaknesses.\nIt was released on software development platform GitHub in July.\nA GitHub user called \"Autumn-27\", whose profile reportedly lists Guangzhou, China, as their location, first uploaded the tool.\nThe Wall Street Journal identified the developer as a cybersecurity researcher employed by a Chinese company.\nARTEX cannot operate without connecting to external AI models, and experts say it was a tool created with good intentions.\n\"It's an excellent tool. You don't even need much technical expertise to be able to use it,\" Leanne Ngo, an associate professor at La Trobe University's School of Computer Sciences, Engineering and Mathematical Sciences, said.\n\"But obviously, it goes in the hands of others who are malicious about it,\"\nDr Ngo said.\nMalicious use of the online tool was first observed one month after its release.\nDr Ngo said although ARTEX was made unavailable for downloading in October, it had already been downloaded thousands of times.\n\"Because it's open source, now it's been adapted, changed, and then further made available for others to use,\" Dr Ngo said.\nMr Burke told the ABC's 7.30 earlier this month that the arrival of ARTEX changed the cybersecurity environment.\n\"Organised crime gangs around the world with hard drives or data stations suddenly had access to phenomenally powerful technology to be able to find and quickly exploit vulnerabilities wherever they might be,\" he said.\nFrom late September, a hacker used ARTEX to target South Korean financial institutions, reportedly stealing the personal information of about 67,000 people.\nIn October, a China-linked hacking group known as VAPOR PANDA began using the tool in a cyber-espionage campaign that has targeted about 290 organisations across nearly 60 countries and territories, according to cybersecurity firm CrowdStrike.\nThat same month, another China-linked group, Storm-0940, used ARTEX to target more than 2,250 customer cloud environments through a compromised cloud backup service, according to Microsoft.\nMatthew Warren, director of RMIT University's Centre of Cyber Security, said hackers were following the same cycle as in previous cyber attacks, but AI was dramatically speeding it up.\n\"They're doing it in machine time. We're looking at exploits within 30 minutes, whereas before it would have taken weeks for those same exploits.\"\nProfessor Warren said the increased speed enabled attackers to scale up their operations and cast a wider net for their targets.\n\"It doesn't matter if that IP address is a large company in Melbourne, a small company in Darwin or anywhere else in the world,\" Professor Warren said.\nHave Chinese AI models been used?\nChinese AI models, particularly DeepSeek Flash, were the most commonly used across 10 ARTEX systems examined by researchers, a report from cybersecurity research company Check Point Research found.\nProfessor Warren said Chinese open-weight AI models such as DeepSeek had fewer guardrails than US models and could not prevent malicious attacks.\nHe also said cost was a factor in the use of DeepSeek by hackers deploying ARTEX.\n\"The attacks use large numbers of tokens and DeepSeek's tokens are cheaper,\" he said.\nTokens are units of information that AI models process.\nDr Ngo urged caution against attributing cyber attacks to particular AI models or their countries of origin.\nShe said the capabilities of different AI models in hacking had not been properly assessed, making it difficult to confirm whether particular models were responsible for the attacks.\n\"At the moment, no-one that I know of has actually done a proper empirical comparative analysis,\" she said.\nDr Ngo also cautioned against blaming countries based solely on where the technology was developed.\n\"We can't point fingers … just because the actual technology is from, originated or developed from a particular country,\" she said.\nGrowing calls for AI accountability\nAt the recent G20 meeting in Miami, countries including Australia, the United Kingdom and Canada called for more guardrails on AI development.\nThe US and China, which are competing to lead in AI, announced no specific agreement.\nPrime Minister Anthony Albanese said he had stressed the need to maintain human control over AI in talks with leading industry executives, as the cyber attacks targeted major Australian companies.\n\"Humans must remain in control of this new technology. The world faces great uncertainty and challenges right now. This is one of them,\" he told reporters.\nAsked whether the government planned to include updated advice on Chinese open-weight models in new AI safety standards, Mr Burke said any decisions would be announced when the government was ready.\nHe said the government's message was clear, and the US and China carried particular responsibility because they would largely determine the guardrails on AI.\n\"The challenge with ARTEX was it was put out there without those guardrails,\" Mr Burke said.",
+ "text_kind": "full",
+ "content_hash": "6b7a404a04af8dbc",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "CN",
+  "AU",
+  "US"
+ ]
+}

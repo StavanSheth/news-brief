@@ -1,0 +1,302 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Malicious PyMilvus 3.0.6 shipped through project's own release pipeline",
+     "summary": "The credential-stealing 3.0.6 was live on PyPI about 30 minutes on 22 Dec before removal; 3.0.5 is the last safe version. Single source (The Hacker News, citing six security vendors); a web search found no independent confirmation.",
+     "what": "Version 3.0.6 of Zilliz's PyMilvus SDK carried a buggy stealer that runs on import; a 3.1.0rc122 build also hit TestPyPI.",
+     "why": "Another release-pipeline compromise hitting AI developer cloud credentials.",
+     "next": "Zilliz post-mortem and whether affected users rotated credentials.",
+     "importance": 3,
+     "event_type": "SUPPLY_CHAIN_ATTACK",
+     "entities": [
+      "PyMilvus",
+      "Zilliz",
+      "PyPI"
+     ],
+     "evidence": [
+      {
+       "item_id": "cff8b466aade372b",
+       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Unmerged malicious GitHub pull requests exposed secrets in CI without any merge",
+     "summary": "CSO Online covers the campaign in which closed PRs ran attacker code in builds of Gemini CLI and tRPC.",
+     "what": "Pull-request-triggered workflows executed attacker code; Gemini CLI's test API key was exposed.",
+     "why": "Shows CI workflow settings, not merges, are the attack surface.",
+     "next": "Further waves and workflow hardening guidance.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Gemini CLI",
+      "tRPC",
+      "CSO Online"
+     ],
+     "evidence": [
+      {
+       "item_id": "32a535963a720e8b",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRGtLLTBzNUZkaW1BNlZ2eWZCZExNeENCdkdvUVFkUnpPQnEtWVpLY01Sek11OGMwVl9tYXFRaUNsMkF0SDZuRFJKZkZVNjN2YnZBWEpQcS0yWUFsS2JxNmFZc0VOd0VoMUViQ2kzRVc4cXZRNDA3aTU1ZnZjd0Q2Vm9XX0ZKOHlYOU9Jb242cWJpZi1FVjdHQ2VKRU5oOHRJYkZwa2g0RFdiaGZYNmJRN1BRaXJORlBUTEVWbQ?oc=5",
+       "source": "CSO Online"
+      }
+     ],
+     "thread": {
+      "id": "gemini-cli-unmerged-prs",
+      "title": "Unmerged PR CI attacks",
+      "before": "22 Dec: Unmerged PRs ran attacker code in Gemini CLI, tRPC builds; second wave follows",
+      "today": "CSO Online adds coverage of the technique.",
+      "next": "More affected repositories."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Forgejo source repository reportedly compromised by disgruntled contributor",
+     "summary": "A Codeberg post linked from Hacker News says Forgejo's source repository was compromised by a contributor; single source, details unseen and a web search found nothing.",
+     "what": "Report of a compromise of the Forgejo source repo by an insider.",
+     "why": "Forgejo underpins self-hosted forges including Codeberg.",
+     "next": "Official Forgejo/Codeberg disclosure.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Forgejo",
+      "Codeberg"
+     ],
+     "evidence": [
+      {
+       "item_id": "45e4a3969f336847",
+       "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Audit says Rattle is 70% translated open source and under 6% net-new code",
+     "summary": "A forensic audit by Gary Gitton of Anthropic's 13.28M-line Rattle language finds 70.3% ports or re-implementations of 204+ open-source projects; single blog source.",
+     "what": "Audit of 57,870 files against 68 repositories.",
+     "why": "Feeds the licensing and lineage debate around the 17 Dec release.",
+     "next": "Anthropic or project maintainers responding on attribution.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Anthropic",
+      "Rattle"
+     ],
+     "evidence": [
+      {
+       "item_id": "19380a840a97e1a8",
+       "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "rattle-backlash",
+      "title": "Anthropic Rattle backlash",
+      "before": "22 Dec: Rattle backlash; 'No Thanks' PR claimed GitHub's most liked",
+      "today": "Independent audit quantifies how much is derived from open source.",
+      "next": "Anthropic reply."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GIMP team launches WLBR non-profit and donation drive",
+     "summary": "The French association loi 1901, founded by twelve members including both maintainers, was announced in the Official Journal on 24 Nov.",
+     "what": "GIMP formed WLBR to fund creative free software.",
+     "why": "Gives the project a legal entity for donations.",
+     "next": "Funding results and first hires or grants.",
+     "importance": 3,
+     "event_type": "GOVERNANCE",
+     "entities": [
+      "GIMP",
+      "WLBR"
+     ],
+     "evidence": [
+      {
+       "item_id": "c80eb2c7fcf71314",
+       "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Anthropic says OSS Scanner proposes effective patches, with limits",
+     "summary": "Wired reports 594 enrolled projects and 85,077 reports; single source, and a web search could not reproduce those numbers.",
+     "what": "Anthropic published statistics on its free opt-in scanner since the October launch.",
+     "why": "Maintainer triage capacity remains the bottleneck.",
+     "next": "Patch acceptance rates.",
+     "importance": 3,
+     "event_type": "SECURITY_PROGRAM",
+     "entities": [
+      "Anthropic",
+      "OSS Scanner"
+     ],
+     "evidence": [
+      {
+       "item_id": "b2f025da2f39c953",
+       "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+       "source": "Wired"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UTM 5.0.8 adds snapshots, DirectX and Vulkan 1.3 graphics",
+     "summary": "Snapshots work for QEMU VMs on macOS and iOS 26; experimental DirectX for Windows 11 guests.",
+     "what": "New UTM release on GitHub.",
+     "why": "Closes a long-requested VM feature on Apple hardware.",
+     "next": "Stability of the experimental driver.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "UTM"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c3f3ae82138f379",
+       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Apple ships iOS 27.3.1 patching flaw exploited in targeted attacks",
+     "summary": "Single source (SSBCrack), consistent with earlier-edition coverage.",
+     "what": "Security update fixing an actively exploited flaw.",
+     "why": "Users should update.",
+     "next": "CVE details.",
+     "importance": 3,
+     "event_type": "SECURITY_UPDATE",
+     "entities": [
+      "Apple"
+     ],
+     "evidence": [
+      {
+       "item_id": "299efdfa4889db60",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlCNk5Nak01SHZINl9lZGk3aVhDUFZlQ3UzcEFGcnJtN3ZMQzFTdUlfWlFkak9oemcyTmhEQ1p2TFptdTVmZkJ1Q3BaUmRsam9JR3pIV2M1Z0U3cVdIREtyNXBvVGUyOVVMSHZqQjJRbWpzb0xuRm03SEJVdnMxOEx0OVFnenp5NFI2UnhnNUhqVk51MDNidm9WQnBrVXpUTlRnVWpFOVM?oc=5",
+       "source": "SSBCrack"
+      }
+     ],
+     "thread": {
+      "id": "apple-27-3-1",
+      "title": "Apple 27.3.1 security fixes",
+      "before": "22 Dec: Apple shipped macOS and iOS 27.3.1 fixes, one exploited",
+      "today": "Further coverage.",
+      "next": "CVE disclosure."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Git 2.98 adds new connectivity-check modes",
+     "summary": "NeoTeo coverage of the release, which earlier editions tied to Git 3.0 in 2027.",
+     "what": "Git 2.98 released.",
+     "why": "Step toward Git 3.0.",
+     "next": "Git 3.0 plans.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Git"
+     ],
+     "evidence": [
+      {
+       "item_id": "1e4b3eee58bd74d6",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4NTBDcFN2Z1BCN3BDVS1hZnJrYzE0RmJ4bVc5bG9sZXFKM3RjcGdFXy1QT3FjWXVudVlIc2l2RTBIcmk3Q3lEbTd3WG16Z0czb01SU0pmMUdGYzFOWEh4cVpVd1JIUWhFTTBWVlYwOG9URVA1MHpWNUZyVFQ?oc=5",
+       "source": "NeoTeo"
+      }
+     ],
+     "thread": {
+      "id": "git-298",
+      "title": "Git 2.98",
+      "before": "22 Dec: Git 2.98 released with git history squash, faster pushes",
+      "today": "Adds connectivity-check mode detail.",
+      "next": "Git 3.0 in 2027."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Zotero 11 opens multiple windows and loads large libraries faster",
+     "summary": "LWN: 20,000-item libraries appear about 30% sooner; 50,000-item libraries load twice as fast; up to 30% less memory at startup.",
+     "what": "Zotero 11 released.",
+     "why": "Performance gain for large research libraries.",
+     "next": "Plugin compatibility.",
+     "importance": 2,
+     "event_type": "RELEASE",
+     "entities": [
+      "Zotero"
+     ],
+     "evidence": [
+      {
+       "item_id": "e0dfb087cbec5fcd",
+       "url": "https://lwn.net/Articles/1115788/",
+       "source": "LWN.net"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenRouter launches Verified ZDR tier across 127 models",
+     "summary": "Requests route only to providers meeting extra zero-data-retention requirements beyond contractual promises.",
+     "what": "New tier whose endpoints show which requirements each meets.",
+     "why": "Moves ZDR from promise to verified practice.",
+     "next": "Provider coverage.",
+     "importance": 3,
+     "event_type": "PRODUCT_LAUNCH",
+     "entities": [
+      "OpenRouter"
+     ],
+     "evidence": [
+      {
+       "item_id": "0f2bafe3b2d017af",
+       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Zilliz post-mortem on PyMilvus 3.0.6",
+  "Official Forgejo/Codeberg statement on the repository compromise"
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "domain": "space",
+ "micro_topics": [
+  {
+   "micro_topic": "space.rockets",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SpaceX recovers Starship and Super Heavy together in first full orbital rocket recovery",
+     "summary": "On Flight 16 the booster returned to Starbase and, after a roughly 22-hour orbit, the upper stage landed at the Texas site the next day. Starship deployed 24 Starlink satellites; Musk called it the first time an orbital rocket was recovered in its entirety.",
+     "what": "Starship's 16th flight caught the Super Heavy booster on Monday, deployed 24 Starlink satellites, then caught the ship after it circled the planet and re-entered.",
+     "why": "A fully reusable orbital rocket is the foundation of SpaceX's cost and cadence plans for Starlink and beyond.",
+     "next": "Whether SpaceX repeats double catches routinely and how quickly the recovered hardware is reflown.",
+     "importance": 5,
+     "event_type": "LAUNCH_OR_MISSION",
+     "entities": [
+      "SpaceX",
+      "Starship",
+      "Super Heavy",
+      "Elon Musk"
+     ],
+     "evidence": [
+      {
+       "item_id": "df3bd0d5ba7f4fff",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "6e7783f34ffab886",
+       "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "74ad51a706f73c8a",
+       "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": {
+      "id": "starship-florida",
+      "title": "Starship Flight 16",
+      "before": "22 Dec: Flight 16 launched and the Super Heavy booster was caught; the ship catch was still to come",
+      "today": "The upper stage was also caught, completing the first double catch",
+      "next": "Reflight plans and the next Starship flight"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Congress stops reaffirming support for the SLS rocket in NASA policy",
+     "summary": "Ars Technica says Congress, which long backed the Space Launch System in periodic NASA reauthorization laws, is no longer reaffirming it. Single source.",
+     "what": "Recent legislation lacks the customary reaffirmation of SLS that earlier NASA reauthorizations carried.",
+     "why": "Loss of the program's historically reliable congressional backing could change Artemis rocket plans.",
+     "next": "How the NASA authorization text treats SLS in coming votes.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "NASA",
+      "Space Launch System",
+      "Congress",
+      "Boeing",
+      "Northrop Grumman"
+     ],
+     "evidence": [
+      {
+       "item_id": "d5fbd19cef1d8536",
+       "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+       "source": "Ars Technica"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.launches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NASA to roll Artemis III SLS short stack to Pad 39B on 28 December",
+     "summary": "NASA targets no earlier than 6 a.m. EST Dec. 28 to roll the core stage and boosters (no upper stage) to Pad 39B for a tanking test, with a news conference afterwards.",
+     "what": "NASA announced rollout and tanking-test coverage for the Artemis III short stack at Kennedy.",
+     "why": "The tanking test is a key ground milestone for Artemis III.",
+     "next": "Rollout on 28 Dec (NET) and the tanking test result.",
+     "importance": 3,
+     "event_type": "MISSION_MILESTONE",
+     "entities": [
+      "NASA",
+      "Artemis III",
+      "SLS",
+      "Kennedy Space Center"
+     ],
+     "evidence": [
+      {
+       "item_id": "b4cd195f2183a050",
+       "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+       "source": "NASA News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.missions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ISS cooling loop shuts down; NASA schedules US spacewalks from 24 December",
+     "summary": "One of the station's two external cooling loops shut down unexpectedly on 21 Dec; Loop A runs normally and the crew is safe. Spacewalks start 7:30 a.m. EST Dec. 24 to restore it and replace a pump module. Single source (NASA); web search found no independent confirmation.",
+     "what": "NASA announced a series of US spacewalks to restore the shut-down external cooling loop.",
+     "why": "Losing redundancy in thermal control limits safe station operations until both loops are back.",
+     "next": "First spacewalk 24 Dec at 7:30 a.m. EST, coverage from 6 a.m.",
+     "importance": 3,
+     "event_type": "MISSION_MILESTONE",
+     "entities": [
+      "NASA",
+      "International Space Station"
+     ],
+     "evidence": [
+      {
+       "item_id": "32735b7ec05b5da9",
+       "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+       "source": "NASA News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.satellites",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Defense News: China's Shiyan-33 in-orbit missile test is a 'Sputnik moment'",
+     "summary": "In October the Shiyan-33 satellite fired a missile from orbit that burned up without hitting ground-launched test targets, showing tech the US plans under its $185 billion Golden Dome. Single source analysis.",
+     "what": "Analysis of China's orbital missile demonstration and the Pentagon's lag.",
+     "why": "It frames the weaponization of space and pressure on US missile-defense plans.",
+     "next": "Pentagon response and Golden Dome space-based interceptor milestones.",
+     "importance": 3,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "China",
+      "Shiyan-33",
+      "Golden Dome",
+      "Donald Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "a758873b83c9cd05",
+       "url": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
+       "source": "Defense News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "SatVu signs $32M in thermal satellite data deals with UK, Norway, Germany",
+     "summary": "The Defense Post reports SatVu thermal-imagery contracts worth $32 million across three countries. Headline only; single source.",
+     "what": "SatVu won thermal satellite data deals with three governments.",
+     "why": "Shows growing government demand for commercial thermal Earth data.",
+     "next": "Contract details and delivery timelines.",
+     "importance": 2,
+     "event_type": "CONTRACT_AWARD",
+     "entities": [
+      "SatVu"
+     ],
+     "evidence": [
+      {
+       "item_id": "0d887f711936a2ee",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rcG5VUTdsMU5wQW45YXB5Mzk2OWNobzRvNFNRamtpeUZ2NFYxTFFlZGRRaVAxZHFqeVdxSjI2dE1RaFcwOEdDUlNVdEZyOG14bU9RUlZPNUhxd040R3RRVVliTnZVQ19CUGxBZFppdi1zRUYxYXI0?oc=5",
+       "source": "The Defense Post"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Airbus Sparkwing completes first GEO flight wing for SWISSto12 HummingSat",
+     "summary": "Airbus Netherlands' smallsat solar array finished its first geostationary flight wing and passed an initial deployment test for SWISSto12's HummingSat.",
+     "what": "Sparkwing extends from LEO into GEO with a first flight wing.",
+     "why": "Signals a shift toward smaller commercial telecom satellites in high orbit.",
+     "next": "HummingSat integration and launch.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_TECH_UPDATE",
+     "entities": [
+      "Airbus Netherlands",
+      "SWISSto12",
+      "HummingSat"
+     ],
+     "evidence": [
+      {
+       "item_id": "f9411c4ae2fcf0c1",
+       "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+       "source": "SpaceNews"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Italy's Space Industries details growth plans for 20 million euro Stellar HUB factory",
+     "summary": "The Turin startup opened an 8,000 sq m factory in October, built in 15 months, for components and satellites and flexible space for primes.",
+     "what": "SpaceNews profile of Space Industries' new manufacturing plant.",
+     "why": "Adds European satellite manufacturing capacity.",
+     "next": "Customer wins at the new plant.",
+     "importance": 2,
+     "event_type": "COMPANY_UPDATE",
+     "entities": [
+      "Space Industries",
+      "Alberto Dosio"
+     ],
+     "evidence": [
+      {
+       "item_id": "baefbd050bd5a54a",
+       "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+       "source": "SpaceNews"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.lunar-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NASA's year-end review: Artemis II crew flight, Moon Base plans, Roman launch",
+     "summary": "NASA's release calls 2026 historic: Artemis II took astronauts around the Moon, Moon Base plans were announced and the Roman telescope launched. Official recap, no new event.",
+     "what": "NASA published a 2026 achievements summary.",
+     "why": "Sets out the agency's own framing of priorities heading into 2027.",
+     "next": "Artemis III preparations and Moon Base contracts.",
+     "importance": 2,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "NASA",
+      "Artemis II",
+      "Roman Space Telescope"
+     ],
+     "evidence": [
+      {
+       "item_id": "8e794b3c946a1163",
+       "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+       "source": "NASA News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "ESA-built Artemis solar wing controller tested at ESTEC",
+     "summary": "The mechanism that points Orion's European Service Module solar arrays was tested recently at ESA's technical centre in the Netherlands.",
+     "what": "ESA tested the solar array drive controller for Orion's service module.",
+     "why": "The module's four Airbus-built wings power Orion on Artemis missions.",
+     "next": "Delivery for later Artemis flights.",
+     "importance": 2,
+     "event_type": "TEST_OR_DEMONSTRATION",
+     "entities": [
+      "ESA",
+      "Airbus",
+      "Orion"
+     ],
+     "evidence": [
+      {
+       "item_id": "989d3aa959a82b57",
+       "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+       "source": "ESA Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-vYFO65M_uUY",
+   "url": "https://www.youtube.com/watch?v=vYFO65M_uUY",
+   "channel": "Scott Manley",
+   "title": "First Full Recovery Of Orbital Rocket! SpaceX Catch Them All",
+   "transcript_state": "unavailable",
+   "micro_topic": "space.rockets",
+   "points": [
+    "Transcript unavailable; title frames Flight 16 as the first full recovery of an orbital rocket."
+   ]
+  },
+  {
+   "item_id": "yt-blvm-NcYuoA",
+   "url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+   "channel": "NASA",
+   "title": "NASA: Best of 2026",
+   "transcript_state": "unavailable",
+   "micro_topic": "space.lunar-programs",
+   "points": [
+    "Transcript unavailable; description lists Artemis missions, Moon Base plans and Space Reactor-1 Freedom.",
+    "Also lists Perseverance's driving record, Roman launch and the Voyager 1 light-day milestone."
+   ]
+  },
+  {
+   "item_id": "yt-VsuJ_HCfFUQ",
+   "url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+   "channel": "NASA",
+   "title": "Space Out: NASA's Roman Space Telescope",
+   "transcript_state": "unavailable",
+   "micro_topic": "space.mars-deep-space",
+   "points": [
+    "Transcript unavailable; description lists Roman's six first images: Carina Nebula, Large Magellanic Cloud, Orion Nebula, Abell 3128, Milky Way centre and Fornax A."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "24 Dec 7:30 a.m. EST: first US ISS spacewalk to fix the cooling loop",
+  "28 Dec NET 6 a.m. EST: Artemis III SLS short stack rollout to Pad 39B",
+  "Feb 2027: Japan's first space domain awareness satellite on H3"
+ ]
+}

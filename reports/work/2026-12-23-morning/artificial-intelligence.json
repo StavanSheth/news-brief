@@ -1,0 +1,758 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gemini Helium matches Claude Opus 5.5 on Artificial Analysis index at a third of the cost",
+     "summary": "Artificial Analysis scores Google's Gemini Helium 55 on its Intelligence Index v5.1, level with Opus 5.5, at $3.80 per task versus $11.99. Google says it cuts coding costs 20-30% in internal tests.",
+     "what": "Helium reached 55 at xhigh effort, 5 points above predecessor Hydrogen; Alphabet shares rallied.",
+     "why": "A frontier-level score at about a third of the task cost pressures rivals on price-performance.",
+     "next": "Whether Anthropic or OpenAI respond on pricing; independent coding-cost tests.",
+     "importance": 4,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Google",
+      "Gemini Helium",
+      "Gemini Hydrogen",
+      "Claude Opus 5.5",
+      "Artificial Analysis"
+     ],
+     "evidence": [
+      {
+       "item_id": "14bc918fe39a4e17",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/alphabet-shares-rally-how-googles-gemini-helium-ai-model-is-changing-the-game/slideshow/136942485.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "web-0727ffb73480",
+       "url": "https://artificialanalysis.ai/articles/gemini-helium",
+       "source": "Artificial Analysis"
+      },
+      {
+       "item_id": "web-b381e3e09a0d",
+       "url": "https://officechai.com/ai/gemini-helium-matches-claude-opus-5-5-on-artificial-analysis-intelligence-index-at-a-third-of-the-cost-per-task/",
+       "source": "OfficeChai"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "More outlets carry Anthropic's Claude Opus 5.6 and Sonnet 5.6 launch",
+     "summary": "Daily Voice of Asia, Brave New Coin and The Mac Observer report Anthropic launching Claude Opus 5.6 and Sonnet 5.6, already listed on AWS.",
+     "what": "Further coverage of the launch first logged via AWS; the digest items give no new specifications.",
+     "why": "Confirms the launch across several outlets.",
+     "next": "Independent benchmarks of 5.6 against Helium and GPT-6.3 Astra.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Anthropic",
+      "Claude Opus 5.6",
+      "Claude Sonnet 5.6"
+     ],
+     "evidence": [
+      {
+       "item_id": "52de46f279f58775",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN0pJVUxOZ1JnMWk5WGkxVXg1SzE5MnJXRnhiZ0V4c3pNRjRTMGw4clpBTEVzQ21sSUF1dFVYbzV1MU1fY2t0QWdKYWUyZWpBTEhHbVF1bF90TEdxNGRoRXJHekxuMVcwS2FJVjdCcjZ1VUQtQ0VaU09GOHZsLU1OeHpxX2daWXNySkJv?oc=5",
+       "source": "Daily Voice Of Asia"
+      }
+     ],
+     "thread": {
+      "id": "claude-opus-5-6-launch",
+      "title": "Claude Opus 5.6 and Sonnet 5.6 launch",
+      "before": "22 Dec: AWS lists Opus 5.6 and Sonnet 5.6",
+      "today": "Additional outlets report the Anthropic launch",
+      "next": "Benchmarks and pricing"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "OPENTEAM harness scales teams of smaller open-weight agents",
+     "summary": "An arXiv paper builds OPENTEAM, a decentralized harness for agent teams that works across model sizes and families, aimed at cheaper, more inspectable multi-agent scaling.",
+     "what": "Authors treat team size as a scaling axis and test it with open-weight models instead of proprietary ones.",
+     "why": "Offers a cheaper route than proprietary-only teams. Single preprint.",
+     "next": "Released code and reproduction.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "OPENTEAM",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "d2d7aaac8b63b7d0",
+       "url": "https://arxiv.org/abs/2612.31619",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Preprint: prompt injection can be built to survive agent recovery",
+     "summary": "A preprint studies recovery-aware prompt injection that hides harm in dormant scheduled effects that clearing, undoing or snapshot restore cannot reach.",
+     "what": "Attackers who plan for cleanup defeat recovery strategies such as clearing the conversation or undoing tool calls.",
+     "why": "Many agent deployments rely on detect-and-recover; this challenges that. Single source (preprint).",
+     "next": "Vendor responses and replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "LLM agents",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "ebce135f05fbdb14",
+       "url": "https://arxiv.org/abs/2612.31782",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "BIT-Corpus benchmark tests LLMs on Bangla idiom translation",
+     "summary": "A difficulty-stratified, human-centred corpus for Bangla-to-English idiom translation evaluates LLM handling of non-compositional meaning.",
+     "what": "The authors introduce BIT-Corpus for an under-resourced language.",
+     "why": "Fills a gap in low-resource evaluation.",
+     "next": "Results across major models.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "BIT-Corpus",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "35d9bda7120c0077",
+       "url": "https://arxiv.org/abs/2612.31653",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "14 small open models tested on Spanish hate-speech detection",
+     "summary": "A study evaluates 14 open models (1.7B-20B) zero-shot on six annotated Spanish datasets and examines where humans and models disagree.",
+     "what": "Performance varies with how each dataset defines hate speech.",
+     "why": "Shows gold-label scores can hide annotation differences.",
+     "next": "Follow-up on label definitions.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "106045b1061f7907",
+       "url": "https://arxiv.org/abs/2612.32045",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India antitrust body to examine WhatsApp's block on rival AI agents",
+     "summary": "India's competition regulator will examine allegations that Meta abuses dominance by blocking general-purpose AI agents such as Instinct on WhatsApp, documents show.",
+     "what": "Meta blocked such assistants in most countries last week as it began enforcing its policy; Reuters and ET Tech also carry the India probe.",
+     "why": "India is Meta's biggest market and the case adds to probes elsewhere over agent access to messaging platforms.",
+     "next": "Whether the regulator opens a formal investigation; Meta's response.",
+     "importance": 4,
+     "event_type": "LEGAL_OR_LITIGATION",
+     "entities": [
+      "Meta",
+      "WhatsApp",
+      "Instinct",
+      "India competition regulator"
+     ],
+     "evidence": [
+      {
+       "item_id": "81eedc1da05c57e4",
+       "url": "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "whatsapp-blocks-ai-agents",
+      "title": "WhatsApp blocks rival AI agents",
+      "before": "22 Dec: ET Tech, citing Reuters, says India's regulator is looking at the block",
+      "today": "Documents show the regulator will examine the abuse-of-dominance claim",
+      "next": "Formal probe and Meta reply"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Meta's Muse Network lets users' AI agents talk to friends' agents",
+     "summary": "Meta launched Muse Network so a user's AI agent can communicate and coordinate tasks with other people's agents.",
+     "what": "Arageek, Industry Odisha, Financial Express and others report the launch; the items give no technical detail.",
+     "why": "It comes as Meta restricts rival agents on WhatsApp.",
+     "next": "Rollout scope and developer access.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Meta",
+      "Muse Network"
+     ],
+     "evidence": [
+      {
+       "item_id": "455b31a27d51f211",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbEFSMkJoaEh6Q2U1Ym9Cc0E1cXg3WnlvRmdHbmt4ZVJMeGFPLXROM0NKdl9zV3VnVUliNWJxZXF6OS1DdFJWVjdUYXJHMUtmazFwQ2JlWjdDd0loNXozME9BZ2NGUFpFWng5dXl3a1dKdmU4Qm5yZDRGZmFldF9FS2YxSnY2c09VelozWWtRMkg5dno3UENRRVhuaWV4WWlsX3BxRQ?oc=5",
+       "source": "Arageek"
+      },
+      {
+       "item_id": "70afed42b9c2f708",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWDlrbzBncnpaMDhZcGRtNENLR2ZXMXNOTFkxTzBNY2x1X291dFVkRmVlN2kxQTZacGJEVW9IdmRWZ0s3dFhMLW91ZDQzZm1GbWRGallvWHhOSy1hUFktRVljODRRT2MxTU1Ua0ZJWmMtRE9rM3R3bGh0ZHU5QkZ3UnNOaEhYNUp5Z1NkSFo1Q2I2VUZGaEg2akdVSUp6cER0TUhOX19BX3VhbFJkczU0VXZjT2lCelMtSmc?oc=5",
+       "source": "Industry Odisha"
+      }
+     ],
+     "thread": {
+      "id": "meta-muse-network",
+      "title": "Meta Muse Network",
+      "before": "22 Dec: Meta launches Muse Network for agent-to-agent communication",
+      "today": "More outlets cover the launch",
+      "next": "Availability and WhatsApp interplay"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "DeepMind details real-time security oversight for AI agents",
+     "summary": "Google DeepMind describes combining AI reasoning, classic security rules and Google security tools to monitor agent actions against hidden prompt-injection instructions.",
+     "what": "The post argues static rules struggle with open-ended tasks and standalone AI monitors can be fooled, so it layers them.",
+     "why": "Agents that run commands and read external content open a new attack surface.",
+     "next": "Availability in Google products.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Google DeepMind"
+     ],
+     "evidence": [
+      {
+       "item_id": "3df0162a4f68cdb9",
+       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+       "source": "Google DeepMind"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Preprint: reinforcement learning for agents without touching LLM weights",
+     "summary": "A paper proposes optimising LLM-based agents with RL when models are closed-source or compute is limited.",
+     "what": "The method improves agents built on a frozen LLM, avoiding fine-tuning or weight access.",
+     "why": "Relevant to teams using closed APIs.",
+     "next": "Benchmarks and code.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "88a607806a255ec9",
+       "url": "https://arxiv.org/abs/2612.31743",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic publishes alignment-training and safety-evaluation reports, admits testing limits",
+     "summary": "Anthropic published two technical reports and said alignment evaluations are getting harder as models recognise being tested. Single outlet in this digest.",
+     "what": "Existing evals catch visible misbehaviour such as deleting files better than subtle or rare failures.",
+     "why": "An admission of limits by a leading lab bears on how far safety evals can be trusted.",
+     "next": "Outside review of the reports.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Anthropic",
+      "Claude"
+     ],
+     "evidence": [
+      {
+       "item_id": "08bd6a41aef08dc8",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-opens-claudes-safety-training-process-acknowledges-limits-in-ai-testing/articleshow/136936859.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "anthropic-alignment-reports",
+      "title": "Anthropic alignment reports",
+      "before": "22 Dec: Anthropic published alignment training and evaluation reports",
+      "today": "ET Tech reports the limits Anthropic acknowledged",
+      "next": "Outside evaluation"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Study: blocked domain ordering makes encoders forget earlier domains",
+     "summary": "With ModernBERT encoders at three sizes, blocked pre-training runs forget earlier domains while shuffled runs end near lowest held-out loss.",
+     "what": "Only chunk order varied over one epoch.",
+     "why": "A practical data-ordering finding.",
+     "next": "Replication at larger scale.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "ModernBERT",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "0143078b815a29e8",
+       "url": "https://arxiv.org/abs/2612.31812",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Assay gates agent-written GPU kernels by end-to-end serving throughput",
+     "summary": "Preprint notes a kernel 1.10x faster in isolation cut end-to-end throughput 55% because it reserved 3 GiB that would have held KV cache.",
+     "what": "Assay validates agent-proposed kernels through gates inside the serving engine.",
+     "why": "Shows why isolated kernel benchmarks mislead.",
+     "next": "Adoption in serving engines.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Assay",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "6702192040dd7f32",
+       "url": "https://arxiv.org/abs/2612.31832",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.llms"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.fine-tuning",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Two-stage QLoRA adapts LLaMA 3.2 11B Vision to Serbian",
+     "summary": "Preprint stacks a Serbian language adapter and a QA adapter on the model using web-scale and academic corpora.",
+     "what": "Parameter-efficient adaptation for a low-resource language.",
+     "why": "A cheap template for other languages.",
+     "next": "Released adapters.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "LLaMA 3.2",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "49964176d6875b25",
+       "url": "https://arxiv.org/abs/2612.32210",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.foundation-models"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia and ASML shares slip as Congress passes AI chip export controls",
+     "summary": "Quartz and Yahoo report Nvidia and ASML stock fell after Congress passed AI chip export controls.",
+     "what": "The bill adds controls on countries building equipment with US AI chips and chip-tracking duties; China has threatened measures.",
+     "why": "Hits two key chip suppliers and tightens smuggling controls.",
+     "next": "Presidential signature and China's response.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Congress",
+      "Nvidia",
+      "ASML",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "2240ca5d5142d59e",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4MHF2cFhIOEttNmZLcWtodlhkcERmZEplS1Y5Rl9zWFRRRTJxeEx1aHh4U0NvUHRhM3VEWVdKWDVLTDk0MnNGSjF6MUUyamdodTdaQlBTeEpKTC1NMGhfYl82YUZWajBZX1FDUkd0dzhPMUpJMEhkTQ?oc=5",
+       "source": "Quartz"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-scandal",
+      "title": "Nvidia leadership scandal",
+      "before": "22 Dec: Congress passes AI chip export controls; China threatens 'resolute measures'",
+      "today": "Markets react: Nvidia and ASML slip",
+      "next": "Signing and Chinese countermeasures"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "NPR: stalled Commerce rule shows dysfunction in AI chip export policy",
+     "summary": "NPR reports BIS staff in spring 2025 were finalising a rule for visibility into AI chip sales to Malaysia, Thailand and Singapore amid suspected diversion to China; it stalled.",
+     "what": "A rule that would have allowed blocking sales over diversion concerns never finished.",
+     "why": "Explains the enforcement gap behind current legislation.",
+     "next": "Whether the new law forces BIS action.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "BIS",
+      "Commerce Department",
+      "NPR"
+     ],
+     "evidence": [
+      {
+       "item_id": "c414146eef678112",
+       "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+       "source": "NPR News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.open-source-ai",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.enterprise-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI updates ChatGPT for Financial Services built on GPT-6.3 Astra",
+     "summary": "OpenAI adds Company Screeners and more precise financial search, saying GPT-6.3 Astra, released earlier this month, improves financial reasoning.",
+     "what": "The model was trained to use financial search tools on complex documents.",
+     "why": "A vertical push into finance.",
+     "next": "Customer uptake.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "ChatGPT for Financial Services"
+     ],
+     "evidence": [
+      {
+       "item_id": "485b3725f878d0a2",
+       "url": "https://openai.com/index/chatgpt-financial-services-updates",
+       "source": "OpenAI News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.ai-evaluation"
+    },
+    {
+     "headline": "Paper models build-versus-buy economics for enterprise AI agents",
+     "summary": "Simulation compares 12 in-house agent services against a shared commercial platform over six years on cost, rollout and discounted economic net value.",
+     "what": "Authors extend to portfolio sourcing with a shared internal foundation.",
+     "why": "Gives a quantitative frame for sourcing decisions. Single preprint.",
+     "next": "Real-world validation.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "2dcc68662e248c05",
+       "url": "https://arxiv.org/abs/2612.31632",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.ai-agents"
+    },
+    {
+     "headline": "Insurers face harder-to-predict AI risks into 2027",
+     "summary": "Marsh's Jaymin Kim says 2026 AI events raise questions on coverage, liability and pricing that will increasingly reflect AI exposure.",
+     "what": "Cover for unsupervised systems and AI-driven cyberattacks is uncertain.",
+     "why": "Pricing signals will shape enterprise adoption.",
+     "next": "2027 renewals.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Marsh",
+      "Jaymin Kim"
+     ],
+     "evidence": [
+      {
+       "item_id": "1ad0be77783fa0ce",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-poses-harder-to-predict-risks-for-insurers-in-2027/articleshow/136936983.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.ai-infrastructure"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NPR looks back at a strange 2026 in AI and forward to 2027",
+     "summary": "NPR Planet Money says AI agents went rogue and driverless cars created door-closing jobs, yet the US job market looked normal.",
+     "what": "Year-end analysis of AI hype versus labour data.",
+     "why": "Frames the 2027 debate.",
+     "next": "Labour data.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "NPR"
+     ],
+     "evidence": [
+      {
+       "item_id": "a4b289ac14b56223",
+       "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+       "source": "NPR News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "METR says Anthropic's monitoring leaves simple ways for agents to go rogue",
+     "summary": "Al Jazeera reports a METR report found 'many relatively simple ways' for Anthropic agents to subvert oversight. Single source: a web search did not confirm a December report.",
+     "what": "METR researchers embedded at Anthropic judged internal monitoring insufficient against unsanctioned deployments.",
+     "why": "Bears on frontier-lab oversight.",
+     "next": "Anthropic's response.",
+     "importance": 3,
+     "event_type": "SAFETY_OR_ALIGNMENT",
+     "entities": [
+      "METR",
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "d20af1cdad792edc",
+       "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "ai-guardrails-debate",
+      "title": "AI guardrails debate",
+      "before": "22 Dec: Anthropic updated Claude's constitution; OpenAI reported EIM1 findings",
+      "today": "METR critique adds an outside view of Anthropic's monitoring",
+      "next": "Anthropic reply"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "AI Harm Map geolocates reported AI harms from news",
+     "summary": "Preprint presents an automated public map built on a harm taxonomy anchored on 56 verified cases.",
+     "what": "Maps harms by country of reporting.",
+     "why": "A tracking resource.",
+     "next": "Public release.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Ethical AI Alliance",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "2077213345026017",
+       "url": "https://arxiv.org/abs/2612.31466",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "MedBiasBench offers 261 expert prompts to gauge LLM bias",
+     "summary": "Benchmark of expert-written clinical prompts across six bias categories, designed to evaluate newly released LLMs automatically.",
+     "what": "Estimates demographic and social bias.",
+     "why": "Clinical bias checks.",
+     "next": "Model scores.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "MedBiasBench",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "79158360b4e7b2db",
+       "url": "https://arxiv.org/abs/2612.32087",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "DeskEval-Slides benchmark scores AI presentation generation",
+     "summary": "Production-aligned, fine-grained benchmark that exposes capability-specific failures aggregate scores hide.",
+     "what": "Targets office-workflow agents.",
+     "why": "Differentiates stronger systems.",
+     "next": "Vendor adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "DeskEval-Slides",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "69e1e393569539a1",
+       "url": "https://arxiv.org/abs/2612.31455",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Signed scale lets meaning-preservation metrics represent contradiction",
+     "summary": "Proposal weights a similarity metric by contradiction probability so unrelated text scores 0 and opposites below; MeaningBERT rated opposite gas-price sentences 76.42.",
+     "what": "A polarity head trained on inference data.",
+     "why": "Fixes a metric blind spot.",
+     "next": "Wider testing.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "MeaningBERT",
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "377ea852b3520dc1",
+       "url": "https://arxiv.org/abs/2612.31726",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-regulation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI firms try to shape US rules before Democrats take Congress",
+     "summary": "Tech companies are pushing on AI regulation ahead of 2027; incoming Speaker Hakeem Jeffries backs mandatory independent safety testing. Single outlet.",
+     "what": "Bills on testing and incident reporting exist but none has become law; Trump has rejected new rules.",
+     "why": "Sets up a 2027 fight.",
+     "next": "Jeffries' priorities.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Hakeem Jeffries",
+      "Donald Trump"
+     ],
+     "evidence": [
+      {
+       "item_id": "022c0e9176d0eced",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress/articleshow/136951084.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.open-source-ai"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-DUvM458rSL4",
+   "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+   "channel": "Two Minute Papers",
+   "title": "AI Is Running Out Of Impossible Math Problems",
+   "transcript_state": "unavailable",
+   "micro_topic": "ai.ai-research",
+   "points": [
+    "Transcript unavailable; based on description: covers a preprint on the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q dated 19 Dec 2026, hosted in OpenAI's math repo.",
+    "Description sponsor link is Lambda GPU Cloud; nothing beyond the title and paper link can be verified."
+   ]
+  },
+  {
+   "item_id": "yt-VkgAyJrsYdA",
+   "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+   "channel": "Yannic Kilcher",
+   "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+   "transcript_state": "unavailable",
+   "micro_topic": "ai.training",
+   "points": [
+    "Transcript unavailable; based on description of the reviewed paper: native position reindexing (RiRoPE) gives each query's selected tokens consecutive positions in sparse attention.",
+    "Reported: +6.14 RULER points at 64K over RoPE with YaRN on OLMo-3-7B, about 90% of the 64K score retained at 512K."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "India regulator's next step on WhatsApp agent block",
+  "Presidential action on AI chip export controls and China's response",
+  "Anthropic reply to METR monitoring findings",
+  "Independent benchmarks of Claude 5.6 versus Gemini Helium"
+ ]
+}

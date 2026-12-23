@@ -1,0 +1,416 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Bitcoin jumps up to 8% after Anthropic posts quantum-wallet cryptography notes on GitHub",
+     "summary": "Mint (Bloomberg-sourced) reports Bitcoin rose to about $48,400 and Zcash up to 19% after Anthropic published working cryptography notes on GitHub; single source, a web search found no independent confirmation.",
+     "what": "Crypto prices rallied on Anthropic's GitHub notes about wallets withstanding quantum attacks.",
+     "why": "Markets read it as a leading AI lab treating quantum-proofing as live engineering.",
+     "next": "Independent confirmation and NIST's earlier PQC deadline.",
+     "importance": 3,
+     "event_type": "MARKET_REACTION",
+     "entities": [
+      "Anthropic",
+      "Bitcoin",
+      "Zcash"
+     ],
+     "evidence": [
+      {
+       "item_id": "c116ce40ad789f61",
+       "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-jumps-8-as-anthropic-explores-quantum-proof-cryptography-what-investors-need-to-know-11797988794299.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "4b3046d64f6217a1",
+       "url": "https://www.livemint.com/market/bitcoin-rallies-after-anthropic-research-on-quantum-threat-11797976079200.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Crypto and quantum risk",
+      "before": "21 Dec: Anthropic's 30 Nov attack paper, NSA/NIST urged faster PQC migration",
+      "today": "Bitcoin rebounds on Anthropic GitHub notes",
+      "next": "NIST earlier deadline; Chrome 15 Mar 2027"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "TechCrunch asks whether a new 'Crypto War' is under way between AI labs and government",
+     "summary": "TechCrunch says recent weeks brought fast-moving disputes over encryption involving major AI labs and the federal government, following an alert published by a national agency.",
+     "what": "Analysis of the renewed encryption access-and-control fight.",
+     "why": "Links AI cryptanalysis to national-security policy.",
+     "next": "Further government actions toward AI labs.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "TechCrunch",
+      "Anthropic",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "9b477168eaddfa08",
+       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Crypto and quantum risk",
+      "before": "21 Dec: NSA (2 Dec) and NIST (3 Dec) urged faster migration",
+      "today": "TechCrunch frames it as a new Crypto War",
+      "next": "Policy moves"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Phison adds post-quantum signing to E28 and E37T SSD controllers in mass production",
+     "summary": "Tom's Hardware reports PQC firmware signature checks are in the consumer PCIe 5.0 E28 and E37T controllers, and the PCIe 6.0 X3 enterprise chip will have it from launch. Single source.",
+     "what": "SSD controller maker ships quantum-safe firmware signing.",
+     "why": "Firmware signatures last a device's life, so quantum-safe signing comes first.",
+     "next": "Other vendors following.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Phison"
+     ],
+     "evidence": [
+      {
+       "item_id": "6692ba8dc04cad20",
+       "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "MEXC plans to start moving cold wallets to quantum-safe security by March",
+     "summary": "Quantum Zeitgeist reports the exchange's plan; headline only, single source.",
+     "what": "An exchange schedules a quantum-safe migration of cold wallets.",
+     "why": "Shows exchanges acting on the quantum threat timeline.",
+     "next": "March start.",
+     "importance": 2,
+     "event_type": "ANNOUNCEMENT",
+     "entities": [
+      "MEXC"
+     ],
+     "evidence": [
+      {
+       "item_id": "02761b05c7619817",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yM1RFT05nU3R4elZNbkIxTXpfdkZvV3lUVEpUS0NkclVSWmNIejJTQkVNVWlfZHBET0gzYWJ6enZCdnNUOUM3RVlZcF9IMEh3RHdVYi1USFZ2TkFXV3JuVWI2Sk5Zc2V1R2xIR3JxLWZ3LUhNQUE?oc=5",
+       "source": "Quantum Zeitgeist"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Infleqtion to acquire Rydberg Technologies to commercialise quantum RF sensing",
+     "summary": "Infleqtion announced the acquisition; The Quantum Insider also carries it.",
+     "what": "Quantum company buys a Rydberg-atom RF sensing firm.",
+     "why": "Consolidation in quantum sensing.",
+     "next": "Closing terms.",
+     "importance": 3,
+     "event_type": "ACQUISITION",
+     "entities": [
+      "Infleqtion",
+      "Rydberg Technologies"
+     ],
+     "evidence": [
+      {
+       "item_id": "3e3211bc5727c547",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ090UGtqRkFjbEVkdmNMcTY2LXNLNWZtSXJuZEc2bUVRZ1ZuSGFrT1htRVlmNWtLaXQzN0JSNGlZSDFuLXNqSERoTDNKY19CZGtHbHJVNzh1c0o3cDhqaFhoSjJaRTVCem83UHN4UFdQSDZ6RG85Z1hzdjhsRUJVUkdwMlAxQVVDNUNqR0hDNnc2bm8?oc=5",
+       "source": "Infleqtion"
+      }
+     ],
+     "thread": {
+      "id": "infleqtion-rydberg",
+      "title": "Infleqtion acquires Rydberg Technologies",
+      "before": "22 Dec: Infleqtion announced the acquisition",
+      "today": "Still carried",
+      "next": "Closing"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "D-Wave to show commercial quantum computing at CES 2027",
+     "summary": "D-Wave says it will showcase commercial quantum applications at CES in January; Yahoo Finance also carries it.",
+     "what": "CES 2027 demonstration planned.",
+     "why": "Pushes quantum into consumer-tech showcase.",
+     "next": "CES in January.",
+     "importance": 2,
+     "event_type": "ANNOUNCEMENT",
+     "entities": [
+      "D-Wave"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c9fca4bc810f388",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjBKZGhHR3BveEpkQXcxTkp4RkFkQzRMb0gzYVFFR3hyTzBFYU9nU2hSMEN1R1lDT0dMT3VEN2dPTmlnV2VJZ2FIZEhlS1gzSU1FUGdVQUh5YWZGOWN5V3RtQVZ4NlNLZmR6ZlJTOGpXNzJ5QzVDaDlOdnk2VEZvbXBmQ1VGZFp3R1BCUlU2RkM3Qk1LZ0pQZWJid185X0Vxei1mMUVR?oc=5",
+       "source": "D‑Wave Quantum"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Quantum computer simulates full colour in particle collisions",
+     "summary": "Quantum Zeitgist headline reports a simulation of colour dynamics in particle collisions; no detail in the item, single source.",
+     "what": "Quantum hardware used for a particle-collision simulation.",
+     "why": "Early physics application.",
+     "next": "Paper details.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Quantum Zeitgeist"
+     ],
+     "evidence": [
+      {
+       "item_id": "075d6f37ec31b34d",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EUExXem5QQkNBZF9jc1puMEZUYTdJUXE2bDVGbGFFdWhqbG9WS1pGTXpPN2ZvTWtFeFhFdHdCWm8wYXpWNU9ScXlvZm45Zmh5Sl9vb0lSeXQ0Rld2eGRWczdBVGxZRF9tSGV4YkI1N0RjVXlxY094ME1FWQ?oc=5",
+       "source": "Quantum Zeitgeist"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Telecom quantum-dot photons entangled on a silicon chip across a deployed network",
+     "summary": "Preprint sends single telecom-wavelength quantum-dot photons through deployed fibre to a silicon photonic chip in another building. Single source (preprint).",
+     "what": "First combination of quantum-dot sources and silicon photonics over a deployed network.",
+     "why": "Works with existing fibre and mass-manufacturable chips.",
+     "next": "Peer review and scaling.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "silicon photonics"
+     ],
+     "evidence": [
+      {
+       "item_id": "42da6560546e45e6",
+       "url": "https://arxiv.org/abs/2612.31508",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Telecom C-band quantum dot gives reconfigurable four-photon entanglement",
+     "summary": "Preprint generates postselected four-photon entanglement from a C-band quantum dot and a 4x4 fibre splitter by changing only input polarisations. Single source (preprint).",
+     "what": "Multi-photon entanglement from one source.",
+     "why": "Photonic quantum technology building block.",
+     "next": "Peer review.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "telecom quantum dot"
+     ],
+     "evidence": [
+      {
+       "item_id": "aa594299a8253055",
+       "url": "https://arxiv.org/abs/2612.31499",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "IBM hardware benchmark of measurement-based vs measurement-free error correction",
+     "summary": "Preprint tests three-qubit repetition and nine-qubit Shor codes on IBM superconducting processors; for three-qubit codes measurement-based recovery gave higher aggregate population fidelity. Single source (preprint).",
+     "what": "Experimental comparison of two recovery approaches.",
+     "why": "Informs error-correction design on real hardware.",
+     "next": "Peer review.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "IBM"
+     ],
+     "evidence": [
+      {
+       "item_id": "653311517ccd8d39",
+       "url": "https://arxiv.org/abs/2612.31381",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "QTSS proposes preemptive time-sharing for shared quantum processors",
+     "summary": "Preprint presents a preemptive multitasking OS for QPUs, replacing job-level sharing where a job holds the processor until all shots finish. Single source (preprint).",
+     "what": "Operating-system approach to QPU scheduling.",
+     "why": "Raises utilisation of scarce cloud QPUs.",
+     "next": "Implementation results.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "QTSS"
+     ],
+     "evidence": [
+      {
+       "item_id": "6bb5a8937b73ef72",
+       "url": "https://arxiv.org/abs/2612.31901",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum algorithm targets radiative opacities of hot dense plasmas",
+     "summary": "Preprint proposes a quantum algorithm for opacities, citing unresolved iron and oxygen discrepancies at Sandia's Z facility. Single source (preprint).",
+     "what": "New algorithm for high-energy-density physics.",
+     "why": "Possible quantum use case for fusion and solar modelling.",
+     "next": "Resource estimates.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Sandia Z facility"
+     ],
+     "evidence": [
+      {
+       "item_id": "d3fa5781193f28c0",
+       "url": "https://arxiv.org/abs/2612.31491",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Finite-size analysis of decoded quantum interferometry published",
+     "summary": "Preprint derives analytical bounds on DQI performance for finite optimal-polynomial-intersection instances. Single source (preprint).",
+     "what": "Finite-size DQI bounds.",
+     "why": "Tests the claimed advantage beyond asymptotics.",
+     "next": "Further DQI work.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "DQI"
+     ],
+     "evidence": [
+      {
+       "item_id": "ea6899281cae119f",
+       "url": "https://arxiv.org/abs/2612.31481",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": {
+      "id": "dqi-preprints",
+      "title": "Decoded quantum interferometry preprints",
+      "before": "22 Dec: finite-size DQI analysis listed",
+      "today": "Same preprint resurfaces",
+      "next": "More DQI papers"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Tensor networks reproduce IBM's 74-qubit prethermal Ising dynamics for longer times",
+     "summary": "Preprint uses gPEPS and TDVP matrix-product states to simulate dynamics reported for up to 74 heavy-hex qubits, over longer times than the hardware. Single source (preprint).",
+     "what": "Classical simulation of a claimed beyond-classical regime.",
+     "why": "Challenges hardware advantage claims.",
+     "next": "Response from the hardware teams.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "IBM"
+     ],
+     "evidence": [
+      {
+       "item_id": "5a0c1ca07a8d1694",
+       "url": "https://arxiv.org/abs/2612.31620",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-tM7q7vE0rxo",
+   "url": "https://www.youtube.com/watch?v=tM7q7vE0rxo",
+   "channel": "IBM Research",
+   "title": "Simulating quantum materials with quantum computers and supercomputers",
+   "transcript_state": "available",
+   "micro_topic": "quantum-computing.applications",
+   "points": [
+    "Episode covers simulating quantum materials with quantum computers combined with supercomputers",
+    "Material equations scale exponentially with electron number, so classical methods rely on approximations",
+    "IBM Quantum System Two in Chicago is connected to the Delta II supercomputer",
+    "Guests: Andre Schleife (UIUC) and Hanhee Paik (IBM); Illinois is building an ecosystem for this research"
+   ]
+  },
+  {
+   "item_id": "yt-Pv1J7eaj8ho",
+   "url": "https://www.youtube.com/watch?v=Pv1J7eaj8ho",
+   "channel": "Sabine Hossenfelder",
+   "title": "Physicists Break The Most Famous Rule Of Quantum Physics",
+   "transcript_state": "unavailable",
+   "micro_topic": "quantum-computing.research",
+   "points": [
+    "A team of physicists claims to have beaten Heisenberg's uncertainty limit by 21%",
+    "Sabine asks whether this breaks quantum mechanics",
+    "Correction: the atoms' spin is measured about 2 million times a second, not 20 million"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "NIST's earlier post-quantum deadline and Chrome's 15 Mar 2027 date",
+  "D-Wave at CES 2027 (January)",
+  "MEXC cold-wallet quantum-safe move by March"
+ ]
+}
