@@ -1,0 +1,32 @@
+{
+ "id": "6ce7beb311a97c7a",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.37972",
+ "title": "Context-Demand-Aware Control for N-gram Transformers",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-24T05:00:00+00:00",
+ "fetched_at": "2026-12-24T06:36:29+00:00",
+ "summary": "arXiv:2612.37972v1 Announce Type: new Abstract: N-gram embeddings encode local context before attention, but using them only as input features leaves their potential to guide later computation unexplored. We introduce context-demand-aware control for N-gram Transformers, repurposing the N-gram branch as a token-level runtime control signal. A learned certainty score coordinates attention-output gating and embedding recall along depth with attention span and locality bias along the sequence. A shared predictive-reactive controller updates this score using layerwise attention statistics. At 1.3B parameters, the full model reduces held-out perplexity from 13.79 to 12.75 across three seeds, a 7.5% improvement at 3.1% training-time overhead, and it also lowers bits per byte on public WikiText-103. At 350M, the four actuators driven by learned constants keep 68% of the gain, reading per-token certainty adds 24%, and its refinement the remaining 8%. A context-removal probe links low certainty",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 22 Dec 2026]\nTitle:Context-Demand-Aware Control for N-gram Transformers\nView PDF HTML (experimental)\n            Abstract:N-gram embeddings encode local context before attention, but using them only as input features leaves their potential to guide later computation unexplored. We introduce context-demand-aware control for N-gram Transformers, repurposing the N-gram branch as a token-level runtime control signal. A learned certainty score coordinates attention-output gating and embedding recall along depth with attention span and locality bias along the sequence. A shared predictive-reactive controller updates this score using layerwise attention statistics. At 1.3B parameters, the full model reduces held-out perplexity from 13.79 to 12.75 across three seeds, a 7.5% improvement at 3.1% training-time overhead, and it also lowers bits per byte on public WikiText-103. At 350M, the four actuators driven by learned constants keep 68% of the gain, reading per-token certainty adds 24%, and its refinement the remaining 8%. A context-removal probe links low certainty to greater dependence on distant context, also under joint controls for frequency, local surprisal, difficulty, position, and document, and in a backbone trained without the controller. Matched-data comparisons and signal-replacement ablations further separate the control signal's contribution from the enriched input representation. Single-seed results at 2.8B and 3.93B support the observed ordering. At 1.3B, optional certainty-driven skipping yields a measured 10.7% speedup for a 0.16 PPL increase and keeps 90% of the downstream accuracy gain on five tasks. These results support using an existing N-gram branch to coordinate computation, within the evaluated N-gram architectures and language-modeling setting.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "483a51a4d194f347",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

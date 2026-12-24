@@ -1,0 +1,32 @@
+{
+ "id": "358e819e68861952",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.38268",
+ "title": "Edit-Path Cache Repair for Long-Context Editing",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-24T05:00:00+00:00",
+ "fetched_at": "2026-12-24T06:36:29+00:00",
+ "summary": "arXiv:2612.38268v1 Announce Type: new Abstract: Long-context inference reuses a prefetched key-value (KV) cache, yet the context is often edited after the cache is built. We study edited-cache repair, which updates the cache after an in-place edit so that generation matches full recomputation. Position repair realigns the reused states with their new positions, but they still encode the pre-edit prefix. We call this failure residual causal staleness. When the edited fact is consumed far downstream, generation returns the pre-edit answer. The staleness travels along an edit path from the entry right after the edit, through the states that consume the edited fact, to the question that reads them. We show that it enters a state through attention to the edited text and reaches generation through the attention paid to that state. We propose Edit-Path Cache Repair (EPCR), a training-free method that replays the entry and then the downstream windows that the edit reaches and generation reads,",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 23 Dec 2026]\nTitle:Edit-Path Cache Repair for Long-Context Editing\nView PDF HTML (experimental)\n            Abstract:Long-context inference reuses a prefetched key-value (KV) cache, yet the context is often edited after the cache is built. We study edited-cache repair, which updates the cache after an in-place edit so that generation matches full recomputation. Position repair realigns the reused states with their new positions, but they still encode the pre-edit prefix. We call this failure residual causal staleness. When the edited fact is consumed far downstream, generation returns the pre-edit answer. The staleness travels along an edit path from the entry right after the edit, through the states that consume the edited fact, to the question that reads them. We show that it enters a state through attention to the edited text and reaches generation through the attention paid to that state. We propose Edit-Path Cache Repair (EPCR), a training-free method that replays the entry and then the downstream windows that the edit reaches and generation reads, in causal order. On two public multi-hop editing benchmarks, EPCR outperforms position repair and selective recomputation for insertion, deletion, and replacement, averaging 94% agreement with full recomputation on MQuAKE. It holds at 31k tokens, is the only method strong for both near and far dependencies, and updates the cache 4.4-6.6x faster than full recomputation.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "a9f95afc2c1bbe99",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

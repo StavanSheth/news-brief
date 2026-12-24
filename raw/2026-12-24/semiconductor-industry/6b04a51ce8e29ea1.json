@@ -1,0 +1,26 @@
+{
+ "id": "6b04a51ce8e29ea1",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.38062",
+ "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-24T05:00:00+00:00",
+ "fetched_at": "2026-12-24T06:36:29+00:00",
+ "summary": "arXiv:2612.38062v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interaction logs offer a natural structure for both challenges. We introduce SMASH (Structured Memory from Agent Session Hypergraphs), layering intra-session execution hyperedges and cross-session dependency links directly above unmodified session logs without external embeddings. Within sessions, SMASH traces invocation hyperedges backward across compaction checkpoints to recover decision-relevant observations while distinguishing prior observations from concurrently issued tool calls. Across sessions, SMASH separates read-time disclosure from task-scoped write authorization, withholding unsupported conclusions and blocking writes linked to invalidated procedures regardless of tool-call order -- a guarantee mechanized in L",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 22 Dec 2026]\nTitle:SMASH: Structured Memory from Agent Session Hypergraphs\nView PDF HTML (experimental)\n            Abstract:Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interaction logs offer a natural structure for both challenges. We introduce SMASH (Structured Memory from Agent Session Hypergraphs), layering intra-session execution hyperedges and cross-session dependency links directly above unmodified session logs without external embeddings. Within sessions, SMASH traces invocation hyperedges backward across compaction checkpoints to recover decision-relevant observations while distinguishing prior observations from concurrently issued tool calls. Across sessions, SMASH separates read-time disclosure from task-scoped write authorization, withholding unsupported conclusions and blocking writes linked to invalidated procedures regardless of tool-call order -- a guarantee mechanized in Lean 4 under fixed dependencies and call attribution.\nWe evaluate both mechanisms separately across benchmarks and jointly in controlled simulations, as existing benchmarks rarely combine context compaction during tool execution with cross-session state changes. On simulated compacted code-localization sessions (Repo-Compacted-SWE), execution-hyperedge traversal raises localization F1 by 12.56 percentage points over a checkpointed dataflow graph (47.39% vs. 34.83%). In dependency enforcement, closure withholding raises MEME v1.1 accuracy from 50.73% with row-level storage to 88.45%, task-scoped guarding cuts unsafe writes from 25/48 under call-scoped guarding to 0/48 in controlled replanning with gold dependencies (11-14/48 under frozen automated extraction), and the coupled system reaches 91.7% conformance (88/96) with zero unsafe writes on simulated Diary-Compacted-Guard.\nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "89fd618eea463b29",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.memory",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

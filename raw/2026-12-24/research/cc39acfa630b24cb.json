@@ -1,0 +1,32 @@
+{
+ "id": "cc39acfa630b24cb",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.37856",
+ "title": "Generating Data for Evidence-Grounded Scientific Question Answering",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-24T05:00:00+00:00",
+ "fetched_at": "2026-12-24T06:36:29+00:00",
+ "summary": "arXiv:2612.37856v1 Announce Type: new Abstract: Large Language Models may generate plausible yet unsupported scientific answers when the available evidence is incomplete or insufficient. We introduce a data generation pipeline for evidence-grounded scientific QA. The pipeline generates scientific questions, retrieves supporting passages, assigns question-level groundability for questions, and samples structured reasoning traces and answers which are subsequently filtered through consistency-based selection. Applied to a European Portuguese (pt-PT) scientific corpus, the pipeline produced 17,921 instances spanning various scientific fields. We use the resulting dataset to fine-tune AMALIA, a 9B-parameter pt-PT language model, and evaluate it on a held-out set of 300 questions. Compared with the base model, the fine-tuned version substantially improves format correctness from 0.220 to 0.997, evidence support from 0.028 to 0.767, and limit recognition from 0.347 to 0.473. However, reasoni",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 22 Dec 2026]\nTitle:Generating Data for Evidence-Grounded Scientific Question Answering\nView PDF HTML (experimental)\n            Abstract:Large Language Models may generate plausible yet unsupported scientific answers when the available evidence is incomplete or insufficient. We introduce a data generation pipeline for evidence-grounded scientific QA. The pipeline generates scientific questions, retrieves supporting passages, assigns question-level groundability for questions, and samples structured reasoning traces and answers which are subsequently filtered through consistency-based selection. Applied to a European Portuguese (pt-PT) scientific corpus, the pipeline produced 17,921 instances spanning various scientific fields. We use the resulting dataset to fine-tune AMALIA, a 9B-parameter pt-PT language model, and evaluate it on a held-out set of 300 questions. Compared with the base model, the fine-tuned version substantially improves format correctness from 0.220 to 0.997, evidence support from 0.028 to 0.767, and limit recognition from 0.347 to 0.473. However, reasoning under partial evidence remains challenging, as the model produces the expected bounded answer for only 32.6% of partially groundable questions. These findings demonstrate that synthetic, document-grounded supervision can substantially improve structured and evidence-linked scientific QA in a relatively compact model, while also highlighting the need for better handling of incomplete evidence.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "dd5f84a0cf9fddd7",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

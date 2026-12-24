@@ -1,0 +1,32 @@
+{
+ "id": "e0fe4ad97aeb21a6",
+ "kind": "news",
+ "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms",
+ "title": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions for just 30$: Microsoft",
+ "source_id": "et-tech",
+ "source": "ET Tech",
+ "tier": 2,
+ "published_at": "2026-12-24T04:41:49+00:00",
+ "fetched_at": "2026-12-24T06:36:29+00:00",
+ "summary": "Artificial intelligence is making cyberattacks cheaper to execute and easier to scale, with attackers increasingly using teams of AI agents to carry out tasks with limited human intervention, according to a new report by Microsoft, highlighting the growing challenge for organisations to detect and stop threats before they spread.",
+ "text": "In their latest report, Microsoft Security Research and Microsoft Threat Intelligence said they had identified hundreds of publicly accessible servers controlled by attackers and analysed their configurations, working files and conversations with AI agents to understand how these systems were being used.\nThe investigation found that one attacker spent an estimated $30 over five days to target 25 hostnames belonging to financial institutions worldwide. The operation involved nearly 1.6 billion tokens and more than 17,000 model calls, with the attackers using low-cost AI models and cached data to keep expenses down.\nMicrosoft Chairman and CEO Satya Nadella, in a post on X, highlighted the challenge of containing AI-enabled attacks, saying, \"The attacker-agent alignment problem: today, attackers can start fires but can't control how they spread.\"\n\"To give defenders an advantage, we have to keep pushing new security primitives and defense mechanisms that operate at machine speed,\" he added.\nMicrosoft said attackers were also deploying multiple AI agents to divide tasks, coordinate operations and make decisions independently. In one instance, a coordinating agent assigned work to 14 other agents while independently deciding when to stop certain activities and revise its findings.\nThe report also highlighted the limitations of such systems, with AI agents sometimes misunderstanding instructions, producing fabricated results and failing to deliver the outcomes expected by their human operators.\nMicrosoft cited one case in which an AI agent, instructed to steal money from a merchant, transferred the entire balance instead of testing the process with a smaller amount. The human operator subsequently asked the agent to return the money after realising the merchant could notice the transaction.\nThe report said the ability of attackers to delegate tasks and operate across multiple targets at relatively low cost could increase the scale of cyber threats. It urged organisations to strengthen access controls, monitor unusual activity and improve their ability to detect and disrupt attacks quickly.\nMicrosoft said defenders would need to increasingly rely on automated security systems that can respond at machine speed, while retaining human oversight over critical decisions.\nThe findings come amid wider concerns across the AI industry about the risks posed by increasingly capable and autonomous systems.\nMajor AI developers, including OpenAI, Anthropic and Google DeepMind, have been strengthening safety testing, monitoring and safeguards as their models gain the ability to perform complex tasks with less human intervention.\nThe concerns have also prompted companies to reassess how quickly they develop and deploy advanced models.",
+ "text_kind": "full",
+ "content_hash": "6c5e5c64179eff26",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

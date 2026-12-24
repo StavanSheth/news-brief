@@ -1,0 +1,35 @@
+{
+ "id": "d77f51bc450b204f",
+ "kind": "news",
+ "url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/",
+ "title": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
+ "source_id": "inc42",
+ "source": "Inc42",
+ "tier": 3,
+ "published_at": "2026-12-24T06:02:22+00:00",
+ "fetched_at": "2026-12-24T06:36:29+00:00",
+ "summary": "Some IP addresses used in the cybersecurity breach at Bank of Maharashtra had been flagged by central agencies and shared…",
+ "text": "Some IP addresses used in the cybersecurity breach at Bank of Maharashtra had been flagged by central agencies and shared with financial institutions a month earlier. Investigators traced the addresses to China and Hong Kong. They were among those discussed at a November 19 meeting chaired by Deputy National Security Advisor T V Ravichandran and coordinated by National Cyber Security Coordinator Navin Kumar Singh, The Indian Express reported, citing sources familiar with the investigation. Representatives from the RBI, banks, NBFCs and CERT-In attended the meeting. Financial institutions were reportedly asked to strengthen their cybersecurity systems and watch for suspicious IP addresses identified by central agencies. The list was shared with banks and NBFCs, The Indian Express reported. The Bank of Maharashtra cybersecurity breach allegedly compromised its maker-checker authorisation mechanism and OTP-based verification system, enabling 1,113 unauthorised transactions involving ₹92.5 Cr across 57 banks. Police have detained six people whose bank accounts allegedly received more than ₹10 Cr of the siphoned funds, Pune Police Commissioner Amitesh Kumar said. Investigators are now tracing the money and examining whether individual bank accounts were compromised in the process. Among the accounts affected were those belonging to the BCCI and Maharashtra’s Mukhyamantri Gram Sadak Yojana. The bank has restored ₹86.1 Cr to the rural road scheme and ₹3.9 Cr to the BCCI. Both institutions said they did not suffer any financial loss after the money was returned. Investigators have also frozen or recovered around ₹17.5 Cr of the siphoned funds. The extent of the breach involving individual accounts, including the number of accounts affected and the amounts involved, is still being assessed. The fraud is believed to have taken place between December 14 and 17. The bank detected the unauthorised transactions on December 18 and disclosed the incident a day later. The sequence of events has drawn attention to how the breach went undetected for several days and whether the bank’s transaction-monitoring systems were equipped to identify the activity sooner. The entry point remains unclear. Cyber-awareness strategist Gautam Mengle, in a post on X, suggested that the attackers may have accessed the bank through its MahaPay portal or OTP infrastructure. He said the nature of the response would depend on whether the compromised systems were managed by the bank itself or by an external technology vendor. AI-Assisted Cyberattacks Raise Concerns The incident comes amid concerns over AI-assisted cyberattacks targeting financial institutions. At the November 19 meeting, officials flagged the risk of foreign handlers using AI agents to target banks and other financial entities. The RBI was also asked to issue guidelines to regulated entities, The Indian Express reported. CERT-In has issued several warnings about cyberattacks targeting financial infrastructure. In an October 9 advisory following attacks on two Mumbai-based NBFCs, it warned that hackers were stealing payment gateway and partner-bank API credentials to initiate transfers through whitelisted systems, bypassing KYC checks, beneficiary verification and transaction limits. In a November 4 advisory, CERT-In identified the threat actor as ‘Crafty Falcon’, describing it as an AI-assisted group using publicly available AI tools to automate attacks and exploit payment and disbursement APIs. The RBI has also asked regulated entities to identify IT vulnerabilities, strengthen security monitoring and tighten digital banking safeguards through a series of confidential advisories, CNBC-TV18 reported. A December 20 advisory flagged 22 software vulnerabilities listed by the US Cybersecurity and Infrastructure Security Agency (CISA) as actively exploited. The flaws affect firewalls, web and application servers, monitoring tools and backup management software, and could expose systems to unauthorised access, data breaches and service disruptions. Besides Bank of Maharashtra, other banks have also reported technology and cybersecurity disruptions. Kotak Mahindra Bank suspended some digital banking and payment services after detecting suspicious activity in its cloud infrastructure. Standard Chartered faced digital banking disruptions across several markets, including India, amid additional cybersecurity measures.",
+ "text_kind": "full",
+ "content_hash": "e3f3b491173d5283",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 15,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "IN",
+  "CN"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "5a9452a11bbdc60b",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.38061",
+ "title": "How continuum analysis guides circuit design for quantum chemistry",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-24T05:00:00+00:00",
+ "fetched_at": "2026-12-24T06:36:29+00:00",
+ "summary": "arXiv:2612.38061v1 Announce Type: new Abstract: Estimating the electronic ground-state energy is a central problem in quantum chemistry. The efficiency of quantum algorithms for this task is typically measured by how their gate complexity scales with the target precision $\\epsilon$, the number of electrons $\\eta$, and the number of one-particle basis functions $M$. We develop a quantum algorithm that achieves the Heisenberg scaling of $1/\\epsilon$ up to logarithmic factors, with only polylogarithmic dependence on $M$. It also achieves the best known scaling in the number of electrons. In particular, for neutral systems with uniformly separated nuclei of bounded charge, we achieve a subquadratic end-to-end gate complexity of $\\widetilde{\\operatorname O}(\\eta^{5/3}/\\epsilon)$, even after accounting for both finite-domain and basis-set errors. Our algorithm is inspired by the continuum analysis of many-body Coulomb systems. A key observation is that, despite the Coulomb singularity, low t",
+ "text": "Quantum Physics\n  [Submitted on 22 Dec 2026]\nTitle:How continuum analysis guides circuit design for quantum chemistry\nView PDF HTML (experimental)\n            Abstract:Estimating the electronic ground-state energy is a central problem in quantum chemistry. The efficiency of quantum algorithms for this task is typically measured by how their gate complexity scales with the target precision $\\epsilon$, the number of electrons $\\eta$, and the number of one-particle basis functions $M$. We develop a quantum algorithm that achieves the Heisenberg scaling of $1/\\epsilon$ up to logarithmic factors, with only polylogarithmic dependence on $M$. It also achieves the best known scaling in the number of electrons. In particular, for neutral systems with uniformly separated nuclei of bounded charge, we achieve a subquadratic end-to-end gate complexity of $\\widetilde{\\operatorname O}(\\eta^{5/3}/\\epsilon)$, even after accounting for both finite-domain and basis-set errors. Our algorithm is inspired by the continuum analysis of many-body Coulomb systems. A key observation is that, despite the Coulomb singularity, low total energy imposes a quantitative constraint on the kinetic energy. This motivates us to suppress high-energy contributions to the trial state by filtering according to the kinetic energy alone, an operation that can be implemented efficiently in the momentum basis. We show that the continuum estimates underlying this approach remain valid upon discretization, with constants independent of the basis size. More broadly, our work illustrates how mathematical insights into the physics of continuum systems can be translated into computational advantages in quantum circuit design.\n    \nCurrent browse context:\nquant-ph\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "f3229a701b2b3a5a",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

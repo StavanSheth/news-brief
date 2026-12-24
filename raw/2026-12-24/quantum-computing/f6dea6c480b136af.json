@@ -1,0 +1,26 @@
+{
+ "id": "f6dea6c480b136af",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.37793",
+ "title": "Classical Versus Quantum Bitstring Selection for Sample-Based Krylov Diagonalization",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-24T05:00:00+00:00",
+ "fetched_at": "2026-12-24T06:36:29+00:00",
+ "summary": "arXiv:2612.37793v1 Announce Type: new Abstract: Sample-based Krylov quantum diagonalization (SKQD) uses quantum real-time evolution to identify computational basis states, onto which the Hamiltonian is then projected and diagonalized classically. While SKQD provably converges in polynomial time under assumptions on ground-state sparsity, initial-state overlap and the spectral gap, it remains unclear whether similar performance could not be achieved with a fully classical algorithm. To address this, we introduce the Bitstring-based Algorithm for Recursive Krylov Space Sampling (BARK), a simple graph-search algorithm building the subspace based on the connectivity structure of the Hamiltonian. It is physically motivated through imaginary-time evolution, which, unlike the real-time evolution in SKQD, explicitly drives towards the ground state. We show that BARK achieves lower median infidelities and a higher convergence rate and follows the optimal ordering of bitstrings more closely for ",
+ "text": "Quantum Physics\n  [Submitted on 22 Dec 2026]\nTitle:Classical Versus Quantum Bitstring Selection for Sample-Based Krylov Diagonalization\nView PDF HTML (experimental)\n            Abstract:Sample-based Krylov quantum diagonalization (SKQD) uses quantum real-time evolution to identify computational basis states, onto which the Hamiltonian is then projected and diagonalized classically. While SKQD provably converges in polynomial time under assumptions on ground-state sparsity, initial-state overlap and the spectral gap, it remains unclear whether similar performance could not be achieved with a fully classical algorithm. To address this, we introduce the Bitstring-based Algorithm for Recursive Krylov Space Sampling (BARK), a simple graph-search algorithm building the subspace based on the connectivity structure of the Hamiltonian. It is physically motivated through imaginary-time evolution, which, unlike the real-time evolution in SKQD, explicitly drives towards the ground state. We show that BARK achieves lower median infidelities and a higher convergence rate and follows the optimal ordering of bitstrings more closely for various Heisenberg Hamiltonians, while showing less dependence on the choice of the initial state. As a practical example, we include the 49-qubit Hamiltonian of Kirby et al. (arXiv:2603.03496) to show BARK outperforming SKQD. Overall, for the physically motivated Hamiltonians studied here, we find no benefit from SKQD's quantum time evolution, and recommend classical algorithms.\n    \nSubmission history\nFrom: Emil Otis Rosanowski [view email]\n[v1] Tue, 22 Dec 2026 19:00:05 UTC (239 KB)\nCurrent browse context:\nquant-ph\n    Change to browse by:\n    \n  \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "20107e928711b384",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

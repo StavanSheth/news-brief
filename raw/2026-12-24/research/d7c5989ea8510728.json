@@ -1,0 +1,32 @@
+{
+ "id": "d7c5989ea8510728",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.38080",
+ "title": "Multipartite entanglement generation with frozen language models. A spectral objective for quantum circuit search",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-24T05:00:00+00:00",
+ "fetched_at": "2026-12-24T06:36:29+00:00",
+ "summary": "arXiv:2612.38080v1 Announce Type: new Abstract: How strongly is each pair of qubits entangled with the rest of a register? For a pure state, the answer can vary from pair to pair even when every individual qubit is maximally mixed. We use this variation to guide circuit search. We weight each edge of a graph by the linear entropy of the corresponding two-qubit state and combine the graph's algebraic connectivity with the Meyer--Wallach measure. For pure states of at least three qubits, we prove that the normalized connectivity vanishes exactly for fully separable states and reaches one exactly for 2-uniform states. A frozen language model revises earlier circuits using feedback from a state-vector simulator. In two settings with 20 qubits, 35 gates and 45 proposals per run, all 80 retained circuits scored above 0.9. None of 100 simulated annealing runs reached 0.9 at the same evaluation budget. In 32 of the 80 circuits, all 190 two-qubit purities lay within $10^{-3}$ of their minimum o",
+ "text": "Quantum Physics\n  [Submitted on 23 Dec 2026]\nTitle:Multipartite entanglement generation with frozen language models. A spectral objective for quantum circuit search\nView PDF HTML (experimental)\n            Abstract:How strongly is each pair of qubits entangled with the rest of a register? For a pure state, the answer can vary from pair to pair even when every individual qubit is maximally mixed. We use this variation to guide circuit search. We weight each edge of a graph by the linear entropy of the corresponding two-qubit state and combine the graph's algebraic connectivity with the Meyer--Wallach measure. For pure states of at least three qubits, we prove that the normalized connectivity vanishes exactly for fully separable states and reaches one exactly for 2-uniform states. A frozen language model revises earlier circuits using feedback from a state-vector simulator. In two settings with 20 qubits, 35 gates and 45 proposals per run, all 80 retained circuits scored above 0.9. None of 100 simulated annealing runs reached 0.9 at the same evaluation budget. In 32 of the 80 circuits, all 190 two-qubit purities lay within $10^{-3}$ of their minimum of $1/4$. We also bound the error in estimating the score from randomized single-qubit measurements.\n    \nSubmission history\nFrom: Adriano Macarone-Palmieri [view email]\n[v1] Wed, 23 Dec 2026 00:20:13 UTC (67 KB)\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "876d8aab996c5db1",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
