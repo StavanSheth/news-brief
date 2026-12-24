@@ -1,0 +1,26 @@
+{
+ "id": "739c9574ed95a19d",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
+ "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-24T13:20:00+00:00",
+ "fetched_at": "2026-12-24T19:05:08+00:00",
+ "summary": "A developer trained a 155,472-parameter \"tsundere\" chatbot from scratch in native 4-bit and ported it to a Casio fx-9750GIII graphing calculator, where it spits out rude and condescending responses at roughly one token per second.",
+ "text": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator — chats at 1 token per second and has no manners, 155K-parameter model refuses to do math\nWho knew a calculator could be so rude?\nRunning a local chatbot on a laptop or desktop can be a surprisingly humble challenge, especially if your rig is lacking in the hardware department. But what happens when you embrace hardware constraints? A determined developer called Mingaycat just dropped USTM-1, a custom 155,472-parameter chatbot that's small enough to run on a Casio fx-9750GIII graphing calculator. It's not a full-fat LLM, and it uses a bratty \"tsundere\" personality to disguise its unintelligence, but it works.\nThe Ultra Small Tsundere Model v1 (USTM-1) was trained from scratch in native 4-bit precision (MXFP4) on an AMD Radeon 760M APU using 300 million tokens. It and its tokenizer take up just 98.25 KiB of flash and use approximately 67.8 KiB of RAM, gracefully matching the limitations of Casio fx-GIII series calculators. Limited to roughly one token per second, the bot's responses are very slow, and context resets every few messages as the software can only keep so many tokens in memory.\nLike the tiny chatbots some developers build for floppy disks and ancient Zilog CPUs, USTM-1 is mainly a proof-of-concept, not a real utility. The developer intentionally went for a conversational-yet-combative anime-inspired tsundere personality that avoids answering questions related to math, coding, or general knowledge, as it wasn't actually trained in any of those areas. If you ask the bot to complete a multiplication problem, for example, it'll respond with something pleasant like \"Why are you asking me?\" or \"Shut up!\"\nStill, USTM-1 may be a sign of things to come. Ultra-lightweight quantized models are becoming more and more capable, meaning that local LLMs on laptops, phones, and even $10 ESP32 microcontrollers could soon become the primary way that people interact with AI in casual settings. Cloud-based frontier models may always be the ideal option for difficult work, of course, but a local model that's fast and effective on inexpensive hardware could be fine for looking up information or answering day-to-day questions.\nIf you own a Casio fx-GIII series calculator and want to test USTM-1, just grab the app from the developer's GitHub, plug your calculator into your PC, and copy the project's TSUNCHAT.g1a runtime file to root. You can also test the chatbot on your PC if you don't have an appropriate calculator on hand.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.",
+ "text_kind": "full",
+ "content_hash": "ab2780008714f4fa",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

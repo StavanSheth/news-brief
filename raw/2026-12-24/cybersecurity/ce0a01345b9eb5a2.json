@@ -1,0 +1,32 @@
+{
+ "id": "ce0a01345b9eb5a2",
+ "kind": "news",
+ "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+ "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+ "source_id": "hackernews-sec",
+ "source": "The Hacker News",
+ "tier": 3,
+ "published_at": "2026-12-24T09:24:16+00:00",
+ "fetched_at": "2026-12-24T19:05:08+00:00",
+ "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+ "text": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\nThe three critical-severity security flaws are listed below -\n- CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.\n- CVE-2026-107105 (CVSS score: 9.2) - An authentication bypass vulnerability that could allow a remote attacker to send crafted data to the HX console to circumvent authorization controls and upload arbitrary files to the security content update directory with no restrictions.\n- CVE-2026-13403 (CVSS core: 10.0) - A Server-Side Request Forgery (SSRF) vulnerability that could allow an unauthenticated attacker to execute arbitrary commands on the Trellix HX Console.\n\"The vulnerabilities can be exploited without authentication,\" the Netherlands National Cyber Security Centre (NCSC-NL) said in an advisory. \"It is known from reliable sources that these vulnerabilities were exploited.\"\nAs of writing, all three vulnerabilities have been added to the European Union Known Exploited Vulnerabilities (KEV) catalog as of December 16, 2026 -\n- CVE-2026-107101 - EUVD-2026-155652\n- CVE-2026-107105 - EUVD-2026-155651\n- CVE-2026-13403 - EUVD-2026-155649\nTrellix, in its own advisory, said it has released updates to \"remediate a zero-day vulnerability\" for which it received reports of active exploitation from a \"small number of HX customers.\"\nThe vulnerability, it added, could allow an unauthenticated user to gain control of an internet-facing HX appliance. Zero-day exploitation was confirmed by Trellix on December 5, 2026.\nBesides urging customers to immediately apply the patches, the cybersecurity company is urging them to perform the following steps -\n- Disconnect HX-DMZ appliances from the network and apply the latest patch, HX-DMZ HF1.\n- Contact Trellix for indicators of compromise (IOCs) and check environments for signs of exploitation.\n- Rotate PKI keys and redeploy agents if any evidence of compromise is detected.\n- Limit direct internet access to the controller.\n- Restrict WebUI and SSH access to trusted IP address ranges.\n- Limit access to management port 3000.\n\"Whether a system is actually vulnerable to access from the internet depends on the network architecture and the configured firewall rules,\" NCSC-NL said. \"Shielding the management interface and the associated endpoints on a separate management network limits external accessibility and, consequently, exposure to exploitation.\"",
+ "text_kind": "full",
+ "content_hash": "d56a7b504527794b",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 14,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 9,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

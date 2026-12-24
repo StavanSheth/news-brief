@@ -1,0 +1,32 @@
+{
+ "id": "af18d1c017e4f059",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+ "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-24T13:02:50+00:00",
+ "fetched_at": "2026-12-24T19:05:08+00:00",
+ "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+ "text": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.\nThe company says that \"complex AI generated multi-step attacks are currently being developed and used,\" and it is \"aware of targeted exploitation of servers.\"\nThe software vendor received private reports from security intelligence groups and Anthropic about the flaws and has developed patches for the issues exploited in attacks.\nIn a security advisory on December 24, PaperCut is alerting customers that it will release versions 26.0.8 and 25.0.15 of PaperCut NG and MF on December 28 at 23:00 UTC to address vulnerabilities already being exploited.\n\"We are aware that attackers across the industry are using advanced AI techniques to reverse engineer patches, so it is important that customers stay up to date with releases in a timely manner,\" PaperCut says.\n\"The industry is finding that within 24 to 48 hours automated bots are reverse engineering and weaponizing fixes,\" the company added, explaining that the update heads-up is meant to ensure customers are prepared.\nPaperCut did not disclose technical details about the attacks and did not share identifiers for the flaws. However, it noted that this is the second wave of AI-assisted attacks targeting its customers in recent months.\nPaperCut said it’s also using AI to simulate attacks against its products and identify potential weaknesses before threat actors do.\nPatches scheduled for next week\nPaperCut has not yet disclosed the exact affected version ranges, but the security bulletin confirms that recently released versions 26.0.7 and 25.0.14 are affected.\nThe software vendor noted that the fixes cannot be backported to version 24 or earlier, so users who are still on earlier releases are advised to upgrade to a more recent branch as soon as possible.\nThe upcoming updates will be available through the ‘check for upgrades’ feature built into the product.\nAdditional details about the observed attack activity and the addressed flaws will be shared after the updates.\nPaperCut noted that it does not deliberately delay the release of the patches, as it’s currently researching and hardening the upcoming release.\nUntil fixes are available, PaperCut urges administrators to block all internet access to the servers, check for signs of compromise, and prepare to apply the updates immediately.\nThe vendor understands this may disrupt business during the holiday season, but still recommends taking PaperCut NG/MF servers offline.\nPotential indicators of compromise (IoCs) include rogue administrator accounts, unexpected privilege or configuration changes, unfamiliar plugin files, missing or tampered logs, unexplained service restarts, and suspicious outbound network connections.\nIf compromise is suspected, system administrators are advised to activate incident response procedures and completely wipe and rebuild application servers using clean backups.\nPaperCut Hive, Pocket, Mobility Print, and Print Deploy are not impacted by these attacks.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "c38cdd51eb460e26",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 13,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

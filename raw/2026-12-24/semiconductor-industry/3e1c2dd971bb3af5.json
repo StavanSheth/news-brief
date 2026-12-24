@@ -1,0 +1,32 @@
+{
+ "id": "3e1c2dd971bb3af5",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
+ "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-24T13:50:00+00:00",
+ "fetched_at": "2026-12-24T19:05:08+00:00",
+ "summary": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs.",
+ "text": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations — pending AI-assisted GCC patches fix four missed optimizations\nAI assistant found ‘four missed or harmful optimizations when tuning for AMD family 15h’ says open source developer.\nAn open source developer has revealed patches for the GCC compiler that can provide a very healthy processing performance boost for those still using AMD’s decade+ old Bulldozer family CPUs. Laurent Wandrebeck posted his findings on the GCC mailing list, and his tests showed Bulldozer family CPUs with up to 6.5X performance uplifts compared to unpatched compiler results. An AI assistant helped unearth these optimizations.\nWandrebeck’s series of pending GCC patches fixes “four missed or harmful optimizations when tuning for AMD family 15h.” The four patches, CPU family version tuning, changes, and results are tabulated below in full from the source material:\nFor reference, Bulldozer (2011) is bdver1, Piledriver (2012) is bdver2, Steamroller (2014) is bdver3, and Excavator (2015) is bdver4. Thus, Wandrebeck’s GCC patches mostly provide their performance boosts for Piledriver and Excavator chips. The open-source dev was looking specifically for optimizations for these old AMD chips as they still provide the processing power in his home lab.\nWe don’t know what AI assistant Wandrebeck used for these optimizations. However, it is another example of how well these assistants can sift through oodles of code and pick out abnormalities, iron out wrinkles, and even provide remarkable optimizations – as in this case. So, if you still cling to an AMD Bulldozer family PC, especially a Piledriver or Excavator system, it may get fresh legs in modern apps in the coming months.\nAMD’s Bulldozer family CPUs debuted in the early 2010s and existed in the difficult period for Red Team processors between the Phenom II and Ryzen eras. Actually, some would say they were at the heart of AMD’s difficulties. The processor family debuted a controversial module-based architecture and strong multithreaded performance, but unfortunately single-threaded performance was disappointing compared to rival Intel chips of the era. Also, AMD’s solution was quite power hungry.\nPhoronix might do its own range of before/after tests with these GCC patches. Such an exercise should provide a bigger picture beyond these targeted microbenchmarks, to see how far-ranging the GCC optimizations are in practice. If you are interested, you should keep an eye out to see if the fixes get applied to GCC 17.1 in Spring 2027.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nMark Tyson is a news editor at Tom's Hardware. He enjoys covering the full breadth of PC tech; from business and semiconductor design to products approaching the edge of reason.\n- daworstplaya Just goes to show good design and architecture can be severly hampered by poor coding in compilers and drivers due to human error. I wonder how this would've change the game in the early 2010s if the bulldozer FX series CPUs had better written compilers.Reply",
+ "text_kind": "full",
+ "content_hash": "042b89e4ab63b3b3",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.cpus",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "c4b180a9ce7b52ef",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests",
+ "title": "Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-24T11:30:00+00:00",
+ "fetched_at": "2026-12-24T19:05:08+00:00",
+ "summary": "NoModem repurposes an ESP32-S3's Wi-Fi radio as a software-defined 4G LTE radio with nothing more than a SoftSIM file. It successfully connected 24 of 24 times in tests, though the developer warns that transmitting on licensed spectrum outside a lab is illegal.",
+ "text": "Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio — no modem or SIM card needed, passes 24 of 24 lab tests\nA GitHub project that's sure to inspire IoT brands.\nA new open-source project called NoModem turns a sub-$10 ESP32-S3 Wi-Fi board into a software-defined 4G LTE radio. The project, developed by Jonathan Muller, requires nothing more than the ESP32 board and SoftSIM, a profile file that stands in for a SIM. In a round of 24 tests, an ESP32-S3 running NoModem successfully connected to a lab cell, signed into the LTE network, received an IP address, and exchanged DNS, UDP, and TCP traffic without failure. However, enthusiasts shouldn't use NoModem to transmit data outside of lab environments, as public transmission without an LTE operator's permission is illegal in most countries. NoModem disables transmission by default to curb accidental or malicious transmission.\nThe tech behind NoModem is clever, to say the least. It tunes the ESP32-S3's 2.4 GHz Wi-Fi and Bluetooth radio to the 4G LTE range, which occupies spectrum between 1.8 and 2.7 GHz. This, on its own, is enough to achieve a short connection, but custom signal processing and protocols built for the ESP32-S3 (using some parts of srsRAN, an open-source 4G software radio suite) and paired with a SoftSIM file turn the ESP32-S3 into a working ESP-IDF network interface.\nNoModem does face plenty of limitations. It can only maintain a link for about a minute (or 20 uplink packets) before it needs to reconnect, meaning that packet loss is inevitable. Plus, packet size is minuscule, with a maximum transmission unit of 80 bytes. But the project is still impressive, and it serves as an interesting proof of concept, particularly for IoT manufacturers that are searching for low-cost cellular connectivity options in future products. A cheap ESP32 board optimized for software-defined 4G LTE could take the concept of NoModem to a new level.\nAll ESP32-S3 boards with 4MB of flash or more \"should be\" compatible with NoModem, though models with USB connectivity make the setup process a lot easier. Boards that have an antenna connector and a compatible wide-band antenna will hear more cells than a board that only uses its built-in antenna, and walls or other obstructions can reduce signal integrity. NoModem's 'lock' command can take away some of the guesswork when positioning an ESP32-S3 indoors by providing second-by-second signal readouts.\nESP32 has become the darling of project-minded tech geeks in recent years thanks to its low price and flexible capabilities. It frequently appears in Home Assistant builds and unusual lightweight LLM experiments, among other things. The cheapest ESP32 boards cost as little as $4, though the ESP32-S3 specified in the NoModem project currently occupies a price range from roughly $8 to $30, depending on the manufacturer and retailer. The $5 price tag mentioned in the NoModem GitHub may have been accurate in the past, but it's only accurate today if you buy a bundle of three boards.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\n- Dav_Daddy Wow! I had heard that 4G was insecure but I had no idea some random piece of hardware could just connect to the network, get assigned an IP address and start sending packets with no type of handshake, check, or validation of some sort?\nNo wonder Stingrays work so well. Reply\n- bill001g Dav_Daddy said:Wow! I had heard that 4G was insecure but I had no idea some random piece of hardware could just connect to the network, get assigned an IP address and start sending packets with no type of handshake, check, or validation of some sort?\nNo wonder Stingrays work so well.They connected to a test tower in their lab. They likely are omitting very important things like encryption of the data that is required to connect to a real tower but take way to much cpu. Reply",
+ "text_kind": "full",
+ "content_hash": "12f6808542dc84e0",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
