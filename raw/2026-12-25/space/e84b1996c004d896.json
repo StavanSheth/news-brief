@@ -1,0 +1,26 @@
+{
+ "id": "e84b1996c004d896",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.39826",
+ "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-25T05:00:00+00:00",
+ "fetched_at": "2026-12-25T06:49:17+00:00",
+ "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states requiring recomputation, while compatible pairs reuse cached evaluations at shared absolute timestamps. Under consistent deterministic prediction, propagation, sampling, and refinement, DAIM produces the same opportunities as full recomputation within the discrete geometric model. Experiments using AIS-based orbital replay show that the batch observation-opportunity generator (DAIM-G) reduces runtime by 86.03\\%--97.78\\% relative to two adapted interpolation methods. With matched preprocessing, the complete DAIM pipeline reduces update runtime by 4.07\\% ",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 13 Nov 2026]\nTitle:Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels\nView PDF HTML (experimental)\n            Abstract:Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states requiring recomputation, while compatible pairs reuse cached evaluations at shared absolute timestamps. Under consistent deterministic prediction, propagation, sampling, and refinement, DAIM produces the same opportunities as full recomputation within the discrete geometric model. Experiments using AIS-based orbital replay show that the batch observation-opportunity generator (DAIM-G) reduces runtime by 86.03\\%--97.78\\% relative to two adapted interpolation methods. With matched preprocessing, the complete DAIM pipeline reduces update runtime by 4.07\\% while maintaining identical candidate opportunities.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "528a0331f93376f2",
+ "classification": [
+  {
+   "domain": "space",
+   "micro_topic": "space.satellites",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

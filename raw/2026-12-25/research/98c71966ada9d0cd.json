@@ -1,0 +1,32 @@
+{
+ "id": "98c71966ada9d0cd",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.40045",
+ "title": "Decoembedder: Simultaneous QUBO Decomposition and Minor-Embedding for Quantum Annealers",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-25T05:00:00+00:00",
+ "fetched_at": "2026-12-25T06:49:17+00:00",
+ "summary": "arXiv:2612.40045v1 Announce Type: new Abstract: The limited connectivity of quantum annealers restricts the size of QUBO problems that can be directly embedded into current hardware. We propose Decoembedder, a methodology that jointly performs QUBO decomposition and minor-embedding to generate high-quality warm starts for larger instances. Decoembedder combines a variable-selection strategy that promotes the retention of coefficient mass within blocks with an incremental embedding procedure that adapts block sizes to hardware connectivity. We derive upper bounds on the expected optimality gap of the resulting warm starts, distinguishing subproblem solution errors from decomposition errors. We further introduce a centered formulation that halves the contribution of cut interactions to the error bound without additional embedding requirements. Experiments on 150 QUBO instances using a D-Wave Advantage2 quantum annealer show that Decoembedder embeds larger subproblems, preserves a greater",
+ "text": "Quantum Physics\n  [Submitted on 23 Dec 2026]\nTitle:Decoembedder: Simultaneous QUBO Decomposition and Minor-Embedding for Quantum Annealers\nView PDF HTML (experimental)\n            Abstract:The limited connectivity of quantum annealers restricts the size of QUBO problems that can be directly embedded into current hardware. We propose Decoembedder, a methodology that jointly performs QUBO decomposition and minor-embedding to generate high-quality warm starts for larger instances. Decoembedder combines a variable-selection strategy that promotes the retention of coefficient mass within blocks with an incremental embedding procedure that adapts block sizes to hardware connectivity. We derive upper bounds on the expected optimality gap of the resulting warm starts, distinguishing subproblem solution errors from decomposition errors. We further introduce a centered formulation that halves the contribution of cut interactions to the error bound without additional embedding requirements. Experiments on 150 QUBO instances using a D-Wave Advantage2 quantum annealer show that Decoembedder embeds larger subproblems, preserves a greater fraction of the original objective's coefficient mass within them, and produces lower-energy warm starts than a baseline decomposition method. The centered formulation generally improves warm-start quality across both benchmark families and decomposition methods.\n    \nCurrent browse context:\nquant-ph\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "7be401ed9ae6da68",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

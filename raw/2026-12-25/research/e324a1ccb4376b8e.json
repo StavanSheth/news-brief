@@ -1,0 +1,32 @@
+{
+ "id": "e324a1ccb4376b8e",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.39794",
+ "title": "Super-resolution estimation of energy differences within and between Hamiltonians",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-25T05:00:00+00:00",
+ "fetched_at": "2026-12-25T06:49:17+00:00",
+ "summary": "arXiv:2612.39794v1 Announce Type: new Abstract: Calculating the energy spectra of quantum-mechanical Hamiltonians is a promising application of quantum computers. Algorithmic shadow spectroscopy aims to achieve this by extracting energy differences from a large collection of time-evolved observables measured via classical shadows. In this work, we significantly improve upon the post-processing of algorithmic shadow spectroscopy by integrating it with super-resolution methods MUSIC and ESPRIT. For maximum evolution time $T$, these methods can achieve the Cram\\'{e}r--Rao bound scaling $\\propto T^{-1.5}$, compared with the original $\\propto T^{-1}$ scaling. As an application, we directly estimate ground-state energy differences $E_{0}-F_{0}$ between distinct Hamiltonians by generalizing the original setting. This is done by time-evolving a block-diagonal Hamiltonian which embeds the two target Hamiltonians. We benchmark this direct approach against estimating $E_{0}-F_{0}$ via estimation ",
+ "text": "Quantum Physics\n  [Submitted on 23 Dec 2026]\nTitle:Super-resolution estimation of energy differences within and between Hamiltonians\nView PDF HTML (experimental)\n            Abstract:Calculating the energy spectra of quantum-mechanical Hamiltonians is a promising application of quantum computers.\nAlgorithmic shadow spectroscopy aims to achieve this by extracting energy differences from a large collection of time-evolved observables measured via classical shadows.\nIn this work, we significantly improve upon the post-processing of algorithmic\nshadow spectroscopy by integrating it with super-resolution methods\nMUSIC and ESPRIT. For maximum evolution time $T$, these methods can achieve the Cramér--Rao bound scaling $\\propto T^{-1.5}$, compared with the original $\\propto T^{-1}$ scaling.\nAs an application, we directly estimate ground-state energy differences $E_{0}-F_{0}$ between distinct Hamiltonians by generalizing the original setting.\nThis is done by time-evolving a block-diagonal Hamiltonian which embeds the two target Hamiltonians. We benchmark this direct approach against estimating $E_{0}-F_{0}$ via estimation of $E_{0}$ and $F_{0}$ independently. When preparing exact ground states, we find that direct estimation can reduce $T$ by up to a factor of $2^{2/3}$ at the same shot count per time step as indirect estimation, or alternatively the total shot count can be reduced by up to a factor of $4$ for the same $T$. We find that these improvements decay with the overlap of the ground states $\\left|\\langle E_{0}| F_{0}\\rangle\\right|$.\nLastly, when preparing initial states supported over many energy eigenstates, we identify a practical barrier to advantage with direct estimation.\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "d61d7c707374f3c9",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

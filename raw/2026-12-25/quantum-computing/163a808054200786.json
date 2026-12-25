@@ -1,0 +1,32 @@
+{
+ "id": "163a808054200786",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.39799",
+ "title": "Tailoring polynomial filters for ground-state energy estimation guided by Riemannian geometry",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-25T05:00:00+00:00",
+ "fetched_at": "2026-12-25T06:49:17+00:00",
+ "summary": "arXiv:2612.39799v1 Announce Type: new Abstract: Constructing polynomial eigenvalue filters of Hamiltonians offers a versatile approach to quantum algorithm design with a wide range of applications to computational tasks. In this work, we propose a method for tailoring polynomial filters based on geodesic gradient descent, i.e., gradient descent on a Riemannian manifold, with a particular focus on ground-state energy estimation. The key idea of our approach builds on a connection between geodesic gradient descent on the special unitary group and polynomial filter synthesis: the choice of step sizes in geodesic gradient descent determines the coefficients of the corresponding polynomial. To exploit this connection, we derive analytical expressions for the one-step optimal line search (OLS) in geodesic gradient descent. We then develop two strategies for polynomial filter synthesis based on these expressions. The first is greedy OLS (GOLS), which applies the OLS at each step. The second i",
+ "text": "Quantum Physics\n  [Submitted on 23 Dec 2026]\nTitle:Tailoring polynomial filters for ground-state energy estimation guided by Riemannian geometry\nView PDF\n            Abstract:Constructing polynomial eigenvalue filters of Hamiltonians offers a versatile approach to quantum algorithm design with a wide range of applications to computational tasks. In this work, we propose a method for tailoring polynomial filters based on geodesic gradient descent, i.e., gradient descent on a Riemannian manifold, with a particular focus on ground-state energy estimation. The key idea of our approach builds on a connection between geodesic gradient descent on the special unitary group and polynomial filter synthesis: the choice of step sizes in geodesic gradient descent determines the coefficients of the corresponding polynomial. To exploit this connection, we derive analytical expressions for the one-step optimal line search (OLS) in geodesic gradient descent. We then develop two strategies for polynomial filter synthesis based on these expressions. The first is greedy OLS (GOLS), which applies the OLS at each step. The second is root-adapted greedy OLS (RAGOLS), a heuristic that adaptively updates the roots of the filter polynomial using the OLS in pursuit of global optimality. We numerically demonstrate that, in the presence of measurement shot noise, RAGOLS can outperform the Krylov subspace method at the same cost of quantum circuit executions. Moreover, through matrix product state simulations of the XXZ model on an $8\\times 8$ square lattice, we investigate the usefulness of OLS for larger system sizes. These results highlight the potential of geodesic gradient descent as a foundation for constructing polynomial energy filters.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "353eb7b75a62ae7c",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

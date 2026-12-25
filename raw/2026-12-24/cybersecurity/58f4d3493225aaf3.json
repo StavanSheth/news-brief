@@ -1,0 +1,34 @@
+{
+ "id": "58f4d3493225aaf3",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+ "title": "Singapore healthcare data breach impacts 1.1 million people",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-24T20:35:45+00:00",
+ "fetched_at": "2026-12-25T06:49:17+00:00",
+ "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+ "text": "Singapore’s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country’s health minister indicating that threat actors may have used AI tools in the attack.\nNHG Health is a public healthcare group serving central and northern Singapore, operating hospitals, clinics, and other healthcare facilities.\nIn a joint statement issued Thursday, NHG Health and Synapxe, Singapore’s public healthcare IT provider, said the breach was discovered on December 22 during a check for cybersecurity threats.\nAfter detecting unusual access, the IT team analyzed historical logs and found that threat actors had breached NHG Health’s customer relationship management (CRM) system on three occasions in August and September 2026.\nThe attackers gained access through a feedback survey application used to manage interactions with patients and residents.\nThe investigation indicates that the attack involved an application weakness associated and the misuse of a session key, making it harder to distinguish the attackers’ activity from legitimate system access.\nFollowing the discovery of the breach, NHG Health and Synapxe disabled the affected account and took customer experience surveys offline.\nThe personal information exposed in the breach includes:\n- Names\n- Contact information\n- National Registration Identity Card (NRIC) numbers\n- Ages\n- Administrative codes for chronic diseases\nThe organizations stressed that the affected CRM system is hosted in an external cloud environment that is isolated from systems containing patient medical records and financial information, which were not exposed in the breach.\nIn a Facebook post, Singapore Health Minister Ong Ye Kung said that investigators had found no evidence that data was modified or exfiltrated, and that no ransom demands had been received.\n“This suggests that it may have been yet another opportunistic attack using AI tools to exploit vulnerabilities,” said Ong.\nThe minister said that vendors involved with the application include NTT, Avanade, Microsoft, Sitecore, and Vercel, but did not identify which vendor’s software contained the suspected vulnerability.\nNo further breaches have been detected after a security update was installed in October.\nOng warned that AI-powered cyberattacks are making healthcare and other public service systems increasingly vulnerable, prompting Singapore’s Ministry of Health to increase the frequency of security updates and begin using AI to conduct penetration tests.\n“A cyber wall that takes many parties to build over months can be breached by a lone attacker equipped with a widely accessible but powerful AI tool,” said Ong.\nThe disclosure comes amid a growing wave of AI-powered cyberattacks targeting corporations and government agencies worldwide.\nRecent cyberattacks linked to offensive AI frameworks include the DEUTZ software supply-chain attack, a breach at the U.S. Department of Justice, and a campaign targeting semiconductor manufacturers, federal agencies, and media organizations.\nWhile many recent attacks have involved the ARTEX offensive AI framework, Singaporean authorities have not disclosed whether any specific AI tools were used in the NHG Health breach.\nThe incident has been reported to Singapore’s Cyber Security Agency, Personal Data Protection Commission, and police.\nNHG Health is warning patients to be on the lookout for potential identity fraud and phishing attacks.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "af180c5e8fa3c920",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 15,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "SG"
+ ]
+}
