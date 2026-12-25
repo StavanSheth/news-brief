@@ -1,0 +1,26 @@
+{
+ "id": "229f9fc938332d05",
+ "kind": "news",
+ "url": "https://www.tomdco.com/projects/chronos",
+ "title": "Chronos – Can you tell when a video was recorded from the hum in the room?",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-25T18:00:57+00:00",
+ "fetched_at": "2026-12-25T18:55:08+00:00",
+ "summary": "Article URL: https://www.tomdco.com/projects/chronos Comments URL: https://news.ycombinator.com/item?id=51052040 Points: 9 # Comments: 0",
+ "text": "2026 ⬩ Design & build ⬩ small project\nChronos\nCan you tell when a video was recorded from the hum in the room? I built a local tool that checks the sound and the flicker of electric lights against years of power grid records.\nContext\nThe recording I kept coming back to was a few minutes of people talking in an English pub. I wanted to know if a phone sitting in a room that noisy could still pick up enough electrical hum to tell me when it was there.\nIf the British grid ran at exactly 50 Hz all day, every minute would look the same. In practice the frequency drifts slightly as demand and supply change. A microphone can catch those changes in the hum of a motor. A camera can pick them up in the flicker of a light.\nWhat I did\nI built Chronos to follow those small changes through a recording and look for the same pattern in historical grid measurements. You can drop in a file, choose a stretch without cuts and see how closely the two curves line up. The search runs on your computer without using the file’s creation date.\nI took 90 seconds of camera footage and stripped out the audio. For most of the clip you’re looking at an orange wall and a stool. A person walks past about a minute in. From the light alone, Chronos put the start at 8 May 2019 at 18:05:05 UTC, about 15 seconds later than the time in the filename.\nI cut Toby Cottrell’s pub recording in two. I ran each piece separately without telling Chronos where the cut was. It placed the first at 12:48:53 UTC and the second at 12:51:53 UTC on 12 March 2018. I’d cut the file exactly three minutes in.\nOutcome\nThe date agrees with Toby’s record. The two pieces agree with each other, too. I still can’t verify the exact second he pressed record.\nLength made a big difference. On 88 research recordings with electrical hum, 31 landed within five seconds using a minute of audio. With two minutes that rose to 73 out of 88. Mixing in crowd noise at equal volume brought it down to 55.\nThe hardest part was deciding when to leave the answer blank. Across 33 ordinary public iPhone videos, Chronos withheld every timestamp. That’s the limit I’d want to know about before trying it on a clip from my camera roll.\n- Tools\n  PythonC++MetalNumPySciPyFFmpegPyTorchJavaScript\n- Skills\n  Signal ProcessingComputer VisionTime Series AnalysisGPU ProgrammingExperiment DesignData VisualizationUI Design",
+ "text_kind": "full",
+ "content_hash": "7124d4701eabdabf",
+ "classification": [
+  {
+   "domain": "energy",
+   "micro_topic": "energy.grids",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

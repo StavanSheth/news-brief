@@ -1,0 +1,26 @@
+{
+ "id": "454c5edaf324d687",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1116500/",
+ "title": "Anacron backdoor discovered in Debian",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-25T17:18:31+00:00",
+ "fetched_at": "2026-12-25T18:55:08+00:00",
+ "summary": "Charlie Schaezlein reported a backdoor in anacron in Debian packages, affecting versions 2.3-46 through 2.3-53, that was added in December 2025 as a bug fix . His announcement contains details on the backdoor and a Python script to check if anacron is vulnerable. There is an updated package for Ubuntu , but no Debian Security Advisory (DSA) or updated package for Debian as of yet.",
+ "text": "Anacron backdoor discovered in Debian\nCharlie Schaezlein reported a backdoor in anacron in Debian packages, affecting versions 2.3-46 through 2.3-53, that was added in December 2025 as a bug fix. His announcement contains details on the backdoor and a Python script to check if anacron is vulnerable.\nThere is an updated package for Ubuntu, but no Debian Security Advisory (DSA) or updated package for Debian as of yet.",
+ "text_kind": "full",
+ "content_hash": "cf000b1d6f6d2d77",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.malware",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
