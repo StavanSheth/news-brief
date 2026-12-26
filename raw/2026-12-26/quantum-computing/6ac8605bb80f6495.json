@@ -1,0 +1,32 @@
+{
+ "id": "6ac8605bb80f6495",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
+ "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-26T10:30:00+00:00",
+ "fetched_at": "2026-12-26T17:47:35+00:00",
+ "summary": "Holiday card with 21 LED blinkenlights powers up with only NFC scanning — complete with customized digital message",
+ "text": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC — complete with a hidden Android easter egg and custom web message\nLook, ma, no battery!\n'Tis the season for festivities, and its greetings are in many forms all around us — including in custom-themed electronics. Wilson Harper, an electrical engineering guru, had the bright idea of gifting holiday-themed NFC cards with LED decorations and a personalized digital message to family and friends. Cards with blinking lights are a dime a dozen, yes, but few have 21 lights that shine with the power of the NFC magnetic scanning alone, containing no battery whatsoever.\nOnce you grab your phone and use its NFC scanner, the microcontroller on Harper's card comes to life and starts blinking its array of 21 LEDs in one of three patterns. As an additional cute touch, the yellow star atop the silk-screen has its own separate patterns. That's not all, though — your phone will also find a link to a website with a personalized message, for the full experience.\nHarper made these cards to offer his family and friends, and they're inexpensive designs based on his extant NFC-powered LED business card project. He came up with the original idea when he was looking into similar cards and found them either too basic in terms of electronics or too expensive and cumbersome. The engineer realized there are chips available that can harvest the energy from the NFC scanning and power other components for a short duration.\nThe cards use an ATtiny816 microcontroller as the brains of the operation, alongside an NXP NTAG I2C Plus NFC transponder. Interestingly, Harper spent a while with the antenna design, as none of his software toolkit could actually create the large, multi-lap loop he envisioned. That was fixed after the swift application of a Python script, and from there he moved to the LED control circuit, using the Charlieplexing tri-state-logic schema to avoid using a large number of wires.\nOn the software side, the website link is a simple affair: a custom domain name, a link-shortening service, and passing the greeting message directly in the URL using simple Base64 encoding so that it's still a surprise. Upon visiting Harper's website, a simple HTML+JavaScript page decodes the link and displays the message. Harper then had Claude make him a simple webpage that uses Chrome's Web NFC API, letting him program the cards directly in the browser.\nAndroid phones can seemingly power the card for 10 seconds or longer, after which a hidden easter-egg animation starts. The author said there's no such luck with iPhones, or at least the model he owns, as they only turn on NFC scanning long enough to read the link, but not fire up the lights.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nBruno Ferreira is a contributing writer for Tom's Hardware. He has decades of experience with PC hardware and assorted sundries, alongside a career as a developer. He's obsessed with detail and has a tendency to ramble on the topics he loves. When not doing that, he's usually playing games, or at live music shows and festivals.",
+ "text_kind": "full",
+ "content_hash": "facf695d708ddcc4",
+ "classification": [
+  {
+   "domain": "energy",
+   "micro_topic": "energy.batteries",
+   "score": 4,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

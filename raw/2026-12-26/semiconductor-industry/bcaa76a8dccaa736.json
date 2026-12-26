@@ -1,0 +1,32 @@
+{
+ "id": "bcaa76a8dccaa736",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+ "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-26T11:00:00+00:00",
+ "fetched_at": "2026-12-26T17:47:35+00:00",
+ "summary": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s SoC and built-in screen.",
+ "text": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB controller\nThis new firmware was designed to accelerate G-code previews on the built-in screen, but delivers so much more.\n3D printer users often benchmark their machines using 3DBenchy to check how fast and accurately they can output a cute little tugboat using a set of standard parameters. However, developers Damian Borkowski and Paweł Jarczak have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s processor and built-in screen. Doom 3 runs at an average of 30 FPS on the Snapmaker U1 3D printer using the duo’s Fluid U1 firmware.\nThis new firmware wasn’t exactly designed for classic PC gaming; rather, it is just a fun and surprising side effect of Jarczak’s and Borkowski’s optimization work on this 3D printer firmware. The duo set out to improve the printer’s interface and responsiveness, notes VideoCardz, which chatted to the devs about their project.\nCoaxing the Snapmaker U1’s SoC to make use of its Arm Mali-G52 GPU for interactive previews of G-code files on screen, with real-time visualization of the printing process, was basically mission complete. However, work on the new firmware also “completely transformed the touchscreen experience by introducing GPU acceleration, a range of performance optimizations, and many new features,” say the developers.\nKey features of the new Fluid U1 release include:\n- GPU-accelerated interface with smooth animations\n- Real-time 3D print visualization\n- G-code viewer\n- 2D and 3D bed mesh visualization\n- Themes and appearance customization\n- Improved error messages and translations\n- Support for 30 languages\n- Screen recording and screensavers\n- Plugin system with additional features and integrations\n- Games and emulators, including Doom 3, Quake III, and more\nThe Snapmaker U1’s display is a lower resolution than a contemporary Doom 3 (2004) PC display would have been, at just 480 x 320 pixels. That is probably a factor that helps the Mali GPU achieve a steady 30 FPS. But anyway, the screen built into the U1 is only 3.5 inches and has a max refresh rate of 45 Hz. In the demo video, the gaming experience looks fluid enough.\nYou don’t have to fiddle with inappropriate buttons or touch controls built into the Snapmaker U1 to play these PC classics. The games come with USB controller support. The gaming demo footage was recorded with the 3D printer idle, not outputting any work.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nMark Tyson is a news editor at Tom's Hardware. He enjoys covering the full breadth of PC tech; from business and semiconductor design to products approaching the edge of reason.",
+ "text_kind": "full",
+ "content_hash": "5e0831c120d32938",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.gpus",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

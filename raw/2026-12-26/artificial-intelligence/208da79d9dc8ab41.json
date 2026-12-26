@@ -1,0 +1,32 @@
+{
+ "id": "208da79d9dc8ab41",
+ "kind": "news",
+ "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+ "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+ "source_id": "infoq",
+ "source": "InfoQ",
+ "tier": 3,
+ "published_at": "2026-12-26T07:07:00+00:00",
+ "fetched_at": "2026-12-26T17:47:35+00:00",
+ "summary": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-quantum encryption covered 73% of human HTTPS connections. Of 137 outages, 102 stemmed from power failures, war or government action. By Olimpiu Pop",
+ "text": "Automated traffic passed a major milestone in 2026. In the course of the year across Cloudflare's network, bot requests vastly outstripped human requests with around 60% of all HTML requests being from bots. On a set of websites with relatively stable traffic, automated requests were up 94% from January to November, while human requests across all content types were still up 27%.\nThe make-up of verified bot traffic changed dramatically from Jan to Nov 2026. Search crawlers went up by a factor of three to around 19% by Nov (again excluding Googlebot from the 'Search' purpose slice), with AI training crawlers at around 18% (having peaked at 25.5% in August).\nGoogle was still the dominant source of verified bot traffic, though its share of self-identifying crawler traffic dropped from 37% in January to 26% in November as the OpenAI and Apple bot traffic increased. Real time AI agents (those that go and fetch a page because someone has just asked a question) were the smallest slice of the verified bot requests at 1% in November. Within that 1% slice, Anthropic's Claude overtook OpenAI's ChatGPT in September and finished the year as the leader with 50% of the AI agent requests on average in Q4.\nEven as Claude took the lead in AI agent request share OpenAI still had the dominant footprint across the rest of the Cloudflare telemetry.\n- AI Gateway model leadership: OpenAI were the most popular AI models on Cloudflare's AI Gateway in 2026, with jev and gpt-6-luna both seeing rapid uptake.\n- Global DNS demand saw a massive spike - a ChatGPT caricature trend was the biggest trending domain spike of 2026 on the Cloudflare 1.1.1.1 resolver, trending in 210 countries and territories in a single day.\n- Outage visibility: An OpenAI outage was the second largest trending domain event of the year, trending in 192 locations.\nInternet infrastructure security saw real adoption in both the routing and transport layers in 2026. The Radar report for 2026 shows that 73% of human HTTPS connections to Cloudflare are now protected by post-quantum key agreement/encryption (up from around 60% at the start of the year).\nAt the routing level 70% of IPv4 routes are now covered by a Route Origin Authorisation (ROA). ASPA deployments have increased by a factor of roughly 50 over the year.\nGlobal connectivity patterns have continued to shift towards low-Earth orbit satellite networks. 12% of countries have seen a new network rise to the top in terms of traffic volume. Starlink is now one of the top 5 Internet providers in 114 countries and territories and the largest provider in 14.\nDespite those connectivity wins, the vast majority of the outages were due to things completely outside the remit of the network engineering teams. 102 of the 137 outages in 2026 (around three in four) were due to power grid failures, war and government directed outages rather than network outages.\nImage Source: Cloudflare blog\nMajor real world events left their mark on human traffic throughout the year. During the FIFA World Cup final, 4% of the world's human traffic was above normal day levels across the 48 countries in the tournament. The opposite happened during the total solar eclipse with traffic down by as much as 47% in Iceland, 36% in Spain and 29% in Portugal as people went off their screens.\nAll the traffic, bot and encryption figures are based on what we see across Cloudflare's global network rather than a direct count of the entire public internet. The various metrics in the Cloudflare Radar Year in Review use different time windows (e.g. Jan to Nov for crawler share and fixed site traffic growth versus Q4 average for AI agent requests) so they should not be mixed up.\nIn the 'bots by purpose' dataset the 'Search' category excludes Googlebot, which is why the search crawler share is different to the AI training crawler share. You can go to the full interactive charts, the country level breakdowns and the per-metric methodology on the Cloudflare Radar site itself.",
+ "text_kind": "full",
+ "content_hash": "130130d9133cf981",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 9,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
