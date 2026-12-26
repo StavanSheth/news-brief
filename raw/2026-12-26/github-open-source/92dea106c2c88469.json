@@ -1,0 +1,32 @@
+{
+ "id": "92dea106c2c88469",
+ "kind": "news",
+ "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+ "title": "In-browser STM32 bare metal Arduino-like IDE",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-26T01:53:14+00:00",
+ "fetched_at": "2026-12-26T06:30:42+00:00",
+ "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 30 # Comments: 2",
+ "text": "I was tracing how main() is called but given the large CMIS_core/h5 trees, I didn't have a way to search for files nor a file's content.  A Find (Ctrl-F) menu would be helpful.  I had to download the zip and do a find/grep locally...   I eventually found that the Reset_Handler vector does the C-runtime init (copy data, clear bss) then calls main().    If this was AI-assisted, you might as well add comment/code colouring too.\nThe init part is not AI-assisted. The Makefile lists all source files:\nSOURCES = main.c hal.c\nSOURCES += cmsis_h5/Source/Templates/gcc/startup_stm32h563xx.s\nThis startup_stm32h563xx.s is part of the H5 CMSIS provided by ST, so we just use it. This startup file is also used by the Cube HAL framework. That startup code, as you pointed out, inits memory, calls SystemInit() and calls main().\nCMSIS convention, invented by ARM, assumes that the firmware defines SystemInit() function. Also CMSIS expects a global variable SystemCoreClock. Both are defined in hal.c:\nuint32_t SystemCoreClock;\nvoid SystemInit(void) {  // Called automatically by startup code\n}\nAlso, is there a Linux command-line \"avrdude\"-like flash utility rather than the Firefox add-on that you use?\nMy understanding is that the Nucleo boards have snap-off flash hardware that can be used for custom boards I may design.  True?\nThere are two main choices:\n1. Install CubeProg, \nhttps://www.st.com/en/development-tools/stm32cubeprog.html\n and use STM32_Programmer_CLI from it, for example \nSTM32_Programmer_CLI -c port=SWD mode=UR -e all -w firmware.elf\nYou can download the generated project locally, and run \"make flash\" - it'll use STM32_Programmer_CLI. Environment setup is at \nhttps://mongoose.ws/documentation/tutorials/tools/\n2. Use \nhttps://github.com/stlink-org/stlink\nThere are more, but IMO those two are the most common\nAnd, just curious...   \nwhere is the code being downloaded to?  An in-memory RAMdisk?   \nAnd the clang and make are run in an ARM Javascript emulator?\nDownloading:  a browser app just fetches files that are part of the app: \nhttps://github.com/cpq/cpq.github.io/tree/master/stm32\n , look at cmsis/, etc. Those are pre-fetched packages from the github. The app fetches them in RAM, making a virtual file system.\nAn app has a simple Makefile parser, not a real GNU make executable, \nhttps://github.com/cpq/cpq.github.io/blob/master/stm32/js/make.js\nA Clang, as I stated earlier, is a real Clang, compiled to web assembly and loaded from \nhttps://github.com/cpq/cpq.github.io/tree/master/stm32/clang\n into your browser. So the app loads all files in RAM, and then compiles it using clang, using the instructions from the Makefile.\nIf you download the whole project .zip and type \"make\" on your workstation, you'll get the identical binary as in the browser.",
+ "text_kind": "full",
+ "content_hash": "c9476370ea0b4958",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
