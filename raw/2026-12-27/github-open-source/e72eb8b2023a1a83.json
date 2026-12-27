@@ -1,0 +1,32 @@
+{
+ "id": "e72eb8b2023a1a83",
+ "kind": "news",
+ "url": "https://dither-lang.netlify.app/",
+ "title": "Dither is a programming language for creative coding",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-27T03:57:34+00:00",
+ "fetched_at": "2026-12-27T06:21:23+00:00",
+ "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 32 # Comments: 2",
+ "text": "Dither is a programming language for creative coding.\n- Compiled? or interpreted?: your choice.\nUse interpreted mode for fast iteration, and compile your code when\nyou're done for fast execution.\n- CPU and GPU, web or native: write once.\nDither code can be directly compiled to shaders?.\nDither and its standard libraries runs natively on windows, mac, linux and the web.\n- Automatic inference of variable types.?\nThe merits of types without the hassle of writing them.\n- Vector math, built-in.\nVector and matrix operations are integrated into the syntax of Dither.\n- Pixels-oriented.\nStandard libraries\nfocused on getting pixels onto your screen (or sound to your speakers), ASAP.\nHere's a quick taste of Dither's syntax:\ninclude \"std/math\"\ninclude \"std/time\"\ninclude \"std/vec\"\ninclude \"std/win\"\ninclude \"std/frag\"\n// initialize window and context\nfrag.init(win.init(200,200,win.CONTEXT_3D))\n// ordered dither pattern lookup\nord_dith_map := arr[i32,2]{\n   0,48,12,60, 3,51,15,63; 32,16,44,28,35,19,47,31;\n   8,56, 4,52,11,59, 7,55; 40,24,36,20,43,27,39,23;\n   2,50,14,62, 1,49,13,61; 34,18,46,30,33,17,45,29;\n  10,58, 6,54, 9,57, 5,53; 42,26,38,22,41,25,37,21;\n};\n// write your shader logic in dither\nshader := frag.program(embed (func(\n  @builtin frag_coord : vec[f32,4],\n  @varying uv         : vec[f32,2],\n  @uniform t          : f32\n                     ): vec[f32,4]{\n  c:= (frag_coord.xy as vec[i32,2])/2;\n  u:= (uv-0.5)*5.0;\n  o:= (math.sin(u.dot(u)**0.5*u.x+t*0.01)*0.35+0.5)\n  d:= (ord_dith_map[c.y%8,c.x%8] as f32)/64.0\n  return {o<d,o<d,o<d,1.0};\n}) as \"fragment\")\n// render loop\nwhile (1){\n  frag.begin(shader);\n  frag.uniform(\"t\", time.millis() as f32);\n  frag.render();\n  frag.end();\n  win.poll();\n}\nBut let's start from the basics! Here's a \"hello world\" program in Dither.\ninclude \"std/io\"\nio.println(\"hello world from dither!\")\nYou might find the syntax of Dither familiar if you came from C-like languages.\nIn case you haven't noticed, you can modify example programs (like the one below)\nand run them by clicking the ▶ button. If you don't feel like typing, you can try\nout the Scratch-like, block-based editor.\ninclude \"std/io\"\nfunc fact(x:i32):i32{\n  if (x) return x * fact(x-1);\n  return 1;\n}\nx := 7\ny := fact(x)\nio.println(\"factorial of %{x} is %{y}\");\nThe standard libraries give us options\nwhen it comes to delivering pixels onto the screen, \none of which allows you to draw things the easy way, à la Processing-style.\nWelcome back, pushMatrix()!\ninclude \"std/drw\"\ndrw.size(200,200);\nfunc tree(l:f32){\n  if (l < 8) return;\n  drw.line(0,0,l,0);\n  drw.translate(l,0);\n  drw.rotate_deg(-15);\n  for (i := 0; i < 2; i++){\n    drw.push_matrix();\n    tree(l*0.8);\n    drw.pop_matrix();\n    drw.rotate_deg(30);\n  }\n}\nwhile (1){\n  drw.background(0.9);\n  drw.stroke(0.);\n  drw.push_matrix();\n  drw.translate(100,200);\n  drw.rotate_deg(-90);\n  tree(42);\n  drw.pop_matrix();\n  drw.poll();\n}\nNow let's make some sound! \nBelow we play a chromatic scale by directly putting data into your sound card.\n(Click the little speaker button).\ninclude \"std/snd\"\ninclude \"std/math\"\nrate := 10000\nsnd.init(rate,1);\nfunc note(freq:f32, sec:f32){\n  t := 0.0;\n  while (t < sec){\n    if (!snd.buffer_full()){\n      x := math.sin( t * 2.0 * math.PI * freq ) \n      env := math.sin( t * math.PI / sec);\n      snd.put_sample(x*env);\n      t += 1.0/rate;\n    }\n  }\n}\nfor (i:=0; i<12; i++){\n  freq := 440 * 2**(i/12.0);\n  note(freq, 0.25);\n}\nWe can also easily create GPU-accelerated 3D graphics that work across different platforms.\nBelow we generate a simple terrain and render it from a camera.\nWe can also combine it with the fragment module to create\nmore interesting shading effects -- check out examples!\ninclude \"std/rdr\"\ninclude \"std/win\"\ninclude \"std/list\"\ninclude \"std/rand\"\nW := 200;\nH := 200;\nnx := 20;\nnz := 20;\nrdr.init(win.init(W,H,win.CONTEXT_3D));\nmesh := rdr.Mesh{};\nfor (i:=0; i<nz; i++){\n  for (j:=0; j<nx; j++){\n    h := rand.noise(i*0.2,j*0.2);\n    mesh.vertices.push(\n      {j-nx*0.5, h*10.0-5.0, i-nz*0.5}\n    );\n    mesh.colors.push({0.5+h*0.5,h,0.5-h*0.5,1});\n    if (i&&j){\n      mesh.indices.push(i*nx+j);\n      mesh.indices.push(i*nx+j-1);\n      mesh.indices.push((i-1)*nx+j);\n      mesh.indices.push(i*nx+j-1);\n      mesh.indices.push((i-1)*nx+j-1);\n      mesh.indices.push((i-1)*nx+j);\n    }\n  }\n}\ncam := rdr.Camera{}\ncam.look_at({0,15,15},{0,0,0},rdr.AXIS_Y);\ncam.perspective(45,W/(H as f32),0.1,100.0);\nframe := 0;\nwhile (1){\n  rdr.background(0.2,0.0,0.1);\n  cam.begin();\n  mesh.draw(rdr.mat.rotate_deg(rdr.AXIS_Y,frame++));\n  cam.end();\n  \n  win.poll();\n}\nNow that we've gotten a sneak peek of what Dither is capable of, feel free to \ngive it a try in the online editor,\ndownload Dither,\nor check out even more examples!\nLingdong Huang, 2025-?, Future Sketches Group, MIT Media Lab",
+ "text_kind": "full",
+ "content_hash": "61a4d0e80b3b6ee0",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": "github-open-source.libraries",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "national-politics",
+   "micro_topic": "national-politics.elections-campaigns",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
