@@ -1,0 +1,422 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Non-cryogenic up-conversion detector reaches 70% efficiency at 1300 nm",
+     "summary": "Preprint reports a free-running up-conversion single-photon detector with 70.2% system efficiency and 854 counts/s dark rate, using thin-film lithium niobate. Single source (preprint).",
+     "what": "Thin-film lithium niobate waveguide with 90.1% conversion efficiency gives room-temperature near-infrared detection.",
+     "why": "Removes cryogenic cooling from quantum communication and sensing detectors.",
+     "next": "Peer review and field deployment.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "thin-film lithium niobate"
+     ],
+     "evidence": [
+      {
+       "item_id": "6aab15e05f1cc3b6",
+       "url": "https://arxiv.org/abs/2612.38118",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Scanning Purcell camera proposed to speed neutral-atom readout",
+     "summary": "Preprint describes a scanning Purcell camera monitoring atoms in an optical-tweezer array to cut imaging time. Single source (preprint).",
+     "what": "Cavity-enhanced photon collection replaces slow free-space imaging of atoms.",
+     "why": "Faster measurement limits loss and decoherence in neutral-atom machines.",
+     "next": "Experimental demonstrations of readout speed.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "neutral atoms"
+     ],
+     "evidence": [
+      {
+       "item_id": "7c92627a81e0472e",
+       "url": "https://arxiv.org/abs/2612.38054",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Pump-free dissipative cat qubit proposed via ultrastrong coupling",
+     "summary": "Preprint shows a two-level system ultrastrongly coupled to two modes can provide the two-to-one photon exchange without strong pumps. Single source (preprint).",
+     "what": "Theory derives induced nonlinearities in closed form.",
+     "why": "Could cut hardware cost and heating of cat-qubit designs.",
+     "next": "Experimental realisation.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "cat qubit"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c530a6724cfd4ad",
+       "url": "https://arxiv.org/abs/2612.37820",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Demountable microwave links tested between multiqubit superconducting processors",
+     "summary": "Preprint builds lossy demountable links with normal-metal joints and compares transfer protocols between processors. Single source (preprint).",
+     "what": "Links allow module replacement in modular superconducting architectures.",
+     "why": "Serviceable modules ease scaling of superconducting systems.",
+     "next": "Loss reduction and larger tests.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "superconducting processors"
+     ],
+     "evidence": [
+      {
+       "item_id": "a780715419b2b96b",
+       "url": "https://arxiv.org/abs/2612.38188",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Lower bound set on photon cost of qubit-to-oscillator state transfer",
+     "summary": "Preprint establishes a lower bound on average photon number for approximate transfer of multi-qubit states to oscillator modes. Single source (preprint).",
+     "what": "Combines data compression with photon-number truncation.",
+     "why": "Sets resource limits for hybrid qubit-oscillator processors.",
+     "next": "Protocols approaching the bound.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "hybrid processors"
+     ],
+     "evidence": [
+      {
+       "item_id": "189f224e7ef63da6",
+       "url": "https://arxiv.org/abs/2612.37973",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum chemistry algorithm claims Heisenberg scaling with polylog basis dependence",
+     "summary": "Preprint develops a ground-state energy algorithm scaling as 1/epsilon with only polylogarithmic dependence on basis size. Single source (preprint).",
+     "what": "Continuum analysis guides the circuit design.",
+     "why": "Lowers projected gate cost for chemistry on fault-tolerant machines.",
+     "next": "Resource estimates on real molecules.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "quantum chemistry"
+     ],
+     "evidence": [
+      {
+       "item_id": "5a9452a11bbdc60b",
+       "url": "https://arxiv.org/abs/2612.38061",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Randomized-measurement readout scales quantum-classical Monte Carlo past tens of qubits",
+     "summary": "Preprint uses random orbital rotations to estimate trial-state overlaps, removing the classical post-processing bottleneck. Single source (preprint).",
+     "what": "Symmetry-adapted measurements for auxiliary-field quantum Monte Carlo.",
+     "why": "Extends hybrid methods beyond a few tens of qubits.",
+     "next": "Hardware tests.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "AFQMC"
+     ],
+     "evidence": [
+      {
+       "item_id": "a7e75e70fdc96efb",
+       "url": "https://arxiv.org/abs/2612.37819",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Study asks if classical bitstring selection matches quantum Krylov diagonalization",
+     "summary": "Preprint introduces a classical algorithm to test whether sample-based Krylov diagonalization needs quantum sampling. Single source (preprint).",
+     "what": "Classical vs quantum bitstring selection compared.",
+     "why": "Tests a quantum-advantage claim for near-term methods.",
+     "next": "Responses from SKQD proponents.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "SKQD"
+     ],
+     "evidence": [
+      {
+       "item_id": "f6dea6c480b136af",
+       "url": "https://arxiv.org/abs/2612.37793",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Multivariate quantum signal processing gets tight query bounds",
+     "summary": "Preprint gives query bounds and compact circuits for polynomials of commuting Hermitian operators. Single source (preprint).",
+     "what": "Extends QSP beyond one block-encoded operator.",
+     "why": "Broadens a core algorithmic primitive.",
+     "next": "Applications.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "quantum signal processing"
+     ],
+     "evidence": [
+      {
+       "item_id": "9ec0723b02917fd2",
+       "url": "https://arxiv.org/abs/2612.38137",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Quantum echo state network forecasts Lorenz chaos on under-10-qubit hardware",
+     "summary": "Preprint says a QESN on superconducting hardware matches classical echo state networks on five-step Lorenz-63 forecasts; one test origin only. Single source (preprint).",
+     "what": "Feature-parity benchmark.",
+     "why": "Narrow evidence of advantage.",
+     "next": "Broader benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "quantum reservoir computing"
+     ],
+     "evidence": [
+      {
+       "item_id": "c6d9322cb64bb957",
+       "url": "https://arxiv.org/abs/2612.37910",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GHZ-state distillation protocol uses parity checks to suppress errors",
+     "summary": "Preprint presents a two-step N-qubit GHZ distillation with CNOT-X and CNOT-H subprotocols using postselection. Single source (preprint).",
+     "what": "Each cycle cuts a weak perturbation to higher order.",
+     "why": "Better entanglement for networks and error-correction.",
+     "next": "Experimental tests.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "GHZ states"
+     ],
+     "evidence": [
+      {
+       "item_id": "33fabd187c81dcfd",
+       "url": "https://arxiv.org/abs/2612.38028",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Zernike adaptive-optics correction modelled for entangled photons in turbulence",
+     "summary": "Preprint derives closed-form two-photon detection probability under tilt correction for SPDC waves. Single source (preprint).",
+     "what": "Adds adaptive optics to turbulence model of free-space entanglement links.",
+     "why": "Guides free-space quantum links.",
+     "next": "Field tests.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "SPDC"
+     ],
+     "evidence": [
+      {
+       "item_id": "91038e8465a4c4bf",
+       "url": "https://arxiv.org/abs/2612.37855",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Statistical test proposed to detect intrusions on QKD links",
+     "summary": "Preprint calibrates expected link statistics and tests new records to detect eavesdropping while controlling network false alarms. Single source (preprint).",
+     "what": "Detects intruders who keep detection rates normal.",
+     "why": "Hardens deployed QKD networks.",
+     "next": "Field validation.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "QKD"
+     ],
+     "evidence": [
+      {
+       "item_id": "5e28d3a0ca1fc0c5",
+       "url": "https://arxiv.org/abs/2612.37764",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.government-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Israel puts $75 million into national quantum computing center",
+     "summary": "CTech reports Israel will invest $75 million in a national quantum computing center; Globes also carries it.",
+     "what": "Government funding for a national quantum center.",
+     "why": "Adds to national quantum programmes.",
+     "next": "Details on operator and timeline.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_PROGRAM",
+     "entities": [
+      "Israel"
+     ],
+     "evidence": [
+      {
+       "item_id": "043f862a989544fa",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uMmQ5eFlHbVZ4dUJZTjNsMHhTMHNxeTdoX2pnWGRWSWx2OGVmWGh2a196QWNJcGtxcFQ0Q2pxVzRMU0JRcDJyQ1A2d1FXYlB0MVVvWDd4ejh1T0lkZVc1QzVDYVVISVlf?oc=5",
+       "source": "CTech"
+      }
+     ],
+     "thread": {
+      "id": "israel-quantum-center",
+      "title": "Israel national quantum center",
+      "before": "23 Dec: CTech reports $75 million investment",
+      "today": "Still carried by CTech and Globes",
+      "next": "Site, operator and timeline"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Mermin-Wagner analog limits local decoherence in symmetric rotor states",
+     "summary": "Preprint proves an analog of the Mermin-Wagner theorem for strong-to-weak symmetry breaking under local noise. Single source (preprint).",
+     "what": "Applies to continuous Abelian and non-Abelian symmetries with finite charge per site.",
+     "why": "Theory bound on noise-induced order.",
+     "next": "Follow-up work.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "SWSSB"
+     ],
+     "evidence": [
+      {
+       "item_id": "0af7128d4c17ba90",
+       "url": "https://arxiv.org/abs/2612.37790",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Adaptive thermal-state preparation combines qubits with qumodes",
+     "summary": "Preprint develops qubit-controlled loading circuits for finite-temperature simulation of bosons and lattice field theories. Single source (preprint).",
+     "what": "Hybrid qubit-qumode scheme.",
+     "why": "Finite-temperature simulation on hybrid hardware.",
+     "next": "Hardware demonstrations.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "qumodes"
+     ],
+     "evidence": [
+      {
+       "item_id": "2423128b36ce2324",
+       "url": "https://arxiv.org/abs/2612.38153",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Tensor-network balanced truncation targets long-time open quantum dynamics",
+     "summary": "Preprint proposes balanced truncation to curb bond-dimension growth in non-Markovian simulations. Single source (preprint).",
+     "what": "Classical simulation method.",
+     "why": "Pushes classical baselines for open systems.",
+     "next": "Benchmarks.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "tensor networks"
+     ],
+     "evidence": [
+      {
+       "item_id": "6293a17ea5aa6163",
+       "url": "https://arxiv.org/abs/2612.37806",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "D-Wave at CES 2027 in January",
+  "Chrome 15 Mar 2027 post-quantum deadline and NIST's earlier date"
+ ]
+}

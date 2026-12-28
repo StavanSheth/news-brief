@@ -1,0 +1,234 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FlipPy brings probabilistic programming to Python",
+     "summary": "Preprint presents FlipPy, a Pythonic interface for specifying probabilistic models and inference. Single source (preprint).",
+     "what": "arXiv paper introduces a Python probabilistic programming language.",
+     "why": "Lowers the barrier to probabilistic modelling.",
+     "next": "Release and adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "FlipPy"
+     ],
+     "evidence": [
+      {
+       "item_id": "ea14a8503f4250d9",
+       "url": "https://arxiv.org/abs/2612.35808",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.ide-and-developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft ships WinApp CLI 0.9 with DevTools and Hot Reload",
+     "summary": "InfoQ says the public-preview CLI adds DevTools, Hot Reload and profiling for Microsoft.UI.Reactor (experimental), plus a search command and CI packaging options.",
+     "what": "WinApp CLI 0.9.0 released.",
+     "why": "Speeds Windows app inner-loop development.",
+     "next": "Move from preview to general release.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Microsoft",
+      "WinApp CLI"
+     ],
+     "evidence": [
+      {
+       "item_id": "c10a64bc43010a9d",
+       "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Artery launches AI-assisted AT32 VSCode IDE for MCU development",
+     "summary": "The Malaysian Reserve reports Artery's AT32 VSCode IDE with an AI assistant. Single source.",
+     "what": "Artery launched a VSCode-based MCU IDE.",
+     "why": "Extends AI coding assistants to embedded work.",
+     "next": "Developer uptake.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Artery"
+     ],
+     "evidence": [
+      {
+       "item_id": "f6dfc582daec9594",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjhQR2tuU2QwblhHQnF0dUV0dEdpcVNvVW82UjhoZk9LOFE0MG1TRW5rcEdRaUE0ZmJhaDBGcmNLb0ZjUDR1QlUxNG93Q0dhVlNvTVVxTGpUYUIwSXRTZkkzSERrQnUzMWJfSjI3TzFzY2RxcklzcFAwWGJVZzM2ZFRSaUtTYUN0aHRxT1NVclFaNnBaUGhCRHQ5MlVfS25xTGd5ODN4bW1YQkNlVC1CaDBR?oc=5",
+       "source": "The Malaysian Reserve"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Samsung moves SmartThings Home Assistant access behind a paid API plan",
+     "summary": "Samsung says the old integration stops working after 15 Dec 2026 and the new one needs a paid SmartThings API Developer Plan. Single source (vendor forum post).",
+     "what": "SmartThings replaces its Home Assistant integration with one requiring a paid plan.",
+     "why": "Free API access for home-automation users is ending.",
+     "next": "User reaction and alternatives.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Samsung",
+      "SmartThings",
+      "Home Assistant"
+     ],
+     "evidence": [
+      {
+       "item_id": "f46febfc29e20fc7",
+       "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenEverest 2.0 adds a modular Kubernetes database platform",
+     "summary": "IT Brief UK reports the 2.0 release. Single source.",
+     "what": "OpenEverest 2.0 released.",
+     "why": "Targets running databases on Kubernetes.",
+     "next": "Feature details.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "OpenEverest"
+     ],
+     "evidence": [
+      {
+       "item_id": "3fa5dfe5d9a9ea11",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkZGb2hhNmZpeTk1ZEg1LXN0QnN6Q2JZb3pEM3VGOUdkMVBfOW9ZZ2ZWQXdjSnVjR2NUYXBzb2NFQ1g2ZTdVemF6X2VZNV9DUTA3anR6bk1Wb3dWNjlCcjA5M3VsQWVtWjlCVEcyYVVfb0k5Xy1HUVlsWG1WUG1oVEtjWnB2aGpMZU5ROHNn?oc=5",
+       "source": "IT Brief UK"
+      }
+     ],
+     "reclassified_from": "software-engineering.cloud-infrastructure"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.testing",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "InfoQ: risk-based testing still applies to AI systems, with statistical thresholds",
+     "summary": "Dominique Mühlbauer says teams can move from single-run pass/fail to statistical thresholds for non-deterministic AI. Single source.",
+     "what": "Conference talk summary on testing AI.",
+     "why": "Offers a practical pattern for non-deterministic tests.",
+     "next": "Tooling adoption.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Dominique Mühlbauer"
+     ],
+     "evidence": [
+      {
+       "item_id": "e53d9ec7ceae426e",
+       "url": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google Cloud details US$15bn Malaysia investment",
+     "summary": "Digital News Asia reports Google Cloud's breakdown of its record Malaysia investment. Single source.",
+     "what": "Google Cloud elaborated on a US$15 billion Malaysia plan.",
+     "why": "Large regional cloud build-out.",
+     "next": "Timelines and sites.",
+     "importance": 3,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Google Cloud"
+     ],
+     "evidence": [
+      {
+       "item_id": "2b998caf3a2bf52e",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekp2ekIxSGJpekczc2JfY1pnY1d3N2hxQmpRX1JxNlJ6RGxPT0pRNmZNdUFFVjZiQk1uX1ZLRGVpVG52UGJhem4zaV9zMXZqZlpZb3NDRlBzSXN0NXZITHRCaWcyUDc1TmRTbDlaazlPZWVldW51ajNnU0pfbWJFd3YwX0ZpR25ZbzU2RWtuNnlGTWlpeElBUVpYZ0VsbnpNWUszNURFUW1jY3pKcWFHOFJUZEdMOFVIM0QwcQ?oc=5",
+       "source": "Digital News Asia"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Vultr customer reports Singapore server down three days with no support reply",
+     "summary": "A Hacker News post says an instance has no DHCP lease and tickets are unanswered, suspecting regional maintenance. Single source (user post).",
+     "what": "User alleges multi-day Vultr outage.",
+     "why": "Illustrates support risk for small cloud providers.",
+     "next": "Vultr response.",
+     "importance": 2,
+     "event_type": "INCIDENT",
+     "entities": [
+      "Vultr"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b0e2eb2bb13aefe",
+       "url": "https://news.ycombinator.com/item?id=51031812",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Oracle VirtualBox 7.2.24 ships as future questioned",
+     "summary": "shattered.io reports the release and doubts about VirtualBox's future. Single source.",
+     "what": "VirtualBox 7.2.24 released.",
+     "why": "Concerns about Oracle's stewardship.",
+     "next": "Roadmap clarity.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Oracle",
+      "VirtualBox"
+     ],
+     "evidence": [
+      {
+       "item_id": "79cdf87d0b54222a",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUTdiRXZjTXdlbFM1cFpZT3haclNzOXRTMWJrUk5OTmJPMkxWMXVOc2NIZ3lPT3R6RGFObEJsVDltZjdmdjhXZzFlTzdWUWJIUjBQcU4xTnpfMVJadGJ1a0trb2piS3pQeTVTN0hOZlNpWUdLemtKY3VXVFBnMGw5WA?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": []
+}

@@ -1,0 +1,391 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "JFrog: 40+ Hugging Face repos used to probe AI model infrastructure",
+     "summary": "The Hacker News reports repositories with malicious pickle payloads, malformed SafeTensors and SSRF probes aimed at LoRA-processing backends, with fal.ai the likely target.",
+     "what": "JFrog disclosed a coordinated campaign on Hugging Face.",
+     "why": "Model hubs are attack surface for AI backends.",
+     "next": "Hugging Face takedowns and vendor fixes.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "JFrog",
+      "Hugging Face",
+      "fal.ai"
+     ],
+     "evidence": [
+      {
+       "item_id": "512773064f913250",
+       "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Open-source NoModem turns an ESP32-S3 into a software-defined 4G LTE radio",
+     "summary": "Tom's Hardware and Hardware Busters report it passed 24 of 24 lab tests using a SoftSIM, with warnings against use outside labs.",
+     "what": "Developer Jonathan Muller published NoModem on GitHub.",
+     "why": "Could cut IoT cellular hardware costs.",
+     "next": "Regulatory limits on over-the-air use.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "NoModem",
+      "Jonathan Muller"
+     ],
+     "evidence": [
+      {
+       "item_id": "c4b180a9ce7b52ef",
+       "url": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "6fef0e19a4ca33d4",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUk5MX0tRbC1iSGNYajVSakMyZ3RPU2lCcVZNdFNHMlREYjZmcUxGd1VGRXVucjVSVmVTSDQ0bXQ4TkJaaWFiSXZod1J0TmxrQ0xPY2VPeHI3SnBOS2paUUJ4ejBhQURINTZDMG5zX0lJcmNZYXM1SVlaams4ZXlncTA2bzZHckJURlpZT2hIdVppcGprRHFoZktRcVBDYk1za3A0NWw5X0RITm5KemhNM2FPaGpkSEduYXFLaXVnbWFHZU0?oc=5",
+       "source": "Hardware Busters"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Aurora Silicon beta puts Linux on Apple M1 to M6 Macs",
+     "summary": "gHacks reports the beta. Single source.",
+     "what": "Aurora Silicon beta released.",
+     "why": "Wider Linux support on Apple silicon.",
+     "next": "Hardware coverage.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Aurora Silicon"
+     ],
+     "evidence": [
+      {
+       "item_id": "24a10009299c7413",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORlpuTzJlYzBmT09pNWx1bEFsSjQ2Q2t3MlROYmhoZ05kekJDbFRkSTBCRGtDWElSVHh6b3k5amgzMk5EQmc1YTBfLVZnekQxT2FBNHVBcnR5bzRKY0w4MGdsd3FGUGdudVlqVjExMlJuSDVVLUZsdURPQnJORXVJTzBzaW1Ydw?oc=5",
+       "source": "gHacks"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft's 1.4B building footprints dataset described",
+     "summary": "A blog post details GlobalMLBuildingFootprints. Single source.",
+     "what": "Writeup on Microsoft's open building data.",
+     "why": "Large open geodata.",
+     "next": "New releases.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "b9858b8fa3905fe7",
+       "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.agent-frameworks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Skyfall: a local Mac agent that acts on screen",
+     "summary": "news.lavx.hu lists PycKamil/skyfall. Single source.",
+     "what": "New GitHub project for on-screen Mac agents.",
+     "why": "Local computer-use agents.",
+     "next": "Stars and maturity.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "skyfall"
+     ],
+     "evidence": [
+      {
+       "item_id": "ff04102962659317",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV0ZsWmowQzE3YWR6cmFLWlFnT0cySldxRkdncDV6R2RRVjNaUS1YbVQ3SUlLdENDX1IyWGJpR1hGQzRoOHhJcTJfM25qbC1OSVFQcm9COFhoaXhiQjFBNnNNZHIwY0NQTEw5cV8xR1pXSkp6d285aHlFVTlsVlYtWnRTUzQzNjZ0NGZpeHJLR25kaHowUWFYa2ln?oc=5",
+       "source": "news.lavx.hu"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Sewan adds MCP integration to Sophia management system",
+     "summary": "Telecompaper reports the integration. Single source.",
+     "what": "Sewan introduced MCP support.",
+     "why": "MCP spreads into telecom back-office.",
+     "next": "Customer rollout.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Sewan"
+     ],
+     "evidence": [
+      {
+       "item_id": "411c7a1615b2e749",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGNud0xjQkpGWXhFVHVMUzFZY1BydG5DbHZFOXRyakxWR3RsUUFzQjVuTFV1cVVJVHZTcEdWZE8wU0laZmVZcjRRT0hvN0trTnRQektRdlVaZ2pPenBqX3VXT3M4RldKUUVLX1Q4ZWtUQXVIMWJLaC1DZ1hIaXVLazNYN0RRRENiZjBxS2RoYlVPZDdkN19lNk9GNkdmLWVwZVZWWktlWQ?oc=5",
+       "source": "Telecompaper"
+      }
+     ],
+     "thread": {
+      "id": "mcp-adoption-spreads",
+      "title": "MCP adoption spreads",
+      "before": "22 Dec: Darktable 5.8 ships an MCP server; cTrader joins the GitHub MCP Registry",
+      "today": "Sewan adds MCP to its Sophia system",
+      "next": "More vendors adding MCP"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic's OSS Scanner helped fix 21,337 issues in open-source projects",
+     "summary": "SecNews.gr and ForkLog report 21,337 fixes.",
+     "what": "Updated tally for Anthropic's scanner.",
+     "why": "Shows AI-found fixes reaching maintainers.",
+     "next": "Maintainer burden.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "061bf6b01879de24",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tV1ZYWEVpV1RRZjNZdUF0MzV1VG1WSGFUZWxWNDNrYlBVYmF6QXFiaTRoNlF1TFh2NGlQUUVxYm1sSk9CSV9BVVMwdlhBNkdBUV9PYzNEbEVvSDlCeXBjbk9nU3BCaWFVdVE2RmxSSlhnb2gzTVV3VU5ZWUVOdw?oc=5",
+       "source": "SecNews.gr"
+      },
+      {
+       "item_id": "4ee3261b00b05e98",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTjVFNDJSZHRuUFdIS05TTjRvQ1M3QkpMb2R1UERrcG9STE5NRDE2bkdqRVF0a1AzcDhjbzZLNTduZFY3dlRDQy1Yc0JwVWI5NUFpSlNfSGNsajRrdnlSakx6UERya184MXNaTnhoRE42bDJuTGhlQk1WdXJKY1M2RWJDZ3RvSmlJTzV4MDljNTZVZHc?oc=5",
+       "source": "ForkLog"
+      }
+     ],
+     "thread": {
+      "id": "anthropic-oss-scanner",
+      "title": "Anthropic OSS Scanner",
+      "before": "23 Dec: Wired says it sent 85,077 reports to 594 projects",
+      "today": "Coverage cites 21,337 fixes",
+      "next": "Maintainer feedback"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Neuralwatt raises $7M to cut AI inference power demand",
+     "summary": "AI Insider reports the round. Single source.",
+     "what": "Funding for power-efficient inference.",
+     "why": "Power limits constrain serving.",
+     "next": "Product release.",
+     "importance": 2,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Neuralwatt"
+     ],
+     "evidence": [
+      {
+       "item_id": "5445260092252d62",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT0RtU3VaY1ZlcFZVcDd5WlpqRmdMRUswbnk0RTBoSDJVVk5oUWk5VGpoeWNQUExWVzVXd293aXJDUUUyMTYwY0JHR0pULXNhcG1UOU9lSm8xN3NfNFBWS3pTZmpLaGw3ZnJ0NE45SWdoUzh2VS0zYlpNN0k1RVJvdlR0aVdnSlVoYWpOdXpUY1J3RFNfQzV5azhzYnlHMTZaenc?oc=5",
+       "source": "AI Insider"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Skullet library auto-generates skeleton loading states for React, Vue and Svelte",
+     "summary": "InfoQ says it had about 1.1k GitHub stars on 23 Dec and measures content unseen to trace a skeleton. Single source.",
+     "what": "Skullet covered by InfoQ.",
+     "why": "Removes hand-built placeholders.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Skullet",
+      "Lochie Axon"
+     ],
+     "evidence": [
+      {
+       "item_id": "b8015991d89dff9b",
+       "url": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Tiny Hat Linux targets old computers with about 100MB RAM use",
+     "summary": "Arch-based distro boots from a 1GB USB stick. Single source.",
+     "what": "xyproto released Tiny Hat.",
+     "why": "Revives old hardware.",
+     "next": "Community uptake.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Tiny Hat"
+     ],
+     "evidence": [
+      {
+       "item_id": "24379e809b45e000",
+       "url": "https://github.com/xyproto/tinyhat",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.adoption",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Godot vs Unity: 4% vs 32% use",
+     "summary": "shattered.io compares Godot 4.8 and Unity 6.7 LTS usage. Single source.",
+     "what": "Usage comparison.",
+     "why": "Shows open engine share.",
+     "next": "Next surveys.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Godot",
+      "Unity"
+     ],
+     "evidence": [
+      {
+       "item_id": "0dfbdec41c8c7640",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcTNDZ1VBU1l2S25IWlBlMXllUE50X1lhY0pkOE9rYl9pcUpwZjhmaGZCSHF3VU9VZ3UwWm1ldkNRNThhVTdCOE1TQ0VlX0ZnbGsxaDZQRUg5ZGp6VjJ3NnR4bzZ6b01MOVZacVRZeTlFNkU3OXpyWDV6TXUxYkM3eENMZEhldGZnZEpVSw?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Tencent releases Hy4.1 flash as open weights, runs in 59 GB of memory",
+     "summary": "Pasquale Pillitteri reports the open-weights release. Single source.",
+     "what": "Tencent open-sourced Hy4.1 flash.",
+     "why": "Local-runnable open model.",
+     "next": "Benchmarks.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Tencent",
+      "Hy4.1 flash"
+     ],
+     "evidence": [
+      {
+       "item_id": "3d4c4df98fc51ad4",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPblNnU2pRcTJaNUJWdWRHa0FfU2tBSC1FQ2xrQjdUZXlLWFhFUXlmQ09xalpIYjVuSlhRejVOMTBwUHpVNTc2OGs2LXIwdFAwQUFaVUsxcnVtVFpNUzJNNE5VVG0wdG55SGFhNzFtM1JwUzBYQmNxVmdxbVI2dk9VVA?oc=5",
+       "source": "Pasquale Pillitteri"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sidero Labs releases Talos Hypervisor for Talos Linux",
+     "summary": "PR Newswire reports VMs on Talos Linux. Single source.",
+     "what": "Talos Hypervisor released.",
+     "why": "VMs on immutable Kubernetes OS.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Sidero Labs"
+     ],
+     "evidence": [
+      {
+       "item_id": "5649adf79f13eadc",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOUR1OWFTMnNJUXppeGFxbEFJZENSQUdCUU1QRzYzejJxMDY4bU94dHdpUjVHZFQ0UUM1X01zWVhGQ1J3WFRUeWJZT0RJdWE2Y2pYTHpyR296Tm41Z1lCWWQ3RWs0YVBHdGN6cV9FSGtBOGJ0Z3ctZlFRR0xFdVNoV0sxRnVmMTAzRFlTdGRLSEM1YVBGNUgybjBlUzVmZms0WGx6TkNLdlpIeW9TODBFVGdaWkJYNUlKbFVuUFhIYW1XOGpMODEyUXFqbXJ5cHRDdGZWRTdITXJnRTNYakJn?oc=5",
+       "source": "PR Newswire"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Exa pledges $1.2M in cash and credits to open-source maintainers",
+     "summary": "Dealroom reports the pledge; a Conversation essay argues unpaid work props up the internet.",
+     "what": "Exa announced funding for maintainers.",
+     "why": "Maintainer funding gap.",
+     "next": "Distribution.",
+     "importance": 3,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Exa"
+     ],
+     "evidence": [
+      {
+       "item_id": "a489d7f4b724534a",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLW5XN1plWngzYTFzYllJU3I5eVdUel95SEk2cUhRWm1XN0FFb0lmNnBqSUJFMkZPX3luVWV6NVh6NC1ES3YwVVAyYjNQUTEzSUJIeEhFdmIxcWNuZTVMdFN6RS1zU2NVOUw2LW5yM3hPSWtjWkpNOU9ueDlVOFJ2NGlib1hqOVQ2UFNpenh6RllheXpJNjhPalEtUzRqQQ?oc=5",
+       "source": "Dealroom"
+      },
+      {
+       "item_id": "01feab5fca86dcf9",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRXpIUVVJblNXeTM3S00tY19wUm15N3EzZENMU255NXZVemFWakY1VlhWVVZHV3ZLdnI4ajh5aGozT0lILVNnRDdQSTlJcXpuYjR1RG16UC11X0hFN0ZFVGhuTERoNkxXbmplX1FJZ0lLRWJHZGprQXVhczFEUm1yVjdmNmplSHR5WE02Q1NkQTc1Z185bGRkbDFYZWxOejZrdURnc0N0bmJrRUlBVUJMUDB1Y1NiRlgtSldJZE13?oc=5",
+       "source": "The Conversation"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-8yOpC2schvk",
+   "url": "https://www.youtube.com/watch?v=8yOpC2schvk",
+   "channel": "GitHub",
+   "title": "What Octoverse 2026 reveals about AI agents and developer growth | S02E10 | The GitHub Podcast",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.adoption",
+   "points": [
+    "Per the description: developer activity surged from June, driven by infrastructure-backed agentic workflows rather than vibe coding",
+    "Agent-authored pull requests rose from roughly 17% in March to over 40% by September",
+    "Covers code review, security and task-specific model choice, plus 2027 predictions and open source picks"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": []
+}

@@ -1,0 +1,415 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Preprint tests whether multi-agent LLM systems beat single models in physics",
+     "summary": "MAS-Babel, an open-source library, compares multi-agent architectures (solver/critic roles) with single reasoning models on theoretical physics and mathematics benchmarks, weighing cost. Abstract only; single source.",
+     "what": "arXiv preprint introduces MAS-Babel and benchmarks multi-agent vs single-model reasoning.",
+     "why": "Tests whether the popular multi-agent approach justifies its extra cost in science work.",
+     "next": "Results beyond the abstract and peer review.",
+     "importance": 3,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv",
+      "MAS-Babel"
+     ],
+     "evidence": [
+      {
+       "item_id": "b609873a1b2d13e8",
+       "url": "https://arxiv.org/abs/2612.38051",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "research.physics"
+    },
+    {
+     "headline": "Preprint finds chain-of-thought controllability evals underestimate model ability",
+     "summary": "Authors say current CoT-controllability tests are substantially underelicited: for seven of eight reasoning models, GEPA prompt optimization or few-shot prompting raised measured controllability. Abstract only.",
+     "what": "arXiv paper re-evaluates CoT controllability using prompt optimization.",
+     "why": "CoT monitoring relies on models being unable to evade monitors; underestimating that capability weakens safety assumptions.",
+     "next": "Replication and lab responses.",
+     "importance": 3,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "51c91ddcfbade0ef",
+       "url": "https://arxiv.org/abs/2612.35873",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gemini 4 evaluated against Claude Opus 5.5 and GPT-6 Astra on medical workflows",
+     "summary": "An arXiv paper evaluates four Gemini 4 models alongside Claude Opus 5.5 and GPT-6 Astra on EHR retrieval, multimodal/agentic reasoning and clinical software operation. Abstract only; single source.",
+     "what": "Evaluation of Gemini 4 variants (Neon, Carbon, Helium, Hydrogen) on clinical workflow tasks.",
+     "why": "Shows frontier-model comparisons moving to real clinical workflows, though authors' own-model evaluation needs scrutiny.",
+     "next": "Independent clinical validation.",
+     "importance": 3,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "Gemini 4",
+      "Claude Opus 5.5",
+      "GPT-6 Astra"
+     ],
+     "evidence": [
+      {
+       "item_id": "f7e08c688fdcdc4c",
+       "url": "https://arxiv.org/abs/2612.38225",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "research.medicine"
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Jump Point Search extended to enumerate one shortest path per homotopy class",
+     "summary": "Paper shows that under strict no-corner-cutting, JPS pruning keeps exactly one minimum-cost walk per homotopy class, and builds Multi-Solution JPS on it.",
+     "what": "arXiv paper on k-shortest-path enumeration on 8-connected grids.",
+     "why": "Gives diverse route sets rather than move-order variants of one route.",
+     "next": "Benchmarks and adoption in planners.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "71e546db1b21bc68",
+       "url": "https://arxiv.org/abs/2612.36028",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Egypt sets 7% growth target by 2030 in 2027-2030 economic programme",
+     "summary": "Egypt Independent says Egypt targets seven percent growth by 2030; Sada Elbalad reports the deputy PM outlined a 2027-2030 transformation programme, with Ahram Online among others carrying it.",
+     "what": "Egyptian government unveiled a medium-term growth plan.",
+     "why": "Sets the benchmark for Egypt's reform and investment push.",
+     "next": "Programme details and financing.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_ACTION",
+     "entities": [
+      "Egypt"
+     ],
+     "evidence": [
+      {
+       "item_id": "57bf6c8ab3ad6c71",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNUxrZk9rSFQ5Ym4xUHROMzZuLUwzNzdweUczeDRNcnFZOHIwbFNMUEtfWGM2dXdXc0QwS2RoTVltc21FR2xDZUs5ODllMUNjUklFbnpMODNNV19iUm1EQlRMOTBwZVhudkducFBzQTBQNnZkVElTQUk4WjVvUkNENVh0dGdXVi1hV21FbHg1RUFMVlEtZlY0UjhNQUtZQWM0Y1E?oc=5",
+       "source": "Egypt Independent"
+      },
+      {
+       "item_id": "ab8f9cacd6cf7f4f",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORFhaYmhra0RHV3U2TnJPVDFVREphc2JvTDVlQURMSUx1QXk5UkFjYTZVZTBOM3BoN0s2NUdKck55cGszVzZjZDdraHRRT3MwM3k1b21FV0E1MFRiTnVrNDZIOXp6UVNiVE56OTNza3p5ZHBoR2UyY2ZlaGZsWU90QkJjOERRZ3NKOGRsYzBR?oc=5",
+       "source": "Sada Elbalad English"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Serbia's Student List nominates economist Dejan Soskic as prime minister",
+     "summary": "DW reports the movement that won October's elections nominated Belgrade professor and former central bank head Dejan Soskic; no vote date is set. Single source.",
+     "what": "Student List named its PM candidate.",
+     "why": "Signals who may lead Serbia's government after Vucic-era rule.",
+     "next": "Date of parliamentary vote.",
+     "importance": 2,
+     "event_type": "APPOINTMENT",
+     "entities": [
+      "Dejan Soskic",
+      "Student List"
+     ],
+     "evidence": [
+      {
+       "item_id": "11c42ad8e98d6efb",
+       "url": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Denmark says its 'most aggressive' climate targets are not hurting its economy",
+     "summary": "Growth minister Lars Aagaard told the Guardian Denmark expects to cut emissions 70% from 1990 levels by 2030 and that the economy is strong despite high industrial carbon taxes. Single source.",
+     "what": "Danish minister defended climate policy.",
+     "why": "Offers a counter to claims that steep climate targets cost growth.",
+     "next": "Whether the 2030 target is met.",
+     "importance": 2,
+     "event_type": "ANALYST_VIEW",
+     "entities": [
+      "Lars Aagaard",
+      "Denmark"
+     ],
+     "evidence": [
+      {
+       "item_id": "fac5817ae40335ae",
+       "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Siemens showcases industrial AI and Eigen Engineering Agent at Transform Innovation Day",
+     "summary": "ET Tech reports keynotes from Siemens executives stressing hardware-software integration for supply-chain resilience, with digital twins and the Eigen Engineering Agent. Single source.",
+     "what": "Siemens event in India covered industrial AI.",
+     "why": "Shows industrial AI moving into engineering workflows.",
+     "next": "Product availability details.",
+     "importance": 2,
+     "event_type": "CONFERENCE_EVENT",
+     "entities": [
+      "Siemens",
+      "Dirk Didascalou"
+     ],
+     "evidence": [
+      {
+       "item_id": "4f397c752486a9a9",
+       "url": "https://economictimes.indiatimes.com/tech/technology/ai-for-the-real-world-industrial-ai-digital-twins-and-the-eigen-engineering-agent-at-siemens-transform-innovation-day-2026/articleshow/136973337.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "siemens-transform-innovation-day",
+      "title": "Siemens industrial AI",
+      "before": "23 Dec: Siemens Transform Innovation Day showcased industrial AI",
+      "today": "Same event covered again",
+      "next": "Eigen agent rollout"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Heralded linear optics preprint targets optimal two-photon states",
+     "summary": "Paper analyses the fidelity-versus-success-probability trade-off for engineering two-photon bosonic states.",
+     "what": "quant-ph theory paper.",
+     "why": "Relevant to photonic quantum technology design.",
+     "next": "Experimental demonstration.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "6c6d54f866f3db40",
+       "url": "https://arxiv.org/abs/2612.35688",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum preprints: nanophotonic squeezers, neutral-atom DMFT solvers, time-optimal qubit dynamics",
+     "summary": "Several quant-ph preprints cover nanophotonic squeezers and fast photodetectors for ultrafast photonic computing, Green's-function solvers on neutral-atom arrays with noise, and time-optimal single-qubit unital dynamics. Abstracts only.",
+     "what": "Batch of theory and architecture preprints.",
+     "why": "Incremental advances across photonic and neutral-atom quantum computing.",
+     "next": "Experimental follow-ups.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "0081c7250e6e41ed",
+       "url": "https://arxiv.org/abs/2612.35712",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "4d4de07f29588613",
+       "url": "https://arxiv.org/abs/2612.35649",
+       "source": "arXiv quant-ph"
+      },
+      {
+       "item_id": "71dc53cb526f8dc4",
+       "url": "https://arxiv.org/abs/2612.35614",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.preprints",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Preprints on KV-cache compression, simultaneous translation and hierarchical forecasting",
+     "summary": "BridgeChain recovers bridge evidence in constant-budget KV caches, Confucius4-T3PO trains simultaneous translation via Pareto policy optimisation, and HCFM forecasts hierarchies with conditional flow matching. Abstracts only.",
+     "what": "Technical ML preprints posted 21-22 Dec.",
+     "why": "Efficiency and latency work for deployed LLMs.",
+     "next": "Code and independent benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "5b0ebcbb0ec284d9",
+       "url": "https://arxiv.org/abs/2612.36074",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "207e2f539335f2dd",
+       "url": "https://arxiv.org/abs/2612.36232",
+       "source": "arXiv cs.CL"
+      },
+      {
+       "item_id": "7782fd1255632236",
+       "url": "https://arxiv.org/abs/2612.35874",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AI safety and agent preprints: HILT, prover-estimator debate, weight-space editing",
+     "summary": "HILT localizes safety training for tool-using models, an executable prover-estimator debate construction is given, and agents edit model weights gradient-free for knowledge editing. Abstracts only.",
+     "what": "Safety and agent-method preprints.",
+     "why": "Contribute to oversight and editing methods for frontier models.",
+     "next": "Peer review.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "72dc40cadae3da96",
+       "url": "https://arxiv.org/abs/2612.35995",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "d7b01f7f0463536c",
+       "url": "https://arxiv.org/abs/2612.35987",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "9614b493afa2450b",
+       "url": "https://arxiv.org/abs/2612.36214",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AI wargaming preprint argues the automated adversary matters most",
+     "summary": "arXiv article argues LLMs acting as opposing forces make wargame automation the more consequential half of operational planning. Single source.",
+     "what": "Position article on AI in wargaming.",
+     "why": "Bears on military planning practice.",
+     "next": "Reaction from defence planners.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "079ee172850b40b9",
+       "url": "https://arxiv.org/abs/2612.35591",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": {
+      "id": "ai-wargaming-preprint",
+      "title": "AI wargaming preprint",
+      "before": "23 Dec: preprint argues automated adversary matters most",
+      "today": "Still in digest",
+      "next": "Reactions"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Applied preprints: brain-graph MoE, reaction arrows, Talmud formalisation, Indonesian script",
+     "summary": "BRIDGE routes experts by brain-region identity, Arrow Flow Matching models reaction mechanisms, one paper formalises the Babylonian Talmud in a proof kernel, and TOBA Aksara reads Indonesian scripts. Abstracts only.",
+     "what": "Domain-application preprints.",
+     "why": "Show LLM and flow-matching methods spreading to science and humanities.",
+     "next": "Peer review.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "arXiv"
+     ],
+     "evidence": [
+      {
+       "item_id": "0a38498951ab209e",
+       "url": "https://arxiv.org/abs/2612.35823",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "64ae0d7792a28ff7",
+       "url": "https://arxiv.org/abs/2612.35855",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "e367cab13840d29a",
+       "url": "https://arxiv.org/abs/2612.35870",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "72de4f9e1cd6d078",
+       "url": "https://arxiv.org/abs/2612.35766",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Independent validation of Gemini 4 medical evaluation",
+  "Dejan Soskic parliamentary vote date in Serbia"
+ ]
+}

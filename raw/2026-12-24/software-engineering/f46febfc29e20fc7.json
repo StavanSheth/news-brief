@@ -1,0 +1,28 @@
+{
+ "id": "f46febfc29e20fc7",
+ "kind": "news",
+ "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+ "title": "Samsung moves SmartThings API access behind paywall",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-24T08:12:25+00:00",
+ "fetched_at": "2026-12-24T13:30:20+00:00",
+ "summary": "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 120 # Comments: 39",
+ "text": "Hi everyone,\nIf you use the SmartThings integration with Home Assistant, please read this post. The integration is changing, and you’ll need to take action to keep your devices connected.\nWhat’s happening\nWe’re replacing the current Home Assistant integration with a new one in Home Assistant’s upcoming December release. The new integration works with the SmartThings API Developer Plan, and your devices and automations carry over. You only need to reconfigure the integration.\nUsing the new integration requires a paid SmartThings API plan, which for individual users is the Developer Plan. After December 15, 2026, the current integration will no longer work, so you’ll need a Plan to keep your devices connected. You can continue using the existing integration for now, but will need to take action at the beginning of December to avoid interruptions.\nWe know the window between the new integration’s release and the December 15 cutoff is short. The new integration will arrive in Home Assistant’s December 2 release, which is the first release it can ship in, so we’ve built in two weeks for you to switch while your current integration keeps working.\nKey dates\n- November 4, 2026: SmartThings API Plans released for both individual developers and business partners.\n- December 2, 2026: Home Assistant release that removes the ability to configure the old integration and introduces the new one.\n- December 15, 2026: Paid Developer Plan required. After this date, the current integration will no longer work with SmartThings.\nWhat you’ll need\nWhat you need to do (between on December 2 and December 15, 2026)\n- Update Home Assistant to the release that includes the new integration.\n- Remove your existing SmartThings integration. Your automations are safe: device IDs are saved in them and will repopulate when you re-add the integration.\n- Re-add SmartThings. The new integration loads automatically if Home Assistant Core and OS are up to date.\n- Follow the setup prompts. You’ll be asked for a 24-hour PAT, which is used to load a custom OAuth app to your account.\n- Confirm your devices and automations work as expected.\nWe recommend completing these steps before December 15, 2026 so your devices stay connected.\nFor full details, please read our announcement on the SmartThings Blog.\nPlan details, pricing, and availability are subject to change.\nWatch Outs:\nAvailability for the individual Developer Plan: Note that the SmartThings API Developer Plan will be limited to certain countries upon launch. Country availability can be found in the FAQs on our SmartThings API page and in the Developer Center Console. Availability may expand over time.\nThe December 15, 2026 date applies to all Home Assistant users including users in countries where the Developer Plan is not available. If you have questions about your situation, contact developer support.\nAPI call metering: Developer Plan users are allowed 100,000 calls/mo per account and up to 10 OAuth apps. While the Home Assistant integration uses SSE and calls SmartThings very efficiently, if a user hits their API call limit, it can impact functionality with their Home Assistant integration. Please monitor call usage in the Developer Center Console Service Integrations dashboard.\nNeed help?\n- Questions or problems: contact us here.\n- Our support team is familiar with the Home Assistant changes and ready to help between December 2 and December 15, 2026.\nWe’ll update this post if any details change. Thank you for using SmartThings with Home Assistant, and for your patience and support as we make this transition.",
+ "text_kind": "full",
+ "content_hash": "1e085ea5a46a012e",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": "software-engineering.apis",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "KR"
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Preprint evaluates four Gemini 4 models against Opus 5.5 and GPT-6 Astra in medicine",
+     "summary": "A preprint tests Gemini 4 Neon, Carbon, Helium and Hydrogen alongside Claude Opus 5.5 and GPT-6 Astra on EHR retrieval, multimodal and agentic clinical tasks. Single source (preprint).",
+     "what": "arXiv paper assesses Gemini 4 models on clinical workflow tasks beyond static text benchmarks.",
+     "why": "Gives a cross-vendor read on frontier models in a safety-sensitive field.",
+     "next": "Independent replication of the clinical results.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Gemini 4",
+      "Claude Opus 5.5",
+      "GPT-6 Astra"
+     ],
+     "evidence": [
+      {
+       "item_id": "f7e08c688fdcdc4c",
+       "url": "https://arxiv.org/abs/2612.38225",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Study finds LLMs' computation is configured by context-induced functional states",
+     "summary": "Preprint examines how abstract task information inferred from context organises LLM processing. Single source (preprint).",
+     "what": "arXiv paper links context-dependent flexibility in LLMs to functional states.",
+     "why": "Adds interpretability evidence on how in-context tasks are represented.",
+     "next": "Follow-up work testing the account on more models.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "LLMs"
+     ],
+     "evidence": [
+      {
+       "item_id": "0679069efb631682",
+       "url": "https://arxiv.org/abs/2612.38319",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Pseudonymization lets local and hosted LLMs match records without exposing data",
+     "summary": "Preprint says local models alone found at most about half of true matches, motivating a pseudonymized pipeline that uses hosted models. Single source (preprint).",
+     "what": "arXiv paper on entity resolution with LLMs over pseudonymized records.",
+     "why": "Targets sensitive datasets such as patient records that cannot leave an organisation.",
+     "next": "Real-world deployments on regulated data.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "LLMs"
+     ],
+     "evidence": [
+      {
+       "item_id": "1ac89fe6c1e4175c",
+       "url": "https://arxiv.org/abs/2612.38044",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Interactivity-aware DOM filtering aims to cut noise for LLM web agents",
+     "summary": "Preprint argues DOM snapshots include hidden modals and disabled controls that add noise and inflate size, and proposes filtering. Single source (preprint).",
+     "what": "arXiv paper proposes filtering non-interactive DOM elements before an LLM agent sees them.",
+     "why": "Smaller, cleaner snapshots could cut agent cost and error.",
+     "next": "Benchmark results on common web-agent suites.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "LLM web agents"
+     ],
+     "evidence": [
+      {
+       "item_id": "1cc467c613248c12",
+       "url": "https://arxiv.org/abs/2612.38033",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": "artificial-intelligence.ai-agents"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Rank beats relevant expertise in VLM brain-MRI diagnosis, preprint finds",
+     "summary": "Across six VLMs, including two medical fine-tunes, on 240 MRI slices from 140 patients, the study tests whether models defer to senior but wrongly specialised opinions. Single source (preprint).",
+     "what": "arXiv paper probes sycophancy to attributed opinions in vision-language models.",
+     "why": "Deference to rank over relevant expertise is a clinical safety risk.",
+     "next": "Mitigations and replication on other imaging tasks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "VLMs"
+     ],
+     "evidence": [
+      {
+       "item_id": "481db89acc371f4a",
+       "url": "https://arxiv.org/abs/2612.38134",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "LLM routing paper argues semantic embeddings miss routing similarity, proposes cognitive embeddings",
+     "summary": "Preprint says semantically similar queries can need very different model capabilities, so routers should use cognitive embeddings. Single source (preprint).",
+     "what": "arXiv paper proposes cognitive-embedding-based routing of queries across LLMs.",
+     "why": "Better routing sends each query to the cheapest model that can answer it.",
+     "next": "Cost-accuracy comparisons against existing routers.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "LLM routing"
+     ],
+     "evidence": [
+      {
+       "item_id": "417d333fdc4c434c",
+       "url": "https://arxiv.org/abs/2612.38295",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "MAS-Babel library tests whether multi-agent systems beat one reasoning model in physics and maths",
+     "summary": "Preprint releases an open-source library of multi-agent architectures and compares them with single models on theoretical-physics and maths benchmarks, including cost. Single source (preprint).",
+     "what": "arXiv paper benchmarks multi-agent systems against single reasoning models.",
+     "why": "Tests whether extra agents justify their cost in science tasks.",
+     "next": "Results on further domains.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "MAS-Babel"
+     ],
+     "evidence": [
+      {
+       "item_id": "b609873a1b2d13e8",
+       "url": "https://arxiv.org/abs/2612.38051",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "MiniSkydive targets real-time full-duplex computer-use agents without training",
+     "summary": "Preprint presents a training-free agent for real-time desktop use, noting open-source computer-use agents are turn-based and MiniCPM-o 4.5 is built for speech. Single source (preprint).",
+     "what": "arXiv paper on a full-duplex open-source computer-use agent.",
+     "why": "Real-time human-AI desktop collaboration needs lower latency than turn-based agents.",
+     "next": "Open release and latency benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "MiniSkydive",
+      "MiniCPM-o 4.5"
+     ],
+     "evidence": [
+      {
+       "item_id": "a84c542e3275e97b",
+       "url": "https://arxiv.org/abs/2612.35593",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Decision Assistants trains models to predict consequences of actions in plain language",
+     "summary": "Preprint curates personal, public and scientific decision instances with eventually knowable outcomes to train outcome prediction. Single source (preprint).",
+     "what": "arXiv paper trains models to forecast action consequences in free-form text.",
+     "why": "Argues that deciding, not executing, becomes the bottleneck as agents speed up work.",
+     "next": "Evaluation against human judgement.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Decision Assistants"
+     ],
+     "evidence": [
+      {
+       "item_id": "11293d62af0856a6",
+       "url": "https://arxiv.org/abs/2612.37771",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "SHARP multi-agent pipeline prices corporate bonds by liquidity and volatility",
+     "summary": "Preprint routes through a hierarchy of pricing agents and stops when elicited confidence crosses a threshold. Single source (preprint).",
+     "what": "arXiv paper applies hierarchical LLM agents to bond pricing.",
+     "why": "Shows agentic LLMs applied to a finance task with variable data quality.",
+     "next": "Out-of-sample performance versus market quotes.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "SHARP"
+     ],
+     "evidence": [
+      {
+       "item_id": "bfab39e8e1695c1f",
+       "url": "https://arxiv.org/abs/2612.37911",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ParalleLM finds parallel training does not give parallel learning across languages",
+     "summary": "Preprint trains over 200 monolingual models under controlled data, tokenizer and evaluation settings to test cross-language gaps. Single source (preprint).",
+     "what": "arXiv paper controls confounds in multilingual model comparisons.",
+     "why": "Bears on claims that LLM language gaps are only data effects.",
+     "next": "Wider language coverage.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "ParalleLM"
+     ],
+     "evidence": [
+      {
+       "item_id": "52115b8cbb606bef",
+       "url": "https://arxiv.org/abs/2612.38076",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Edit-path cache repair targets stale KV caches after long-context edits",
+     "summary": "Preprint describes residual causal staleness, where an edited fact is ignored downstream because reused KV states encode the pre-edit prefix. Single source (preprint).",
+     "what": "arXiv paper proposes repairing KV caches after in-place context edits.",
+     "why": "Avoids full recomputation when long contexts are edited.",
+     "next": "Speed and accuracy numbers versus recomputation.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "KV cache"
+     ],
+     "evidence": [
+      {
+       "item_id": "358e819e68861952",
+       "url": "https://arxiv.org/abs/2612.38268",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": "artificial-intelligence.llms"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Scientists warn SpaceX's orbital data-centre plans would reshape the night sky",
+     "summary": "NPR and The Verge report astronomers' concerns about SpaceX plans for orbital AI data centres, with NPR citing a scenario of 1 million.",
+     "what": "Astronomers say large orbital compute fleets would brighten and crowd the sky.",
+     "why": "Orbital compute is pitched as a way to dodge local data-centre opposition.",
+     "next": "Regulatory response and SpaceX filings.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "SpaceX"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b78428c69923011",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "34700f698502ae96",
+       "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+       "source": "The Verge"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Floating ocean-powered data centres pitched as alternative to land sites",
+     "summary": "The Guardian reports companies such as Panthalassa say sea-cooled, ocean-powered data centres avoid fossil power and fresh-water use, while experts flag risks to birds and whales. Single source.",
+     "what": "Firms are building floating data centres powered by ocean energy.",
+     "why": "Another route around land-based data-centre backlash.",
+     "next": "First deployments and environmental reviews.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Panthalassa"
+     ],
+     "evidence": [
+      {
+       "item_id": "4714650b6637619e",
+       "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.open-source-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Study scores five open-weight LLMs on obeying response-language instructions in six Indic languages",
+     "summary": "Preprint introduces the Language Instruction Adherence Score across four domains and six prompt configurations. Single source (preprint).",
+     "what": "arXiv paper evaluates language-instruction adherence in open-weight models.",
+     "why": "Shows whether open models answer in the requested Indic language.",
+     "next": "Results for additional models.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Indic languages",
+      "LIAS"
+     ],
+     "evidence": [
+      {
+       "item_id": "863e5b2e17f4a2e7",
+       "url": "https://arxiv.org/abs/2612.37846",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Pony.ai and Verne plan Berlin autonomous ride service",
+     "summary": "Just Auto, CnEVPost and Kosmo Online report Pony.ai and Verne entering Germany with Berlin robotaxi plans.",
+     "what": "Pony.ai and Verne announced plans for autonomous rides in Berlin.",
+     "why": "Brings a Chinese robotaxi developer into the German market.",
+     "next": "Permits and launch date.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "Pony.ai",
+      "Verne"
+     ],
+     "evidence": [
+      {
+       "item_id": "554359e3491a95b4",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yRURzNVczeFBiNTFPc2R1QjBNQlM2WmdlMjhSWTlkQlVkLS16cnZWckw4Yl9Va1NZY21IODIzTklMQ3lkMHlUQnZjZXhGbkcwT0EyYzMtNUhIenpIVHM1QkpUc1lYbUFLaG9r?oc=5",
+       "source": "Just Auto"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Paper shows reveal policy is part of a diffusion language model's decoder",
+     "summary": "Preprint says with identical conditional predictions, different reveal policies give different answer distributions, and outputs depend on policy exactly when conditionals are incompatible. Single source (preprint).",
+     "what": "arXiv paper characterises reachable answer laws under reveal policies.",
+     "why": "Treats token-order choice as a core design parameter for diffusion LMs.",
+     "next": "Empirical policy comparisons.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Diffusion language models"
+     ],
+     "evidence": [
+      {
+       "item_id": "0431aeb1f1c4913d",
+       "url": "https://arxiv.org/abs/2612.37904",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CRRBench tests LLMs on rule-conditioned review of real business contracts",
+     "summary": "Preprint builds a benchmark from executed contracts paired with structured rules, scoring both missed risks and unsupported alerts. Single source (preprint).",
+     "what": "arXiv paper introduces a contract risk review benchmark.",
+     "why": "Enterprise contract review needs rule-scope and exemption handling.",
+     "next": "Scores for frontier models.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "CRRBench"
+     ],
+     "evidence": [
+      {
+       "item_id": "4d00b31c5d6ba06b",
+       "url": "https://arxiv.org/abs/2612.38322",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": "artificial-intelligence.llms"
+    },
+    {
+     "headline": "Production Engineering Benchmark grades agents on live production systems",
+     "summary": "Preprint says current benchmarks use frozen tests, and PEB evaluates agents changing a running system and shipping via release process. Single source (preprint).",
+     "what": "arXiv paper introduces a live-system benchmark for engineering agents.",
+     "why": "Moves agent evaluation closer to real operations work.",
+     "next": "Model results on PEB.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "PEB"
+     ],
+     "evidence": [
+      {
+       "item_id": "edec36c9bc013066",
+       "url": "https://arxiv.org/abs/2612.37838",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Audit finds Text-to-SQL column errors often trace to schema or question ambiguity",
+     "summary": "Preprint audits one LLM's column substitutions on BIRD dev and attributes causes beyond the model. Single source (preprint).",
+     "what": "arXiv paper questions single-reference scoring of Text-to-SQL.",
+     "why": "Some counted model errors may be benchmark flaws.",
+     "next": "Revised benchmark scoring.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "BIRD"
+     ],
+     "evidence": [
+      {
+       "item_id": "05a32d41267c4425",
+       "url": "https://arxiv.org/abs/2612.38201",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-regulation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Lawmakers leave without acting on AI as public fears mount",
+     "summary": "Antelope Valley Press and the Los Angeles Times report lawmakers left for recess without AI legislation.",
+     "what": "Coverage says US lawmakers adjourned without passing AI rules.",
+     "why": "Leaves AI oversight to 2027 amid public concern.",
+     "next": "New-year legislative agenda.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Congress"
+     ],
+     "evidence": [
+      {
+       "item_id": "27223bc43d2ed471",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSDhYV2k0NUczcHltMHdHWnRZSXYyWUxVU2pZWnRKdmo3MTNkYmVJSlVDR09kUE5UUE9aQ1JLbnhIQVJRNjN6RjNCX3FHaW1SWVV2anRzd295eWFidXJ1VDRhbkxidF8zbXZrbkQxeWdJRFk3dU9Yb1dmUjlTZmpiZ0E2SGYxaXBuQ0Z1WjVvNG1LdEU5dlExRUJNTVNjNWlWNDEwWHlGUnZMVDhYSnd6OXFIdV93N0lZNVJnZ2RYeHBqS3NfSlE?oc=5",
+       "source": "Antelope Valley Press"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Italy's BionIT Labs raises €6.7M to bring bionic-hand technology to robots",
+     "summary": "AI Insider and EU-Startups report the €6.7M round.",
+     "what": "BionIT Labs raised €6.7M for robotic hand technology.",
+     "why": "Funds dexterous manipulation for robots.",
+     "next": "Product timeline.",
+     "importance": 2,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "BionIT Labs"
+     ],
+     "evidence": [
+      {
+       "item_id": "f80e76b647cb8c84",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVEw5XzVkZ0RDeVB5NWt1cGozRTBaaV9KQ3Z5UGFkMUhqYjhSN0xtdTF3YmlMTTVTcDNXcERsSUlLX0ZOOWNMcElMbEJUUWZ5dm9CR1NkYXZET1VWOWNidUQwcFBVcW8wY2JVeFlra25tSzZDLWZud01HWnZaRi1lbW90WHB6aFhwalFMbFV6X2hJWU53YTgxU3ZmNDFGNXQwM19TUk1wVEhEeUJLc2NCaFN1NHJCOEo1RHhuMWNZOA?oc=5",
+       "source": "AI Insider"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Orbital data-centre filings and astronomer response, early 2027"
+ ]
+}

@@ -1,0 +1,623 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.cves",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CISA urges urgent patching of exploited ServiceNow AI Platform zero-day",
+     "summary": "ServiceNow's CVE-2026-138442 sandbox escape lets unauthenticated attackers run arbitrary code and is exploited in the wild; CISA called for urgent patching.",
+     "what": "ServiceNow warned of the critical zero-day in its AI Platform; CISA followed with an urgent patch call.",
+     "why": "The platform runs 100,000+ enterprise AI apps at 85% of Fortune 500 firms.",
+     "next": "Whether CISA sets a KEV remediation deadline and whether exploitation widens.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "ServiceNow",
+      "CISA",
+      "CVE-2026-138442"
+     ],
+     "evidence": [
+      {
+       "item_id": "3380de9b3fc1eca4",
+       "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "f240415e1395d7f7",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlFQTnNQYndMeC02YWdYN3lIMVIwOG8xRFhhbHBPMU1sVW9fdzhGWnVvdVdwTWFFZkhrX0dJS3VJYy1EOWVNYVF0dl9LWHFhNWF2d2ZuV01sYlVtdGZWRy1ra0F1VXhQSnRHVjBmOHRmMlJlcHJKZ2p5Uy1NM2hzNXNvV3BDdTBOVVhVRGNiTkFySWhWem9hTlVEckVuanJxbVdr0gGoAUFVX3lxTE9kWmlRckt2UVNyOV96SHVsUmRUYmcxd3ljODVOb0h5U3pfUElSR1FIQkt2VUNUcTN1Qi1ZczdfRUZIX1FZcU5nUU40b0pHTmlmTVc0REJBMHJtV2IyYlBKN21ZYTJ6Q2ViTXdCWVV2YjREOXROT3BVX2NhcThIUjRwc3RQUkZFQnplOXNRQ1Q1QmxPVDlxVS1YVjdaNnctMHRWOTlRcUVlTw?oc=5",
+       "source": "SecurityWeek"
+      },
+      {
+       "item_id": "2b61eab74d8ffa66",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzY1MDlpbWFJM2lGMDdJNTlhbmczS3piSTlUSXV2SFpaQkp1RjF2RjZUSGFYdXVLMmJwQWt6T3JhbWJqTDNEMklCcnhDcDc0Vmh5Rl9kOWdZWEhaSDdNWHRnY3ZCUmk5dzJRVTBmVXlSRThaLVhack01bnRicGNHRWRSYXg1Zk55OUVwNkdobS1NRXN2V015ejMzdW5DdTFfMlNKejdTZTNaMlBxSjVualdRVWRmZw?oc=5",
+       "source": "Techzine Global"
+      }
+     ],
+     "thread": {
+      "id": "servicenow-ai-platform-zero-day",
+      "title": "ServiceNow AI Platform zero-day",
+      "before": "23 Dec: ServiceNow warns of exploited sandbox-escape zero-day; CISA urges patching",
+      "today": "24 Dec: Techzine reports active exploitation continues",
+      "next": "Patch uptake and exploitation reports"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "PaperCut warns AI-generated multi-step attacks are exploiting NG and MF servers",
+     "summary": "PaperCut says hackers use AI to chain flaws on internet-facing servers; patches 26.0.8 and 25.0.15 land 28 Dec 23:00 UTC. Confirmed by SecurityWeek.",
+     "what": "Vendor advisory of 24 Dec reports targeted exploitation after private reports from security groups and Anthropic.",
+     "why": "AI is being used to build complex exploit chains, and the fix lands after the holiday window.",
+     "next": "Release of the patched versions on 28 Dec; interim advice to take servers off the internet.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "PaperCut",
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "af18d1c017e4f059",
+       "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-79b4464a7cf7",
+       "url": "https://www.securityweek.com/papercut-flaws-exploited-in-ai-powered-attacks/",
+       "source": "SecurityWeek"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Attackers exploit three critical Trellix HX flaws including CVSS 10.0 command execution",
+     "summary": "Three critical Trellix HX appliance flaws (CVE-2026-107101, -107105, CVE-2026-13403) are exploited, per European agencies; Security Affairs also reports exploitation before patches.",
+     "what": "European cybersecurity agencies warned of active exploitation of authentication bypass and command-execution flaws in HX consoles.",
+     "why": "Compromised security consoles can serve as a breach path into the networks they protect.",
+     "next": "CISA KEV listing (not listed as of 17 Dec per search) and appliance rebuild guidance.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Trellix",
+      "ENISA"
+     ],
+     "evidence": [
+      {
+       "item_id": "ce0a01345b9eb5a2",
+       "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "web-7a861e319eb6",
+       "url": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
+       "source": "Security Affairs"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Microsoft shares mitigations for unpatched SMB 3.1.1 signing flaw",
+     "summary": "CVE-2026-126983 lets a man-in-the-middle forge AES-GMAC SMB signatures to read, change or delete shared files; Microsoft is developing a patch.",
+     "what": "Microsoft advisory lists three temporary mitigations; SMB over RDMA should require encryption only.",
+     "why": "Affects Windows 11 and Windows Server file sharing with no fix yet.",
+     "next": "Release of the security update.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Microsoft",
+      "CVE-2026-126983"
+     ],
+     "evidence": [
+      {
+       "item_id": "149133e2d413c7a4",
+       "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "1d81e82624abee63",
+       "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "MongoDB warns of critical Ops Manager flaw allowing admin password resets",
+     "summary": "CVE-2026-155101 lets unauthenticated attackers reset any local user's password when self-registration is on (the default); fixes released.",
+     "what": "Affects Ops Manager 9.0.0-9.0.2 and 8.0.0-8.0.28.",
+     "why": "Full admin takeover of self-hosted database management.",
+     "next": "Patching; disabling self-registration.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "MongoDB",
+      "CVE-2026-155101"
+     ],
+     "evidence": [
+      {
+       "item_id": "1b7ae7f779631e12",
+       "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CISA adds Quantum CatDV and Movable Type flaws to KEV",
+     "summary": "Two Quantum CatDV zero-days (CVE-2026-156441 unauthenticated admin creation, CVSS 9.1; SQL injection) are exploited; CISA added four flaws to KEV.",
+     "what": "Hackers create admin accounts and write files on CatDV servers.",
+     "why": "KEV listing sets federal patch deadlines and signals live exploitation.",
+     "next": "Patch availability and further exploitation.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Quantum",
+      "Six Apart",
+      "CISA"
+     ],
+     "evidence": [
+      {
+       "item_id": "345cdcb168dd43d0",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Man pleads guilty to laundering proceeds of $190M Nomad Bridge heist",
+     "summary": "Alexander Gurevich admitted laundering nearly $3M stolen in the August 2022 Nomad Bridge exploit.",
+     "what": "Dual Israeli-Russian citizen arrested May 2025 at Ben Gurion Airport.",
+     "why": "A rare conviction tied to a major DeFi hack.",
+     "next": "Sentencing.",
+     "importance": 2,
+     "event_type": "LEGAL_OR_LITIGATION",
+     "entities": [
+      "Alexander Gurevich",
+      "Nomad Bridge"
+     ],
+     "evidence": [
+      {
+       "item_id": "4dd3bd62ddb05d27",
+       "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Singapore healthcare breach exposes data of 1.1 million people",
+     "summary": "A Singapore healthcare breach exposed personal data of 1.1 million people.",
+     "what": "Report cites multiple outlets.",
+     "why": "One of the larger regional health-data exposures this week.",
+     "next": "Official breakdown of data types and regulator action.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Singapore"
+     ],
+     "evidence": [
+      {
+       "item_id": "44c1ae79fa90f843",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Ocm93cmZMY2daUjM3NDFSckd0RVBIZWl1ZExkNE1UNl9xSEdHRjU2T284MTRkUlIwcGw0Y253NGRGZnJJek5FWHNHYjFZWFdMNVVCUkJ3OWdUZDJlcHlJMjVwM1NIbFh0SmZ5dnpweWNjcjBUdlRlQg?oc=5",
+       "source": "PRESS Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Casio breach puts 1.35 million customer records at risk",
+     "summary": "Bitdefender and SecurityWeek report a Casio breach affecting 1.35 million customer records.",
+     "what": "Customer records exposed.",
+     "why": "Large consumer-brand exposure.",
+     "next": "Casio notification details.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Casio"
+     ],
+     "evidence": [
+      {
+       "item_id": "a343954f0dbc7e0e",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJZjhGUXJfNXBXUUFNa0Y3MnFwZzlNQnlrUTdRNG1PS05HLWtUTVdHTzNvV2JhSTRpWm9rdU9jQ09ualBYSy1leE5JUW5fN1ZkSjVoUTRYWTY1TGVyRHBqVldnV2VORnJyZEFSdkNrMnZlXzhJUTZ1eWFqRQ?oc=5",
+       "source": "Bitdefender"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Fidelity data breach exposes UK customer details",
+     "summary": "Computing UK, Investment Week and The Times report Fidelity customer details exposed in the UK.",
+     "what": "UK customer data exposed.",
+     "why": "Financial-services breach touching UK retail investors.",
+     "next": "ICO notification and scope.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Fidelity"
+     ],
+     "evidence": [
+      {
+       "item_id": "75c435b06e8e9966",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRl81Sm40WUZvN1NvS2lGTDRKckhURkFTNXNTenh0em5hTG9GQnQ2VVlFWVl3Z0tZOFdiSlZFbDZ4OWcwVDNjZjRLaDdjTTAyMVhhZ0lWMjRhVzUwcDZIUWU2MmRjV3JESmhWZ0tNR0F3YkFNSmt0OGl6QmVyOXFsRzZ5S3JxWkVUc2ZVaDJoZ3Y2OHdYREk2b3J2WQ?oc=5",
+       "source": "Computing UK"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Melbourne Dental Clinic says former staff stole patient data",
+     "summary": "The University of Melbourne-linked clinic says two former employees stole data in an insider theft, not a cyber attack; reported to the OAIC.",
+     "what": "Patients were emailed on 23 Dec.",
+     "why": "Insider risk amid Australia's attack wave.",
+     "next": "Confirmation of what was taken.",
+     "importance": 2,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Melbourne Dental Clinic"
+     ],
+     "evidence": [
+      {
+       "item_id": "4f6485e08dad2d7c",
+       "url": "https://www.abc.net.au/news/2026-12-24/melbourne-dental-clinic-data-breach-victoria-university-teaching/107534284",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ransomware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Voya Financial discloses portal breach exposing financial advisors' data",
+     "summary": "Attackers accessed two online portals from 29 Oct and stole data of thousands of advisors, per an SEC filing; customer funds unaffected.",
+     "what": "Voya (11,000 staff, $1.19T assets) filed with the SEC.",
+     "why": "Large Fortune 500 asset manager.",
+     "next": "Notifications and regulator follow-up.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Voya Financial",
+      "SEC"
+     ],
+     "evidence": [
+      {
+       "item_id": "0abda17ccc7f5005",
+       "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.threat-actors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ARTEX AI tool called 'principal vector' in Australia attacks; ENISA warns of wider risk",
+     "summary": "Australia's minister says ARTEX supercharged criminal attacks on at least 60 organisations; ET Tech says it is suspected in the European Commission attack and ENISA warned of severe disruption.",
+     "what": "ABC and ET Tech detail the Chinese-developed AI tool's role.",
+     "why": "An open-source security-testing tool is being used to find flaws and orchestrate attacks.",
+     "next": "Government findings on attribution.",
+     "importance": 3,
+     "event_type": "THREAT_ACTIVITY",
+     "entities": [
+      "ARTEX",
+      "Tony Burke",
+      "ENISA"
+     ],
+     "evidence": [
+      {
+       "item_id": "d12d089b4168fce3",
+       "url": "https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "f99e30c48e99f672",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-advances-raise-hacking-cyberattack-risks/articleshow/136968114.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "australia-artex",
+      "title": "Australia ARTEX attribution",
+      "before": "23 Dec: Minister Burke names ARTEX the principal vector",
+      "today": "24 Dec: ET Tech links ARTEX to the European Commission attack",
+      "next": "Official attribution"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.cloud-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dicker Data breach: 62 Microsoft tenancies targeted",
+     "summary": "Hackers breached the distributor's Microsoft Cloud Partner environments; 62 tenancies were targeted.",
+     "what": "SC Media also reports it.",
+     "why": "Partner-channel compromise can reach many customer tenants.",
+     "next": "Microsoft and Dicker Data customer notice.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Dicker Data",
+      "Microsoft"
+     ],
+     "evidence": [
+      {
+       "item_id": "1f4cba0695384c22",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX19XS3pROU1ueUVyNTBUTVJaZ2tOX1dma2FvNUZkQlVsc0gzVFhEc25ULW81RzhiWU1WU1ZaelVhczZKTTZBdE1DX0w3ZUw2b3FCVmR3akl3MElNNVhwdnlfWEx0Z29wdm1KaXRnOUNURHgyMVlfWmttQ1VLU2FEODJOMkNFTWhGZFFSSzhPemw2YTM3eUpaX1FhYkl3OGtkaUpF?oc=5",
+       "source": "shattered.io"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Microsoft: one attacker spent $30 using AI to target 25 financial hostnames",
+     "summary": "Microsoft found attacker servers showing ~1.6 billion tokens and 17,000+ model calls over five days against 25 hostnames at financial institutions.",
+     "what": "Microsoft Threat Intelligence analysed exposed attacker servers. Single source in digest.",
+     "why": "AI sharply cuts the cost of multi-target attacks.",
+     "next": "Further Microsoft findings.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Microsoft",
+      "Satya Nadella"
+     ],
+     "evidence": [
+      {
+       "item_id": "e0fe4ad97aeb21a6",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Principal Financial says 12-day outage showed signs of AI involvement; experts expect worse in 2027",
+     "summary": "CNBC says Principal told it a cyberattack outage showed AI signs; CrowdStrike's CEO also expects worse attacks next year.",
+     "what": "CNBC and Nikkei interviews.",
+     "why": "Senior vendors now frame AI as the defining 2027 threat.",
+     "next": "Incident disclosures.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Principal Financial Group",
+      "CrowdStrike",
+      "George Kurtz"
+     ],
+     "evidence": [
+      {
+       "item_id": "e083b59836aa44ef",
+       "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "deaa551003c9e1e5",
+       "url": "https://asia.nikkei.com/editor-s-picks/interview/crowdstrike-sees-japan-as-key-market-amid-ai-cyberattacks-surge-ceo",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "FinMAS benchmark tests indirect prompt injection in financial multi-agent systems",
+     "summary": "A preprint introduces 57 tasks across five finance areas, each paired with injection attacks.",
+     "what": "arXiv paper.",
+     "why": "Privileged agents acting on untrusted data are exposed.",
+     "next": "Peer review.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "FinMAS"
+     ],
+     "evidence": [
+      {
+       "item_id": "7915a4300fcdaf87",
+       "url": "https://arxiv.org/abs/2612.35728",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "thread": {
+      "id": "prompt-injection-recovery",
+      "title": "Prompt injection recovery",
+      "before": "23 Dec: preprints on injection surviving agent recovery and FinMAS",
+      "today": "24 Dec: FinMAS paper listed",
+      "next": "More benchmarks"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.security-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "HashiCorp links Terraform to IBM Concert for vulnerability remediation",
+     "summary": "The proposed integration connects vulnerability intelligence to policy-governed infrastructure changes.",
+     "what": "InfoQ report.",
+     "why": "Aims to turn the flood of AI-found vulnerabilities into verified fixes.",
+     "next": "General availability.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "HashiCorp",
+      "IBM"
+     ],
+     "evidence": [
+      {
+       "item_id": "94a4c86bd9ee5e10",
+       "url": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Australian agencies go offline over Christmas as officials blame offshore criminals",
+     "summary": "ASIC and others shut services; officials blame criminal syndicates after State Trustees Victoria and WEHI breaches.",
+     "what": "Guardian reports the shutdowns; WEHI donor records copied.",
+     "why": "Government is pausing services during a second-wave risk.",
+     "next": "Whether attacks resume after the break.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "ASIC",
+      "WEHI",
+      "State Trustees Victoria"
+     ],
+     "evidence": [
+      {
+       "item_id": "071286c8449d375c",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+       "source": "The Guardian World"
+      },
+      {
+       "item_id": "0fbea6761f3221a3",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYdkZBbExOYmhzN04ybzh6QnpaMVRoRXBPQWdfbHVwVnVuMVJtSWZ0dS1ya0hTd0Z2emdsY2t3REJMTXBuaU0xLUdfVUpVNXJ5NzhucHh0UUdZT0JFd3RqdTE0a3ZhX3NJN1pOaXhDVWdmcjg?oc=5",
+       "source": "Peradaban.id"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australia cyberattack wave",
+      "before": "22 Dec: ASD blames offshore criminals",
+      "today": "24 Dec: agencies shut services; WEHI blood-donor records exposed",
+      "next": "Second-wave attacks"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Singapore places financial sector on heightened alert",
+     "summary": "Reuters reports Singapore raised alert levels as cyberattacks rise.",
+     "what": "Alert for financial sector.",
+     "why": "Regional tightening alongside Australia and Hong Kong.",
+     "next": "Regulator guidance.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Singapore"
+     ],
+     "evidence": [
+      {
+       "item_id": "47bb60e0bd3a86cf",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkNYX2dXaUpXakNJQU9SYjRWbXo2cnhtQmVHYUFNS3A1VE9FWHQyUm9ZclgyeEhWRkhPXzlLZ0JhZW5VdW9VMGpwOHdWVG51YkNjaTYtVldnVXBlNWNILWZQaTlqV1dTdm1PejJpT3VaT3llZXo0aW9WcTlDYzZUOUJuZFNPOXdjM2huZEQ3cFdQSy1pNmYxTDVPR3BOcU9SWElqNW5qUFR1TUszVmJIRTdGTEQxUThMSnlySW02a281SF9f?oc=5",
+       "source": "Reuters"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bank of Maharashtra attack IPs were flagged in November",
+     "summary": "Hong Kong and China IPs used in the Rs 92.52 crore theft were red-flagged at a 19 Nov meeting, Indian Express reports; Inc42 repeats it.",
+     "what": "Both rely on Indian Express sources.",
+     "why": "Raises questions about follow-through on warnings.",
+     "next": "Probe outcome.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Bank of Maharashtra",
+      "CERT-In"
+     ],
+     "evidence": [
+      {
+       "item_id": "8145a4ca7c3e260c",
+       "url": "https://indianexpress.com/article/india/probe-ip-addresses-used-in-cyberattack-on-bank-of-maharashtra-were-red-flagged-a-month-ago-11017256/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "d77f51bc450b204f",
+       "url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/",
+       "source": "Inc42"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Poland urges citizens to stock cash and fuel after record cyberattacks",
+     "summary": "Ukranews reports the Polish government's advice.",
+     "what": "Headline-level report.",
+     "why": "Cyber risk treated as civil-preparedness issue.",
+     "next": "Official Polish statements.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Poland"
+     ],
+     "evidence": [
+      {
+       "item_id": "5e5f4672fdd068f6",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdlVWUk1rYTdaR3lqRTBiVFJTYk13T1hLbzZWSEVEZHU5UktPb19SQ2xaY2hObjQxMkVFLXpfdm9RdGlmbjV2RkI2Wnc2WHhtMVY2RkN3blZBWmlFVHFTNTdSQmFvdmo4V25LbTRrX09kb2lmbDBjQW03Q1pVLXA0cENHTkI2R05ZcURnX3Z1cTViYkJKQmU2UkdFRFdZRmFFZktyb3ZQOTUtSU82OXpnNkFRRlI4amtvM3B4MkR4aC1uRDU0bG03M3NNQU5Gd28ySzcwbNIB1AFBVV95cUxPdlVWUk1rYTdaR3lqRTBiVFJTYk13T1hLbzZWSEVEZHU5UktPb19SQ2xaY2hObjQxMkVFLXpfdm9RdGlmbjV2RkI2Wnc2WHhtMVY2RkN3blZBWmlFVHFTNTdSQmFvdmo4V25LbTRrX09kb2lmbDBjQW03Q1pVLXA0cENHTkI2R05ZcURnX3Z1cTViYkJKQmU2UkdFRFdZRmFFZktyb3ZQOTUtSU82OXpnNkFRRlI4amtvM3B4MkR4aC1uRDU0bG03M3NNQU5Gd28ySzcwbA?oc=5",
+       "source": "Ukranews"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "PaperCut NG/MF patched releases 28 Dec 23:00 UTC",
+  "CISA KEV action on Trellix HX flaws",
+  "Possible second wave of Australian attacks after Christmas shutdowns"
+ ]
+}

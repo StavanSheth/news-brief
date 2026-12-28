@@ -1,0 +1,318 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Export Controls Modernization Act clears Congress; Trump noncommittal, chip stocks slide",
+     "summary": "Congress passed tighter AI chip controls and chip-security requirements; Trump signalled skepticism, and Nvidia fell 5% and AMD 8% on 22 Dec.",
+     "what": "Law firm blog and markets coverage detail the bill; BBC says the controls will be nearly impossible to enforce.",
+     "why": "Sets the shape of US AI-chip exports and hits chip valuations.",
+     "next": "Whether Trump signs or lets a pocket veto occur.",
+     "importance": 5,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Congress",
+      "Trump",
+      "Nvidia",
+      "AMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "40e6781863976195",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5",
+       "source": "Global Sanctions and Export Controls Blog"
+      },
+      {
+       "item_id": "3a613b3d692e11f8",
+       "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "331e68e65b0819ce",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-trump-cautious-on-chip-curbs/articleshow/136966119.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "3784196b82adb5c0",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "017313e930ccf3d4",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-stock-crashes-11-in-two-days-nvidia-amd-and-other-ai-shares-tumble-up-to-8-heres-why-11797991650684.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Chip export bill fallout",
+      "before": "23 Dec: Congress passes export bill; stocks tumble",
+      "today": "24 Dec: Trump skeptical; enforcement doubts",
+      "next": "Sign or pocket veto"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "China weighs rare-earth export controls as trade body opposes US chip bill",
+     "summary": "The Information and Bloomberg report Beijing is weighing new rare-earth controls in response; a Chinese trade body opposed the bill (MLex).",
+     "what": "Reports of possible retaliation.",
+     "why": "Rare earths are a key lever against chip supply chains.",
+     "next": "Formal Chinese announcement.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "fa24b18d196db02c",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTRJVll1ZnJTZ2JRaEZ1OTZRMDV4VTVLamRMUmEtRzRtRFl1NE9QU0FEck5GT0tjaVZaSF9VWmthcFh3Vk10WkFlUGVGQzhMckc3eHJpVEdKUUJqdzdUOUNlTkxGVzRyOE9pdU1BTUwyTE9FZW5ReHRQZDg3Ul85RHgtcjROUHh4NmVOU1J1aHZOM09ZSmdkUmJvbGRWUVNy?oc=5",
+       "source": "The Information"
+      },
+      {
+       "item_id": "40b3986d7e604de2",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1NnV0dmtXUFpTTVBVbjlreGkxaG5lYTJOU2RoTDFnOWZOSnN6UFpJWlBzMTNXMGktamRvMmRpQW5PTXRiY2JzaGtDNzBoamtLaFo1RE8tQ0ZaZ9IBWkFVX3lxTFB1NnV0dmtXUFpTTVBVbjlreGkxaG5lYTJOU2RoTDFnOWZOSnN6UFpJWlBzMTNXMGktamRvMmRpQW5PTXRiY2JzaGtDNzBoamtLaFo1RE8tQ0ZaZw?oc=5",
+       "source": "MLex"
+      },
+      {
+       "item_id": "36e6ee266707ddae",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYXFqekh4aWZJQ083Z2tMLTFwdnJ1Tmd1OWhVWHgwd1Q2MmhUQXRaQWNUQTJPUEhETXREUTZJVjVmU0FIbVJyTmQtZnlWS003MGgxREZxc25YU2FlMVI5U3BYVlpKQ1hfcDJ6TGJqWGV6b3FkeUx0QnpZMzNMX2g1Wg?oc=5",
+       "source": "Digital Watch Observatory"
+      }
+     ],
+     "thread": {
+      "id": "china-countermeasures",
+      "title": "China countermeasures",
+      "before": "23 Dec: China warns of countermeasures",
+      "today": "24 Dec: rare-earth controls weighed, trade body opposes bill",
+      "next": "Announcement of measures"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "US and China extend trade truce by six months",
+     "summary": "Bessent and Greer said the extension avoids unnecessary disruption; Nikkei also reports it.",
+     "what": "Announced Wednesday.",
+     "why": "Reduces near-term escalation risk despite the chip bill.",
+     "next": "Terms and chip-related carve-outs.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Scott Bessent",
+      "Jamieson Greer"
+     ],
+     "evidence": [
+      {
+       "item_id": "8b29a8cb9400fba0",
+       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Loophole lets Chinese firms rent AI GPUs inside the US, ex-official warns",
+     "summary": "Tom's Hardware reports a former White House official saying Northern Virginia could become a Chinese AI hub.",
+     "what": "Remote-access gap in controls.",
+     "why": "Shows enforcement gap.",
+     "next": "Whether BIS closes it.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "BIS"
+     ],
+     "evidence": [
+      {
+       "item_id": "05c10110beef5b90",
+       "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Huang: Nvidia to overhaul compliance and become a frontier AI model company",
+     "summary": "Huang said the board-backed overhaul keeps ownership of some chips; Hacker News front page also cites him saying Nvidia will be a frontier model company.",
+     "what": "ET Markets and ET Tech report the interview.",
+     "why": "Responds to export-leakage scandal.",
+     "next": "Details of the compliance programme.",
+     "importance": 3,
+     "event_type": "CORPORATE_ACTION",
+     "entities": [
+      "Jensen Huang",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "626ca9635d08f6e3",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-to-overhaul-compliance-says-ceo-jensen-huang/articleshow/136966904.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "4bd130e36536cf3c",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-ceo-jensen-huang-reiterates-call-for-us-chip-exports/articleshow/136969650.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "fd9eeb21f7a3e12f",
+       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang and compliance",
+      "before": "23 Dec: S&P cuts Nvidia credit rating; Huang vows overhaul",
+      "today": "24 Dec: Huang frames Nvidia as frontier model company",
+      "next": "Investor proposals"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Working Nvidia servers declared 'destroyed in fire' reportedly smuggled to China as scrap",
+     "summary": "Tom's Hardware says smugglers certify stripped hardware as e-waste for a 50% markup.",
+     "what": "Single source.",
+     "why": "New smuggling route.",
+     "next": "Enforcement response.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "b045c9d59d9cfe4d",
+       "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sarvam FY26 net loss widens to Rs 366 crore as GPU costs surge",
+     "summary": "Revenue rose over 30x to Rs 45.1 crore.",
+     "what": "Inc42 report.",
+     "why": "GPU cost burden for Indian AI start-ups.",
+     "next": "FY27 funding.",
+     "importance": 2,
+     "event_type": "FINANCIAL_RESULTS",
+     "entities": [
+      "Sarvam"
+     ],
+     "evidence": [
+      {
+       "item_id": "a946bd2e62fe1a8f",
+       "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+       "source": "Inc42"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SK Hynix to invest $10 billion in AI and semiconductors in 2027",
+     "summary": "Filing says cash installments paid quarterly via an external asset manager.",
+     "what": "ET Tech report of regulatory filing.",
+     "why": "Large memory-maker commitment.",
+     "next": "Fund details.",
+     "importance": 3,
+     "event_type": "INVESTMENT",
+     "entities": [
+      "SK Hynix"
+     ],
+     "evidence": [
+      {
+       "item_id": "c85a6d084bad4401",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/articleshow/137001554.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "TrendForce sees mild NAND oversupply and easing DRAM supply in 2027",
+     "summary": "Tighter US rules on remote GPU access from China squeeze cloud revenues.",
+     "what": "Tom's Hardware.",
+     "why": "Signals easing memory prices.",
+     "next": "Q1 contract prices.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "TrendForce"
+     ],
+     "evidence": [
+      {
+       "item_id": "1530432a976cd811",
+       "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.capacity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "India's data centre capacity up nearly 5x since 2020 to 1,800 MW",
+     "summary": "Government says capacity grew from 375 MW in 2020.",
+     "what": "Inc42 report.",
+     "why": "AI-infrastructure demand for chips.",
+     "next": "New capacity targets.",
+     "importance": 3,
+     "event_type": "MARKET_DATA",
+     "entities": [
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "c8be78b1c780379f",
+       "url": "https://inc42.com/buzz/indias-data-centre-capacity-up-nearly-5x-since-2020-to-1800-mw-govt/",
+       "source": "Inc42"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.fabs",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.supply-chains",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Trump decision on Export Controls Modernization Act",
+  "Chinese rare-earth export announcement"
+ ]
+}
