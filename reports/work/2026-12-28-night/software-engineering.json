@@ -1,0 +1,255 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.testing",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Alpöge and Claude's Lean-verified Riemann Hypothesis proof offers verification blueprint",
+     "summary": "InfoQ says Levent Alpöge guided Claude through a six-week sprint to a Lean-verified proof of the Riemann Hypothesis and GRH. The Lean FRO and Mathlib Initiative certified the statement and proof, per The Next Web.",
+     "what": "Alpöge released a 17-million-line Lean library; Lean and Mathlib maintainers certified it.",
+     "why": "It is a worked example of formal verification for AI-assisted complex work, relevant to code verification.",
+     "next": "Watch for expert review of the argument and expository write-ups.",
+     "importance": 4,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Levent Alpöge",
+      "Anthropic",
+      "Claude",
+      "Lean",
+      "Mathlib"
+     ],
+     "evidence": [
+      {
+       "item_id": "1cede48a4b477fd1",
+       "url": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      },
+      {
+       "item_id": "web-1a4e3aa24ec1",
+       "url": "https://thenextweb.com/news/lean-mathlib-certify-riemann-hypothesis-proof-alpoge-claude",
+       "source": "The Next Web"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Parrot CLI mutation-tests changed code to expose hollow tests",
+     "summary": "Parrot is a local Rust CLI that audits tests in a Git diff and mutation-tests the changed code for TypeScript/JavaScript, Python and Rust. Single source.",
+     "what": "A new open-source tool flags tests with no assertions, mock-only or tautological tests.",
+     "why": "It targets false confidence from passing but empty test suites.",
+     "next": "Watch for adoption.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Parrot"
+     ],
+     "evidence": [
+      {
+       "item_id": "55322d831ea0f5e8",
+       "url": "https://github.com/ghassan-gaidi/parrot",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.devops",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ansible Galaxy down over 24 hours with no recovery ETA",
+     "summary": "A community-run status page says Ansible Galaxy has been down for over 24 hours with no ETA. It is not an official Red Hat page; single source.",
+     "what": "Ansible Community Service Status shows the outage.",
+     "why": "Roles and collections downloads are blocked for users who depend on Galaxy.",
+     "next": "Watch for restoration and a cause.",
+     "importance": 3,
+     "event_type": "INCIDENT",
+     "entities": [
+      "Ansible Galaxy",
+      "Red Hat"
+     ],
+     "evidence": [
+      {
+       "item_id": "a35ebfde241604a1",
+       "url": "https://status.ansible.community",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cloudflare Workers gRPC APIs reported",
+     "summary": "App Developer Magazine carries a headline on Cloudflare Workers gRPC APIs; no detail in the digest. Single source.",
+     "what": "Cloudflare Workers gRPC support is the subject of the item.",
+     "why": "gRPC support would widen Workers' backend use.",
+     "next": "Check Cloudflare's own announcement.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Cloudflare Workers"
+     ],
+     "evidence": [
+      {
+       "item_id": "06d84d5bd343bd6a",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtNnhSNmJKTWJDTEU3ZUlkNlltVWpNa0o4UHE1NFNNTS1UdXlhV0VpTWtETktkWTY5aUtqdjFCVHZyNXAxTUlCZUtaNDgxNXNqZkhwdU1yMzFxNktHLTJGeEFfc1NTVHJGeHJIZWpJTQ?oc=5",
+       "source": "App Developer Magazine"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "InfoQ Java Trends Report 2026: Java 25 gains, agentic workflows rise",
+     "summary": "InfoQ's report says Java 25 is gaining traction while Java 21 stays mainstream, Leyden, Lilliput and Valhalla advance toward JDK 28, and developers move to agentic workflows. Single outlet.",
+     "what": "InfoQ published its annual Java trends report with a Holly Cummins discussion.",
+     "why": "It sets expectations for Java adoption and tooling in 2027.",
+     "next": "Watch JDK 28 progress.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "InfoQ",
+      "Java",
+      "Holly Cummins"
+     ],
+     "evidence": [
+      {
+       "item_id": "0840248f1a60544e",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zTDRqR2JqWDVWZ1lrWXBxdFZHRkdWd1NaN0NEdlAzS3dRdm5BWlhMRXUzSEdlanl2ZVF1YUxIaG5naWQyN2I1YW1GUE40QjI4eWhkZDBUcVkyc3Y2NmZJS3dtcXdXdw?oc=5",
+       "source": "infoq.com"
+      },
+      {
+       "item_id": "c0cfdfa5143d8b90",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWlFFd25GbFVjb2o2OTY4Mk5tU3c0UDVZZnQ1UnhIMVB4clpKWEdwYlE2QkphOTI0RGtKZU9OSGlhWGRGakxkaDdKUHVGRzl1S3FydDhISDRhVkdaTUU2NTB6SDB4SlF4b0RIcGxGWkxBMU9ZZlhhdzN5YjhnNFJqQU5rWkdGbmdhTThpM2hyN2Y1ajBKU3lGMW80Qkx4VnVQZ2hpT2VlOG05MEdVblBxVHJoZjllSl9FUWpERFRTSTVYNVdZOXdCZWZRdw?oc=5",
+       "source": "infoq.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Komodor adds agentic AI workflow deployment for Kubernetes",
+     "summary": "TechGig reports Komodor can now deploy agentic AI workflows on Kubernetes clusters. Single source, headline only.",
+     "what": "Komodor extended its platform to agentic workflows.",
+     "why": "Ops tooling is adding AI agents for cluster work.",
+     "next": "Check Komodor's release notes.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Komodor",
+      "Kubernetes"
+     ],
+     "evidence": [
+      {
+       "item_id": "29cfa1d34811564d",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOXdFZk5LdnJMVmFTTlBvcjhENEhLZWZuN2toOERkeXQxUmM1UmpUVlRBMjZaM0hmcTFUWTRPSVpYbjVhQXNaTGwtYmdLNk5PTXo1blVHQnk5bW9vNWhBckxDV0s1VmJJOGVFNklOemlaaG9QMnFodVVVMHA0RUprcHlqSUR2RHM5YV9NSFN3RFc4N0JOeWxDcGc3YnRuTXk5S1UyazdudnJXTldGb3hWcnFWcENQSjhiSVBlU3lXT0VKTjVQQm40ek5YTWtFYmxhcDdITWprd01ySm1aU2hSZmZKOGbSAa4BQVVfeXFMUFhmS1dBY3J4SnRyUFg1V0d2Rk9OdVVoRVNRZzdhTE9iVFczQXR2Q215X2VtZHhVU3gzbmVHYmUwckpDWnNidmtvRXlzNGdsQl9FbWdNSkZTc3cyUzZ1b1pwRHRiTllKRno0NkxFdlBtV3Q2YVFuMGwtT3JoVkVHWTNoTEpGYzlsWVNXTWVwVVlkdW1lX2otbGZiRllNYmRmVFRKazBzZDctaEY4QmJB?oc=5",
+       "source": "TechGig"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Safe Superintelligence reportedly taps Oracle Cloud",
+     "summary": "CXO Digitalpulse reports Ilya Sutskever's Safe Superintelligence is using Oracle Cloud. Single source, headline only.",
+     "what": "SSI selected Oracle for compute.",
+     "why": "It adds to Oracle's AI cloud customer list.",
+     "next": "Look for confirmation from Oracle or SSI.",
+     "importance": 2,
+     "event_type": "PARTNERSHIP",
+     "entities": [
+      "Safe Superintelligence",
+      "Oracle"
+     ],
+     "evidence": [
+      {
+       "item_id": "075dd0bb72b730fe",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWEFHRmZzUnZObm9jdElMNFVpdlJoR09NT3Zicmw3c3ZES0JoQW1OZmxGX2FyUFVjV3NwR0EzWUxMNU9WbTIzUEFsclRINElvTFpYYlIwN19nSVpidDdNZ21UY1E2S1VTYldyZzJIbVM2a2pqNmdtQ2JGU1hBQngzbllPTWR0aXZPR3lTLVVlb0VXekNEOTVoa09NUXhxV2FDR0tWb09reFJkOFpFODBMQ21MMVVzM005RnlsZlMyYV9acFlGMGNVbTQzb1lzTm5OYlNzYjRnNEFrZw?oc=5",
+       "source": "CXO Digitalpulse"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ethereum developers ship eight client updates before 26 Jan upgrade",
+     "summary": "Crypto News reports eight Ethereum client releases ahead of the 26 January upgrade. Single source, headline only.",
+     "what": "Client teams released updates.",
+     "why": "Node operators must update before the fork.",
+     "next": "Watch the 26 Jan activation.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Ethereum"
+     ],
+     "evidence": [
+      {
+       "item_id": "0d02fa0130d7fd31",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZVE81dzZ6RDFsd0Z3cHZ1WE5PRjJ2YmNTXzllb2JSaXBpOTNSaWtjWFRXYjJDMGNPRnRBZDBwNXVxZklsWGdiVVZBcDI3aTItWE01ZVMwdFBYYnRRUE1qd3RjdHdjNEUwSVdoU2ZtNndzLXhUSUhTbXhCRQ?oc=5",
+       "source": "Crypto News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "NetHack 5.0.1 released",
+     "summary": "NetHack 5.0.1 appeared on Hacker News with 74 points. Single source.",
+     "what": "A point release of the roguelike.",
+     "why": "Minor.",
+     "next": "None.",
+     "importance": 1,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "NetHack"
+     ],
+     "evidence": [
+      {
+       "item_id": "b580a9f98d168fc6",
+       "url": "https://www.nethack.org/common/index.html",
+       "source": "Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Ansible Galaxy restoration",
+  "Ethereum upgrade, 26 Jan"
+ ]
+}

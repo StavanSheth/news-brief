@@ -1,0 +1,301 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google adds Gemini guardrails against weakening cryptography",
+     "summary": "Google DeepMind will update its Generative AI Prohibited Use Policy to bar using Gemini to reduce the security of widely used encryption; defenders may still use it for post-quantum migration. TechCrunch, ET Tech and others carry it.",
+     "what": "Google announced safeguards and a policy update; no enforcement action was specified.",
+     "why": "Follows the NSA-led warning and the joint AI-lab statement urging early post-quantum migration.",
+     "next": "Whether other AI labs adopt similar policies.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Google",
+      "Gemini",
+      "Google DeepMind",
+      "NSA"
+     ],
+     "evidence": [
+      {
+       "item_id": "5677e413727ce4aa",
+       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "e6806ebfe67023d0",
+       "url": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "442b00f0bb782145",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGo0VUp5bTZ6SFd5S3VyS19pMjdHclh4Ukw5MFhkZ2NyN0NOMnp0RnQ3OGowcTdDYmRfN1dQTndFTmxLSUUyaEVKS0QzME0ySzl0LWZHd1FwSEVTSkx6UFkyZUVxMmd4TC1FWlUyRTBhNE9kb0h0U3hrYi00dmpaVWNpZFRCMmw4WDI3a1VIdU9MWDZqWXg3bENwUXQ3a1NyMDM4Uw?oc=5",
+       "source": "varindia"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Crypto and quantum risk",
+      "before": "23 Dec: TechCrunch asked whether a 'Crypto War' is under way between AI labs and government",
+      "today": "Google moves to restrict Gemini use against encryption",
+      "next": "Responses from other labs"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Anthropic AI flags doubts over post-quantum encryption, Asahi reports",
+     "summary": "Asahi Shimbun headline says Anthropic's AI raised doubts about post-quantum encryption; no detail in the item, single source.",
+     "what": "Headline-only report.",
+     "why": "Links to Anthropic's earlier cryptography research notes.",
+     "next": "Primary source for the claim.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "049f8be1b3032221",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oMXJjM1lMblQ1VktndG9Bb2xpS0xvQVItZmQza2VDZFBrSnZDSDg0ZGlwNUthT1hmWVI2aVNDb3RBSUFUU2g5andSMVE1ZmpvdS1wZW42UFdERkhWRHc?oc=5",
+       "source": "朝日新聞"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Crypto and quantum risk",
+      "before": "23 Dec: Bitcoin jumped after Anthropic cryptography notes",
+      "today": "Asahi reports doubts over post-quantum encryption",
+      "next": "Detail on which schemes"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Japan moves state systems to post-quantum cryptography",
+     "summary": "Israel Defense reports Japan is moving government systems to post-quantum cryptography; headline only, single source.",
+     "what": "Japan's migration of state systems.",
+     "why": "Adds a national government to the PQC migration list.",
+     "next": "Timeline and standards chosen.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_PROGRAM",
+     "entities": [
+      "Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "3152dc86f87893bf",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtOVBLc2pqbHlEQjUtUE1LMzVTMDRPMzUxS0paVDlwZ0V0OFQwZVE5ampZSWNkeXhZd2RJM2R4TzYwcnA3dHhNNHg3Y1BSeTlXWHpJWk52SFg?oc=5",
+       "source": "Israel Defense"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Senate leaves cyber director nominee unconfirmed amid quantum security cost questions",
+     "summary": "Homeland Security Today says the Senate left the National Cyber Director nominee unconfirmed after questions on quantum security costs; headline only, single source.",
+     "what": "Confirmation stalled.",
+     "why": "Shows PQC cost is a political issue.",
+     "next": "Renewed nomination in the new Congress.",
+     "importance": 3,
+     "event_type": "GOVERNMENT_PROGRAM",
+     "entities": [
+      "National Cyber Director",
+      "US Senate"
+     ],
+     "evidence": [
+      {
+       "item_id": "32b435b126885ec4",
+       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNamE2SkdRaVhRNTJpMmIxRjVibzB6dkpHZ0w5Q1R3THpxQkRaS21QRHhadXhqeHlQZkJCQzJDbGhwVWM0XzVmSGl3Y3MxbmtZaDNUaTc2QjZLdldDUGkxUVdUV1JhczVCUTlEZVZJMVNlcnNueXlfVmJXSlpQTkhBY1gtOFl2MVplV2ZqaGdKVjZGQnJrQWdoSDl2V1MxZE55R3Yyb29tLXB2VVlzTUN4RFlCN09oOFVLX0tWLWZhaVZiNy1fd09xd1JYRWxLb0NKeFRpZEdlX25EMWhoUml3dkxFQXhiVnV0ZlBXLUg5cklIcEdpd3ROWEJNZ3BKV1A1TVZQeUg5UU0zWDVBZFFfWFhtR0E?oc=5",
+       "source": "Homeland Security Today"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SEALSQ earmarks $150M for 2027 US expansion and quantum investments",
+     "summary": "Press release: $100M for US semiconductor and post-quantum operations in Dallas, $50M for quantum hardware, PQC, photonics acquisitions; about $430M liquidity. Single source (press release).",
+     "what": "SEALSQ set its 2027 US budget.",
+     "why": "Possible acquirer in quantum hardware and PQC.",
+     "next": "Named acquisitions.",
+     "importance": 3,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "SEALSQ"
+     ],
+     "evidence": [
+      {
+       "item_id": "bb7d2c4c0741c4f0",
+       "url": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Pasqal and FPT to deploy quantum computer in Vietnam",
+     "summary": "Frontier Enterprise carries the Pasqal-FPT deployment announced earlier.",
+     "what": "Coverage continues of the seven-year deal for a 100+ qubit machine.",
+     "why": "First such system in Vietnam.",
+     "next": "Installation date.",
+     "importance": 2,
+     "event_type": "PARTNERSHIP_OR_DEAL",
+     "entities": [
+      "Pasqal",
+      "FPT"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c72bd71678c2bfd",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlFHazVwTFB6djF6SFoyNGUzSmJzV1AtRThLY2RHOHBjc1B0WDBnbWxHWno5ejkwZEdidVVhU2tPTm1HOEwtc1gxT0NTOUc0Y21XMVZFSmJkNFdrRkRwaHhFSWFENnNrbTRVemY4RUl2aFpCX2t2OTJPbkdKUjNyQ1J6TXlXLVZmMnZNM3JaVzU0bWZfaWRyRw?oc=5",
+       "source": "Frontier Enterprise"
+      }
+     ],
+     "thread": {
+      "id": "pasqal-fpt-vietnam",
+      "title": "Pasqal and FPT Vietnam quantum deployment",
+      "before": "22 Dec: seven-year deal announced",
+      "today": "Further regional coverage",
+      "next": "Deployment timeline"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ST and Quobly put qubits and controls on one 28nm process",
+     "summary": "eWeek headline says STMicroelectronics and Quobly will integrate qubits and control electronics on a single 28nm process; no detail, single source.",
+     "what": "Headline-only.",
+     "why": "Silicon-CMOS route to scale.",
+     "next": "Technical details.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP_OR_DEAL",
+     "entities": [
+      "STMicroelectronics",
+      "Quobly"
+     ],
+     "evidence": [
+      {
+       "item_id": "1d3b987e8a243e42",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORjFxSDRTbnZPVlRONk9SdmVtcWp5SllPRGhoRFNQLW14WXZZaWpVZGZ6TGszWGtnSnhfVHlUUXFpWVNEN3c4ZDVBTWJPa1d0V201SXhvX1J4M2dzNlYxTnlRRWpTVlFzdHlmQUFKWHZCRmRQVTFpZnU5Ykx3U0d3Xw?oc=5",
+       "source": "eWeek"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum X Labs gets US patent allowance for AI quantum error decoder",
+     "summary": "StreetInsider headline; single source.",
+     "what": "Patent allowance announced.",
+     "why": "AI decoders are an error-correction approach.",
+     "next": "Grant and claims.",
+     "importance": 2,
+     "event_type": "ANNOUNCEMENT",
+     "entities": [
+      "Quantum X Labs"
+     ],
+     "evidence": [
+      {
+       "item_id": "5c68028aed3102ab",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdjdja2N6RmdRUDRPWkFHZ1NOdDM2SENheDE3YWtBWUdUS0I2NE9udzJYdWJqN3pUVnl0SmFJVENfMFJQcy1OWlgyc1JlVUVGT3lUX3YzM01VTmRXTUNoQkc5NHF3VWtyajMzSE4wTFJ1TDdRakNoSVFFUUZrN0lnNnJJQWlydFpabDNEVjNhLXFUQVpjNEJpSG92NGNwanNERUktNlI2VGhjY2FjbFppTW1yWnd4V3o3bGlROFFNemMxN1FDdEFlNUdfa3ZMUQ?oc=5",
+       "source": "StreetInsider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.government-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Massachusetts scales up quantum computing from Holyoke to Cambridge",
+     "summary": "Yahoo headline on Massachusetts quantum expansion; no detail.",
+     "what": "Headline-only.",
+     "why": "State-level quantum hub.",
+     "next": "Funding specifics.",
+     "importance": 2,
+     "event_type": "GOVERNMENT_PROGRAM",
+     "entities": [
+      "Massachusetts"
+     ],
+     "evidence": [
+      {
+       "item_id": "049c25b1a25c1e1d",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWlsT3lHcHRrRGQyNnYwMUdWejQ0Nl9VYVRNS3BTS24zNFZFYlJUekxnNzR3QzlKM19CQ0ZoS1FUYXRoOFUtcDRfWHlJWE1FWDN4VjRjQVpIYTB1YUJMQlUtcDZxMzEwZTMybXl1ZVBEMlZLWnFXODYtZXcwUXpGcEFmb1ozSnlITnpYT01FQXBSbWRYM1lqckVXR1N2czBhR2ZpYjFFTE44QQ?oc=5",
+       "source": "Yahoo"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Project QuNex broadens quantum access with new simulators",
+     "summary": "Quantum Zeitgeist headline; no detail.",
+     "what": "Headline-only.",
+     "why": "Access to simulators.",
+     "next": "Details.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "QuNex"
+     ],
+     "evidence": [
+      {
+       "item_id": "51d000f83648a866",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmRIbDJVS2dZQkhDVUlHd21rR2lKSWMzblp2SUZocWxHSXJnbVczNEtZMlpudXBrMWlBblg3UGdQYlNlcVQ3TDFESFUzZ2o5Z3hoMU1BalFKT0RwVWkwdjg2dFB1eTVrX0xmdUpYRFFEdHhyLVV3bm54eDdrbEg4WHV3VkY?oc=5",
+       "source": "Quantum Zeitgeist"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "D-Wave at CES 2027 (January)",
+  "Responses by other AI labs to Google's Gemini cryptography policy"
+ ]
+}

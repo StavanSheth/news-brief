@@ -1,0 +1,281 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Mario speedrun record exploit used to run neural nets inside Super Mario Bros.",
+     "summary": "Hacker News front page carries a write-up: Mikola Lysenko's 3,416-frame TAS (0:56.839, posted Christmas Day) exploits a World 1-2 memory-corruption bug, found with the ratnes emulator, to run arbitrary 6502 code from controller inputs. Single source.",
+     "what": "A tool-assisted speedrun used arbitrary code execution to run neural nets in the game.",
+     "why": "Shows a concrete emulator-based exploit search tied to proving speedrun lower bounds.",
+     "next": "Verification of the record and published code.",
+     "importance": 2,
+     "event_type": "RESEARCH_RESULT",
+     "entities": [
+      "Mikola Lysenko",
+      "Super Mario Bros.",
+      "ratnes"
+     ],
+     "evidence": [
+      {
+       "item_id": "c53c2e936ed28558",
+       "url": "https://echo.ls/smb1-ace/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI professor names the breakthrough to watch in 2027",
+     "summary": "The i Paper runs an AI professor's pick of the 2027 breakthrough; headline only, content not in the digest. Single source.",
+     "what": "Opinion piece forecasting an AI breakthrough for 2027.",
+     "why": "Indicates where academic AI forecasts are pointing.",
+     "next": "Full piece detail.",
+     "importance": 1,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "The i Paper"
+     ],
+     "evidence": [
+      {
+       "item_id": "00cbbb6148365702",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRU1JTURQMjN4MTNCRUJkeWNKc3BhSW42TTJXWlllemZhUzlyaHMtUldoX1FGSGRRcUh3ZEE1bi1oMmIzZ3d2dlBrRjJGVW11UU1EajVWRVFnekVvVEgwNE9mbEF6ZEtmQThFZW9qMXNHWVlJa290c3ZreE5IRjJCbw?oc=5",
+       "source": "The i Paper"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "China reportedly synchronises 10,621 laser beams in a world first; MBE explainer on atomic-scale materials",
+     "summary": "The Daily CPEC reports the laser-synchronisation claim (headline only, single source, unverified); a Hacker News-linked explainer covers molecular beam epitaxy.",
+     "what": "A claimed laser-array milestone and an explainer on making atomically precise materials.",
+     "why": "Large laser arrays relate to fusion and high-energy physics facilities (not stated in the item).",
+     "next": "Primary source confirming the laser claim.",
+     "importance": 2,
+     "event_type": "RESEARCH_RESULT",
+     "entities": [
+      "China",
+      "molecular beam epitaxy"
+     ],
+     "evidence": [
+      {
+       "item_id": "669bbbb3d2bec812",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxR2FxWUhWQUNkNjFaM1lraVctb2xqOE1oQWQ0UmtHT2FVejlrSmE1NXg5S3hNUDl6SmI2elNRb2JQcXpOVTNacVJGWFJGQVBQaG9xVVJfZ3dzWUlWTU04TzB0bGIzNlFrekFfVzlsTQ?oc=5",
+       "source": "The Daily CPEC"
+      },
+      {
+       "item_id": "a18f836428dde14c",
+       "url": "https://playground.thrice.me/mbe/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.medicine",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Studies on house-paint forever chemicals, brain plastics, heart regeneration and mini-brain maps",
+     "summary": "Mirage News says some house paints release airborne PFAS; Undark asks how big the risk of brain plastic particles is; ANI reports a reason the heart struggles to regenerate; Technology Org reports a better map for mini-brain disease studies. Headlines only, single source each.",
+     "what": "Four health-research items with no detail beyond headlines.",
+     "why": "Indoor PFAS and brain plastics bear on exposure risk; others on regeneration and disease models.",
+     "next": "Underlying papers.",
+     "importance": 2,
+     "event_type": "RESEARCH_RESULT",
+     "entities": [
+      "PFAS",
+      "Undark"
+     ],
+     "evidence": [
+      {
+       "item_id": "786fd2b5581361d5",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2dNWWxRX29zN2RTQTNIVnhmUnpnMThsU2NYTk1hNGF3RTdPWDRGQy10QWRtcE1nRHVwZnFzXzRhbXFZOFR0NFJReE9kTUc0Mmd5cEhZSUk3WWJUTHl6V1ZISzhYQmtZN01zWEh6UmNMdDBJVUV4U0s5Y1ZURkFLdDVFRy0?oc=5",
+       "source": "Mirage News"
+      },
+      {
+       "item_id": "812e848fd204edda",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mdnV6c1pxUVBPdEhNNTJfQ1E2ZG9CR0ZUQ0FDUWpDZEVZbFRtX1RnMWloOUZJaXkzZHB6ejRDWUI2cEFmTnVtWGNJbUp1VzlkemotZFBFYnZNeDJQT2NQVTIyWHJETGZ1OHZhSHdib0ZOTWxaeVNIR253?oc=5",
+       "source": "Undark Magazine"
+      },
+      {
+       "item_id": "571be4e3fc3d2958",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNWZBRDZpbmRER3JBUWJlZm5KclZGNHJ3YVg5a29LUGFiZzNQRFlUN2FXc1VpN1NEaVNnTC0zdDVzSkFicEN0MVR3SXBCYW9zRmQ4dlVDdHpIWUhScjUydXZaSHJNdGtlemNqaG1GV0k5SThrWmh4YTNfdnhCZXNUdldZRk9ta0V3Y0ZKQjRlSVg3ZHBPSkkxOVNiSzFzSUhsZDBHT1UtcjAtT3VtSGlEUlNsX1lqXzhkWFRiZHU0UjZSNHZsZkhTUGFn?oc=5",
+       "source": "ANI News"
+      },
+      {
+       "item_id": "033afc32fda5a71d",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mQW52cjFEWFRhWDFyYV94alNZZjZ2aGZxSF9xTU51WXRhT2hNNEdwUU90TEltaTJqWnZiUC1PdU10SWZzQ3FnUkV3MV9BdjU4dDc2LVBnazFRWFRhS0pFVGtKTmJobS1LRDQwRHZnZ2tTS1BVRHdyZWk3RWdKZw?oc=5",
+       "source": "Technology Org"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Study finds possible spread of resistant Klebsiella among elderly hospital patients",
+     "summary": "Bioengineer.org reports the finding (headline only). Single source.",
+     "what": "Possible transmission of resistant Klebsiella in elderly hospital patients.",
+     "why": "Hospital spread of resistant bacteria complicates infection control.",
+     "next": "Peer-reviewed publication.",
+     "importance": 2,
+     "event_type": "RESEARCH_RESULT",
+     "entities": [
+      "Klebsiella"
+     ],
+     "evidence": [
+      {
+       "item_id": "50f4ec3f96d26b93",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHdwVEZYMXNuNVVUMXl5U2UzZHl0MFVJRlc2VzhwNHUtc0ItR2I1aVJBN1ZlZlhrdlRoWFREVWNSbkFDejJJYktwV3VYSDJ0d2FhU08ycUxmNGZjdXFlSWpaTzNNZjFGdVIteDc4MnRsUFNyYWhwT09BQ2dibGx4RXpRYmFyVTJsZWt5R2Y0SmRFX3Fxc3pOQXg5QnFsbEVGNlFKZFc5Ums?oc=5",
+       "source": "Bioengineer.org"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Brazil's carbon emissions fell 27 percent in two years, report says",
+     "summary": "The Angry Optimist carries the headline claim; no detail in the digest. Single source.",
+     "what": "Claimed 27% drop in Brazil's emissions over two years.",
+     "why": "Would be a large national fall if confirmed.",
+     "next": "Official inventory data.",
+     "importance": 2,
+     "event_type": "RESEARCH_RESULT",
+     "entities": [
+      "Brazil"
+     ],
+     "evidence": [
+      {
+       "item_id": "064c4c3dae17c842",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSUGxxbXl5X0prQXpXMTkybFFfQm1iQ1dkcFZRejVqdnJ3T0p4bThQYi1FY3QtLUxNeVFpSnJNd1RlcGY0XzRFdExaNnA2aGdYRVFPRm9vSXA2ZXpGZURrMUJGel80bHZJX0dBbGVIQlh0Q3BQRVE?oc=5",
+       "source": "www.theangryoptimist.org"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nikkei panel: Taiwan gray-zone crisis could trigger cascading economic shocks",
+     "summary": "A Nikkei-convened expert simulation found cyberattacks, capital flight, shipping disruption and production stoppages would follow a gray-zone crisis short of war. Single source.",
+     "what": "Simulation of the economic effects of a Taiwan gray-zone crisis.",
+     "why": "Quantifies supply-chain exposure to non-war coercion.",
+     "next": "Policy responses.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Nikkei",
+      "Taiwan"
+     ],
+     "evidence": [
+      {
+       "item_id": "5800f2795c6b9aa7",
+       "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-gray-zone-crisis-could-trigger-cascading-economic-shocks-nikkei-panel",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "2027 economic outlooks: Saudi equities, Türkiye confidence index down 2.6%, Australia",
+     "summary": "Zawya says Saudi equities enter 2027 with stronger growth but mixed profits; US Muslims reports Türkiye's economic confidence index fell 2.6% in December; The Guardian asks whether Australia's economy turns in 2027. Single source each.",
+     "what": "Outlook and indicator pieces across three economies.",
+     "why": "Snapshot of year-end economic sentiment.",
+     "next": "Early-2027 data releases.",
+     "importance": 2,
+     "event_type": "ECONOMIC_DATA",
+     "entities": [
+      "Saudi Arabia",
+      "Türkiye",
+      "Australia"
+     ],
+     "evidence": [
+      {
+       "item_id": "0165206b73a58262",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ1Y1am02X3R6aXJJQWduLUMwYzc0bHExZHEyVnRBRDBHSlpReEVBV0lkQXlJMGpkU3NXYXRsNEVuNGZJTDFwVDY1dWk5ajROcjY1ay1aVUJXMEkydUlwaHpjcmQ3YzFkZ1VUQklnaXJybG1aZ192VXZEUWF5S2JEOWJxaVE4LVdpdGhzamxsMDlrZkhHOHRuWVl6MnVpYnlNUVR2WHR0di1zOWlic1MzT200a2RtbXZ6eXpkM3Q5TWRVZG1YUk1LMkxIZTRxYnNxN2o4cDkxMTNYLUdxZWdXUU5SdVNoVEN1ZW8w?oc=5",
+       "source": "Zawya"
+      },
+      {
+       "item_id": "3be73458743c39c6",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTlBckJxQnhHaVdXYlZERkota3o5eWJKQW9kTUlQVHh6anJ1UUtlQ0ZXcXVzRUtpZ1lLejVsT01aMWswU184YVp1WjNlRmgyU1hwVTF2em9KanFfZUY4RWU5M2FQOVY4NVRFbjNOSm94X1g0QnRlcU4tejB3aE1oLTdHUzRBWUZaRUtjVl9Id1VITzNzd3FMcnJR0gGqAUFVX3lxTFBUT21aVElZVlhPdUpVLVVGMlNOczNzTjJaTVRUVlk2aW5YdHJ3Y3NMM0J2TThoMUVuQXpLNml2NXprMnRvMGlOR1FuNUJ2NTRtSE9ZcExaZzhGN296Sk45RU5CVVg0QXJ0NHkyTVl1V3NHZ09aZFlBRUtiUXdFdzkxYS10Sld6TXp3REhsOGp3N0dkOE10M3VoVHlFUk11U1ZMdFpWTWQ5QmJB?oc=5",
+       "source": "US Muslims"
+      },
+      {
+       "item_id": "b1fb97f3e2b63d4e",
+       "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+       "source": "The Guardian World"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-4OuLwo9PbBI",
+   "url": "https://www.youtube.com/watch?v=4OuLwo9PbBI",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why 100 Million Users Beat Any Safety Team | Lucas Beyer",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Transcript unavailable; from the description: Lucas Beyer argues shipping AI models early and often beats a small internal safety team",
+    "A team of 5, 10 or 30 testers is less diverse than hundreds of millions of users on day one"
+   ]
+  },
+  {
+   "item_id": "yt-khu_OA3xfX0",
+   "url": "https://www.youtube.com/watch?v=khu_OA3xfX0",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why Superintelligence Won't Keep Us Around — Connor Leahy",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Transcript unavailable; from the description: Connor Leahy argues once AI systems hold power, keeping humans around is expensive, so superintelligence by default won't bother",
+    "He compares it to not building welfare programmes for ants before a power plant"
+   ]
+  },
+  {
+   "item_id": "yt-MR0odNjIz7o",
+   "url": "https://www.youtube.com/watch?v=MR0odNjIz7o",
+   "channel": "Machine Learning Street Talk",
+   "title": "5 Bits for 'Dog' vs 24 Million Bits of Pixels — Alexander Kolesnikov",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Transcript unavailable; from the description: Alexander Kolesnikov says a 'dog' label is worth about 5-10 bits against roughly 24 million bits in pixels",
+    "Diffusion models help models learn high-level information by heavily noising the image early on"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Primary source for China's 10,621-laser-beam claim",
+  "Papers behind the PFAS paint and heart-regeneration studies"
+ ]
+}

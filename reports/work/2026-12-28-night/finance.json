@@ -1,0 +1,491 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Trump calls Federal Reserve US's 'most dangerous enemy', demands lower rates",
+     "summary": "Trump said on Truth Social that the Fed, not China or Russia, is the country's biggest and most dangerous enemy, accusing it of destroying American wealth. CNBC, Euronews, Al Jazeera and Quartz carried the remarks.",
+     "what": "Trump renewed attacks on the Fed on Sunday night and said the US should pay the lowest rates in the world, citing Swiss, Japanese and euro-zone rates.",
+     "why": "Markets are pricing further Fed hikes for 2027, so open White House pressure on the central bank adds a policy-independence risk.",
+     "next": "Fed minutes this week; any Fed response; whether pressure affects hike pricing.",
+     "importance": 4,
+     "event_type": "CENTRAL_BANK_COMMENTARY",
+     "entities": [
+      "Donald Trump",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "6ed95ab6bdec9645",
+       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "149f7b22422a3eb0",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcllzQ2ktUGZ6MGpxLXRzZzNXMlNfdlFLSU9WVHJXNzBMTDMzTVlPRU9JRmVoSG1tai1XakswNVZJNnA5cW1Udng5Wld1MnYxYmZ1M2V3MU5UV3FsNnpFYTJJbVR4UW54VzFtM2gyZFhxcjBrTm85TjJtaXRNa1hfdzM1MzU3TUM2a3c4QkdwckFpOUdWZ0xWVTdQY1BwREVLWldVeGhfTXV0SDViR2ZNZWNDbTN0TnllNl9DYVo4YU5KbU00?oc=5",
+       "source": "Euronews.com"
+      },
+      {
+       "item_id": "2fbb664a042edffe",
+       "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-bets-2027",
+      "title": "Fed hike bets 2027",
+      "before": "24 Dec: Persistent US inflation fuels Fed hike bets, pressuring gold",
+      "today": "Trump publicly attacks the Fed and demands lower rates while markets price more hikes.",
+      "next": "Fed meeting minutes and 2027 hike path."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gold slips as persistent US inflation keeps Fed hike bets alive",
+     "summary": "Reuters via Mint: spot gold fell 0.5% to $3,621.48 as persistent US inflation reinforced expectations of further Fed hikes next year, with investors awaiting Fed minutes.",
+     "what": "Gold fell in early Asian trade on Monday; bullion had a third straight weekly loss.",
+     "why": "Rate-hike expectations are the main driver of gold's weakness and dollar strength.",
+     "next": "Fed minutes of the latest meeting.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Federal Reserve",
+      "Gold"
+     ],
+     "evidence": [
+      {
+       "item_id": "40fd0f3b1968bcd4",
+       "url": "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "39859e0bde62a4e6",
+       "url": "https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-bets-2027",
+      "title": "Fed hike bets 2027",
+      "before": "24 Dec: Persistent US inflation fuels Fed hike bets, pressuring gold",
+      "today": "Gold slips again on the same hike bets.",
+      "next": "Fed minutes."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.gdp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ficci survey: economists see India FY27 GDP growth at 7.5%, inflation 5.3%",
+     "summary": "A Ficci economists' survey puts India's FY27 GDP growth at 7.5% with inflation averaging 5.3%, reported by The Economic Times, BW Businessworld, BusinessLine and ET Manufacturing.",
+     "what": "Survey forecast of FY27 growth and average inflation.",
+     "why": "Gives a private-sector baseline for India's growth and price outlook.",
+     "next": "Official growth and CPI data releases.",
+     "importance": 3,
+     "event_type": "FORECAST",
+     "entities": [
+      "Ficci",
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "3b3683966fa4b62c",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObERFcGw3SENZbnNwT2tMbGZfN25KcERYTjVmQ0RoVWtxeWlSSjNYVlZ3bWd2aHR2a3Z2WWZmS2kyZW1LaHhaVjZwei1EUGYwS0wyREs5Rm81OEJSdHUyS013VE9JWnBaUFdtaFgyejZtYVIwS1RJNURobDhEcmtIMVdTdS1lSXppcll6YlUtcG9FYk9kNTFHMGlFTmhnS2VWWjI5eE40Y2tIN2RfbTU3QWV5SXEzbGFCWEhDbExVX3ZiSEhuYTBNZW9NbXozNnVYLTk40gHYAUFVX3lxTFBNRDVFQXgyM00xcmRfQTQxaHJVc1M2dWZhRlJCS3Z2ZHNCN3BqVjdCcDRLZ2hfSzBFajktUkk3aGp5bTBEVHRid2VGVkZDaFlQajQ5NF9qdzEzdzA5T2dxZG93VDEwUXlmWm5KMnpkcTBmTmJibm9sVElIdjZYZVBfSGhMZlRUWFQwU19VY1Ztd19tM1RHbTdHdWFDS1p2N2hrYTFLOFg0TVpkNnNJSEtUOFlqcXFNVFpnZkF0WkM1SXZ1NWVmcWNRZkY2M1VBQlBPMWZsMWxoNA?oc=5",
+       "source": "The Economic Times"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.inflation",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nifty down over 3% in December; decade-long annual winning run at risk",
+     "summary": "Economic Times and Mint report the Nifty 50 fell more than 3% in December after its best month since 2020 in November, with concerns over software exporters and slowing foreign inflows.",
+     "what": "Benchmark on course to snap a decade-long streak of annual gains.",
+     "why": "Would end India's longest run of yearly equity gains.",
+     "next": "Year-end trading and January foreign flows.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nifty 50"
+     ],
+     "evidence": [
+      {
+       "item_id": "923578da2b35dd35",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "2530c661f6f2b2d2",
+       "url": "https://www.livemint.com/market/stock-market-news/nifty-today-index-below-20-dma-sudeep-shah-sees-downside-to-24-600-if-25-000-breaks-bullish-on-pharma-private-banks-11798424810889.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "India IPO fundraising hits record Rs 1.97 lakh crore in 2026",
+     "summary": "Economic Times: 138 companies raised Rs 1.97 lakh crore through IPOs in 2026, with a Rs 3.56 lakh crore pipeline for 2027. Single source.",
+     "what": "Record primary-market year, led by large issuers including Jio Platforms and NSE.",
+     "why": "Shows deep domestic liquidity and a heavy 2027 supply pipeline.",
+     "next": "2027 pipeline listings.",
+     "importance": 3,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "Jio Platforms",
+      "NSE"
+     ],
+     "evidence": [
+      {
+       "item_id": "4a30c5a8b5c6eee8",
+       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "European shares muted as energy gains offset tech losses",
+     "summary": "European shares were little changed in a holiday-shortened week; energy led gains while tech slipped.",
+     "what": "Flat European session on Monday.",
+     "why": "Thin holiday trade limits signal.",
+     "next": "Year-end close.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "STOXX"
+     ],
+     "evidence": [
+      {
+       "item_id": "00f16c9c88c79fe0",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-muted-as-energy-gains-offset-tech-losses/articleshow/137105985.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Euro heads for worst year since 2015; yen on intervention watch",
+     "summary": "The euro rose 0.2% to $1.0705 but is on course for an 8.9% annual loss as the Fed is expected to hike while the ECB pauses; the yen hovers near levels that risk Japanese intervention.",
+     "what": "ECB's Stournaras said a February hold is very likely.",
+     "why": "Policy divergence is driving the dollar; yen intervention risk is live.",
+     "next": "ECB February meeting; Japanese intervention.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "ECB",
+      "Yannis Stournaras",
+      "Bank of Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "37421fc28193df4b",
+       "url": "https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "1d61c88499a27d38",
+       "url": "https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "global-central-bank-hikes",
+      "title": "Global central-bank hikes",
+      "before": "24 Dec: ECB's Stournaras says February pause in rate hikes very likely",
+      "today": "Euro heads for worst year since 2015 on Fed-ECB divergence.",
+      "next": "ECB February meeting."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gold falls below $3,600, heading for worst year since 2013",
+     "summary": "Anadolu, Mint, Economic Times and Bloomberg report gold down about 16% in 2026 on a stronger dollar and Fed hike bets.",
+     "what": "Gold dropped below $3,600 on Monday.",
+     "why": "Biggest annual decline since 2013 despite Middle East tensions.",
+     "next": "Fed minutes; thin holiday trade.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Gold",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "16fdd02da1fdabe7",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWUwMDVCRE5OQlh2Ulo1NHlpaVREU0NvRWNEUUNHaVJJenVubE5QaXZQdWRaRnZOZ2NTcHpucEdVSzB1bXJncUhnX2dzTkF6TkRZSmx5VlY2dlI5aEtSRHRUNjhmc0pvcXhfbVp0MS1zdDhOQWN3R3BCS0R6dHdDeHprTHJFYkNTRjB5UTVkSkxGM3A2V1E?oc=5",
+       "source": "Anadolu Ajansı"
+      },
+      {
+       "item_id": "45983fac5bbcfd6d",
+       "url": "https://www.livemint.com/market/gold-drops-as-investors-track-impact-of-rising-mideast-tensions-11798427118799.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "446305b0fbd4c6c9",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/bullion-braces-for-choppy-holiday-trade-focus-on-fed-rate-outlook/articleshow/137094234.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed hike path",
+      "before": "23 Dec: Gold holds near $3,600, heading for biggest annual drop since 2013",
+      "today": "Gold slips under $3,600.",
+      "next": "Fed minutes."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Anglo American to keep Chile copper mine shut until government approves fixes",
+     "summary": "Investing.com: Anglo American will keep its Chilean copper mine closed until authorities approve fixes.",
+     "what": "Continued shutdown after the contaminated-water spill.",
+     "why": "Supply risk for copper.",
+     "next": "Chilean regulator decision.",
+     "importance": 3,
+     "event_type": "CORPORATE_ACTION",
+     "entities": [
+      "Anglo American",
+      "Chile"
+     ],
+     "evidence": [
+      {
+       "item_id": "43e63b7139290794",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE1hQVpwcTNLT3ZrTGRDVG1xcG1Wa0RPNHNFTHVuclZPc1NScHRnZDg5cXJWM1FNVV9faGhmTHhpSmlsUjh3bWtIbTZsZkVLekFZUms2ZGJjWThWTTdqb3lBb0hhQkxvVkZpNmVkNHVmalI1RmJ6eHZpMi13SndoQ19Vb0J6b0FOR2ZSd0x0MWV4c21sZkczS3YtTGFZSENMWnl1VnhwSzBndFphclp4REVjX21wRk5taGdkb1c1T01mS1IzM2lj?oc=5",
+       "source": "Investing.com"
+      }
+     ],
+     "thread": {
+      "id": "anglo-chile-spill",
+      "title": "Anglo American Chile spill",
+      "before": "23 Dec: Chile charges Anglo American Sur executives over copper mine spill",
+      "today": "Mine stays shut pending approval.",
+      "next": "Regulator approval."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Virtus secures US$475m financing for Congo copper and cobalt mines",
+     "summary": "CTV News and one other outlet report US$475m financing for Virtus's Congo copper and cobalt mines.",
+     "what": "Financing secured.",
+     "why": "Adds copper/cobalt supply funding.",
+     "next": "Project timeline.",
+     "importance": 2,
+     "event_type": "FINANCING",
+     "entities": [
+      "Virtus"
+     ],
+     "evidence": [
+      {
+       "item_id": "491fd584937feb2f",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVmNKcUJ0dlBWWTNiS2pKRnctM0xid2ROUzE2Unl4SzhCSEFPb2RnS1lBcDRac1NEa3d5RzJlOUxUMWF5ZDJyZFVsaW5LenQyWElVV2JJZ0xkM1M5Rm10VkJBdThnU3c2dnRkUGhzY1JQOVhIcE1nY0pNNGJqTmd5R1RSMzdpcUNKUUdGRXNianNpRHdReEktdlRPQWl5UGxzUjR6NTJ4MjE5Vm9jRnFtYWJHN21mNkU4Mnc?oc=5",
+       "source": "CTV News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Cyberattacks hit at least eight Indian banks; Saraswat Bank suspends digital services",
+     "summary": "DW reports Saraswat Co-operative Bank suspended digital banking after a cybersecurity incident, with at least eight Indian banks hit lately. Outlook India separately confirms Bank of India and CSB Bank incidents and seven lenders reporting incidents; a web search found no independent confirmation of the Saraswat suspension itself.",
+     "what": "Multiple lenders reported incidents; Bank of India paused transfers on 24 Dec and CSB reported unauthorised transactions.",
+     "why": "A cluster of attacks on payment infrastructure risks customer losses and RBI scrutiny.",
+     "next": "RBI response; Saraswat restoration; link between incidents.",
+     "importance": 4,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Saraswat Bank",
+      "Bank of India",
+      "CSB Bank"
+     ],
+     "evidence": [
+      {
+       "item_id": "497a4524d8b5bd77",
+       "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "web-c2ad43154a5e",
+       "url": "https://www.outlookindia.com/national/bank-cyberattacks-india-boi-csb-bank-services-suspended-seven-lenders",
+       "source": "Outlook India"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI releases Report on Trend and Progress of Banking 2025-26",
+     "summary": "RBI says commercial banks stayed resilient with double-digit balance-sheet growth, sound asset quality and strong capital buffers.",
+     "what": "Statutory annual report released Monday.",
+     "why": "Official sector health assessment.",
+     "next": "Next RBI Financial Stability Report.",
+     "importance": 2,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "Reserve Bank of India"
+     ],
+     "evidence": [
+      {
+       "item_id": "4ebbad723d37750e",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI extends directions on Innovative Co-operative Urban Bank beyond 4 Jan 2027",
+     "summary": "RBI extended its Section 35A directions on the Delhi lender beyond close of business on 4 Jan 2027.",
+     "what": "Directive extended.",
+     "why": "Restrictions on the bank continue.",
+     "next": "Next extension or resolution.",
+     "importance": 2,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "Innovative Co-operative Urban Bank",
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "27295eb2a0d1b3c7",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI fines two co-operative lenders",
+     "summary": "RBI penalised UP Money Limited Rs 2.05 lakh and Vishwakalyan Sahakara Bank Rs 10 lakh by orders of 24 Dec.",
+     "what": "Two small penalties.",
+     "why": "Routine enforcement.",
+     "next": "None.",
+     "importance": 1,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "197475dbad06de3b",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
+       "source": "RBI press releases"
+      },
+      {
+       "item_id": "486a70e28095eb01",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.macroeconomics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RBI publishes November 2026 overseas direct investment data",
+     "summary": "RBI released monthly ODI data for November 2026 under the automatic and approval routes; figures not in the digest excerpt.",
+     "what": "Monthly data release.",
+     "why": "Tracks outward investment by Indian firms.",
+     "next": "Figures.",
+     "importance": 2,
+     "event_type": "DATA_RELEASE",
+     "entities": [
+      "Reserve Bank of India"
+     ],
+     "evidence": [
+      {
+       "item_id": "0a693c6446e7627d",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-6i-ArmG9L7g",
+   "url": "https://www.youtube.com/watch?v=6i-ArmG9L7g",
+   "channel": "Bloomberg Television",
+   "title": "Why Botswana Wants More of De Beers as Diamond Demand Slumps",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.commodities",
+   "points": [
+    "Botswana seeks a bigger stake in De Beers as natural diamond demand slumps against lab-grown stones.",
+    "Minister Bogolo Joy Kenewendo wants to use De Beers research to expand into manufacturing, IT and data centres."
+   ]
+  },
+  {
+   "item_id": "yt-BqjLHa6DJvc",
+   "url": "https://www.youtube.com/watch?v=BqjLHa6DJvc",
+   "channel": "CNBC-TV18",
+   "title": "India-EU FTA: Will Luxury Cars Get Cheaper? Mercedes-Benz & Audi India CEOs Explain",
+   "transcript_state": "unavailable",
+   "micro_topic": "finance.macroeconomics",
+   "points": [
+    "Mercedes-Benz India CEO Santosh Iyer discusses whether the India-EU FTA will cut luxury car prices.",
+    "Audi India's Balbir Singh Dhillon gives views on import duties and pricing."
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Fed minutes this week and any Fed reply to Trump's attack.",
+  "ECB February meeting (hold expected).",
+  "RBI response to the cluster of Indian bank cyber incidents."
+ ]
+}

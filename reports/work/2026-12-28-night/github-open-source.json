@@ -1,0 +1,282 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Critical Apache ActiveMQ flaw allows unauthenticated RCE with WebSockets enabled",
+     "summary": "The Hacker News says CVE-2026-149118 affects ActiveMQ Classic 5.14.0-5.19.12 and 6.0.0-6.4.0; fixes are 5.19.13 and 6.4.1. Single source: a web search found no matching advisory.",
+     "what": "Apache disclosed the flaw over the weekend with 11 Airflow provider advisories.",
+     "why": "A crafted connection request runs attacker-controlled configuration before authentication.",
+     "next": "Patch or disable the WebSocket connector; check Apache's advisories page.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "Apache ActiveMQ",
+      "Apache Airflow"
+     ],
+     "evidence": [
+      {
+       "item_id": "7554ecbe47e372d1",
+       "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ant releases open-weight Agent-Venus computer-use agent and Duo 1.2 avatar",
+     "summary": "Pasquale Pillitteri reports Ant released Agent-Venus, an open-weight agent that uses a computer, and Duo 1.2, a listening video avatar. Single source, headline only.",
+     "what": "Two open releases from Ant.",
+     "why": "Adds open computer-use agents.",
+     "next": "Look for weights and benchmarks.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Ant",
+      "Agent-Venus",
+      "Duo 1.2"
+     ],
+     "evidence": [
+      {
+       "item_id": "25f265c4f76e9a7b",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcG9zOHZUVk9UcFRHMnpHOWxKNjFkNWdMWElBOG9oc1l6VUZMTzFVdVZSbFctMUFsU24xSkFGN0VreElkNFJaLVhSSU9aeTFwZ0d2aDhXVzdWbnRnTG1sTlJmakYtU1lpVWp1VXVyTjROVmJYcC1odHEwUXlCRUxTQkthRmx4bGRIOTlpMHA1LTJwbXdx?oc=5",
+       "source": "Pasquale Pillitteri"
+      },
+      {
+       "item_id": "e1a8e8516042de3b",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTGk1cElGVGVaaDlCOHhabEhWd1BCWDNXVy1EUEphT05OTEVPX2tHX0FwQ1RLdzczeGplUUZUaW1jY2xRQ2dVZ2xtMnJyTW5ZT3NJYTZrTW0tVW9JamhJTmloUjV6VG1mMUl4MWEwLUxPNWhrQVZMUmFoZ0VhY0o4aHlrWHR1VTA?oc=5",
+       "source": "Pasquale Pillitteri"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Zyphra releases ZONOS3 voice cloning and transcription; Unitree opens Dex5-S code",
+     "summary": "Pasquale Pillitteri reports Zyphra's ZONOS3 and Unitree's open-source code for its Dex5-S hand. Single source, headline only.",
+     "what": "Two open releases.",
+     "why": "Open speech and robotics code grows.",
+     "next": "Look for licences and repos.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Zyphra",
+      "ZONOS3",
+      "Unitree",
+      "Dex5-S"
+     ],
+     "evidence": [
+      {
+       "item_id": "d4627120684636bb",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY09qMGtTVnZBZUZTV0laOW5PSXhkQm9rX2xUbkk1N1FtQkNBMDEtRVp2SGJuVjRCbUVMbTBtdjdsaW5TTXB4NmJfWFo4N0lUbFBGbC1oTmxjOWhKT2o1X1NjbVZGWEl1RC1DVzRfU0FhMlhjc3dfelduS1dIRWNzcW85WWhkdkRNTG5xM0pwVTA2QTFRa1Zyenc1M1NFbGNRRWluYXppTk1Kd2JxeEE?oc=5",
+       "source": "Pasquale Pillitteri"
+      },
+      {
+       "item_id": "826da1e5e53eeb0f",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTEVlS3dnSkI3QzZKaEF4VFdNUHNack9sZTktaHR6N3NmbzdCTVVTX3BxbzVoT3RRTnhEc3hob0gxX2tvOXJ6U0phbjVka21OYVRYdnRpMFB4bk5Nc2NWR2hRVHlJbFUyRy1LZnlQb0tkYTRzVmFQNExnRzhGNjNsRUd5WUltWlpXZDN0U1hYcDU?oc=5",
+       "source": "Pasquale Pillitteri"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Fallout 4 RTX Alpha 1.4.0 lands free on GitHub",
+     "summary": "Wccftech and A 90s Kid report Kim2091's Fallout 4 RTX Alpha 1.4.0 with seasonal foliage and decals, now free on GitHub after leaving Patreon.",
+     "what": "The mod moved to GitHub with a performance gain.",
+     "why": "A paid mod became open.",
+     "next": "Watch downloads.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Kim2091",
+      "Fallout 4 RTX"
+     ],
+     "evidence": [
+      {
+       "item_id": "4caeea70020773da",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QV09NY0dDNjlNam44ZVIyR2R5T0RJUV9fTjQzOV9MLXVxVjlDNXhKX2UxeWNpVGFtVGswTU9SU25yOHBQRmdMeHp5X0FOcV96WVg3aGpsYzVyLXBTdUtIS2lZeG44TnB3TDVibnJnS1FWTDltRGdzakdwc9IBgAFBVV95cUxPMFpCbUZ1TE9famhuMWhBdlVFTXRZcUlaaHk0UUxEVzVVMF9ERFgzT3VLbVBLX3Q0cHBFclA4RWxtaGZ3ekoxQzZnMEtCWmRuLXF3bzVoc2dVdXVtVUl3Njk3QXF3SUhyVmtTYV9tbzNOLUN1THlQN1pRMWpNSVdoVQ?oc=5",
+       "source": "Wccftech"
+      },
+      {
+       "item_id": "5dd1e14623d18d96",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUVBYUG5Cb3lWZUNBVlJ5blY4aTlXMENZaW1MenN2OEFvcnVxOWl1ZHlmbU5RQVltQktmcXdiUkZNNXFOMjNOMHVSWDFxS0M4a3ZhRTJ2OG9DUUY2aWdGY3A3Wmx2TTZaTmg4OFhCNzVQdU5hdnVoYlYtel9xdEs1eXpJU0h5djRRNmxJOGRJUDMxQUhsWThmU0Ffb1pOQ3ZY?oc=5",
+       "source": "A 90s Kid"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Take-Two takedowns remove 3,007 GitHub repositories",
+     "summary": "Briefs Finance reports Take-Two takedown notices removed 3,007 GitHub repos. Single source, headline only.",
+     "what": "A mass DMCA-style removal.",
+     "why": "Shows IP enforcement against open repos.",
+     "next": "Check GitHub's DMCA record.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_LITIGATION",
+     "entities": [
+      "Take-Two",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "1813ad8063169db8",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQnRiR1ZlR0lIYnk4bWZfTllXNlhNbGM5bjVMY2dPeDFqUS1UaUNWSXRlc0oxcnZnQ3pGajRUUkUwUlJsZzRZZUExd2VwYnBjTzQtRHpJQ1hSbmd6ZDdkNEZaSjkzSFFqZEFmNlJrS2R1c1pQY1oxS08wYTFmWmRpblNvMHZwWVE1YkJRYTZ3Sk16Zw?oc=5",
+       "source": "Briefs Finance"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Walkthrough runs 510 GB DeepSeek-V4.1-Flash-1214 on one GB10",
+     "summary": "A runtimenotes post uses expert quantization, speculative decoding and SSD offload to run the MIT-licensed 510 GB model on 128 GB unified memory. DeepSeek says Terminal-Bench 4.1 rose from 39.2 to 61.1. Single source.",
+     "what": "An engineering write-up on local inference of a large open model.",
+     "why": "It shows large open models running on desktop hardware.",
+     "next": "Watch spark-engine and similar recipes.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "DeepSeek",
+      "GB10",
+      "spark-engine"
+     ],
+     "evidence": [
+      {
+       "item_id": "c67cbc5133a91a64",
+       "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Backroom admin panel for Laravel ships with MCP server and CLI",
+     "summary": "Laravel News lists Backroom, an MIT admin panel with SPA, portals, AI assistant, MCP and CLI. Single source.",
+     "what": "A new open-source Laravel admin panel includes MCP.",
+     "why": "Another app exposing an MCP server.",
+     "next": "Watch adoption.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Backroom",
+      "Laravel"
+     ],
+     "evidence": [
+      {
+       "item_id": "421d26ad25624b72",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWlh0WjRXX1VXUDFGYTZsaE42VHJFU2ZGbkN4eVN1VGYyZUhaQVJRa2JMY0QzYWZWZnN3VGlFRzlsQzRWU3g3SkVlOUlXd0R2aU9SX2l0M1JZaUpGTTloWXlYeWsweThUZmZOSVR4TlAxT1NSVGh5Smh2Sm9VMlBiR1Z0VXNheVIyLURSNXo4WUQwOElycHpNVDAyZ3VqRE9BYXAxenlzbEFra21TNWhvWk82dnZ6dw?oc=5",
+       "source": "Laravel News"
+      }
+     ],
+     "thread": {
+      "id": "mcp-adoption-spreads",
+      "title": "MCP adoption spreads",
+      "before": "24 Dec: Sewan added MCP to its Sophia system",
+      "today": "Backroom ships MCP",
+      "next": "More apps adding MCP"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Exa for Open Source launched",
+     "summary": "Open Source For You reports Exa for Open Source launched; earlier editions saw Exa pledge $1.2M to maintainers. Single source, headline only.",
+     "what": "Exa formalised its maintainer programme.",
+     "why": "Funding for maintainers.",
+     "next": "Look for eligibility terms.",
+     "importance": 2,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Exa"
+     ],
+     "evidence": [
+      {
+       "item_id": "e0b67379c5f733b5",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5SU9pMk1JWElralRMZ3kzbm04S0Yxc1Y4VlR0eUJiMUcwWDJyYlZYN1N3eWRYLUlqMnNuOXhyUWlWbVNScDYxUHd1aHJaXzl2R1RmcklMSFhEMmU1ZENNYUtDb3p6Z0dFd0VrdDdXU3dUS3BiMDg4?oc=5",
+       "source": "Open Source For You"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dither, a creative-coding language compiling to CPU and GPU, appears on HN",
+     "summary": "Dither offers interpreted or compiled modes, GPU shader compilation and built-in vector math. Single source.",
+     "what": "A new language project launched.",
+     "why": "Niche.",
+     "next": "Watch repo activity.",
+     "importance": 1,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Dither"
+     ],
+     "evidence": [
+      {
+       "item_id": "e72eb8b2023a1a83",
+       "url": "https://dither-lang.netlify.app/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-88iUjrr3LQo",
+   "url": "https://www.youtube.com/watch?v=88iUjrr3LQo",
+   "channel": "GitHub",
+   "title": "Agentic work is moving to the cloud | GitHub Copilot Day",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Copilot cloud agents can run tasks outside the local environment, with sandboxes connectable behind a Tailscale VPN via a repository secret",
+    "Workbench shows sandbox files and terminals, with port-forwarded app previews",
+    "Copilot can playtest a live web game using cloud computer use",
+    "Agent Merge addresses human reviews, Copilot review feedback and code scanning alerts automatically (from the description; transcript unavailable)"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "ActiveMQ advisory confirmation on Apache's site"
+ ]
+}
