@@ -1,0 +1,26 @@
+{
+ "id": "8013202934e1ef74",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1114754/",
+ "title": "[$] File descriptors with strings attached",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-28T16:15:06+00:00",
+ "fetched_at": "2026-12-28T22:51:21+00:00",
+ "summary": "A process that possesses a file descriptor can normally read from or write to it, depending on how the file was opened. But holding a file descriptor also enables a wide range of other actions, including reopening it with different access modes, ioctl() calls, rebinding sockets, and more. When file descriptors are passed from one process to another, the process that creates the descriptor may not trust the recipient with all of those capabilities. Josef Bacik has put together a proposed mechanism that allows the holder of a file descriptor to attach \"seals\" that restrict the actions that can be performed on that descriptor.",
+ "text": "A process that possesses a file descriptor can normally read from or write to it, depending on how the file was opened. But holding a file descriptor also enables a wide range of other actions, including reopening it with different access modes, ioctl() calls, rebinding sockets, and more. When file descriptors are passed from one process to another, the process that creates the descriptor may not trust the recipient with all of those capabilities. Josef Bacik has put together a proposed mechanism that allows the holder of a file descriptor to attach \"seals\" that restrict the actions that can be performed on that descriptor.",
+ "text_kind": "summary",
+ "content_hash": "3787c7e83df7449e",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

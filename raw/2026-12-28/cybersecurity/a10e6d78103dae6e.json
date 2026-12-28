@@ -1,0 +1,26 @@
+{
+ "id": "a10e6d78103dae6e",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+ "title": "Microsoft Teams now lets admins block custom file extensions",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-28T13:28:56+00:00",
+ "fetched_at": "2026-12-28T22:51:21+00:00",
+ "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+ "text": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.\nThis comes as an update to Weaponizable File Protection, a Teams messaging safety feature that blocks chat or channel messages with dangerous file attachments, and helps admins block attacks targeting their organization.\nMicrosoft announced the new feature in September, began rolling it out in November 2026, and, as detailed in an updated Microsoft 365 roadmap entry, reached general availability this month.\nThis is now available across Android, desktop, iOS, macOS, and web platforms for standard multi-tenant cloud environments worldwide.\n\"When weaponizable file protection is turned on, you can use the Teams admin center or PowerShell to customize which file extensions are blocked,\" Microsoft says in an updated support document.\nTo create a custom list of file types to be blocked by weaponizable file protection, admins can use the Set-CsTeamsMessagingConfiguration cmdlet or the Teams admin center.\nTo edit the block list via the admin center, go to Messaging > Messaging settings, turn the \"Weaponizable file protection\" toggle On and add or remove file extensions in the \"Add extensions\" pane.\nIt's also important to note that organizations with custom blocking lists will no longer receive automatic updates to the Microsoft-recommended default list. However, admins can reset the configuration to the default list and resume receiving automatic updates at any time via the \"Reset to default\" option.\nThis is part of a series of other Teams security improvements that Microsoft rolled out in recent months. For instance, Teams now provides additional protection against phishing and fraud attempts by blurring QR codes sent by external senders and lets users report suspicious guest invitations to help security teams identify and block phishing attempts and other attacks through guest invitations.\nMicrosoft has also added a new Teams meeting protection policy that automatically blocks all identified external bots from joining meetings and lets admins block external users via the Defender portal to thwart cybercrime gangs (including ransomware groups) attempting to abuse Teams in social engineering attacks targeting victims' employees.\nMore recently, it announced a new AI-powered voice phishing detection feature that warns of potential scams during one-to-one calls with external users by analyzing conversations for signs of social engineering.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "b9d9c8b7a597c7b1",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

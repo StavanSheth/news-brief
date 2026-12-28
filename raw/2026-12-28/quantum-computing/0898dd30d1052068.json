@@ -1,0 +1,32 @@
+{
+ "id": "0898dd30d1052068",
+ "kind": "news",
+ "url": "https://lwn.net/Articles/1116736/",
+ "title": "OpenSSH 10.7 released",
+ "source_id": "lwn",
+ "source": "LWN.net",
+ "tier": 2,
+ "published_at": "2026-12-28T15:12:20+00:00",
+ "fetched_at": "2026-12-28T22:51:21+00:00",
+ "summary": "OpenSSH 10.7 has been released with \" an unprecedented number of bug fixes \". This release also constitutes the OpenSSH project's initial response to the growing uncertainty about classical cryptography, especially Finite Field cryptography and Elliptic Curve cryptography in 256-bit prime fields. Our focus is to facilitate the move to post-quantum cryptography as quickly as possible, to prefer interim classical algorithms with increased security margin for cases where this is not immediately practical and to accelerate deprecation of classical algorithms, starting with those with the least security margin. The list of changes is long and includes some new cryptographic algorithms, along with lots of fixes and general tightening of security.",
+ "text": "OpenSSH 10.7 released\n\tThis release also constitutes the OpenSSH project's initial\n\tresponse to the growing uncertainty about classical cryptography,\n\tespecially Finite Field cryptography and Elliptic Curve\n\tcryptography in 256-bit prime fields. Our focus is to facilitate\n\tthe move to post-quantum cryptography as quickly as possible, to\n\tprefer interim classical algorithms with increased security margin\n\tfor cases where this is not immediately practical and to accelerate\n\tdeprecation of classical algorithms, starting with those with the\n\tleast security margin.\nThe list of changes is long and includes some new cryptographic algorithms,\nalong with lots of fixes and general tightening of security.",
+ "text_kind": "full",
+ "content_hash": "6b832afe702d0ef8",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.cryptography",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "e61b80b0a0b98e8f",
+ "kind": "news",
+ "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+ "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-28T22:32:18+00:00",
+ "fetched_at": "2026-12-28T22:51:21+00:00",
+ "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical... » read more The post Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis) appeared first on Semiconductor Engineering .",
+ "text": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis.\nAbstract Excerpt:\n“In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical link asymmetry, and insufficient die-level isolation. Based on these findings, we propose three design guidelines for chiplet-aware LLM serving: selecting resource-efficient transports according to physical datapaths, coordinating execution through hardware-aware queue placement and synchronization management, and respecting physical resource boundaries through topology-aware placement and die-level partitioning. We build a chiplet-aware serving system atop vLLM and evaluate disaggregated prefill-decode serving across four LLMs ranging from 30B to 671B parameters on an eight-GPU MI300X server. Our prototype achieves up to 5.08x the throughput and 16.3x lower tail latency of colocated serving, while eliminating observed runtime crashes under tensor-parallel serving.”\nFind the technical paper here. December 2026.\nCui, Chihan, Yang Zhou, and Ming Liu. “Characterizing and Optimizing LLM Serving on Chiplet GPUs.” arXiv preprint arXiv:2612.39729 (2026). https://doi.org/10.48550/arXiv.2612.39729.",
+ "text_kind": "full",
+ "content_hash": "f86e1420ec2da12e",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.llms",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "github-open-source",
+   "micro_topic": "github-open-source.inference-serving",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

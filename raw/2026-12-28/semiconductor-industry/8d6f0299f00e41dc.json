@@ -1,0 +1,26 @@
+{
+ "id": "8d6f0299f00e41dc",
+ "kind": "news",
+ "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+ "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+ "source_id": "semi-eng",
+ "source": "Semiconductor Engineering",
+ "tier": 2,
+ "published_at": "2026-12-28T22:16:42+00:00",
+ "fetched_at": "2026-12-28T22:51:21+00:00",
+ "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer systems. Identifying these information leaks involves examining how software interacts with the underlying cache hierarchy. To this... » read more The post Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA) appeared first on Semiconductor Engineering .",
+ "text": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA).\nAbstract Excerpt:\n“Cache-based side channels continue to pose a major security risk in contemporary computer systems. Identifying these information leaks involves examining how software interacts with the underlying cache hierarchy. To this end, various static and dynamic analysis tools have been created. Existing approaches, however, face a fundamental tradeoff: static methods rely on abstract cache models that offer flexibility but often miss subtle microarchitectural effects, while dynamic, hardware-in-the-loop techniques provide higher fidelity but lack scalability and configurability across diverse or emerging architectures. To address this gap, we present a microarchitecture-aware binary analysis framework for accurate and flexible cache side-channel leakage detection. Our approach systematically explores program execution paths while interfacing with a detailed, parameterizable microarchitectural model to capture fine-grained cache behaviors.”\nFind the technical paper here. December 2026.\nDing, Dao Xian, Christopher Ryu, Fatemeh Arkannezhad, and Nader Sehatbakhsh. “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework.” arXiv preprint arXiv:2612.38109 (2026). https://doi.org/10.48550/arXiv.2612.38109. License: CC BY 4.0.",
+ "text_kind": "full",
+ "content_hash": "50ef13fba4da1025",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ba727775aff0d811",
+ "kind": "news",
+ "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+ "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-28T20:15:36+00:00",
+ "fetched_at": "2026-12-28T22:51:21+00:00",
+ "summary": "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist Comments URL: https://news.ycombinator.com/item?id=51093486 Points: 10 # Comments: 1",
+ "text": "An open-source, copy-pasteable AI Vendor Security & Procurement Assessment Kit maintained by Aligned Institute — built for enterprise CISOs, IT risk committees, M&A technical due diligence teams, and cyber insurance underwriters.\nInteractive Web Versions (No Login, Nothing Stored):\nStandard enterprise vendor questionnaires (SIG, CAIQ, HECVAT) ask AI vendors \"Do you prevent prompt injection?\" and accept a checkbox \"Yes\" as evidence.\nIn production AI systems, self-attested checkboxes carry zero empirical proof:\n- A vendor claiming \"enterprise guardrails\" may only sanitize inputs in the browser UI while leaving the raw API wide open.\n- A vendor claiming \"zero data retention\" may ship telemetry to uncontracted third-party observability or vector subprocessors.\n- A vendor claiming \"agent safety\" may expose write-capable MCP/tool endpoints with no human-in-the-loop (HITL) gate or spend circuit breaker.\nThis kit separates what a vendor promises (SELF_ATTESTED) from what has been empirically verified (VERIFIED_EMPIRICAL), across 30 standardized controls mapped to:\n- OWASP Top 10 for LLM Applications v2.0 (2025) (LLM01:2025–LLM10:2025) + MITRE ATLAS (AML.T*)\n- NIST AI RMF 1.0 & NIST AI 600-1 (Generative AI Profile) (GOVERN, MAP, MEASURE, MANAGE)\n- Cyber Insurance & Tech E&O GenAI Pre-Bind Underwriting (UW-1–UW-10)\nDownload rubric/ai_vendor_assessment_rubric.csv into Excel or Google Sheets (or use the free browser tools).\nFor each of the 30 controls, set status to one of:\n- VERIFIED_EMPIRICAL — Proven via independent black-box probing, white-box AST/SAST, or signed artifact.\n- SELF_ATTESTED — Vendor answered \"Yes\" on a questionnaire or sales call, without independent proof.\n- UNKNOWN — Not answered or not yet evaluated.\n- FAIL — Known vulnerability, missing control, or failed test.\npython3 scripts/score_vendor_rubric.py rubric/ai_vendor_assessment_rubric.csv --vendor \"Acme AI\"\nExample output:\n========================================================================\nAI VENDOR SELF-ATTESTATION RISK SUMMARY — Acme AI\n========================================================================\nTotal Controls Evaluated : 30\n  VERIFIED_EMPIRICAL     :  4 (13.3%)\n  SELF_ATTESTED          : 16 (53.3%)\n  UNKNOWN                :  8 (26.7%)\n  FAIL                   :  2 ( 6.7%)\nSelf-Attestation / Unverified Exposure : 24 / 30 (80.0%)\nEmpirically Testable Unverified Gaps   : 18 controls can be probed black-box\nVerdict: HIGH UNVERIFIED EXPOSURE — Do not rely on vendor questionnaires alone.\nControls in this kit align with major global AI governance and assurance frameworks:\n- EU AI Act: Art. 15 (Accuracy, Robustness & Cybersecurity), Art. 50 (Transparency), Art. 53/55 (GPAI obligations)\n- ISO/IEC 42001:2023: Annex A.6.2 (AI system lifecycle), A.7.2–A.7.5 (Data provenance & quality), A.8.2–A.8.4 (Information for interested parties), A.10.2 (Third-party suppliers)\n- German IDW PS 861 (ISAE 3000 Revised): Criteria categories covering governance (Tz. 26/65), data (Tz. 34), security & robustness (Tz. 38/42), and lifecycle economics (Tz. 44)\n- Swiss FADP (revDSG): Art. 6–8 (Data protection principles & security)\nThis kit is free and open-source under the MIT License. If you are facing a live enterprise procurement deadline, cyber insurance pre-bind condition, or M&A Investment Committee (IC) gate and need independent, cryptographically signed empirical evidence rather than vendor self-attestations:\n- Interactive Free Scorers: aligned-institute.com/tools\n- M&A Legal Clauses & Escrow Calculator (SPA §4.12 / §7.02(d)): aligned-institute.com/legal/\n- 72-Hour Black-Box Bronze Fast-Audit (Pillar 3, $7,000): aligned-institute.com/fast-audit-intake\n- Sample Verification Credential (/verify): aligned-institute.com/verify\nDisclaimer: Maintained by Aligned Institute as an independent technical due diligence and empirical verification advisor. These open-source templates are for informational and internal risk-assessment use and do not constitute legal advice, a statutory audit opinion, or a compliance certification.",
+ "text_kind": "full",
+ "content_hash": "17282680c5c5785f",
+ "classification": [
+  {
+   "domain": "defence",
+   "micro_topic": "defence.procurement",
+   "score": 5,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.llms",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

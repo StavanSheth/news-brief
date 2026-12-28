@@ -1,0 +1,26 @@
+{
+ "id": "fe0500f066b85751",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+ "title": "Blackboard confirms security breach behind global LMS outage",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-28T21:37:41+00:00",
+ "fetched_at": "2026-12-28T22:51:21+00:00",
+ "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+ "text": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.\nThe company said the unauthorized access stemmed from a single sign-on (SSO) configuration issue.\nThe service was taken down on December 26 at 2:30 AM EST to limit the attacker's movement, implement security improvements, and investigate the incident.\n“By taking Blackboard LMS down, we limited further access from this unauthorized party, we enabled our internal engineering teams to work around the clock, and we enabled our teams to learn from this experience and make additional improvements to the system to harden us against the same or new parties attempting additional attacks,” explains Blackboard CEO Matthew Pittinsky.\n\"We also provided time to investigate the activities of the unauthorized party to understand their activities while they had access to a limited number of customer LMS environments systems.\"\nBlackboard is a major LMS provider used by universities, colleges, and schools in over 70 countries to distribute course materials and assignments, conduct online exams, and facilitate student-instructor communications.\nThe company said that \"a limited number of institutions\" had their data compromised and notified them directly. Blackboard also rotated the credentials identified as compromised.\nThe announcement did not disclose the number of affected institutions or the types of data that were compromised.\nRegarding the strengthening measures, Blackboard has improved the security of its sign-in process, increased monitoring for suspicious activity, and enhanced system access controls.\nAs of December 27 at 6:30 PM ET, Blackboard began restoring services, with full availability expected to return over the following 24-36 hours.\nSome customers will need to modify their authentication configurations to restore access to the service.\nThe company advises users to be cautious of phishing attempts. The recommendation is to enforce multi-factor authentication (MFA) and ensure their identity providers sign both SAML responses and assertions.\nAs of writing, it is unclear who is behind this attack, and no ransomware group has claimed it.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "a3431e1e6c688de1",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 8,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

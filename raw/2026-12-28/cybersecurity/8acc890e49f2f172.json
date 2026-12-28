@@ -1,0 +1,26 @@
+{
+ "id": "8acc890e49f2f172",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+ "title": "Microsoft to disable Exchange Online basic auth by default in January",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-28T14:39:18+00:00",
+ "fetched_at": "2026-12-28T22:51:21+00:00",
+ "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+ "text": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.\nBasic authentication (also known as legacy authentication or proxy authentication) is an HTTP-based auth scheme that lets applications send credentials in plain text to servers, endpoints, or various online services.\nUnfortunately, this also lets malicious actors steal credentials through man-in-the-middle attacks over TLS or guess them in password-spray attacks. They can also steal clear-text credentials from apps using basic auth using several tactics, including info-stealing malware and social engineering.\nModern Authentication (a term used to describe multiple authentication and authorization methods) uses OAuth access tokens that can't be reused to authenticate to resources other than the ones they were issued for.\nThis follows multiple reminders and warnings Redmond has issued in recent years, the first published in September 2019, three more in September 2021, in May 2022, and December 2022, and another in January 2026 after many customers delayed switching to modern authentication.\nDisabled by default starting late January\nA new update revealed that SMTP AUTH Basic Authentication will be disabled by default for existing tenants, with the option to re-enable it if needed by mid-March 2027. However, basic authentication will be unavailable by default for new tenants, with OAuth as the only supported authentication method.\nMicrosoft will reveal the final removal date for SMTP AUTH Basic Authentication in the second half of next year.\n\"Whereas before you had to contact Microsoft Support to request exemptions, we’ve added a self-service option for any remaining customers to exempt up to 50 mailboxes to continue using basic authentication until March 31, 2027,\" Microsoft said.\n\"This rollout is a planned service change that we have given customers ample warning of. Customers who suddenly have their mail flow blocked (including business critical messages), will not be able to raise an urgent escalation as this is a planned change to the service and blocked messages will be by design.\"\nMicrosoft previously noted it had already disabled basic auth in millions of tenants that weren't using it and toggled off unused protocols in tenants still using it to protect them from attacks that exploit this insecure login scheme.\n\"Our own research found that more than 99 percent of password spray attacks leverage the presence of Basic Authentication,\" Microsoft 365 General Manager Seth Patton said. \"The same study found that over 97 percent of credential stuffing attacks also use legacy authentication. Customers that have disabled Basic Authentication have experienced 67 percent fewer compromises than those who still use it.\"\nCISA has also urged government agencies and private sector organizations using Microsoft's Exchange cloud email platform to speed up the move from legacy auth methods without multifactor authentication (MFA) support to modern auth alternatives.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "4aed64fca2530ae1",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
