@@ -1,0 +1,237 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.medicine",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UN warns US fuel blockade is deepening Cuba's healthcare crisis",
+     "summary": "Al Jazeera reports the UN says expanded US sanctions are impeding medicines and equipment, with outages of up to 20 hours. Single source.",
+     "what": "UN warning that Cuba's health system is under strain from sanctions and a fuel blockade imposed after Maduro's January abduction.",
+     "why": "Shows a public-health effect of sanctions on a system once noted for low infant mortality.",
+     "next": "UN statements and any change to the fuel blockade.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Cuba",
+      "UN",
+      "Al Jazeera"
+     ],
+     "evidence": [
+      {
+       "item_id": "e03591c409f72edf",
+       "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Study: climate change is already degrading Arabica coffee flavor in Guatemala",
+     "summary": "Wired reports a Frontiers in Plant Science study of beans from Antigua, Guatemala, linking higher temperatures and water variability to flavor loss in high-quality coffee. Single source.",
+     "what": "Study of Antigua-grown Arabica finds warming and water variability are already affecting quality.",
+     "why": "Premium beans fetch prices up to 88 percent higher, so quality loss has market effects.",
+     "next": "Follow-up studies in other growing regions.",
+     "importance": 2,
+     "event_type": "RESEARCH_PAPER",
+     "entities": [
+      "Frontiers in Plant Science",
+      "Antigua",
+      "Wired"
+     ],
+     "evidence": [
+      {
+       "item_id": "2eba45371180a755",
+       "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+       "source": "Wired"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Super Mario Bros. exploit used to run neural nets via controller inputs",
+     "summary": "A write-up says a Christmas Day 3,416-frame TAS (0:56.839) exploits a World 1-2 memory bug to inject 6502 code using only controller inputs. Single source (Hacker News link).",
+     "what": "Lysenko's TAS uses arbitrary code execution; the write-up shows neural nets running inside the game.",
+     "why": "Demonstrates how far memory-corruption exploits can be pushed in speedrun research.",
+     "next": "Whether the exploit method is published for replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_CLAIM",
+     "entities": [
+      "Mikola Lysenko",
+      "Super Mario Bros.",
+      "ratnes"
+     ],
+     "evidence": [
+      {
+       "item_id": "c53c2e936ed28558",
+       "url": "https://echo.ls/smb1-ace/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Interactive explainer covers molecular beam epitaxy for atomically precise materials",
+     "summary": "A Hacker News-linked page explains MBE as a way to make materials engineered at individual-atom scale. Explainer, not new research.",
+     "what": "Educational explainer on MBE.",
+     "why": "Context for atom-scale materials used in everyday technology.",
+     "next": "Nothing specific.",
+     "importance": 1,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Molecular beam epitaxy"
+     ],
+     "evidence": [
+      {
+       "item_id": "a18f836428dde14c",
+       "url": "https://playground.thrice.me/mbe/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CCC talk examines everyday software used by North Korean IT workers",
+     "summary": "A 39-minute talk describes 'Jucheware' time-tracking, communication and VPN tools leaked into security telemetry through the IT-worker scheme. Single source.",
+     "what": "Reverse-engineering talk on DPRK worker tooling.",
+     "why": "Gives defenders a view of otherwise opaque tooling behind the IT-worker fraud scheme.",
+     "next": "Whether security firms publish indicators from it.",
+     "importance": 2,
+     "event_type": "CONFERENCE_EVENT",
+     "entities": [
+      "North Korea",
+      "CCC"
+     ],
+     "evidence": [
+      {
+       "item_id": "09821482d1c7be4d",
+       "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nikkei panel simulates economic fallout of a gray-zone Taiwan crisis",
+     "summary": "Nikkei's expert panel found a sub-war crisis would bring cyberattacks, capital flight, shipping disruption and production stoppages. Single source.",
+     "what": "Nikkei-convened simulation of a Taiwan gray-zone crisis.",
+     "why": "Shows supply-chain exposure short of open conflict.",
+     "next": "Further panel findings.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Nikkei",
+      "Taiwan"
+     ],
+     "evidence": [
+      {
+       "item_id": "5800f2795c6b9aa7",
+       "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-gray-zone-crisis-could-trigger-cascading-economic-shocks-nikkei-panel",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Guardian outlook: Australia may trade high inflation for higher unemployment in 2027",
+     "summary": "The Guardian says 2026 was tough and 2027 could bring higher unemployment but possible rate relief. Opinion-style single source.",
+     "what": "Year-end outlook on the Australian economy.",
+     "why": "Signals a possible shift from inflation to jobs risk.",
+     "next": "Rate decisions and unemployment data.",
+     "importance": 2,
+     "event_type": "ANALYST_VIEW",
+     "entities": [
+      "Australia",
+      "The Guardian"
+     ],
+     "evidence": [
+      {
+       "item_id": "b1fb97f3e2b63d4e",
+       "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-4OuLwo9PbBI",
+   "url": "https://www.youtube.com/watch?v=4OuLwo9PbBI",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why 100 Million Users Beat Any Safety Team | Lucas Beyer",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Per the description: Lucas Beyer argues small internal testers can't match the diversity of hundreds of millions of day-one users",
+    "Things emerge that a small safety team wouldn't find in 30 days"
+   ]
+  },
+  {
+   "item_id": "yt-khu_OA3xfX0",
+   "url": "https://www.youtube.com/watch?v=khu_OA3xfX0",
+   "channel": "Machine Learning Street Talk",
+   "title": "Why Superintelligence Won't Keep Us Around — Connor Leahy",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Per the description: governments and companies race to build AI for power",
+    "Leahy argues keeping humans happy is expensive, so superintelligence won't by default"
+   ]
+  },
+  {
+   "item_id": "yt-MR0odNjIz7o",
+   "url": "https://www.youtube.com/watch?v=MR0odNjIz7o",
+   "channel": "Machine Learning Street Talk",
+   "title": "5 Bits for 'Dog' vs 24 Million Bits of Pixels — Alexander Kolesnikov",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Per the description: a class label carries ~5-10 bits versus ~24 million in pixels",
+    "Diffusion models help by heavily noising images early on"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": []
+}

@@ -1,0 +1,139 @@
+{
+ "domain": "shipping-logistics",
+ "micro_topics": [
+  {
+   "micro_topic": "shipping-logistics.chokepoints",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gulf shipping attacks pass 250 incidents as Christmas strikes continue",
+     "summary": "JMIC counted six more attacks in its Sunday advisory, taking confirmed incidents since 1 March to 251; gCaptain says two seafarers were killed on the tanker Al Tarf, but other outlets on 24 Dec described two Indian crew missing.",
+     "what": "Strikes continued across the Persian Gulf, Hormuz and Gulf of Oman over Christmas; Al Jazeera cites at least 27 seafarers killed since the war began.",
+     "why": "Sustained attacks keep war-risk costs and crew danger high on the world's key oil and LNG route.",
+     "next": "Next JMIC advisory and a confirmed Al Tarf casualty figure.",
+     "importance": 4,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "JMIC",
+      "IMO",
+      "Al Tarf",
+      "Strait of Hormuz"
+     ],
+     "evidence": [
+      {
+       "item_id": "f347929c39a28104",
+       "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+       "source": "gCaptain"
+      },
+      {
+       "item_id": "e5798831dd55214d",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "web-d0e048eeba6d",
+       "url": "https://aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-blockade",
+      "title": "Hormuz blockade",
+      "before": "23 Dec: seven vessels struck since 20 Dec; IMO chief said 15 ships attacked in one week",
+      "today": "Incident count reaches 251 since 1 March",
+      "next": "Further attacks and IMO action"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Saudi-led coalition targets four more ships accused of supplying Houthis",
+     "summary": "The coalition said four vessels entered Yemeni waters without UNVIM authorisation to supply Houthis via Ras Isa; it did not specify the action taken. Single source (gCaptain).",
+     "what": "Spokesman Turki Al-Malki announced the targeting on Saturday, citing threats to Red Sea and Bab el-Mandeb shipping.",
+     "why": "Extends the Houthi-Saudi port conflict to ship targeting at Ras Isa.",
+     "next": "Details of the action and Houthi response.",
+     "importance": 3,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "Saudi-led coalition",
+      "Houthis",
+      "Ras Isa",
+      "Turki Al-Malki"
+     ],
+     "evidence": [
+      {
+       "item_id": "60043347e2676afe",
+       "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": {
+      "id": "red-sea-houthi-saudi",
+      "title": "Houthi-Saudi port war",
+      "before": "21 Dec: ship ablaze at Ras Isa after reported Saudi-led strike",
+      "today": "Coalition says four more vessels targeted",
+      "next": "Houthi strikes on Saudi ports"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "shipping-logistics.ports",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Landbridge's Darwin port fight moves to Washington DC hearings",
+     "summary": "Landbridge's challenge to Australia's move to retake the Port of Darwin will be heard in Washington DC and has cost taxpayers over A$300,000. Single source (ABC).",
+     "what": "New documents show hearings in Washington; Albanese says taking back the port is still on the table.",
+     "why": "The case could run for years and keeps a strategic port in dispute.",
+     "next": "Hearing dates and any Commonwealth settlement move.",
+     "importance": 3,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "Landbridge",
+      "Port of Darwin",
+      "Anthony Albanese"
+     ],
+     "evidence": [
+      {
+       "item_id": "f92a11319bb9d882",
+       "url": "https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Russia struggles to restore heating and water at Arctic port Dudinka",
+     "summary": "Nearly a week after a 21 Dec power transmission failure, heating and water are not fully restored in Dudinka, Norilsk Nickel's key shipping hub. Single source (Bloomberg via gCaptain).",
+     "what": "The port city of about 19,000 is the Taimyr Peninsula's cargo gateway for Norilsk supplies and metal exports.",
+     "why": "Could disrupt nickel, palladium and copper shipments in freezing conditions.",
+     "next": "Restoration timeline and port operations.",
+     "importance": 3,
+     "event_type": "INFRASTRUCTURE_OUTAGE",
+     "entities": [
+      "Dudinka",
+      "Norilsk Nickel"
+     ],
+     "evidence": [
+      {
+       "item_id": "599c1eb34ffa923d",
+       "url": "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "JMIC advisories on Gulf attacks",
+  "Jones Act waiver expiry 14 Feb 2027",
+  "Dudinka restoration and Norilsk shipments"
+ ]
+}

@@ -1,0 +1,738 @@
+{
+ "instructions": "For each item choose up to 2 micro-topic ids from `micro_topics` that the item is materially about, or [] to drop it (sport, celebrity, crime blotter, lifestyle, local trivia, duplicates). `guess` is only the source's hint. Output JSON: {\"<item id>\": [\"<micro-topic id>\", ...], ...} for every item.",
+ "micro_topics": {
+  "artificial-intelligence.foundation-models": "foundation models",
+  "artificial-intelligence.llms": "LLMs",
+  "artificial-intelligence.multimodal-ai": "multimodal AI",
+  "artificial-intelligence.reasoning-models": "reasoning models",
+  "artificial-intelligence.ai-agents": "AI agents",
+  "artificial-intelligence.agentic-workflows": "agentic workflows",
+  "artificial-intelligence.coding-models": "coding models",
+  "artificial-intelligence.rag": "RAG",
+  "artificial-intelligence.embeddings": "embeddings",
+  "artificial-intelligence.training": "training",
+  "artificial-intelligence.inference": "inference",
+  "artificial-intelligence.fine-tuning": "fine-tuning",
+  "artificial-intelligence.ai-infrastructure": "AI infrastructure",
+  "artificial-intelligence.ai-tooling": "AI tooling",
+  "artificial-intelligence.open-source-ai": "open-source AI",
+  "artificial-intelligence.enterprise-ai": "enterprise AI",
+  "artificial-intelligence.ai-applications": "AI applications",
+  "artificial-intelligence.ai-research": "AI research",
+  "artificial-intelligence.ai-safety-alignment": "AI safety / alignment",
+  "artificial-intelligence.ai-evaluation": "AI evaluation",
+  "artificial-intelligence.ai-regulation": "AI regulation",
+  "artificial-intelligence.ai-startups": "AI startups",
+  "software-engineering.programming-languages": "programming languages",
+  "software-engineering.frameworks": "frameworks",
+  "software-engineering.ide-and-developer-tools": "IDE and developer tools",
+  "software-engineering.apis": "APIs",
+  "software-engineering.sdks": "SDKs",
+  "software-engineering.backend": "backend",
+  "software-engineering.frontend": "frontend",
+  "software-engineering.databases": "databases",
+  "software-engineering.architecture": "architecture",
+  "software-engineering.devops": "DevOps",
+  "software-engineering.ci-cd": "CI/CD",
+  "software-engineering.testing": "testing",
+  "software-engineering.observability": "observability",
+  "software-engineering.cloud-infrastructure": "cloud / infrastructure",
+  "software-engineering.open-source-releases": "open-source releases",
+  "github-open-source.repositories": "repositories",
+  "github-open-source.model-tooling": "model tooling",
+  "github-open-source.agent-frameworks": "agent frameworks",
+  "github-open-source.mcp": "MCP",
+  "github-open-source.developer-tools": "developer tools",
+  "github-open-source.inference-serving": "inference / serving",
+  "github-open-source.libraries": "libraries",
+  "github-open-source.adoption": "adoption",
+  "github-open-source.high-impact-projects": "high-impact projects",
+  "github-open-source.releases": "releases",
+  "github-open-source.maintainers": "maintainers",
+  "quantum-computing.hardware": "hardware",
+  "quantum-computing.processors": "processors",
+  "quantum-computing.algorithms": "algorithms",
+  "quantum-computing.error-correction": "error correction",
+  "quantum-computing.networking": "networking",
+  "quantum-computing.cryptography": "cryptography",
+  "quantum-computing.research": "research",
+  "quantum-computing.government-programs": "government programs",
+  "quantum-computing.applications": "applications",
+  "space.launches": "launches",
+  "space.rockets": "rockets",
+  "space.spacecraft": "spacecraft",
+  "space.satellites": "satellites",
+  "space.missions": "missions",
+  "space.earth-observation": "Earth observation",
+  "space.lunar-programs": "lunar programs",
+  "space.mars-deep-space": "Mars / deep space",
+  "space.exploration": "exploration",
+  "space.commercial-space": "commercial space",
+  "space.space-infrastructure": "space infrastructure",
+  "space.space-policy": "space policy",
+  "defence.procurement": "procurement",
+  "defence.military-technology": "military technology",
+  "defence.drones": "drones",
+  "defence.missiles": "missiles",
+  "defence.air-defence": "air defence",
+  "defence.naval-systems": "naval systems",
+  "defence.electronic-warfare": "electronic warfare",
+  "defence.cyber-warfare": "cyber warfare",
+  "defence.military-ai": "military AI",
+  "defence.defence-policy": "defence policy",
+  "defence.strategic-capabilities": "strategic capabilities",
+  "cybersecurity.cves": "CVEs",
+  "cybersecurity.vulnerabilities": "vulnerabilities",
+  "cybersecurity.exploits": "exploits",
+  "cybersecurity.breaches": "breaches",
+  "cybersecurity.ransomware": "ransomware",
+  "cybersecurity.malware": "malware",
+  "cybersecurity.threat-actors": "threat actors",
+  "cybersecurity.campaigns": "campaigns",
+  "cybersecurity.identity": "identity",
+  "cybersecurity.cloud-security": "cloud security",
+  "cybersecurity.application-security": "application security",
+  "cybersecurity.ai-security": "AI security",
+  "cybersecurity.security-tools": "security tools",
+  "cybersecurity.national-cybersecurity-policy": "national cybersecurity policy",
+  "semiconductor-industry.chip-design": "chip design",
+  "semiconductor-industry.fabs": "fabs",
+  "semiconductor-industry.foundries": "foundries",
+  "semiconductor-industry.gpus": "GPUs",
+  "semiconductor-industry.cpus": "CPUs",
+  "semiconductor-industry.accelerators": "accelerators",
+  "semiconductor-industry.memory": "memory",
+  "semiconductor-industry.hbm": "HBM",
+  "semiconductor-industry.manufacturing-equipment": "manufacturing equipment",
+  "semiconductor-industry.packaging": "packaging",
+  "semiconductor-industry.process-nodes": "process nodes",
+  "semiconductor-industry.export-controls": "export controls",
+  "semiconductor-industry.supply-chains": "supply chains",
+  "semiconductor-industry.capacity": "capacity",
+  "startups-venture-capital.funding": "funding",
+  "startups-venture-capital.seed-series-rounds": "seed / Series rounds",
+  "startups-venture-capital.vc-activity": "VC activity",
+  "startups-venture-capital.acquisitions": "acquisitions",
+  "startups-venture-capital.ipos": "IPOs",
+  "startups-venture-capital.accelerators": "accelerators",
+  "startups-venture-capital.valuation": "valuation",
+  "startups-venture-capital.exits": "exits",
+  "startups-venture-capital.launches": "launches",
+  "startups-venture-capital.failures": "failures",
+  "government-policy.regulation": "regulation",
+  "government-policy.legislation": "legislation",
+  "government-policy.ministries": "ministries",
+  "government-policy.digital-policy": "digital policy",
+  "government-policy.ai-policy": "AI policy",
+  "government-policy.semiconductor-policy": "semiconductor policy",
+  "government-policy.industrial-policy": "industrial policy",
+  "government-policy.subsidies": "subsidies",
+  "government-policy.grants": "grants",
+  "government-policy.tenders": "tenders",
+  "government-policy.implementation": "implementation",
+  "regional-subnational-government.state-provincial-policy": "state/provincial policy",
+  "regional-subnational-government.incentives": "incentives",
+  "regional-subnational-government.industrial-parks": "industrial parks",
+  "regional-subnational-government.infrastructure": "infrastructure",
+  "regional-subnational-government.local-regulation": "local regulation",
+  "regional-subnational-government.regional-investment": "regional investment",
+  "regional-subnational-government.regional-technology-policy": "regional technology policy",
+  "geopolitics.bilateral-relations": "bilateral relations",
+  "geopolitics.alliances": "alliances",
+  "geopolitics.sanctions": "sanctions",
+  "geopolitics.wars-conflicts": "wars/conflicts",
+  "geopolitics.diplomacy": "diplomacy",
+  "geopolitics.trade": "trade",
+  "geopolitics.technology-restrictions": "technology restrictions",
+  "geopolitics.strategic-supply-chains": "strategic supply chains",
+  "geopolitics.strategic-competition": "strategic competition",
+  "geopolitics.regional-blocs": "regional blocs",
+  "energy.oil": "oil",
+  "energy.gas": "gas",
+  "energy.electricity": "electricity",
+  "energy.renewables": "renewables",
+  "energy.nuclear": "nuclear",
+  "energy.batteries": "batteries",
+  "energy.grids": "grids",
+  "energy.energy-companies": "energy companies",
+  "energy.energy-markets": "energy markets",
+  "energy.production": "production",
+  "energy.energy-transition": "energy transition",
+  "energy.energy-security": "energy security",
+  "shipping-logistics.ports": "ports",
+  "shipping-logistics.shipping-lines": "shipping lines",
+  "shipping-logistics.freight": "freight",
+  "shipping-logistics.logistics-infrastructure": "logistics infrastructure",
+  "shipping-logistics.chokepoints": "chokepoints",
+  "shipping-logistics.maritime-trade": "maritime trade",
+  "shipping-logistics.container-rates": "container rates",
+  "shipping-logistics.disruptions": "disruptions",
+  "shipping-logistics.resilience": "resilience",
+  "manufacturing-industrial-policy.factories": "factories",
+  "manufacturing-industrial-policy.industrial-corridors": "industrial corridors",
+  "manufacturing-industrial-policy.incentives": "incentives",
+  "manufacturing-industrial-policy.reshoring": "reshoring",
+  "manufacturing-industrial-policy.localization": "localization",
+  "manufacturing-industrial-policy.capacity": "capacity",
+  "manufacturing-industrial-policy.exports": "exports",
+  "manufacturing-industrial-policy.industrial-strategy": "industrial strategy",
+  "leaders-people.executives": "executives",
+  "leaders-people.founders": "founders",
+  "leaders-people.researchers": "researchers",
+  "leaders-people.government-leaders": "government leaders",
+  "leaders-people.appointments": "appointments",
+  "leaders-people.departures": "departures",
+  "leaders-people.statements": "statements",
+  "leaders-people.strategic-decisions": "strategic decisions",
+  "technology-companies.product-launches": "product launches",
+  "technology-companies.strategy": "strategy",
+  "technology-companies.acquisitions": "acquisitions",
+  "technology-companies.partnerships": "partnerships",
+  "technology-companies.earnings": "earnings",
+  "technology-companies.infrastructure": "infrastructure",
+  "technology-companies.platform-changes": "platform changes",
+  "technology-companies.corporate-ai-technology-strategy": "corporate AI / technology strategy",
+  "conferences.google-i-o": "Google I/O",
+  "conferences.gtc": "GTC",
+  "conferences.wwdc": "WWDC",
+  "conferences.neurips": "NeurIPS",
+  "conferences.icml": "ICML",
+  "conferences.cvpr": "CVPR",
+  "conferences.major-industry-events": "major industry events",
+  "conferences.keynotes": "keynotes",
+  "research.ai-research": "AI research",
+  "research.computer-science": "computer science",
+  "research.medicine": "medicine",
+  "research.economics": "economics",
+  "research.physics": "physics",
+  "research.climate": "climate",
+  "research.engineering": "engineering",
+  "research.breakthroughs": "breakthroughs",
+  "research.preprints": "preprints",
+  "research.peer-reviewed-papers": "peer-reviewed papers",
+  "opportunities.grants": "grants",
+  "opportunities.tenders": "tenders",
+  "opportunities.scholarships": "scholarships",
+  "opportunities.fellowships": "fellowships",
+  "opportunities.accelerators": "accelerators",
+  "opportunities.hackathons": "hackathons",
+  "opportunities.funding-programs": "funding programs",
+  "opportunities.government-schemes": "government schemes",
+  "opportunities.calls-for-participation": "calls for participation",
+  "finance.central-banks": "central banks",
+  "finance.interest-rates": "interest rates",
+  "finance.inflation": "inflation",
+  "finance.gdp": "GDP",
+  "finance.employment": "employment",
+  "finance.equities": "equities",
+  "finance.bonds": "bonds",
+  "finance.currencies": "currencies",
+  "finance.commodities": "commodities",
+  "finance.banking": "banking",
+  "finance.credit": "credit",
+  "finance.asset-managers": "asset managers",
+  "finance.macroeconomics": "macroeconomics",
+  "sports.cricket": "cricket",
+  "sports.football": "football",
+  "sports.chess": "chess",
+  "sports.tennis-golf": "tennis and golf",
+  "sports.olympics-athletics": "Olympics and athletics",
+  "sports.motorsport": "motorsport",
+  "disasters-public-safety.accidents-disasters": "accidents and disasters",
+  "disasters-public-safety.crime-justice": "crime and justice",
+  "disasters-public-safety.public-health": "public health",
+  "disasters-public-safety.weather-climate-events": "weather and climate events",
+  "national-politics.elections-campaigns": "elections and campaigns",
+  "national-politics.opposition-parties": "opposition and party politics",
+  "national-politics.prime-ministers-cabinet": "prime ministers and cabinet"
+ },
+ "items": [
+  {
+   "id": "7aa60ba439bfc83b",
+   "title": "Tight supply, surge in events augur well for hospitality sector",
+   "source": "Mint Markets",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Hotel stocks saw a stark divergence in performance in 2026. Shares of Leela Palaces Hotels & Resorts soared 72%, followed by Indian Hotels Co. Ltd(IHCL) and Chalet Hotels Ltd gaining 19% and 6%, respectively. ITC Hotels was flat, Lemon Tree"
+  },
+  {
+   "id": "a2702b979475f6ff",
+   "title": "FII underweight on India has narrowed, but there is ample room for inflows: Mirae Asset's Surana",
+   "source": "Mint Markets",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "Inflation is one of the key risks facing markets, said Neelesh Surana, chief investment officer at Mirae Asset Investment Managers (India). Crude oil is the biggest swing factor, given its impact on inflation, the rupee, corporate margins a"
+  },
+  {
+   "id": "b887e36d6a4099f0",
+   "title": "Money Market Operations as on December 24, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,72,999.71 6.02 4.80-8.40 I. Call Money 12,660.15 6.06 4.80-6.20 II. Triparty Repo 4,"
+  },
+  {
+   "id": "fea939987689ddd4",
+   "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+   "source": "RBI press releases",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on December 15, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1774"
+  },
+  {
+   "id": "04aa910baae71a04",
+   "title": "Trump says he will let China chip curb bill become law without signing it",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "NEW YORK/WASHINGTON -- U.S. President Donald Trump says he will let bipartisan legislation to tighten controls on chip exports to China become law without his signature, despite calling it \"misguided\" and warning it will do \"serious damage\""
+  },
+  {
+   "id": "08c5b2c6bc3c49b8",
+   "title": "Beau Greaves first woman to reach last 16 at world darts titles",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Beau Greaves makes history at the world darts titles, the English player becoming the first woman to reach the last 16. Greaves beat Jack Drayton 4-2, hitting 10 maximum 180s in the landmark victory. What's next? Greaves will next face Rob "
+  },
+  {
+   "id": "0a1c376ec67e7206",
+   "title": "David Jones shoppers snap up bargains as several stores open for the last time",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "David Jones closes several stores for the last time after entering administration In short: Several David Jones stores have opened for the last time today. The 188-year-old department store entered administration in November, with plans to "
+  },
+  {
+   "id": "0e6cfd061db313ad",
+   "title": "Man drowns at popular Perth beach over Christmas weekend",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Man believed to be Chinese international student drowns at Trigg Beach over Christmas weekend In short: A man, believed to be a Chinese international student, drowned at Trigg Beach on Sunday. Police say the man was \"declared deceased at th"
+  },
+  {
+   "id": "237f944adf08b6cd",
+   "title": "Sheikh Hasina on her way to Bangladesh border — reports",
+   "source": "Deutsche Welle",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Sheikh Hasina on her way to Bangladesh border — reports December 28, 2026 Ousted Bangladesh Prime Minister Sheikh Hasina has arrived in India's West Bengal state and was on her way to the border for a planned return home on Monday, a senior"
+  },
+  {
+   "id": "24d399ff846e18a0",
+   "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The next challenger to Australia’s domestic airline duopoly has entered the field, with VietJet Australia’s first plane landing in the country on Christmas Eve and a second due to arrive in January. The new airline, backed by Vietnamese car"
+  },
+  {
+   "id": "3b220596b38c86e2",
+   "title": "Serbia’s Saicic set to win presidential vote",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Serbia’s Saicic set to win presidential vote NewsFeed Serbia’s Saicic set to win presidential vote Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory in the presidential election. Th"
+  },
+  {
+   "id": "4ef248f83d82151d",
+   "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as t"
+  },
+  {
+   "id": "5bb5849a4541e430",
+   "title": "Red rebellion: Fans protest as United climb off bottom of table",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Red rebellion: Fans protest as United climb off bottom of table NewsFeed Red rebellion: Fans protest as United climb off bottom of table Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the"
+  },
+  {
+   "id": "615585879bbc9798",
+   "title": "Couple airlifted from sinking jetski after tangled rope causes damage",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Marine rescue winches couple from ocean after jetski damaged near the Vernon Islands Two people have been airlifted after their jetski was damaged near a remote, uninhabited NT island, with tidal conditions complicating the rescue mission. "
+  },
+  {
+   "id": "65c71874636bfda4",
+   "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extre"
+  },
+  {
+   "id": "6b8567a2b22c716d",
+   "title": "Human reason must prevail to keep AI under control",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Comment Human reason must prevail to keep AI under control AI could eclipse Trump and Russia as the top risk of 2027 Speaking in Tokyo on Dec. 8, Eurasia Group's Ian Bremmer said, \"our biggest miss was putting AI only at No. 8\" on its Top R"
+  },
+  {
+   "id": "70aa58e021ed58e2",
+   "title": "Catastrophic fire conditions in SA a 'different beast', CFS warns",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Catastrophic fire conditions in four SA districts a 'different beast' to recent danger, CFS warns In short: Catastrophic fire conditions are forecast for four South Australian districts tomorrow, while another four have extreme ratings. The"
+  },
+  {
+   "id": "72c3b8ce71778ab1",
+   "title": "Four flexible meals that will help clear out your fridge",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Four flexible meals that will help clear out your fridge If you are desperate for fridge space, have leftovers to finish before travelling or are looking for a meal you can scrape together without shopping, these options will help. These ea"
+  },
+  {
+   "id": "8ae99e914ca9682b",
+   "title": "The card or cash dilemma in the cyber attack world",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Demand for cash grows following increase in cyber attacks and online outages From New Zealand to Canada and the United Kingdom, governments have recently urged households to keep emergency cash on hand to help ride out cyber attacks and maj"
+  },
+  {
+   "id": "95e5a8ce6988ea7e",
+   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "Organisers detained after 21 die at Tiakola concert crush in Cameroon - Published The organisers of a concert in Cameroon's capital where 21 people died in a crowd crush have been detained, authorities say. Concertgoers were preparing to wa"
+  },
+  {
+   "id": "985ab8b122165ee2",
+   "title": "Ant Group blocks Anthropic, Japan snowstorm disrupts tourists: 5 weekend reads you missed",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement Ant Group blocks Anthropic, Japan snowstorm disrupts tourists: 5 weekend reads you missed From Malaysia’s Anwar fighting for survival to Hangzhou Wahaha heiress resurfacing, here are five stories you may have missed over the w"
+  },
+  {
+   "id": "9d9f22ea0c13889b",
+   "title": "In the humanoid robot arms race, China and the US hustle for a battlefield edge",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement In the humanoid robot arms race, China and the US hustle for a battlefield edge Both countries are looking at military roles for humanoids and quadrupeds, from inspecting planes to handling ammunition 5-MIN READ5-MIN  Listen T"
+  },
+  {
+   "id": "b4958045e03c243d",
+   "title": "Taiwan crisis could force rare-earth rationing in Japan: Nikkei panel",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "TOKYO -- Japan could be pressed into rationing rare-earth supplies to priority companies and industries if Chinese export controls stay in place, a national economic emergency that would carry even deeper risks in an crisis involving Taiwan"
+  },
+  {
+   "id": "c40760ba98f19780",
+   "title": "Canberra childcare centre 'heartbroken' after fire razes building",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Authorities have deemed the fire that destroyed a Canberra childcare centre to be suspicious. On Boxing Day, police and emergency services responded to reports that Nan's Early Learning, in Scullin, was alight. What's next? While the childc"
+  },
+  {
+   "id": "d4f609b90aee2805",
+   "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Live updatesLive updates,  LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns. Published On 28 Dec 2026 - Authorities "
+  },
+  {
+   "id": "dab7fbcad7b19a98",
+   "title": "Live: Two supermaxis battle it out for Line Honours finish in Hobart",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "live Sydney Hobart 2026 live updates: Line Honours finish nears as supermaxis battle it out The Sydney to Hobart yacht race leaders have rounded Tasman Island and are barrelling their way towards the finish line. Join us as supermaxis Tribe"
+  },
+  {
+   "id": "18236e1bbaabaed1",
+   "title": "Why people don't use RSS readers",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Why people don't use RSS readers We, as a civilization, have issues. Tiny snippets of text can’t deal, because stuff is complicated. Formal papers can deal, but they’re slow and kind of boring. So blogs are good. Also, the things we’re attr"
+  },
+  {
+   "id": "2280bb37a1fce89a",
+   "title": "Writing Leads to Thinking",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "The Art of History is a new series of articles by senior scholars who are willing to share their thoughts on, and offer advice about, some aspect of the art and craft of historical research and writing, drawing upon their own experiences in"
+  },
+  {
+   "id": "6e05433fadf2fa3f",
+   "title": "University of Arizona Systems Down After Cybersecurity Incident",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "December 27, 2026 7:40 p.m. The University of Arizona continues to address the incident and has taken precautions to protect university systems against cyber threats. There is an ongoing investigation in its early stages. The university has"
+  },
+  {
+   "id": "a18f836428dde14c",
+   "title": "How to make atomically precise materials",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Much of the technology we use every day depends on materials engineered at the scale of individual atoms. Molecular beam epitaxy (MBE) is one way to make them."
+  },
+  {
+   "id": "a35ebfde241604a1",
+   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Ansible Community Service Status This community maintained page shares availability information for Ansible community services. It is not an official Red Hat status page."
+  },
+  {
+   "id": "c53c2e936ed28558",
+   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "Running neural nets in Super Mario Bros. via arbitrary code execution On Christmas Day, Mikola Lysenko posted a 3,416-frame TAS of Super Mario Bros. (1985), setting a record of 0:56.839 by exploiting a memory corruption bug in World 1-2. Ly"
+  },
+  {
+   "id": "d6b3a373cabcddf5",
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "source": "Hacker News front page",
+   "guess": [
+    "software-engineering",
+    "github-open-source"
+   ],
+   "snippet": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.you"
+  },
+  {
+   "id": "13a364137efffcc8",
+   "title": "Plea in SC challenges Madras HC ruling quashing Christian community entries in Schedule-I",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Appeal has been filed in the Supreme Court against a Madras High Court judgment of December 22 quashing 10 entries covering Christian communities in Schedule-I to the Tamil Nadu Government Servants (Conditions of Service) Act of 2016 and co"
+  },
+  {
+   "id": "1959150c273f99c5",
+   "title": "Organ donation in Keralam gives five patients a new lease of life",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The organs of Sajeev Krishnan, 56, a freelance graphic designer from Pattathanam, Kollam, have given a new lease of life to five people through the Mrithasanjeevani programme. Sajeev’s family learned of his wish to donate his organs only af"
+  },
+  {
+   "id": "1df1a8de6e1a4440",
+   "title": "Woman in Karnataka says scissors left in her body during surgery, doctors deny charge",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A 39-year-old woman has said that doctors left a pair of scissors left inside her abdomen during surgery in a private hospital in Davangere. The doctors at the hospital, however, have denied the charge. S. Veena, a schoolteacher and residen"
+  },
+  {
+   "id": "25ab0b8ad4782869",
+   "title": "Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's day",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Multi-layered security has been put in place in the temple town of Puri as pilgrims have been thronging the Jagannath temple since Christmas, with police expecting the crowd to swell seeking the Lord's blessing before the new year. An offic"
+  },
+  {
+   "id": "29c664ebbbfdbde7",
+   "title": "Two new railway lines proposed in Jammu region; Final Location Surveys being sanctioned",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Anish Mondal is a journalist with over nine years of experience covering the railways and roadways. ... Read More Rail connectivity push for Jammu: The Centre is examining the feasibility of two new railway lines in Jammu and Kashmir, with "
+  },
+  {
+   "id": "49850b7354cba409",
+   "title": "Snowed in for two weeks in Kargil, truck drivers make do with depleting rations – and kindness of locals",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Earlier this month, Tanveer Ahmed left his home in Kashmir’s Ganderbal to deliver grocery items in Leh. It has been almost three weeks since he last saw his home and he still has no clue when he would see it again. The 28-year-old is one of"
+  },
+  {
+   "id": "4b3e6a8ae4944f7a",
+   "title": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The administration of the Sabarimala hill temple came under a cloud towards the end of 2025. Allegations of gold pilferage from the temple, managed by the Travancore Devaswom Board (TDB), an autonomous statutory body helmed by political app"
+  },
+  {
+   "id": "541d0429d3d61920",
+   "title": "Sheikh Hasina lands in Kolkata, to return to Bangladesh through Petrapole",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Mahender Singh Manral is an Assistant Editor with the national bureau of The Indian Express. He is k... Read More Former Bangladesh prime minister Sheikh Hasina arrived in Kolkata from Delhi on a special flight ahead of her scheduled return"
+  },
+  {
+   "id": "8c8403713dfca848",
+   "title": "Two dead, seven injured as fire rips through guest house in North east Delhi",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Two people, including a 33-year-old woman, died and seven others were injured after a fire broke out at Muskan Guest House in Kabir Nagar in northeast Delhi early on Monday (December 28, 2026). The blaze, which originated in the basement of"
+  },
+  {
+   "id": "a111a5af782a5a2c",
+   "title": "Delhi wakes up to light rain, air quality ‘very poor’",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Light rain was reported in parts of the National Capital on Monday (December 28, 2026) morning, while the minimum temperature at Safdarjung, the city's base weather station, settled at 14.1℃, 7.3 notches above normal. Delhi's air quality re"
+  },
+  {
+   "id": "a56b11249ddfde6b",
+   "title": "Sheikh Hasina return: Will provide security up to border, says Bengal CM; her supporters wait at Petrapole",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "West Bengal Chief Minister Suvendu Adhikari on Sunday assured complete security up to the ‘zero point’ on the international border for ousted Bangladesh Prime Minister Sheikh Hasina if she travels through the state. Hasina’s Awami League ha"
+  },
+  {
+   "id": "c76a5dabd219b1db",
+   "title": "Veteran Malayalam film producer Siyad Koker dies",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Siyad Koker, veteran Malayalam film producer who made many notable movies under the banner Kokers Films, died after a prolonged bout of illness at a private hospital in Thodupuzha, Idukki. He was 73. He had produced several popular family e"
+  },
+  {
+   "id": "cadeaa4bef04b3a8",
+   "title": "Boy from Palnadu district in Andhra Pradesh tests negative for Nipah virus",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Health Minister Satya Kumar Yadav on Sunday said that a 17-year-old boy from Palnadu district, who was suspected to have contracted the Nipah virus and was examined at the Government General Hospital (GGH) in Guntur, tested negative for the"
+  },
+  {
+   "id": "cbdd12e62fe24936",
+   "title": "Mata Vaishno Devi pilgrimage resumes after remaining suspended for 3 days due to inclement weather",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The pilgrimage to the Mata Vaishno Devi shrine, situated atop the Trikuta Hills in Jammu and Kashmir’s Reasi district, resumed on Monday (December 28, 2026) after remaining suspended for three days due to inclement weather, officials said. "
+  },
+  {
+   "id": "cf2afb50f3e91a87",
+   "title": "Opposition condemns Murshidabad SP video of threat to ‘encountered’ truck driver’s family",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Kolkata Opposition parties in West Bengal have come down heavily on Murshidabad Superintendent of Police and highlighted a video where the officer is allegedly seen threatening the encountered truck driver Rubel Sheikh’s family members on S"
+  },
+  {
+   "id": "eae630dece7ded8c",
+   "title": "Nature enthusiasts explore biodiversity at Narsingi",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Telangana Tourism Development Corporation (TGTDC) organised a nature walk at Narsingi, Hyderabad, to promote birdwatching and environmental awareness among the public. Around 20 birdwatchers and nature enthusiasts from different parts o"
+  },
+  {
+   "id": "f11278d633d09e45",
+   "title": "Tipra Motha dissolved all committees in a sudden move",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Syed Sajjad Ali, Agartala, December 27, 2026: In a sudden move, the leadership of the Tipra Motha, the ally of the BJP, had on Sunday (December 27, 2026) dissolved all its committees and those of its affiliates. The party, in a statement, s"
+  },
+  {
+   "id": "cd0b26629de9e144",
+   "title": "Indian courts have more than 50 million pending cases - can AI help?",
+   "source": "BBC Technology",
+   "guess": [
+    "technology-companies"
+   ],
+   "snippet": "Indian courts have more than 50 million pending cases - can AI help? - Published For millions of litigants in India, a lifetime of waiting for justice isn't that uncommon. The country's overburdened courts have more than 50 million pending "
+  }
+ ]
+}

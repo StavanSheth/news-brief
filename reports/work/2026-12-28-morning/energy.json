@@ -1,0 +1,207 @@
+{
+ "domain": "energy",
+ "micro_topics": [
+  {
+   "micro_topic": "energy.oil",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Brent steady near $90 after Trump rules out immediate Iran strike",
+     "summary": "Brent has held at about $90 a barrel since Thursday after Trump ruled out immediate military action against Iran; Indian markets and the rupee (92-93 range) are watching oil. Single source for the price detail (Mint, ET).",
+     "what": "Brent was flat near $90 as easing Middle East tensions reduced fears of supply disruption; the rupee closed at 92.93 on Thursday.",
+     "why": "Oil is the main swing factor for India's rupee, bonds and equities after a year when Brent ran from $62 to $138.",
+     "next": "Rupee range of 92-93, any renewed Gulf attacks, and Indian market reaction to oil this week.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Brent",
+      "Donald Trump",
+      "Iran",
+      "Rupee"
+     ],
+     "evidence": [
+      {
+       "item_id": "2aafd3fe3f8ec7df",
+       "url": "https://www.livemint.com/market/stock-market-news/indian-shares-likely-to-open-higher-on-steady-oil-11798426631697.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "1d61c88499a27d38",
+       "url": "https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "24 Dec: Brent slid to about $90.34 as Trump said no immediate plan for new Iran action",
+      "today": "Brent holds near $90 over the weekend",
+      "next": "Whether the lull survives continued tanker attacks"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+     "summary": "Al Jazeera says at least 27 seafarers have been killed since the US-Israeli war on Iran began, with oil spills and pollution tracked along Oman's coast from damaged ships.",
+     "what": "Al Jazeera reported from a boat in the Strait of Hormuz as vessels come under attack.",
+     "why": "Human and environmental costs are rising even as oil prices have steadied.",
+     "next": "Further casualties and spill clean-up along Oman's coast.",
+     "importance": 3,
+     "event_type": "CONFLICT_OR_SECURITY",
+     "entities": [
+      "Strait of Hormuz",
+      "Oman",
+      "Al Jazeera"
+     ],
+     "evidence": [
+      {
+       "item_id": "e5798831dd55214d",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "23 Dec: seven vessels struck since Sunday, including an LNG tanker off the UAE",
+      "today": "Casualty toll reaches at least 27 seafarers",
+      "next": "More attacks and spill reports"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "US majors' Iraq oilfield deals target 970,000 and 800,000 bpd",
+     "summary": "OilPrice analyses Iraq's Majnoon (ExxonMobil, 970,000 bpd) and West Qurna 2 (Chevron, 800,000 bpd) deals as Baghdad pushes OPEC+ for a 5.9m bpd quota. Web search shows the 16 Dec documents are term sheets, not final contracts.",
+     "what": "Iraq signed term sheets with ExxonMobil and Chevron; Majnoon also covers a 2.5m bpd seawater supply project.",
+     "why": "Iraq targets 10m bpd by 2030-2032, and the deals bring US majors back into its upstream.",
+     "next": "Binding contracts, which Chevron expects over the coming months.",
+     "importance": 3,
+     "event_type": "CONTRACT_OR_DEAL",
+     "entities": [
+      "Iraq",
+      "ExxonMobil",
+      "Chevron",
+      "OPEC+"
+     ],
+     "evidence": [
+      {
+       "item_id": "66ddd195dface1a2",
+       "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+       "source": "OilPrice.com"
+      },
+      {
+       "item_id": "web-b57cbaff00d0",
+       "url": "https://thenationalnews.com/news/mena/2026/12/16/iraq-signs-agreements-with-chevron-and-exxonmobil-to-develop-major-oilfields",
+       "source": "The National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.gas",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "European gas heads for sixth straight weekly fall, longest since 2023",
+     "summary": "Benchmark futures fell about 11% on the week to the lowest since August on mild weather and near-record LNG imports. Single source (Bloomberg via Mint).",
+     "what": "Europe's gas benchmark logged a sixth weekly drop as US LNG exports surged, Middle East flows recovered and Asian competition stayed weak.",
+     "why": "Cheaper gas eases winter pressure, though the report calls the market balance fragile.",
+     "next": "Weather, Hormuz LNG-tanker attacks and Ras Laffan flows.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "TTF",
+      "Europe",
+      "US LNG"
+     ],
+     "evidence": [
+      {
+       "item_id": "3238c57049909912",
+       "url": "https://www.livemint.com/market/european-gas-set-for-longest-run-of-weekly-declines-since-2023-11798434582659.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "lng-asia-europe",
+      "title": "LNG supply Asia and Europe",
+      "before": "23 Dec: TTF rose to about 71.9 euros/MWh after two LNG carriers were attacked",
+      "today": "TTF down about 11% on the week to lowest since August",
+      "next": "Next weekly move and tanker incidents"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.nuclear",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Iran atomic chief says nuclear activity 'stronger than before'",
+     "summary": "Eslami, head of Iran's Atomic Energy Organization, told IRNA activity has not slowed despite US-led attacks. Single source (CNBC citing IRNA).",
+     "what": "Mohammad Eslami said the acceleration of Iran's nuclear industry has not slowed and the volume of activity has not decreased.",
+     "why": "Undercuts the premise of the strikes and adds to the Iran war tension driving oil.",
+     "next": "Western reaction and IAEA access.",
+     "importance": 3,
+     "event_type": "STATEMENT",
+     "entities": [
+      "Mohammad Eslami",
+      "Iran",
+      "IRNA"
+     ],
+     "evidence": [
+      {
+       "item_id": "0fed134e3572e9f6",
+       "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.batteries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "BYD opens 3,000th highway flash-charging station in China's cold northeast",
+     "summary": "BYD's 1,500 kW megawatt-class network reaches 3,000 highway stations, with the milestone station on a cold-weather highway. Single source (Electrek).",
+     "what": "BYD announced the station on Weibo, extending flash charging into frigid, high-altitude provinces.",
+     "why": "Shows megawatt charging working in extreme cold, a common EV weak spot.",
+     "next": "Rollout pace and rival megawatt networks.",
+     "importance": 2,
+     "event_type": "INFRASTRUCTURE",
+     "entities": [
+      "BYD"
+     ],
+     "evidence": [
+      {
+       "item_id": "a328d6dd60d93b9f",
+       "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+       "source": "Electrek"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.renewables",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Brent near $90 and rupee 92-93 range this week",
+  "Hormuz tanker attacks and the JMIC incident count",
+  "Binding Iraq contracts with ExxonMobil and Chevron"
+ ]
+}

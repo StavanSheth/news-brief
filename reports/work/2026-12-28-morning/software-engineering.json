@@ -1,0 +1,93 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.devops",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ansible Galaxy down for over 24 hours with no recovery ETA",
+     "summary": "A community status page says Ansible Galaxy has been unavailable more than a day. The page is not an official Red Hat status page. Single source.",
+     "what": "Ansible community services outage.",
+     "why": "Role and collection installs depend on Galaxy.",
+     "next": "Recovery announcement.",
+     "importance": 3,
+     "event_type": "OUTAGE",
+     "entities": [
+      "Ansible Galaxy",
+      "Red Hat"
+     ],
+     "evidence": [
+      {
+       "item_id": "a35ebfde241604a1",
+       "url": "https://status.ansible.community",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.testing",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Parrot CLI mutation-tests git diffs to find tests that assert nothing",
+     "summary": "The local Rust tool audits tests in a diff for missing assertions, mock-only tests, tautologies and skips, and mutation-tests changed code, for TS/JS, Python and Rust.",
+     "what": "Open-source CLI released.",
+     "why": "Targets false confidence in AI-written tests.",
+     "next": "Adoption.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Parrot"
+     ],
+     "evidence": [
+      {
+       "item_id": "55322d831ea0f5e8",
+       "url": "https://github.com/ghassan-gaidi/parrot",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.ci-cd"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Windows 3.1 source code leaks via archive.org",
+     "summary": "Tom's Hardware says 1992-era code, apparently from an IBM OS/2 development CD, was posted on Christmas Day; two coders shared build guides. Single source.",
+     "what": "Leaked source circulating.",
+     "why": "Historical interest; legal status unclear.",
+     "next": "Microsoft response.",
+     "importance": 2,
+     "event_type": "DATA_LEAK",
+     "entities": [
+      "Microsoft",
+      "Windows 3.1"
+     ],
+     "evidence": [
+      {
+       "item_id": "4d70567976c50d42",
+       "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "software-engineering.ci-cd"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Ansible Galaxy recovery"
+ ]
+}

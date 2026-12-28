@@ -1,0 +1,136 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Apache ActiveMQ flaw allows unauthenticated RCE when WebSocket connector enabled",
+     "summary": "The Hacker News says CVE-2026-149118 hits Classic 5.14.0-5.19.12 and 6.0.0-6.4.0; fixed in 5.19.13 and 6.4.1. Apache also disclosed 11 Airflow provider advisories. Single source; a web search found no confirmation.",
+     "what": "Critical pre-auth RCE disclosed.",
+     "why": "Brokers with reachable WebSocket connectors are exposed.",
+     "next": "CVSS score; exploitation reports.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "Apache ActiveMQ",
+      "Apache Airflow"
+     ],
+     "evidence": [
+      {
+       "item_id": "7554ecbe47e372d1",
+       "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Walkthrough runs 510 GB DeepSeek-V4.1-Flash-1214 on one GB10",
+     "summary": "Expert quantization, speculative decoding and SSD offload fit the MIT-licensed model on 128 GB; earlier recipes used two or three DGX Sparks.",
+     "what": "Blog post.",
+     "why": "Open large model on desktop hardware.",
+     "next": "Throughput data.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "DeepSeek",
+      "GB10"
+     ],
+     "evidence": [
+      {
+       "item_id": "c67cbc5133a91a64",
+       "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Claude Desktop pre-downloads ~19 GB Linux VM for Cowork mode",
+     "summary": "InfoQ reports 23.6 GB under Claude Desktop's macOS support folder, mostly an Ubuntu 22.04 ARM64 VM. Single source.",
+     "what": "Local footprint documented.",
+     "why": "Agent clients act as local infrastructure.",
+     "next": "Anthropic response.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Anthropic",
+      "Claude Desktop"
+     ],
+     "evidence": [
+      {
+       "item_id": "5c4fe6998c8c240a",
+       "url": "https://www.infoq.com/news/2026/12/claude-local-machine/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "github-open-source.libraries"
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dither language targets creative coding, compiling to CPU or GPU shaders",
+     "summary": "Project site describes an interpreted or compiled language with built-in vector math running on Windows, Mac, Linux and web. Single source.",
+     "what": "Language announced.",
+     "why": "Niche creative-coding tool.",
+     "next": "Source release.",
+     "importance": 1,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Dither"
+     ],
+     "evidence": [
+      {
+       "item_id": "e72eb8b2023a1a83",
+       "url": "https://dither-lang.netlify.app/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-88iUjrr3LQo",
+   "url": "https://www.youtube.com/watch?v=88iUjrr3LQo",
+   "channel": "GitHub",
+   "title": "Agentic work is moving to the cloud | GitHub Copilot Day",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Phillip Carter covers Copilot cloud agents, automations and Agent Merge (from description)",
+    "Demo: cloud sandboxes behind a Tailscale VPN via repository secret",
+    "Workbench file/terminal browsing, port-forward previews, computer-use game playtest",
+    "Agent Merge addresses human reviews, code review feedback and scanning alerts"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "ActiveMQ CVSS and exploitation"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google adds Gemini guardrails against weakening cryptography, updates prohibited-use policy",
+     "summary": "Google DeepMind says it is adding safeguards so Gemini models cannot be used to break widely used cryptographic schemes, and will make its Generative AI Prohibited Use Policy explicit on this. Defenders can still use Gemini to port code to post-quantum cryptography; no enforcement action was specified.",
+     "what": "Google announced safeguards and a policy update barring use of Gemini to reduce the security of widely used encryption software, while allowing defensive post-quantum migration work.",
+     "why": "It follows the NSA-led call earlier this month for faster upgrades and a joint tech-industry statement urging a move to post-quantum cryptography as soon as possible.",
+     "next": "Whether other AI labs adopt similar rules and how Google enforces the policy.",
+     "importance": 4,
+     "event_type": "ANNOUNCEMENT",
+     "entities": [
+      "Google",
+      "Google DeepMind",
+      "Gemini",
+      "NSA"
+     ],
+     "evidence": [
+      {
+       "item_id": "5677e413727ce4aa",
+       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "e6806ebfe67023d0",
+       "url": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Crypto and quantum risk",
+      "before": "23 Dec: TechCrunch asked whether a new 'Crypto War' is under way between AI labs and government",
+      "today": "Google adds Gemini guardrails and a policy update on cryptography misuse",
+      "next": "Responses from other AI labs and any NSA follow-up"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "D-Wave commercial quantum demonstrations at CES 2027 (January)"
+ ]
+}

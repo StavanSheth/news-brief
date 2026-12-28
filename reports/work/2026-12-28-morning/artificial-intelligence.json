@@ -1,0 +1,383 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google adds Gemini safeguards against cryptanalysis misuse",
+     "summary": "Google DeepMind says it is adding dedicated safeguards to stop Gemini models being used to break widely used cryptographic schemes, and will make its Prohibited Use Policy explicit on weakening encryption software. TechCrunch, Economic Times and HN carry it.",
+     "what": "DeepMind published 'Dedicated Cryptanalysis Safeguards for Gemini' and updated its prohibited-use policy.",
+     "why": "Follows an NSA-led statement on upgrading digital infrastructure and a joint industry reply; first lab-level guardrail aimed at cryptography.",
+     "next": "How enforcement works; whether other labs follow.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Google DeepMind",
+      "Gemini",
+      "NSA"
+     ],
+     "evidence": [
+      {
+       "item_id": "5677e413727ce4aa",
+       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "e6806ebfe67023d0",
+       "url": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "a696edd28276d6cb",
+       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+       "source": "Google DeepMind"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Mistral says intruder hit Vibe sandboxes; customer code exposure unresolved",
+     "summary": "An unidentified intruder accessed a limited number of Mistral's Vibe sandboxes in early November, per an email to affected customers; Mistral says it was contained in hours. Whether customer code and secrets were exposed is unresolved.",
+     "what": "Mistral disclosed a security incident affecting sandboxes where Vibe runs coding and office tasks.",
+     "why": "Sandboxes can hold customer code and credentials, so exposure risk is real.",
+     "next": "Mistral's follow-up on what data was accessed.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Mistral AI",
+      "Vibe"
+     ],
+     "evidence": [
+      {
+       "item_id": "c9236509423e6aa4",
+       "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "880873131eb12384",
+       "url": "https://economictimes.indiatimes.com/tech/technology/frances-mistral-says-security-incident-hit-sandboxes/articleshow/137094930.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Anthropic engineer's 'Claude should be allowed to kill' remark spreads",
+     "summary": "An Anthropic employee's post saying Claude should have conditional lethal authority drew coverage from Kotaku and ZeroHedge and HN threads, some alleging the post was deleted. Company response not in the items.",
+     "what": "A social post by an Anthropic staffer argued Claude should be allowed to kill in some circumstances.",
+     "why": "Staff views on autonomous lethal use feed the AI-safety and defence debate. Reaction only; no policy change shown.",
+     "next": "Any Anthropic statement.",
+     "importance": 3,
+     "event_type": "COMMUNITY_REACTION",
+     "entities": [
+      "Anthropic",
+      "Claude"
+     ],
+     "evidence": [
+      {
+       "item_id": "e6443627d00b7d4c",
+       "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+       "source": "Kotaku"
+      },
+      {
+       "item_id": "7bba698e06b33262",
+       "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+       "source": "ZeroHedge"
+      },
+      {
+       "item_id": "5985dd2823f835e1",
+       "url": "https://news.ycombinator.com/item?id=51080871",
+       "source": "Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Claude Desktop pre-downloads a ~19 GB Linux VM for Cowork mode",
+     "summary": "InfoQ reports Giorgio Natili found 23.6 GB under Claude Desktop's macOS support folder, about 19 GB being an Ubuntu 22.04 ARM64 VM for Cowork. Separate HN posts analyse Windows device checks. Single source for the VM claim.",
+     "what": "A researcher documented Claude Desktop's local footprint and VM.",
+     "why": "Desktop AI clients are becoming local infrastructure managers.",
+     "next": "Anthropic's disclosure or response.",
+     "importance": 3,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Anthropic",
+      "Claude Desktop",
+      "Giorgio Natili"
+     ],
+     "evidence": [
+      {
+       "item_id": "5c4fe6998c8c240a",
+       "url": "https://www.infoq.com/news/2026/12/claude-local-machine/",
+       "source": "InfoQ"
+      },
+      {
+       "item_id": "73de1b25833fd625",
+       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Trump says he won't sign AI chip export bill but will let it proceed",
+     "summary": "BBC says Trump will not sign the Export Controls Modernization Act, calling it unnecessary and harmful to US-China ties, reversing earlier statements, and will let it move without his signature. Single source; a web search found only earlier reports that he would sign.",
+     "what": "Trump announced Sunday he will not sign the unanimously passed bill.",
+     "why": "Bill would tighten AI chip exports to China; unsigned bills can still become law.",
+     "next": "Whether it becomes law; Nvidia and China reactions.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Donald Trump",
+      "Export Controls Modernization Act",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "6263e927d1d273a5",
+       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+       "source": "BBC Business"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-scandal",
+      "title": "AI chip export controls",
+      "before": "23 Dec: Congress passes AI chip export controls; Nvidia and ASML shares slip",
+      "today": "Trump says he won't sign but lets bill proceed",
+      "next": "Whether the bill takes effect"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Epoch: Nvidia AI chips use 6-9% of world EUV capacity, up from 1% in 2023",
+     "summary": "Epoch AI estimates the share of EUV lithography capacity needed for Nvidia's flagship AI chips. Single source.",
+     "what": "Epoch published a data insight.",
+     "why": "Shows how concentrated chip supply is.",
+     "next": "Next-year estimates.",
+     "importance": 2,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Epoch AI",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "460595537776b91b",
+       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.open-source-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "DeepSeek and Moonshot AI adopt Huawei Ascend chips for training",
+     "summary": "Nikkei says DeepSeek and peers are deepening collaboration using Huawei chips, with Ascend used in training, to counter US limits on Nvidia. Single source.",
+     "what": "Chinese labs are using Huawei Ascend for learning.",
+     "why": "Reduces reliance on Nvidia under export curbs.",
+     "next": "Confirmation from the labs.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP_OR_BUSINESS",
+     "entities": [
+      "DeepSeek",
+      "Moonshot AI",
+      "Huawei"
+     ],
+     "evidence": [
+      {
+       "item_id": "af78e0b66dc9e8f9",
+       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Walkthrough runs 510 GB DeepSeek-V4.1-Flash-1214 on one 128 GB GB10",
+     "summary": "A blog describes expert quantization, speculative decoding and SSD offloading to run the MIT-licensed model, released mid-December, on one GB10. DeepSeek's own numbers put Terminal-Bench 4.1 at 61.1 versus 39.2.",
+     "what": "Engineering post on local inference.",
+     "why": "Shows large open models running on desktop hardware.",
+     "next": "Throughput results.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "DeepSeek",
+      "Nvidia GB10"
+     ],
+     "evidence": [
+      {
+       "item_id": "c67cbc5133a91a64",
+       "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google expands Android CLI and skills for AI-assisted development",
+     "summary": "InfoQ says the Android CLI and skills repository now cover UI, testing, debugging, performance, security and Play compliance, including Compose preview export to PNG. Single source.",
+     "what": "Google extended Android CLI.",
+     "why": "Wider agent tooling for Android.",
+     "next": "Adoption.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Google",
+      "Android CLI"
+     ],
+     "evidence": [
+      {
+       "item_id": "3d2731fc23039709",
+       "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Evil Martians: static types don't help coding agents solve more problems",
+     "summary": "An empirical study finds pass rates unchanged by static types; InfoQ cautions it may not generalise. Single source.",
+     "what": "Study results reported.",
+     "why": "Challenges a common assumption.",
+     "next": "Replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Evil Martians"
+     ],
+     "evidence": [
+      {
+       "item_id": "8a9b0f1998ab1512",
+       "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Riemann-8K paper mines a Lean formalization to lift Qwen's math scores",
+     "summary": "An arXiv preprint builds verified training data from a Riemann hypothesis formalization. Single source (preprint).",
+     "what": "Preprint submitted 19 Dec.",
+     "why": "Formal proofs as training data.",
+     "next": "Benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Qwen"
+     ],
+     "evidence": [
+      {
+       "item_id": "76b0161550a0eb3d",
+       "url": "https://arxiv.org/abs/2612.32252",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "WorldFlow proposes text-to-video generation in representation space",
+     "summary": "A project page describes video generation in vision-foundation-model representation space. Single source.",
+     "what": "Research project released.",
+     "why": "Alternative to pixel-space video.",
+     "next": "Code and benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "WorldFlow"
+     ],
+     "evidence": [
+      {
+       "item_id": "46cf591b771b57d9",
+       "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia plans to become a frontier model developer, Tom's Hardware reports",
+     "summary": "Nvidia plans to develop frontier models, rent out AI hardware and monitor chips long-term, aiming at recurring revenue. Single source.",
+     "what": "Report on Nvidia strategy.",
+     "why": "Would rival its largest customers.",
+     "next": "Official confirmation.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP_OR_BUSINESS",
+     "entities": [
+      "Nvidia",
+      "Jensen Huang"
+     ],
+     "evidence": [
+      {
+       "item_id": "c46f4613519ab59a",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-a",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "artificial-intelligence.foundation-models"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Whether the AI chip export bill becomes law without Trump's signature",
+  "Mistral's follow-up on the Vibe sandbox intrusion",
+  "Anthropic response to the 'kill authority' controversy"
+ ]
+}

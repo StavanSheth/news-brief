@@ -1,0 +1,354 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Axis Bank and Saraswat Co-operative Bank report cyber incidents; Indian bank shares slip",
+     "summary": "Axis Bank filed a cyber incident disclosure on 27 Dec and Saraswat suspended digital banking; DW counts at least eight Indian banks hit recently, and bank shares fell on Monday.",
+     "what": "Axis reported a precautionary-measures incident; Saraswat suspended mobile, internet banking and its website.",
+     "why": "Adds to a run of attacks on Indian lenders (Bank of Maharashtra Rs 92.52 crore theft) and is hitting bank stocks.",
+     "next": "Axis and Saraswat investigation updates; RBI and CERT-In response.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Axis Bank",
+      "Saraswat Co-operative Bank",
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "21a0c82fdcf88938",
+       "url": "https://indianexpress.com/article/india/ai-driven-cyberattacks-hit-indian-banks-axis-bank-saraswat-co-operative-report-fresh-threats-11023513/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "497a4524d8b5bd77",
+       "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      },
+      {
+       "item_id": "c8262a741932e99f",
+       "url": "https://www.livemint.com/market/stock-market-news/cyberattacks-impact-on-bank-shares-axis-vs-bank-of-india-vs-maharashtra-vs-sbi-best-stock-to-buy-amid-incidents-11798431046745.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "india-bank-cyberattacks",
+      "title": "Indian bank cyberattacks",
+      "before": "23 Dec: Bank of Maharashtra attack siphoned Rs 92.52 crore; flagged IPs warned a month earlier",
+      "today": "Axis and Saraswat disclose incidents; at least eight banks hit",
+      "next": "Regulator action and loss figures"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Bunnings warns all online customers as Electrolux finds months-old malicious code",
+     "summary": "Bunnings emailed every online customer that data may have been accessed in a breach found 9 Dec (70,000 first affected); Electrolux says about 18,000 card details may be exposed.",
+     "what": "Bunnings widened notices over the holiday; Electrolux shut e-commerce on Christmas Day after finding malicious script.",
+     "why": "True breach scale is unknown, per an expert quoted by ABC; part of Australia's wider attack wave.",
+     "next": "Revised Bunnings customer numbers; OAIC notifications.",
+     "importance": 4,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Bunnings",
+      "Electrolux"
+     ],
+     "evidence": [
+      {
+       "item_id": "f033be515714764b",
+       "url": "https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "0c9d10355bd182bb",
+       "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "33f1da88f9ea04de",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australia cyberattack wave",
+      "before": "23 Dec: Australia blames offshore criminals for attack wave",
+      "today": "Bunnings widens breach notice; Electrolux card-skimming script found",
+      "next": "Further disclosures"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Vodafone UK confirms breach exposing bank details of under 25,000 customers",
+     "summary": "Vodafone found unauthorised access on 22 Dec and says fewer than 25,000 UK customers may have had personal, bank and partial card data exposed.",
+     "what": "Systems taken offline; customers and regulators notified.",
+     "why": "Large telecom with payment-related data exposed.",
+     "next": "Whether scope grows; ICO involvement.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Vodafone"
+     ],
+     "evidence": [
+      {
+       "item_id": "38569d1f2dc8e07e",
+       "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "453f653d636630a7",
+       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "University of Arizona systems down after cybersecurity incident",
+     "summary": "The university activated its critical incident response team on 27 Dec; WiFi and systems are unavailable and winter classes are delayed. Single source (university page).",
+     "what": "Investigation is early-stage.",
+     "why": "Disrupts teaching, health services and research.",
+     "next": "Cause and data impact.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "University of Arizona"
+     ],
+     "evidence": [
+      {
+       "item_id": "6e05433fadf2fa3f",
+       "url": "https://it.arizona.edu/incident",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.threat-actors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI-assisted attacks drain Indian fintechs and hit 50+ Chinese payment firms",
+     "summary": "Karnataka Police link Rs 9.04 crore and Rs 4.35 crore unauthorised payouts at Bengaluru fintechs to AI-driven attacks; Caixin reports 50+ Chinese payment firms hit via ERP software.",
+     "what": "Attackers used AI tooling against payment gateways and ERP software.",
+     "why": "Shows AI-enabled financial fraud spreading across Asia.",
+     "next": "Attribution; link to ARTEX.",
+     "importance": 4,
+     "event_type": "THREAT_ACTIVITY",
+     "entities": [
+      "Karnataka Police",
+      "Kingdee",
+      "Yonyou"
+     ],
+     "evidence": [
+      {
+       "item_id": "8f78d1e6a1dd2ef1",
+       "url": "https://indianexpress.com/article/india/ai-cyber-attacks-fintech-banks-india-payment-gateway-hack-11023316/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "feac6f0f4d6c1a52",
+       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "9e596c28ea31e8b3",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-nvidia-amd-intel-and-other-ai-chip-stocks-will-remain-in-focus-amid-ai-related-cyberattacks-buzz-11798426227795.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "australia-artex",
+      "title": "AI-tool attack wave (ARTEX)",
+      "before": "24 Dec: ARTEX called principal vector in Australian attacks",
+      "today": "Similar AI-assisted attacks reported in India and China",
+      "next": "Attribution"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Halo takes hosted HaloPSA offline after public no-login RCE exploit",
+     "summary": "Researcher published a working exploit chain; Halo pulled all hosted instances at 22:37 UTC on 27 Dec while patching. Single source.",
+     "what": "Unauthenticated code execution on HaloPSA servers, which may hold MSP customer credentials.",
+     "why": "MSP platform compromise can cascade to customers.",
+     "next": "Restoration and patch status; rotate stored credentials.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Halo Service Solutions",
+      "HaloPSA"
+     ],
+     "evidence": [
+      {
+       "item_id": "6b6899539012a119",
+       "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Critical Apache ActiveMQ flaw allows unauthenticated RCE with WebSockets enabled",
+     "summary": "CVE-2026-149118 affects 5.14.0-5.19.12 and 6.0.0-6.4.0; fixed in 5.19.13 and 6.4.1. Single source.",
+     "what": "A crafted connection request makes the broker load attacker config before authentication.",
+     "why": "Exposed brokers can be fully taken over.",
+     "next": "CVSS score and exploitation reports.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Apache ActiveMQ",
+      "CVE-2026-149118"
+     ],
+     "evidence": [
+      {
+       "item_id": "7554ecbe47e372d1",
+       "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Vim flaw runs commands on opening a file despite strict modeline",
+     "summary": "CVE-2026-160591 (CVSS 8.5) affects terminal Vim before 9.2.1608 on Unix-like systems. Single source.",
+     "what": "Crafted text file bypasses strict modeline.",
+     "why": "Common editor; low-effort lure.",
+     "next": "Update to 9.2.1608.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Vim",
+      "CVE-2026-160591"
+     ],
+     "evidence": [
+      {
+       "item_id": "a7016433e97b5adc",
+       "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "EZTV torrents replaced with Windows malware; 498 of 500 tested",
+     "summary": "Tom's Hardware says almost all tested listings were malicious executables, possibly via AI pentesting tools like other piracy-site attacks. Single source.",
+     "what": "Torrent listings swapped for malicious executables; some antivirus misses it.",
+     "why": "Users of the site risk infection.",
+     "next": "Site response; Censys follow-up.",
+     "importance": 3,
+     "event_type": "MALWARE_CAMPAIGN",
+     "entities": [
+      "EZTV",
+      "Censys"
+     ],
+     "evidence": [
+      {
+       "item_id": "0a4fc2d332ce6e3d",
+       "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Mistral says credentials stolen in incident affecting research sandboxes",
+     "summary": "Mistral says the incident was contained in hours, stolen credentials revoked and affected sandboxes decommissioned. Single source; a web search found no confirmation.",
+     "what": "Limited number of sandboxes affected; customers notified.",
+     "why": "AI-lab test environments were breached.",
+     "next": "Incident date and scope.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Mistral"
+     ],
+     "evidence": [
+      {
+       "item_id": "880873131eb12384",
+       "url": "https://economictimes.indiatimes.com/tech/technology/frances-mistral-says-security-incident-hit-sandboxes/articleshow/137094930.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Australia resists emergency-cash advice as peers urge stockpiling",
+     "summary": "NZ, Canada and UK urged households to hold cash; Minister Tim Ayres says shop normally, while Armaguard reports rising business cash demand.",
+     "what": "Government declines to issue cash advice.",
+     "why": "Policy split over outage resilience.",
+     "next": "Further Australian guidance.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Tim Ayres",
+      "Linfox Armaguard"
+     ],
+     "evidence": [
+      {
+       "item_id": "8ae99e914ca9682b",
+       "url": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australia cyberattack wave",
+      "before": "24 Dec: Australian agencies go offline over Christmas",
+      "today": "Government declines cash advice",
+      "next": "Second-wave warnings"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Axis Bank and Saraswat incident updates",
+  "HaloPSA restoration and patch",
+  "Rogers (Canada) customer-data breach, disclosed 27 Dec"
+ ]
+}

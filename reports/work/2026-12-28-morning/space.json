@@ -1,0 +1,47 @@
+{
+ "domain": "space",
+ "micro_topics": [
+  {
+   "micro_topic": "space.missions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ISS astronauts complete six-hour spacewalk to swap faulty cooling pump",
+     "summary": "Anil Menon and Joshua Kutryk removed and stored the faulty pump and secured wiring to the new pump unit, after a Christmas Eve attempt hit repeated problems. A third spacewalk is expected to finish resolving the cooling issue (single source, BBC).",
+     "what": "A six-hour US spacewalk repaired the external cooling loop pump that shut down unexpectedly earlier this week.",
+     "why": "One of the station's two external cooling loops has been offline since 21 Dec; the crew runs on the other loop.",
+     "next": "A third spacewalk to complete the cooling repair.",
+     "importance": 3,
+     "event_type": "MISSION_UPDATE",
+     "entities": [
+      "NASA",
+      "International Space Station",
+      "Anil Menon",
+      "Joshua Kutryk"
+     ],
+     "evidence": [
+      {
+       "item_id": "9fe92311189ab962",
+       "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World"
+      }
+     ],
+     "thread": {
+      "id": "iss-cooling-loop",
+      "title": "ISS cooling loop repair",
+      "before": "23 Dec: ISS cooling loop shut down; NASA scheduled US spacewalks from 24 Dec",
+      "today": "Second spacewalk removes faulty pump and wires the new unit",
+      "next": "Third spacewalk to restore the loop"
+     },
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "28 Dec: NASA Artemis III SLS short-stack rollout to Pad 39B for tanking test, no earlier than 6 a.m. EST, news conference afterwards",
+  "Third ISS spacewalk date for the cooling repair"
+ ]
+}
