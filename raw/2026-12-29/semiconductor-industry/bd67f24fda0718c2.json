@@ -1,0 +1,32 @@
+{
+ "id": "bd67f24fda0718c2",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review",
+ "title": "Kioxia Exceria G3 4TB SSD review: PCIe 5.0 Speed, QLC Limits",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-29T15:03:14+00:00",
+ "fetched_at": "2026-12-29T20:17:11+00:00",
+ "summary": "Kioxia’s Exceria G3 brings PCIe 5.0 speeds to the value end of the market and our ample 4TB sample proved capable in bursty, everyday use, but the drive has the usual QLC caveats and lackluster performance in some areas.",
+ "text": "Tom's Hardware Verdict\nThe Kioxia Exceria G3 is a fast, value-oriented drive with a good capacity range and relatively good everyday performance. It has some weak spots and the usual QLC drawbacks, though.\nReasons to buy\n- + Large, fast pSLC cache\n- + Decent everyday performance\n- + Quite cool-running\nReasons to avoid\n- - Slower post-cache writes\n- - Low QD read performance\nWhy you can trust Tom's Hardware Our expert reviewers spend hours testing and comparing products and services so you can choose the best for you. Find out more about how we test.\nKioxia builds reliable drives without a lot of fanfare and, frankly, that’s the way we like it. The Exceria G3 is an efficient, cool-running drive that performs at or above PCIe 4.0 levels without too much complaint. It’s particularly good in PCMark, which reflects general, everyday application performance, too. It is still a QLC drive, though, so you have to contend with slow writes if you get outside the cache.\nWe have nothing but good things to say about the hardware on this one, although Kioxia seems to have, as usual, tuned the firmware to suit its aims. In this and other cases, that usually means opting for a more reliable, and often more consistent, user experience. We’re perfectly fine with the trade-offs if you can find the drive at a good price. If it’s in a sea of drives and especially if you’re gunning for a PCIe 4.0 system solution, it’s probably not the best in most cases. That said, it’s quite nice for a laptop system or as a secondary drive, regardless of anything else, if that’s what you need.\nKioxia Exceria G3 Specifications\nThe Kioxia Exceria G3 has a pretty standard capacity range, covering 1TB, 2TB, and 4TB. 8TB is still a dream for many, but it’s hardly realistic in the current memory climate. This drive is also using a four-channel, “budget” controller, so it can only address a limited amount of flash efficiently. 4TB is a good spot for that at the high end, especially with QLC flash. It’s better to lament the disappearance of smaller drives, due to the prominence of denser flash dies and the requirement for more of them to hit speed targets. As such, 1TB is a realistic bottom here.\nPerformance is quite reasonable at a maximum of 10,000 / 9,600 MB/s for sequential reads and writes and up to 1,600K / 1,450K random read and write IOPS. These peak at 2TB, which is the sweet spot. The warranty is the standard 5-year, 600TB of writes per TB capacity fare, which is better than what you get with some budget drives. It’s worth pointing out that this amount of write endurance is very high for a QLC-based drive.\nKioxia Exceria G3 Software and Accessories\nKioxia has its SSD Utility Management Software for download, covering its SSDs with an SSD toolbox application for Windows. It does work around the Intel RST driver, except for the Secure Erase function. Otherwise, the app offers a real-time status overview of your system and SSD, which includes health information. You can search for firmware updates and monitor the drive’s sensors, too. It lacks backup and cloning functions, and we recommend MultiDrive for that, as a Windows-based solution with portable and bootable options. Otherwise, Clonezilla may fit the bill.\nKioxia Exceria G3: A Closer Look\nThis drive is simple, and that’s the way we like it. It’s single-sided with minimal embellishments: the front label names the drive and acts as a heatspreader, while the rear one gives important information. This is par for the course with Kioxia’s client drives, but we still appreciate that they focus on delivering a reliable drive over anything else.\nLet’s start with the flash. It’s labeled TH58LKT4F48BA8S, which looks unintelligible at first, but it is actually readable. TH58 tells us that it’s Toshiba — now Kioxia — multi-chip, or stacked, flash. The rest can clue us into the generation and other details, like package capacity. We also checked the flash ID, which reports 16 QLC dies across each of two packages, which means 1Tb dies, and that makes this BiCS8, Kioxia’s 218-layer flash. The rest tells us the density, in this case 16Tb, or 2TB, packages, along with details about the flash form factor. Nothing too important there except for the fact that this flash is similar to what’s on the WD Blue SN5100, which we consider one of the best QLC-based drives out there.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nThe controller — and its nearby partner, the power management chip — are designed by Phison. The E31T is well-known, offering excellent performance and power efficiency. It’s hard to get a PCIe 5.0 drive this fast with so little power draw. 10 GB/s isn’t the ceiling by any means, but that’s close to the original high-end drives that came out, at half the power or less with better performance in many cases. It’s fantastic even in a PCIe 4.0 machine, including the PlayStation 5, although there are less expensive options for that.\n- 1\n- 2\nCurrent page: Kioxia Exceria G3 Introduction\nNext Page Kioxia Exceria G3 4TB Performance Results\nShane Downing is a Contributing Writer for Tom’s Hardware, covering consumer storage, PC hardware, and AI.",
+ "text_kind": "full",
+ "content_hash": "6160391a5fe31da1",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.capacity",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
