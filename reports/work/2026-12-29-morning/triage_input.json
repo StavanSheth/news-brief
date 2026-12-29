@@ -1,0 +1,553 @@
+{
+ "instructions": "For each item choose up to 2 micro-topic ids from `micro_topics` that the item is materially about, or [] to drop it (sport, celebrity, crime blotter, lifestyle, local trivia, duplicates). `guess` is only the source's hint. Output JSON: {\"<item id>\": [\"<micro-topic id>\", ...], ...} for every item.",
+ "micro_topics": {
+  "artificial-intelligence.foundation-models": "foundation models",
+  "artificial-intelligence.llms": "LLMs",
+  "artificial-intelligence.multimodal-ai": "multimodal AI",
+  "artificial-intelligence.reasoning-models": "reasoning models",
+  "artificial-intelligence.ai-agents": "AI agents",
+  "artificial-intelligence.agentic-workflows": "agentic workflows",
+  "artificial-intelligence.coding-models": "coding models",
+  "artificial-intelligence.rag": "RAG",
+  "artificial-intelligence.embeddings": "embeddings",
+  "artificial-intelligence.training": "training",
+  "artificial-intelligence.inference": "inference",
+  "artificial-intelligence.fine-tuning": "fine-tuning",
+  "artificial-intelligence.ai-infrastructure": "AI infrastructure",
+  "artificial-intelligence.ai-tooling": "AI tooling",
+  "artificial-intelligence.open-source-ai": "open-source AI",
+  "artificial-intelligence.enterprise-ai": "enterprise AI",
+  "artificial-intelligence.ai-applications": "AI applications",
+  "artificial-intelligence.ai-research": "AI research",
+  "artificial-intelligence.ai-safety-alignment": "AI safety / alignment",
+  "artificial-intelligence.ai-evaluation": "AI evaluation",
+  "artificial-intelligence.ai-regulation": "AI regulation",
+  "artificial-intelligence.ai-startups": "AI startups",
+  "software-engineering.programming-languages": "programming languages",
+  "software-engineering.frameworks": "frameworks",
+  "software-engineering.ide-and-developer-tools": "IDE and developer tools",
+  "software-engineering.apis": "APIs",
+  "software-engineering.sdks": "SDKs",
+  "software-engineering.backend": "backend",
+  "software-engineering.frontend": "frontend",
+  "software-engineering.databases": "databases",
+  "software-engineering.architecture": "architecture",
+  "software-engineering.devops": "DevOps",
+  "software-engineering.ci-cd": "CI/CD",
+  "software-engineering.testing": "testing",
+  "software-engineering.observability": "observability",
+  "software-engineering.cloud-infrastructure": "cloud / infrastructure",
+  "software-engineering.open-source-releases": "open-source releases",
+  "github-open-source.repositories": "repositories",
+  "github-open-source.model-tooling": "model tooling",
+  "github-open-source.agent-frameworks": "agent frameworks",
+  "github-open-source.mcp": "MCP",
+  "github-open-source.developer-tools": "developer tools",
+  "github-open-source.inference-serving": "inference / serving",
+  "github-open-source.libraries": "libraries",
+  "github-open-source.adoption": "adoption",
+  "github-open-source.high-impact-projects": "high-impact projects",
+  "github-open-source.releases": "releases",
+  "github-open-source.maintainers": "maintainers",
+  "quantum-computing.hardware": "hardware",
+  "quantum-computing.processors": "processors",
+  "quantum-computing.algorithms": "algorithms",
+  "quantum-computing.error-correction": "error correction",
+  "quantum-computing.networking": "networking",
+  "quantum-computing.cryptography": "cryptography",
+  "quantum-computing.research": "research",
+  "quantum-computing.government-programs": "government programs",
+  "quantum-computing.applications": "applications",
+  "space.launches": "launches",
+  "space.rockets": "rockets",
+  "space.spacecraft": "spacecraft",
+  "space.satellites": "satellites",
+  "space.missions": "missions",
+  "space.earth-observation": "Earth observation",
+  "space.lunar-programs": "lunar programs",
+  "space.mars-deep-space": "Mars / deep space",
+  "space.exploration": "exploration",
+  "space.commercial-space": "commercial space",
+  "space.space-infrastructure": "space infrastructure",
+  "space.space-policy": "space policy",
+  "defence.procurement": "procurement",
+  "defence.military-technology": "military technology",
+  "defence.drones": "drones",
+  "defence.missiles": "missiles",
+  "defence.air-defence": "air defence",
+  "defence.naval-systems": "naval systems",
+  "defence.electronic-warfare": "electronic warfare",
+  "defence.cyber-warfare": "cyber warfare",
+  "defence.military-ai": "military AI",
+  "defence.defence-policy": "defence policy",
+  "defence.strategic-capabilities": "strategic capabilities",
+  "cybersecurity.cves": "CVEs",
+  "cybersecurity.vulnerabilities": "vulnerabilities",
+  "cybersecurity.exploits": "exploits",
+  "cybersecurity.breaches": "breaches",
+  "cybersecurity.ransomware": "ransomware",
+  "cybersecurity.malware": "malware",
+  "cybersecurity.threat-actors": "threat actors",
+  "cybersecurity.campaigns": "campaigns",
+  "cybersecurity.identity": "identity",
+  "cybersecurity.cloud-security": "cloud security",
+  "cybersecurity.application-security": "application security",
+  "cybersecurity.ai-security": "AI security",
+  "cybersecurity.security-tools": "security tools",
+  "cybersecurity.national-cybersecurity-policy": "national cybersecurity policy",
+  "semiconductor-industry.chip-design": "chip design",
+  "semiconductor-industry.fabs": "fabs",
+  "semiconductor-industry.foundries": "foundries",
+  "semiconductor-industry.gpus": "GPUs",
+  "semiconductor-industry.cpus": "CPUs",
+  "semiconductor-industry.accelerators": "accelerators",
+  "semiconductor-industry.memory": "memory",
+  "semiconductor-industry.hbm": "HBM",
+  "semiconductor-industry.manufacturing-equipment": "manufacturing equipment",
+  "semiconductor-industry.packaging": "packaging",
+  "semiconductor-industry.process-nodes": "process nodes",
+  "semiconductor-industry.export-controls": "export controls",
+  "semiconductor-industry.supply-chains": "supply chains",
+  "semiconductor-industry.capacity": "capacity",
+  "startups-venture-capital.funding": "funding",
+  "startups-venture-capital.seed-series-rounds": "seed / Series rounds",
+  "startups-venture-capital.vc-activity": "VC activity",
+  "startups-venture-capital.acquisitions": "acquisitions",
+  "startups-venture-capital.ipos": "IPOs",
+  "startups-venture-capital.accelerators": "accelerators",
+  "startups-venture-capital.valuation": "valuation",
+  "startups-venture-capital.exits": "exits",
+  "startups-venture-capital.launches": "launches",
+  "startups-venture-capital.failures": "failures",
+  "government-policy.regulation": "regulation",
+  "government-policy.legislation": "legislation",
+  "government-policy.ministries": "ministries",
+  "government-policy.digital-policy": "digital policy",
+  "government-policy.ai-policy": "AI policy",
+  "government-policy.semiconductor-policy": "semiconductor policy",
+  "government-policy.industrial-policy": "industrial policy",
+  "government-policy.subsidies": "subsidies",
+  "government-policy.grants": "grants",
+  "government-policy.tenders": "tenders",
+  "government-policy.implementation": "implementation",
+  "regional-subnational-government.state-provincial-policy": "state/provincial policy",
+  "regional-subnational-government.incentives": "incentives",
+  "regional-subnational-government.industrial-parks": "industrial parks",
+  "regional-subnational-government.infrastructure": "infrastructure",
+  "regional-subnational-government.local-regulation": "local regulation",
+  "regional-subnational-government.regional-investment": "regional investment",
+  "regional-subnational-government.regional-technology-policy": "regional technology policy",
+  "geopolitics.bilateral-relations": "bilateral relations",
+  "geopolitics.alliances": "alliances",
+  "geopolitics.sanctions": "sanctions",
+  "geopolitics.wars-conflicts": "wars/conflicts",
+  "geopolitics.diplomacy": "diplomacy",
+  "geopolitics.trade": "trade",
+  "geopolitics.technology-restrictions": "technology restrictions",
+  "geopolitics.strategic-supply-chains": "strategic supply chains",
+  "geopolitics.strategic-competition": "strategic competition",
+  "geopolitics.regional-blocs": "regional blocs",
+  "energy.oil": "oil",
+  "energy.gas": "gas",
+  "energy.electricity": "electricity",
+  "energy.renewables": "renewables",
+  "energy.nuclear": "nuclear",
+  "energy.batteries": "batteries",
+  "energy.grids": "grids",
+  "energy.energy-companies": "energy companies",
+  "energy.energy-markets": "energy markets",
+  "energy.production": "production",
+  "energy.energy-transition": "energy transition",
+  "energy.energy-security": "energy security",
+  "shipping-logistics.ports": "ports",
+  "shipping-logistics.shipping-lines": "shipping lines",
+  "shipping-logistics.freight": "freight",
+  "shipping-logistics.logistics-infrastructure": "logistics infrastructure",
+  "shipping-logistics.chokepoints": "chokepoints",
+  "shipping-logistics.maritime-trade": "maritime trade",
+  "shipping-logistics.container-rates": "container rates",
+  "shipping-logistics.disruptions": "disruptions",
+  "shipping-logistics.resilience": "resilience",
+  "manufacturing-industrial-policy.factories": "factories",
+  "manufacturing-industrial-policy.industrial-corridors": "industrial corridors",
+  "manufacturing-industrial-policy.incentives": "incentives",
+  "manufacturing-industrial-policy.reshoring": "reshoring",
+  "manufacturing-industrial-policy.localization": "localization",
+  "manufacturing-industrial-policy.capacity": "capacity",
+  "manufacturing-industrial-policy.exports": "exports",
+  "manufacturing-industrial-policy.industrial-strategy": "industrial strategy",
+  "leaders-people.executives": "executives",
+  "leaders-people.founders": "founders",
+  "leaders-people.researchers": "researchers",
+  "leaders-people.government-leaders": "government leaders",
+  "leaders-people.appointments": "appointments",
+  "leaders-people.departures": "departures",
+  "leaders-people.statements": "statements",
+  "leaders-people.strategic-decisions": "strategic decisions",
+  "technology-companies.product-launches": "product launches",
+  "technology-companies.strategy": "strategy",
+  "technology-companies.acquisitions": "acquisitions",
+  "technology-companies.partnerships": "partnerships",
+  "technology-companies.earnings": "earnings",
+  "technology-companies.infrastructure": "infrastructure",
+  "technology-companies.platform-changes": "platform changes",
+  "technology-companies.corporate-ai-technology-strategy": "corporate AI / technology strategy",
+  "conferences.google-i-o": "Google I/O",
+  "conferences.gtc": "GTC",
+  "conferences.wwdc": "WWDC",
+  "conferences.neurips": "NeurIPS",
+  "conferences.icml": "ICML",
+  "conferences.cvpr": "CVPR",
+  "conferences.major-industry-events": "major industry events",
+  "conferences.keynotes": "keynotes",
+  "research.ai-research": "AI research",
+  "research.computer-science": "computer science",
+  "research.medicine": "medicine",
+  "research.economics": "economics",
+  "research.physics": "physics",
+  "research.climate": "climate",
+  "research.engineering": "engineering",
+  "research.breakthroughs": "breakthroughs",
+  "research.preprints": "preprints",
+  "research.peer-reviewed-papers": "peer-reviewed papers",
+  "opportunities.grants": "grants",
+  "opportunities.tenders": "tenders",
+  "opportunities.scholarships": "scholarships",
+  "opportunities.fellowships": "fellowships",
+  "opportunities.accelerators": "accelerators",
+  "opportunities.hackathons": "hackathons",
+  "opportunities.funding-programs": "funding programs",
+  "opportunities.government-schemes": "government schemes",
+  "opportunities.calls-for-participation": "calls for participation",
+  "finance.central-banks": "central banks",
+  "finance.interest-rates": "interest rates",
+  "finance.inflation": "inflation",
+  "finance.gdp": "GDP",
+  "finance.employment": "employment",
+  "finance.equities": "equities",
+  "finance.bonds": "bonds",
+  "finance.currencies": "currencies",
+  "finance.commodities": "commodities",
+  "finance.banking": "banking",
+  "finance.credit": "credit",
+  "finance.asset-managers": "asset managers",
+  "finance.macroeconomics": "macroeconomics",
+  "sports.cricket": "cricket",
+  "sports.football": "football",
+  "sports.chess": "chess",
+  "sports.tennis-golf": "tennis and golf",
+  "sports.olympics-athletics": "Olympics and athletics",
+  "sports.motorsport": "motorsport",
+  "disasters-public-safety.accidents-disasters": "accidents and disasters",
+  "disasters-public-safety.crime-justice": "crime and justice",
+  "disasters-public-safety.public-health": "public health",
+  "disasters-public-safety.weather-climate-events": "weather and climate events",
+  "national-politics.elections-campaigns": "elections and campaigns",
+  "national-politics.opposition-parties": "opposition and party politics",
+  "national-politics.prime-ministers-cabinet": "prime ministers and cabinet"
+ },
+ "items": [
+  {
+   "id": "993a8a91e7bd497e",
+   "title": "Hog futures sag on larger-than-expected US supplies",
+   "source": "Mint Markets",
+   "guess": [
+    "finance"
+   ],
+   "snippet": "CHICAGO, - Lean hog futures on the Chicago Mercantile Exchange fell on Monday as traders continued to digest quarterly hog data released by the USDA last week showing that the US hog herd was larger than expected, analysts said. The USDA on"
+  },
+  {
+   "id": "17b490cca0c52236",
+   "title": "What happens to US diplomats in Havana after Cuba cut ties?",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement What happens to US diplomats in Havana after Cuba cut ties? They could have just 72 to 96 hours to close the embassy and leave the island, according to a report citing unnamed US officials 3-MIN READ3-MIN 2  Listen Khushboo Ra"
+  },
+  {
+   "id": "1c8b12704424b7c6",
+   "title": "Why did the US attack Cuba?",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Why did the US attack Cuba? NewsFeed Why did the US attack Cuba? The US launched a military attack on Cuba’s capital after tightening the blockade and creating a fuel crisis. Al Jazeera’s Hala Al Shami explains why US President Donald Trump"
+  },
+  {
+   "id": "1d1b840f3b6f0b6d",
+   "title": "Thousands march in Havana to condemn US military strikes",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Thousands march in Havana to condemn US military strikes NewsFeed Thousands march in Havana to condemn US military strikes Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. Día"
+  },
+  {
+   "id": "22261fbca199e44f",
+   "title": "Berkshire-backed Mitsui bets on Asia healthcare and nutrition needs",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Berkshire-backed Mitsui bets on Asia healthcare and nutrition needs Japanese trading house to identify investment opportunities in 'wellness ecosystem' Mitsui & Co. CEO Kenichi Hori seeks to build a new earnings pillar in what it calls the "
+  },
+  {
+   "id": "29040bf02432ed5b",
+   "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Live updatesLive updates,  US strikes Cuba live: Havana slams imperial aggression, vows no concessions Havana cuts ties with Washington, with Cuban President Miguel Diaz-Canel saying his government will not make concessions in the face of U"
+  },
+  {
+   "id": "4154ba8c6fa5a36c",
+   "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first time by the Australian federal police (AFP), which has warned not to be fooled by its name. The powdered, crystalline or liquid substance kn"
+  },
+  {
+   "id": "4de63a633c5d2104",
+   "title": "Sri Lankan navy confirms island's rise as Indian Ocean drug hub",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Crime Sri Lankan navy confirms island's rise as Indian Ocean drug hub Location between West, South and Southeast Asia makes it ideal transit point, experts say Offshore Patrol Vessel P626 is one of ten OPVs in Sri Lanka's naval fleet being "
+  },
+  {
+   "id": "64ec311581970ed2",
+   "title": "Former footballer charged over alleged one-punch attack",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Kevin Bernard Caton charged after alleged one-punch attack outside Si Paradiso in Highgate In short: A former footballer has been charged over an alleged one-punch assault in Perth that has left a man in a coma with life-threatening injurie"
+  },
+  {
+   "id": "744e14b0eba21585",
+   "title": "AFL tributes flow for 'most loved' Hawks player Jarman Impey",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "The AFL and Hawthorn said they were working with authorities and supporting Impey's family. Impey was a Yorta Yorta man who was drafted by Port Adelaide in 2013 and traded to Hawthorn in 2017. He was selected for the All Australian team thi"
+  },
+  {
+   "id": "76c613ba5d945220",
+   "title": "Dolphin safety blitz extended as 'concerning' behaviour persists on SA waters",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Authorities say more than half of the vessels inspected within the Adelaide Dolphin Sanctuary were failing to comply with marine safety rules. Since the beginning of December, Marine Safety Officers inspected 129 vessels within the sanctuar"
+  },
+  {
+   "id": "9e420aa52bf9f54f",
+   "title": "Japan tech's corporate gender balance trails South Korea and Taiwan",
+   "source": "Nikkei Asia",
+   "guess": [
+    "geopolitics",
+    "semiconductor-industry"
+   ],
+   "snippet": "Technology Japan tech's corporate gender balance trails South Korea and Taiwan Exclusive Nikkei analysis shows stark male-female gaps in management and promotion Students attend a joint job fair in Saitama, Japan. The country has been strug"
+  },
+  {
+   "id": "a12f5c64690e9bb7",
+   "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+   "source": "BBC World",
+   "guess": [
+    "geopolitics",
+    "government-policy"
+   ],
+   "snippet": "Bombs and severed ties: What's next after US strikes on Cuba? The US struck a Cuban military base early on Monday morning, and in a Fox News interview, President Donald Trump said US forces dropped 32 bombs during the strikes. Cuba's Presid"
+  },
+  {
+   "id": "a2e8d0703c320dfd",
+   "title": "China says it supports Cuba in ‘defending its national sovereignty and dignity’",
+   "source": "SCMP China",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Advertisement China says it supports Cuba in ‘defending its national sovereignty and dignity’ Top diplomat Wang Yi slams US for ‘arbitrarily using force’ against the Caribbean nation, condemns blatant violations of international law 2-MIN R"
+  },
+  {
+   "id": "a5412ea7512f3d12",
+   "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+   "source": "The Guardian World",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have warned people in Gr"
+  },
+  {
+   "id": "adba10500134427b",
+   "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Eastern Libya’s new military commander Saddam Haftar takes oath NewsFeed Eastern Libya’s new military commander Saddam Haftar takes oath Saddam Haftar has been sworn in as commander-in-chief of eastern Libya’s national army, succeeding his "
+  },
+  {
+   "id": "d79167e1575ca39d",
+   "title": "Firebugs could be forced to pay cost of firefighting efforts",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Firebugs could be forced to pay cost of firefighting efforts, TFS says In short: A man has been charged after allegedly lighting six fires north of Hobart on a total fire ban day. Tasmania Fire Service is continuing to battle fires across t"
+  },
+  {
+   "id": "d8ab4298b83598dd",
+   "title": "ACT government makes exemption to cat containment laws",
+   "source": "ABC News Australia",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "In short: A colony of more than 30 stray cats has been given a reprieve after the ACT government intervened. The Canberra Street Cat Alliance has been granted an exemption from cat containment laws so it can manage the population. The chari"
+  },
+  {
+   "id": "ffa61424f1b89f0c",
+   "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+   "source": "Al Jazeera",
+   "guess": [
+    "geopolitics"
+   ],
+   "snippet": "Southern Australia warned of ‘catastrophic’ bushfire risk Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk. Authorities in Australia have warned that large parts of the count"
+  },
+  {
+   "id": "0b0812065e87ac64",
+   "title": "16 Keralam trains to gain speed from January 1 as Southern Railway revises timetable",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Southern Railway’s comprehensive revision of its timetable will come into effect on January 1, 2027. The revision is expected to improve train punctuality and significantly reduce travel time by increasing the speeds of several Mail and"
+  },
+  {
+   "id": "43a2eea7384ff97d",
+   "title": "India news Live Updates, 29 December 2026: Dense fog disrupts train services in Delhi, IMD issues warning across North India",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Dense fog blankets parts of North India, disrupting railway operations in Delhi and reducing visibility across several areas, as the India Meteorological Department warns of very dense fog across the northern plains, December 29, 2026. | AN"
+  },
+  {
+   "id": "447b5d98628fd7cd",
+   "title": "Meera Velayudhan, historian and women’s rights activist, passes away at 78",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Historian and sociologist Meera Velayudhan died at a private hospital in Kochi, Keralam, late on Monday (December 28, 2026). She was 78. She had been undergoing treatment for cancer. Born in 1948 at Mulavukad in Ernakulam, Dr. Velayudhan wa"
+  },
+  {
+   "id": "572939e962f9d207",
+   "title": "TB wards to be set up in five government hospitals in Tamil Nadu",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "To strengthen in-patient facilities for treating patients with tuberculosis, the State government will set up TB wards in five government health institutions - government medical college hospitals at Erode, Kanniyakumari, Tiruvarur, Dharmap"
+  },
+  {
+   "id": "8489f8a5327c1b69",
+   "title": "House panel flags vacant posts at National Test House",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A parliamentary panel has flagged the vacant posts and lack of facilities at the National Test House (NTH), a scientific institution under the Union Ministry of Consumer Affairs, Food & Public Distribution. In its report, the Standing Commi"
+  },
+  {
+   "id": "86fad4b2201ce40b",
+   "title": "SP leader questions BJP’s silence over its leader’s anti-reservation comment",
+   "source": "Indian Express India",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "SAMAJWADI PARTY chief whip in the Lok Sabha Dharmendra Yadav on Monday questioned the “silence of BJP leaders” over a claim by a former BJP MLA that reservation given to Scheduled Castes (SC) and Scheduled Tribes (ST) will be scrapped. Spea"
+  },
+  {
+   "id": "acd39507350109e6",
+   "title": "Maharashtra government rejigs Mumbai Police Commissionerate after 23 years; creates 15 zones",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Maharashtra government has reorganised the Mumbai Police Commissionerate after 23 years, carving the city into five regional divisions, 15 zones, 44 ACP divisions and 98 police stations, officials said on Tuesday (December 29, 2026). A "
+  },
+  {
+   "id": "b2d4137c01014b0e",
+   "title": "Hospital declares newborn dead, tries to sell baby in Telangana’s Medak",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "A newborn girl who was declared dead by a private nursing home in Ramayampet, Medak district, was found alive and rescued by Women and Child Welfare officials and police on Monday. Four persons have been taken into custody for attempting to"
+  },
+  {
+   "id": "e783d5e683d728d8",
+   "title": "Six private bus drivers found driving vehicle in inebriated condition",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "Drivers of six private travel buses were sentenced to three days’ imprisonment and to pay a fine of ₹2,000 each for driving the vehicle under the influence of alcohol. Police said they have taken up the ‘Stop, Face Wash, and Go’ initiative,"
+  },
+  {
+   "id": "ef774dfac9101a57",
+   "title": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation",
+   "source": "The Hindu National",
+   "guess": [
+    "government-policy",
+    "regional-subnational-government"
+   ],
+   "snippet": "The Communist Party of India (Marxist) on Monday accused the Union and State governments of withholding funds meant for local bodies like Madurai Corporation, whcih was struggling to take up essential civic works. Speaking at a demonstratio"
+  },
+  {
+   "id": "2f46b9177c0c9f64",
+   "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+   "source": "Hacker News",
+   "guess": [
+    "software-engineering"
+   ],
+   "snippet": "134 points, 64 comments"
+  },
+  {
+   "id": "92df4471a4f9598b",
+   "title": "OpenRouter for Uncensored Models",
+   "source": "Hacker News",
+   "guess": [
+    "software-engineering"
+   ],
+   "snippet": "79 points, 47 comments"
+  },
+  {
+   "id": "b851d3f2a487feb8",
+   "title": "Humane",
+   "source": "Hacker News",
+   "guess": [
+    "software-engineering"
+   ],
+   "snippet": "126 points, 53 comments"
+  }
+ ]
+}

@@ -1,0 +1,379 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.inflation",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.gdp",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Asian stocks rise as Cuba strike draws no retaliation; Nikkei, Kospi, Taiex up",
+     "summary": "Taiex gained as much as 2.1%, Kospi 1.6% and Nikkei 1.1% on Tuesday after Wall Street slipped, as investors hoped the US strike on Cuba stays contained. Single source.",
+     "what": "Asian benchmarks climbed after Monday's Wall Street dip (Dow -0.11%, S&P -0.16%, Nasdaq -0.38%).",
+     "why": "Shows markets treating the Cuba strike as a contained geopolitical event rather than a risk-off trigger.",
+     "next": "Any Cuban retaliation or further US action; Fed minutes due Tuesday.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Taiex",
+      "Kospi",
+      "Nikkei 225",
+      "Cuba"
+     ],
+     "evidence": [
+      {
+       "item_id": "31d0ddb6f96a88d3",
+       "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "8597252404ce7a14",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rare-earth stocks surge as US AI chip curbs become law, China retaliation feared",
+     "summary": "USA Rare Earth rose 13.1% to $6.89, Critical Metals 19.4% and US Antimony about 11% on bets China may curb rare-earth exports after Trump let the chip bill become law unsigned.",
+     "what": "Rare-earth equities rallied on Monday 28 Dec even as the broader US market closed lower.",
+     "why": "Markets are pricing a tit-for-tat US-China escalation in critical minerals.",
+     "next": "Any Chinese export-control announcement.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "USA Rare Earth",
+      "MP Materials",
+      "Critical Metals",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "a9989a4a50fb186f",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-mp-materials-and-other-rare-earth-stocks-jump-after-escalation-in-us-china-trade-war-11798510455088.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "38d780ae8a72bf4d",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/usa-rare-earth-stock-jumps-whats-driving-the-rally/slideshow/137128324.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "35120b6727fe7a86",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-how-nvidia-broadcom-amd-and-other-ai-stocks-performed-amid-fall-in-wall-street-futures-explained-11798511715238.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "ai-tech-selloff",
+      "title": "AI tech selloff",
+      "before": "28 Dec: Global stocks hesitate after Trump lets China chip-curb bill become law unsigned",
+      "today": "Rare-earth stocks jump on retaliation fears; Nvidia ends nearly flat at $141.85 after pre-market falls.",
+      "next": "China's response and chip-stock moves."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nifty heads for first annual loss in 11 years; Sensex trades lower on expiry day",
+     "summary": "Nifty closed Monday at 25,390.65 and is down 2.9% in 2026; Hormuz tanker attacks lifted Brent to about $91 and the open was flat, with Sensex down about 100 points mid-morning Tuesday. Mint is the main source.",
+     "what": "Indian benchmarks are set to snap a decade-long streak of annual gains after two weekly losses.",
+     "why": "Foreign outflows, a strong dollar and IT-sector worries are weighing on a market that rallied in November.",
+     "next": "December monthly expiry today and Fed minutes.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nifty 50",
+      "Sensex",
+      "NSE"
+     ],
+     "evidence": [
+      {
+       "item_id": "2a533c568435d107",
+       "url": "https://www.livemint.com/market/indian-shares-likely-to-see-muted-start-as-hormuz-attacks-lift-oil-prices-11798511102960.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "88d678b93f4f5a91",
+       "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "328af2a389baf1a5",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "nifty-annual-streak",
+      "title": "Nifty annual winning streak",
+      "before": "28 Dec: Nifty down over 3% in December; decade-long winning run at risk",
+      "today": "Nifty down 2.9% YTD, set for first annual loss in 11 years.",
+      "next": "Year-end close and 2027 flows."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "NSE to add seven stocks incl. Tata Motors, Meesho, Ola Electric to F&O from 27 Jan",
+     "summary": "An NSE circular of 28 Dec, after SEBI approval, brings seven stocks into derivatives from 27 January 2027; Ola Electric jumped over 8% on the news.",
+     "what": "NSE announced the next batch of F&O inclusions.",
+     "why": "Derivatives entry typically lifts liquidity and trader participation in these names.",
+     "next": "Eligibility check for the January sigma cycle.",
+     "importance": 2,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "NSE",
+      "SEBI",
+      "Ola Electric",
+      "Tata Motors",
+      "Meesho"
+     ],
+     "evidence": [
+      {
+       "item_id": "c54a52fbfc9fe45f",
+       "url": "https://www.livemint.com/market/stock-market-news/nse-f-o-stocks-list-tata-motors-meesho-ola-electric-among-7-stocks-to-enter-futures-and-options-segment-from-jan-11798514742366.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "3374caa8e2cd3d5b",
+       "url": "https://www.livemint.com/market/stock-market-news/ola-electric-mobility-shares-jump-over-8-on-f-o-inclusion-what-changes-for-investors-technical-levels-to-watch-11798517303921.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "43d202a8329381eb",
+       "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-304-returns-in-1-year-stock-price-jumps-5-ahead-of-f-o-entry-whats-next-for-this-multibagger-stoc-11798519567253.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Union Bank of India plans Rs 10,000 crore 10-year infrastructure bonds in January",
+     "summary": "Bankers told Reuters the bank may raise about Rs 100 billion and invite bids in early January; its earlier Rs 70 billion issue priced at a 7.94% coupon. Indian bond turnover hit a four-year low of Rs 118 billion on Monday.",
+     "what": "Union Bank plans an infrastructure bond sale; India bonds traded in thin volumes, pressured by higher US yields and oil.",
+     "why": "Signals bank funding demand for long-tenor paper amid weak year-end liquidity.",
+     "next": "Bid date in early January; SBI and Indian Bank issues.",
+     "importance": 2,
+     "event_type": "DEBT_ISSUANCE",
+     "entities": [
+      "Union Bank of India",
+      "SBI",
+      "Indian Bank"
+     ],
+     "evidence": [
+      {
+       "item_id": "85872b2e2e244ba1",
+       "url": "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "e47d919ab5847bdf",
+       "url": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dollar near 21-month high on Cuba strikes; yen at 162.6 as intervention watch builds",
+     "summary": "The dollar is on course for its best year since 2022; the yen hit 162.91 on Monday, its weakest since July's 163.99 low, though strategists expect Tokyo to wait for further weakness. Single source.",
+     "what": "Safe-haven demand after US strikes on Cuba kept the greenback strong and the yen near a five-month low.",
+     "why": "Yen weakness near levels that prompted intervention last summer raises the chance of Japanese or US action.",
+     "next": "Any MoF warnings; Fed minutes.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "US dollar",
+      "Japanese yen",
+      "Bank of Japan"
+     ],
+     "evidence": [
+      {
+       "item_id": "10a6956ed7f9bbe7",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "496fae2cf4dfb6c3",
+       "url": "https://www.livemint.com/market/strategists-downplay-intervention-threat-despite-yen-weakness-11798512353946.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "global-central-bank-hikes",
+      "title": "Global central-bank hikes",
+      "before": "28 Dec: Euro heads for worst year since 2015; yen on intervention watch",
+      "today": "Yen slides to 162.9 per dollar; dollar holds 21-month high.",
+      "next": "Intervention signals from Tokyo."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Rupee slides to 93.6 per dollar, near six-week low, on oil and dollar strength",
+     "summary": "The rupee closed Monday at 93.58, down 57 paise, and fell 5 paise more to 93.63 early Tuesday amid thin year-end volumes and a Brent rise. Single source.",
+     "what": "Rupee weakened on a firm dollar, crude and weak equities.",
+     "why": "Oil-import dependence makes Hormuz and Middle East tension a direct rupee risk.",
+     "next": "Brent near $90 and RBI action.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Indian rupee",
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "c49e19eb87434aed",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-5-paise-to-93-63-against-us-dollar-in-early-trade/articleshow/137127654.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Oil edges up near $90.5 as Hormuz tanker attacks stoke supply fears",
+     "summary": "Brent rose about 0.5% to $90.56 and WTI to $80.33 in early Asia trade after attacks on shipping in the Strait of Hormuz; Mint reports two tankers were hit near Oman. Brent settled at $90.15 Monday.",
+     "what": "Gulf shipping attacks kept a supply-risk premium after a brief spike on the Cuba strikes faded.",
+     "why": "Higher crude feeds inflation and hurts oil-importers such as India.",
+     "next": "Further tanker attacks and Gulf supply disruptions.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Brent",
+      "WTI",
+      "Strait of Hormuz"
+     ],
+     "evidence": [
+      {
+       "item_id": "cf01bfd4d61f4998",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "2a533c568435d107",
+       "url": "https://www.livemint.com/market/indian-shares-likely-to-see-muted-start-as-hormuz-attacks-lift-oil-prices-11798511102960.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Gold steadies near $3,601 on track for worst year since 2013",
+     "summary": "Spot gold rose 0.3% to $3,601.08 after falling over 1% Monday; it is down over 16% in 2026 and over 13% in the quarter, with Fed hike bets and a strong dollar weighing. Reuters via Mint, ETMarkets repost.",
+     "what": "Gold ticked up ahead of Fed minutes after a stronger dollar pushed prices lower.",
+     "why": "Rate-hike expectations are overpowering safe-haven demand.",
+     "next": "Fed meeting minutes.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Gold",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "58724d8804bea016",
+       "url": "https://www.livemint.com/market/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues-11798504488032.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "39859e0bde62a4e6",
+       "url": "https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed hike path",
+      "before": "28 Dec: Gold falls below $3,600, heading for worst year since 2013",
+      "today": "Gold at $3,601 awaiting Fed minutes.",
+      "next": "Minutes and 2027 hike expectations."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Bandhan Bank reports cyber security incident detected 28 Dec",
+     "summary": "In an exchange filing, Bandhan Bank said it detected an incident on 28 December, took steps immediately, and sees no impact on operations or business continuity. Single source.",
+     "what": "Another Indian lender disclosed a cyber incident.",
+     "why": "Adds to a run of reported bank incidents that has hit at least eight lenders.",
+     "next": "Any update to the preliminary assessment and RBI response.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Bandhan Bank",
+      "RBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "8f66aa69381051a8",
+       "url": "https://www.livemint.com/market/stock-market-news/bandhan-bank-stock-in-focus-today-after-lender-reports-cyber-security-incident-read-full-statement-11798512781731.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "india-bank-cyber-incidents",
+      "title": "Indian bank cyber incidents",
+      "before": "28 Dec: Cyberattacks hit at least eight Indian banks; Saraswat Bank suspends digital services",
+      "today": "Bandhan Bank confirms an incident; no operational impact reported.",
+      "next": "Further disclosures and RBI directions."
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.credit",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Fed meeting minutes, due 29 Dec US time",
+  "Japanese intervention signals as yen nears 163 per dollar",
+  "China response to US AI chip export law (rare-earth curbs)",
+  "Yes Bank board meeting on 30 Dec fundraise"
+ ]
+}

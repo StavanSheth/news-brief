@@ -1,0 +1,415 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.cves",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "mailcow warns attackers exploit SOGo flaw exposing files and mailboxes",
+     "summary": "Single source (The Hacker News): the bug lets anyone read files in the SOGo container without signing in; only mailcow 2026-12b fixes it. A web search found no confirmation.",
+     "what": "Attacks on the default-enabled SOGo webmail were reported to the project; the 2026-12 and 2026-12a releases are not fixed.",
+     "why": "The leaked files can give access to every mailbox on a server.",
+     "next": "Update to 2026-12b and check for compromise.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "mailcow",
+      "SOGo"
+     ],
+     "evidence": [
+      {
+       "item_id": "cd012c811f7ff589",
+       "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Halo confirms Halo2Shell exploitation on unpatched self-hosted HaloPSA servers",
+     "summary": "Halo says limited exploitation of the zero-day published on 27 Dec is seen on self-hosted instances; hosted instances are patched. Huntress assesses at least one organisation was hit and BleepingComputer reports Halo urging customers to go offline.",
+     "what": "A no-login exploit chain gives SYSTEM-level remote code execution; CVE identifiers have not been released.",
+     "why": "HaloPSA stores credentials for MSP customers' systems, so a compromise can cascade downstream.",
+     "next": "CVE assignment and further victims.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Halo Service Solutions",
+      "HaloPSA",
+      "Huntress"
+     ],
+     "evidence": [
+      {
+       "item_id": "456897b9712a47f6",
+       "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "88d1867898fb0b68",
+       "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "halopsa-exploit",
+      "title": "HaloPSA no-login exploit",
+      "before": "28 Dec: public exploit chain released; Halo took all hosted instances offline",
+      "today": "Halo confirms in-the-wild exploitation on self-hosted servers",
+      "next": "CVEs and patch uptake"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "PaperCut ships urgent patches after attackers chain flaws for remote code execution",
+     "summary": "Versions 26.0.8 and 25.0.15 fix seven flaws, two critical; PaperCut knows of a small number of targeted attacks and urges checking every installation, including upgraded ones. Earlier edition noted SecurityWeek confirmation.",
+     "what": "Attackers chained up to four vulnerabilities on internet-facing NG and MF servers.",
+     "why": "Print servers are exposed and the exact flaw combination in use is not yet known.",
+     "next": "Which combination was exploited and any KEV listing.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "PaperCut"
+     ],
+     "evidence": [
+      {
+       "item_id": "2eedbe0bb410e440",
+       "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "papercut-ai-chains",
+      "title": "PaperCut chained-flaw attacks",
+      "before": "24 Dec: PaperCut warned AI-generated multi-step attacks target NG and MF servers",
+      "today": "Patches 26.0.8 and 25.0.15 released",
+      "next": "Post-patch compromise checks"
+     },
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Springer Nature offline since 24 Dec after cyberattack",
+     "summary": "Nature and BioMed Central sites have been down for days; Springer Nature says there is no evidence customer data or research records were affected and plans phased restoration.",
+     "what": "The publisher suspended systems after detecting the attack on Christmas Eve.",
+     "why": "Roughly 500 Nature and BioMed Central journals are unreachable for researchers.",
+     "next": "Phased restoration and confirmation of data impact.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Springer Nature",
+      "Nature",
+      "BioMed Central"
+     ],
+     "evidence": [
+      {
+       "item_id": "017f14f3972ee8eb",
+       "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "d4272dc551ebccbe",
+       "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+       "source": "The Verge"
+      },
+      {
+       "item_id": "a8a5b10d9ee9313f",
+       "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+       "source": "Ars Technica"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Blackboard confirms breach behind global LMS outage via SSO configuration issue",
+     "summary": "Blackboard took its LMS offline on 26 Dec after unauthorised access to some customer environments traced to a single sign-on configuration problem. The Next Web independently reports the worldwide outage.",
+     "what": "The company shut down the service to limit the attacker's movement while it investigates and hardens systems.",
+     "why": "More than 980 institutions use the platform, at the start of a new term.",
+     "next": "Restoration date and scope of affected customers.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Blackboard"
+     ],
+     "evidence": [
+      {
+       "item_id": "fe0500f066b85751",
+       "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-302bffbdddad",
+       "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
+       "source": "The Next Web"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Japan's My Number Portal systems breached, up to 300,000 people's data at risk",
+     "summary": "The Digital Agency found unauthorised access on 19 Dec to application systems, potentially exposing data of about 300,000 people including 9,000 national ID numbers; some services are suspended. CTV News also reports it.",
+     "what": "Access hit the electronic application system and company-establishment service, not the core portal.",
+     "why": "National ID numbers are involved in a government system.",
+     "next": "Cause of the intrusion and individual notifications.",
+     "importance": 4,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Japan Digital Agency",
+      "My Number Portal"
+     ],
+     "evidence": [
+      {
+       "item_id": "60cc62fe113ab322",
+       "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-28b9036f78f4",
+       "url": "https://www.ctvnews.ca/world/article/japan-says-data-of-300000-people-exposed-after-cyberattack/",
+       "source": "CTV News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Samsung hit by data breach after external partner compromised",
+     "summary": "Neowin and Anadolu report Samsung suffered a breach via a compromised partner; details are headline-level only.",
+     "what": "Hackers compromised an external partner to reach Samsung data.",
+     "why": "Supply-chain access continues to drive breaches.",
+     "next": "Samsung disclosure of affected data.",
+     "importance": 2,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Samsung"
+     ],
+     "evidence": [
+      {
+       "item_id": "43f4971aa343d3e8",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1BRZXE5TXhjR2NBeDY2cXBDMl81NzZzeTZuckZ2X2h0RWJFVG1oVFVXejVIeTVicVlyUndZdGJ0S1V3NWZXSXdtZEFlNm9tU25HU3IzT2U4eW9ZMXZmT2RFTW9CUUYyc1NPMXlUVkxjdGQ1UUFkczVITXNnSVFBRkJKZVJ3cml4aS1HVGx5ZnpmMG9HVkY4bUdfQ2t6eHc?oc=5",
+       "source": "Neowin"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nine backdoored AdalFlow PyPI releases carried a credential stealer that survives uninstall",
+     "summary": "StepSecurity says versions 1.1.5 to 1.1.13 were pushed on 24 Dec to steal AI API keys, cloud credentials and SSH keys; the package is quarantined. Single source.",
+     "what": "Unknown actors published nine malicious versions over two hours; the last clean version is 1.1.4.",
+     "why": "Developer secrets for AI and cloud services were targeted at import time.",
+     "next": "Rotate secrets on any system that imported these versions.",
+     "importance": 4,
+     "event_type": "MALWARE_CAMPAIGN",
+     "entities": [
+      "AdalFlow",
+      "SylphAI",
+      "StepSecurity",
+      "PyPI"
+     ],
+     "evidence": [
+      {
+       "item_id": "4f0ea43b164b5f1a",
+       "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Anthropic disables hidden Claude Desktop device-check test after 'spyware' accusations",
+     "summary": "Tom's Hardware reports the 'Umber Finch' module ran 153 system queries and built a 136-field report in an offline test; Anthropic says it was a test on some accounts to catch resellers and account farms, did not read chats, and is off.",
+     "what": "Version 20.3155.2 removed the module; a community script checks whether it ran.",
+     "why": "Hidden telemetry in a widely used desktop AI app drew a privacy backlash.",
+     "next": "Fuller disclosure of what was collected.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Anthropic",
+      "Claude Desktop",
+      "Umber Finch",
+      "LiteLoaderCC"
+     ],
+     "evidence": [
+      {
+       "item_id": "eeaab541937ca710",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+       "source": "Tom's Hardware"
+      },
+      {
+       "item_id": "0032b46613aaad4d",
+       "url": "https://github.com/LayoutXML/Umber-Finch-check",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.threat-actors",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "cybersecurity.cloud-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Citrix says attacker stole customer data from Endpoint Management cloud; rotate all credentials",
+     "summary": "Single source (The Hacker News): Citrix said the intruder copied data last Thursday and urges all customers to rotate credentials stored in the service. A web search found no confirmation.",
+     "what": "The service stores Active Directory and Entra ID passwords, Wi-Fi and VPN secrets, and Apple device-management certificates.",
+     "why": "Stolen secrets reach well beyond the service itself.",
+     "next": "Citrix's further disclosure on the number of customers affected.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Citrix",
+      "Citrix Endpoint Management"
+     ],
+     "evidence": [
+      {
+       "item_id": "25292a9e203e600b",
+       "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.application-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Lava reports zero-day compromise of Ansible Galaxy; registry offline",
+     "summary": "Single source (Lava blog, Hacker News): an attacker exploited a zero-day in Galaxy production infrastructure on 26 Dec; Ansible's team confirmed an incident on 28 Dec. A web search found no independent confirmation.",
+     "what": "Galaxy has been offline since the report to Red Hat, raising risk of malicious collections.",
+     "why": "Trusted collections are a supply-chain route into automation pipelines.",
+     "next": "Ansible team's investigation findings and restoration.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Ansible Galaxy",
+      "Red Hat",
+      "Lava"
+     ],
+     "evidence": [
+      {
+       "item_id": "5b0c9ef24c7b23c8",
+       "url": "https://lava.security/blog/ansible-galaxy-compromise",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.breaches"
+    },
+    {
+     "headline": "Lantern VPN's exposed Android signing key still used for direct APK downloads",
+     "summary": "The Hacker News confirmed a Sunday test build carries the key exposed in the December breach; no public evidence it has signed a fake update. Single source.",
+     "what": "Developers kept the key because a new one would cut installed users off from updates until migration ships.",
+     "why": "Users installing from the direct channel are most exposed to a forged update.",
+     "next": "Key migration release.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Lantern"
+     ],
+     "evidence": [
+      {
+       "item_id": "3bc5bd7cdf774012",
+       "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Mistral tells Vibe sandbox users to rotate credentials after early-November breach",
+     "summary": "Mistral began emailing customers on 24 Dec after confirming unauthorised access to a limited number of Vibe sandboxes created on 3 and 4 Nov; it cannot confirm which data each held.",
+     "what": "An unidentified third party reached active sandboxes; stolen credentials were revoked and affected sandboxes decommissioned.",
+     "why": "Secrets stored in temporary AI environments may be exposed, with notice coming weeks after the incident.",
+     "next": "Further detail on data accessed.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Mistral AI"
+     ],
+     "evidence": [
+      {
+       "item_id": "253a7835f2b99045",
+       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "880873131eb12384",
+       "url": "https://economictimes.indiatimes.com/tech/technology/frances-mistral-says-security-incident-hit-sandboxes/articleshow/137094930.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-VShPYu3RlI4",
+   "url": "https://www.youtube.com/watch?v=VShPYu3RlI4",
+   "channel": "John Hammond",
+   "title": "Stripe Turned C2",
+   "transcript_state": "unavailable",
+   "micro_topic": "cybersecurity.malware",
+   "points": [
+    "Malware uses the real Stripe API for command and control",
+    "Network traffic shows only encrypted requests to api.stripe.com, with no attacker domain",
+    "Research credit to Assaf Morag and the team at Flare"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Springer Nature and Blackboard service restoration",
+  "HaloPSA CVE assignment and exploitation spread",
+  "mailcow 2026-12b patch uptake",
+  "Ansible Galaxy incident findings",
+  "Citrix Endpoint Management customer-impact disclosure"
+ ]
+}

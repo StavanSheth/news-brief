@@ -1,0 +1,339 @@
+{
+ "domain": "disasters-public-safety",
+ "micro_topics": [
+  {
+   "micro_topic": "disasters-public-safety.accidents-disasters",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Leverkusen building collapse: at least two dead, several missing, 16 believed inside",
+     "summary": "A four-storey residential building in Alkenrath collapsed at 3:33am Monday after reported explosions; three people were pulled out alive and a fourth freed themselves. Al Jazeera and DW report; earlier reports counted one dead.",
+     "what": "Fire services believe 16 people were in the building when it collapsed; at least two bodies have been recovered.",
+     "why": "Toll has risen from one to at least two with several unaccounted for; cause unconfirmed.",
+     "next": "Search results and cause of the explosion.",
+     "importance": 3,
+     "event_type": "BUILDING_COLLAPSE",
+     "entities": [
+      "Leverkusen",
+      "Leverkusen fire department"
+     ],
+     "evidence": [
+      {
+       "item_id": "02ebd4e395161b06",
+       "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "49ab0fb87bc04f89",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PRVJIeUVOelB0UmhNY2VLdGZKRnZPaHBfV3VVLVZ1aW94TzZYMVFqT0tWTlFmX1pHSUF6Q0lkcl9WeEtOWXJfeDNoOVhVSWsxRnBN?oc=5",
+       "source": "PUKmedia"
+      }
+     ],
+     "thread": {
+      "id": "leverkusen-collapse",
+      "title": "Leverkusen building collapse",
+      "before": "28 Dec: Apartment building partly collapses in Leverkusen; one dead, several missing",
+      "today": "Toll rises to at least two dead with several missing; 16 believed inside.",
+      "next": "Recovery of missing residents and cause."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Indian seafarer killed in drone attack on MV Ocean Freedom near UAE",
+     "summary": "Minister Sarbananda Sonowal confirmed the death of Tudar Bellarmine Fernando after the Antigua and Barbuda-flagged vessel, with 17 Indian crew, was hit on 28 Dec and diverted to Khor Fakkan. Single source; a web search found no independent report of this vessel, so importance is capped.",
+     "what": "A drone attack on a merchant vessel killed one Indian crew member; his remains are being repatriated.",
+     "why": "Adds to attacks on shipping around Hormuz and Oman that are affecting Indian seafarers.",
+     "next": "Repatriation and the safety of the remaining 16 crew.",
+     "importance": 3,
+     "event_type": "ATTACK_ON_SHIPPING",
+     "entities": [
+      "MV Ocean Freedom",
+      "Sarbananda Sonowal",
+      "Khor Fakkan"
+     ],
+     "evidence": [
+      {
+       "item_id": "ba1fc4ab9fa93342",
+       "url": "https://indianexpress.com/article/india/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-tudar-bellarmine-fernando-mv-ocean-freedom-drone-attack-uae-11025038/",
+       "source": "Indian Express India"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Six young cricketers die as vehicle hits truck on Kurnool highway",
+     "summary": "Players returning from a tournament win in Kampli died early Monday after their hired vehicle rammed a stationary truck on the Adoni-Kurnool highway; five died on the spot. Both reports come from Indian Express.",
+     "what": "Six members of a village team from Nandikotkur were killed and several injured.",
+     "why": "A highway tragedy for a village that was celebrating a tournament title.",
+     "next": "Police findings on the crash.",
+     "importance": 3,
+     "event_type": "ROAD_ACCIDENT",
+     "entities": [
+      "Nandikotkur",
+      "Kurnool",
+      "Andhra Pradesh"
+     ],
+     "evidence": [
+      {
+       "item_id": "6b684ed0599e9692",
+       "url": "https://indianexpress.com/article/india/andhra-pradesh-six-young-cricketers-killed-kurnool-road-accident-11023630/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "a0d8201cc13f7fc9",
+       "url": "https://indianexpress.com/article/india/andhra-pradesh-six-young-cricketers-dead-kurnool-highway-accident-11024757/",
+       "source": "Indian Express India"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Six killed as boat capsizes off Ecuador; man missing after Murray River capsize",
+     "summary": "Gulf Today, NewsCord and The Peninsula report six dead in Ecuador; separately a man is missing after a boat capsized at Torrumbarry, with three rescued, per ABC and the Guardian.",
+     "what": "Two boat capsizings on 28 Dec: Ecuador and the Murray River, Australia.",
+     "why": "Routine but fatal water incidents during holiday travel.",
+     "next": "Resumed Murray River search; Ecuador toll.",
+     "importance": 2,
+     "event_type": "BOAT_ACCIDENT",
+     "entities": [
+      "Ecuador",
+      "Murray River"
+     ],
+     "evidence": [
+      {
+       "item_id": "25fcfd9b90ba536e",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaE1MRURCMXMzUHpnMGtuN0NGT2hGc25KYnNtUTM1MzdCRm03dW82Sng3QnJOTk5vbl8xbG1iRWNwcWRHVC1Mb25qTzFIeTNiSXQzb1N6eXEwRmNaVW5pOGlFQzF3SEpfZ2ViR0pmR1lkZWNSN2RlSkx5TWRNU1RMVDJJNktmdXBZSzRiUlE3RFc?oc=5",
+       "source": "Gulf Today"
+      },
+      {
+       "item_id": "1658fec3b0415010",
+       "url": "https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674",
+       "source": "ABC News Australia"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "disasters-public-safety.crime-justice",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Seven Naga men killed in suspected militant ambush in Manipur's Kamjong",
+     "summary": "Manipur DGP Mukesh Singh said seven people, including Tangkhul Naga civil-society leaders, were killed around 5pm Monday near Chahong Khunou junction. Single source; a web search found no independent confirmation of this attack.",
+     "what": "Suspected militants ambushed vehicles of Naga community leaders in Kamjong district.",
+     "why": "Would escalate Naga-Kuki violence reported in Manipur this year.",
+     "next": "Official statements, arrests and community response.",
+     "importance": 4,
+     "event_type": "ATTACK",
+     "entities": [
+      "Manipur",
+      "Tangkhul Naga Long",
+      "Mukesh Singh",
+      "Kamjong"
+     ],
+     "evidence": [
+      {
+       "item_id": "94397968e6cc2b63",
+       "url": "https://indianexpress.com/article/india/seven-naga-men-killed-as-suspected-militants-ambush-vehicles-in-manipur-11024696/",
+       "source": "Indian Express India"
+      }
+     ],
+     "reclassified_from": "disasters-public-safety.accidents-disasters"
+    },
+    {
+     "headline": "Man charged with domestic-violence murder after 92-year-old found in freezer at Cooma",
+     "summary": "NSW police say officers doing a welfare check on Sunday found the body in a chest freezer; a 52-year-old man known to the victim was arrested at a hospital. Single source.",
+     "what": "A man was charged with murder in Cooma, NSW.",
+     "why": "A rare elder-abuse domestic violence homicide case.",
+     "next": "Court appearance.",
+     "importance": 2,
+     "event_type": "MURDER_CHARGE",
+     "entities": [
+      "NSW Police",
+      "Cooma"
+     ],
+     "evidence": [
+      {
+       "item_id": "719a724605ad0271",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+       "source": "The Guardian World"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Man charged with murder after fatal shooting near Ayr, north Queensland",
+     "summary": "A 41-year-old Townsville man died of a chest gunshot wound after a disturbance at Mount Surround; a 34-year-old Cairns man was taken into custody and charged. Single source.",
+     "what": "Queensland police laid a murder charge after a Sunday evening shooting.",
+     "why": "Local homicide case.",
+     "next": "Court appearance.",
+     "importance": 2,
+     "event_type": "MURDER_CHARGE",
+     "entities": [
+      "Queensland Police",
+      "Mount Surround"
+     ],
+     "evidence": [
+      {
+       "item_id": "21e560d2ee0191af",
+       "url": "https://www.abc.net.au/news/2026-12-29/man-arrested-after-man-dies-from-gunshot-wound-in-mt-surround/107542146",
+       "source": "ABC News Australia"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Two held for harassing UK tourist at Kollam station in Kerala",
+     "summary": "Police arrested two fishing-community men from Karnataka over a 23 Dec incident on platform 2; The Hindu is the only source.",
+     "what": "Two arrests over alleged sexual harassment of a British tourist.",
+     "why": "Tourist-safety concern in a popular destination.",
+     "next": "Charges and court proceedings.",
+     "importance": 2,
+     "event_type": "ARREST",
+     "entities": [
+      "Kollam",
+      "Kerala Police"
+     ],
+     "evidence": [
+      {
+       "item_id": "0f93a500c29075dc",
+       "url": "https://www.thehindu.com/news/national/kerala/two-arrested-for-allegedly-sexually-harassing-uk-tourist-in-keralam/article71863984.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "disasters-public-safety.public-health",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "disasters-public-safety.weather-climate-events",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Rapidly strengthening nor'easter kills at least three, flood alerts for 60 million on US East Coast",
+     "summary": "DW reports the storm, which intensified into a 'bomb cyclone', felled trees and power lines, buried parts of Virginia and West Virginia in snow and brought flood alerts from North Carolina to Maine. Single source; a web search found no independent report, so importance is capped.",
+     "what": "A powerful nor'easter killed at least three on Monday as people travelled home after Christmas.",
+     "why": "Affects a very large population on a busy travel period in already waterlogged areas.",
+     "next": "Death toll, power outages and flooding.",
+     "importance": 3,
+     "event_type": "STORM",
+     "entities": [
+      "US East Coast",
+      "Virginia",
+      "West Virginia"
+     ],
+     "evidence": [
+      {
+       "item_id": "a5d2145308ce0696",
+       "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "reclassified_from": "disasters-public-safety.accidents-disasters"
+    },
+    {
+     "headline": "Tamil Nadu declares all 38 districts drought-affected, allots Rs 6,000 crore",
+     "summary": "Chief Minister C. Joseph Vijay announced Rs 3,000 crore for farm and drinking-water relief and Rs 3,000 crore for rural jobs after a northeast monsoon deficit; 14 more districts were added to last week's 24.",
+     "what": "The whole state was declared drought-affected on 29 Dec. Single source (The Hindu).",
+     "why": "Statewide drought declaration unlocks relief and signals a serious monsoon shortfall.",
+     "next": "Central assistance and disbursement.",
+     "importance": 3,
+     "event_type": "DROUGHT",
+     "entities": [
+      "Tamil Nadu",
+      "C. Joseph Vijay"
+     ],
+     "evidence": [
+      {
+       "item_id": "dc0df7ef34914323",
+       "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece",
+       "source": "The Hindu National"
+      },
+      {
+       "item_id": "d74df9fe8d5c798a",
+       "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "tn-drought",
+      "title": "Tamil Nadu drought",
+      "before": "23 Dec: Tamil Nadu declares 24 districts drought-affected, orders Rs 1,000 crore relief",
+      "today": "All 38 districts declared drought-affected; Rs 6,000 crore allotted.",
+      "next": "Disbursal and a Centre request."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Queensland tropical low drenches the far north as heatwave grips the rest of the state",
+     "summary": "Low 04U crossed the coast near Cape Flattery without becoming a cyclone; heavy rain continues in the north while a severe heatwave moves east. Reports from ABC and the Guardian.",
+     "what": "Flooding rain in Far North Queensland and a heatwave warning elsewhere.",
+     "why": "Combined flood and heat risk over the holiday period.",
+     "next": "Bureau of Meteorology warnings.",
+     "importance": 2,
+     "event_type": "TROPICAL_LOW",
+     "entities": [
+      "Queensland",
+      "Bureau of Meteorology"
+     ],
+     "evidence": [
+      {
+       "item_id": "08635f8e07748999",
+       "url": "https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550",
+       "source": "ABC News Australia"
+      },
+      {
+       "item_id": "362be84d7ec7a7f2",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": {
+      "id": "australia-christmas-weather",
+      "title": "Australia Christmas weather",
+      "before": "28 Dec: Catastrophic fire danger forecast for Victoria and South Australia",
+      "today": "Heatwave warning across Queensland after tropical low.",
+      "next": "Fire weather and rain through the week."
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Dense fog disrupts Delhi trains; IMD warns of very dense fog across northern plains",
+     "summary": "Visibility fell to about 50 metres in parts of Uttar Pradesh including Lucknow and several long-distance trains ran over 100 minutes late. Indian Express live blog.",
+     "what": "Fog and cold affected rail, road and air transport in North India on 29 Dec.",
+     "why": "Recurring winter disruption.",
+     "next": "IMD updates.",
+     "importance": 2,
+     "event_type": "FOG",
+     "entities": [
+      "IMD",
+      "Delhi",
+      "Lucknow"
+     ],
+     "evidence": [
+      {
+       "item_id": "43a2eea7384ff97d",
+       "url": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-29-december-2026-train-flight-delay-jaipur-child-abuse-parliament-tribal-rights-modi-rahul-gandhi-11024974/",
+       "source": "Indian Express India"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Death toll and power outages from the East Coast nor'easter",
+  "Leverkusen search results and cause",
+  "Chinakuri mine rescue (ongoing)"
+ ]
+}

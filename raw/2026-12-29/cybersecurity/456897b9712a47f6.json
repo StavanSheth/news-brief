@@ -1,0 +1,32 @@
+{
+ "id": "456897b9712a47f6",
+ "kind": "news",
+ "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+ "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+ "source_id": "hackernews-sec",
+ "source": "The Hacker News",
+ "tier": 3,
+ "published_at": "2026-12-29T04:18:04+00:00",
+ "fetched_at": "2026-12-29T05:39:19+00:00",
+ "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+ "text": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of compromise.\"\nAt least one organization is assessed to have been impacted by the flaw as of December 28, 2026, managed security platform Huntress said. The exploitation attempts have originated from the following IP addresses -\n- 103.77.192[.]145\n- 69.8.133[.]250\n- 213.218.161[.]200\nThe attack leverages a vulnerability known as Halo2Shell (no CVE) that grants administrator access on HaloPSA servers and gives the ability to run commands on the Windows server.\nDetails of the flaw were made public by an independent security researcher Sean Bales, prompting the company to shut down its hosted platform on Sunday to secure customers as a precautionary measure. All hosted instances have since been patched and brought back online.\n\"From an unauthenticated perspective, this gets you Admin API keys, resets the Admin Password (so you can login), and gets you a shell elevated up to SYSTEM after abusing SeImpersonate and the McpManagementService COM objref trick,\" Bales said in a post on X.\nAccording to Huntress, the published proof-of-concept (PoC) exploit can create an administrator API key, reset an administrator password, and run programs on the server. Following the attack, the threat actors are said to have requested an administrator settings page nine times. The server denied each of those requests.\nThe cybersecurity company said the incident was contained before it could progress further, adding the affected organization had not yet applied the updates released by Halo.\nHalo, for its part, has released indicators of compromise (IoCs) associated with the activity starting December 27, 2026, urging customers to updated to versions 2.250.115 (stable) and 2.264.9 (beta) for optimal protection -\n- \n    IIS logs\n    \n  - A request whose path contains \"/Attachments/SentItems/.\"\n  - \"Halo2Shell\" as the User-Agent.\n  - POST /api/EmailTemplate/preview from a client that is not a browser.\n  - POST /api/EmailStore from a client that is not a browser.\n  - Several POST /api/Tickets within seconds from one address, answered 200 or 201.\n  - bulkresponse=true in the query string.\n- \n    Files on the server\n    \n  - web.config inside a SentItems folder.\n  - Text files the tool reads back over the web: t-<hex>.rxt, p-<hex>.rxt, where <hex> represents a sequence of four or more hexadecimal characters.\n  - Scripts and binaries run by the tool: w-<hex>.js, h-<hex>.exe, r-<hex>.ps1\n- \n    Records in the database\n    \n  - An API application described HALOPSA operator temporary API key.\n  - Assets with inventory numbers starting HALOPSA-OP-.\n  - A custom field named HALOPSA_OP_SQL.\n  - Stored emails, email templates and workflows with a subject or name starting RAVEN-WKHTML-.\n  - Email addresses of the form raven-<hex>@halopsa-lab.invalid.\n  - A ticket summary containing ===OUTER_PRIVESC_DONE===.\n- \n    Processes and network\n    \n  - cmd.exe, powershell.exe or an unknown .exe started by w3wp.exe or by wkhtmltoimage.exe.\n  - A program or script run from a SentItems folder.\n  - An outbound connection from the web server to TCP port 4444.\n  - Local accounts, services or scheduled tasks created after the first suspect request.\n- \n    IP addresses (three of which match the IP address indicators shared by Huntress)\n    \n  - 213.218.161[.]200\n  - 69.8.133[.]250\n  - 103.77.192[.]145\n  - 95.139.171[.]96\nIf compromise is suspected, users are advised to isolate the host, retain logs, and then contact Halo support with the matching log lines, the file list, and the query results.\n\"We strongly recommend that all self-hosted customers carry out these checks, regardless of when they applied the patch, as patching an instance protects against new exploits but does not address any compromise that may have occurred prior to the upgrade,\" Halo said. \"Before upgrading, we strongly recommend preserving logs and taking a database backup.\"\nIn addition, Halo is advising that self-hosted users review the permissions of the SQL Server user account used by Halo, ensuring that it does not have the sysadmin role, and that xp_cmdshell is disabled.\n\"Upgrading does not remove an attacker who already got in,\" Halo pointed out. \"An API key, a changed password or a Windows account they left behind could still work, so run the checks even if you are already on a fixed version.\"",
+ "text_kind": "full",
+ "content_hash": "6c396239f16a6331",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 9,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 7,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

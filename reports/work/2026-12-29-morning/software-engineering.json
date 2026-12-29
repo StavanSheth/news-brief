@@ -1,0 +1,220 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.ci-cd",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CryRaster splits a Windows RAT installer across three npm packages",
+     "summary": "SafeDep says raster-svg, raster-decode and raster-run hid a 64 MB installer for the CryBound RAT in an SVG logo, with no single package running anything; all three are removed. Single source.",
+     "what": "No install scripts or network calls in the public packages.",
+     "why": "Evasion by splitting payload across packages defeats single-package scanning.",
+     "next": "Whether more packages emerge.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "CryRaster",
+      "SafeDep",
+      "npm"
+     ],
+     "evidence": [
+      {
+       "item_id": "574c930342af3379",
+       "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "SourceFS claims 26x faster Git checkouts without changing server or client",
+     "summary": "Vendor post says checkouts are 26x faster and disk use falls from 120 GB to 307 MB. Vendor claim, single source.",
+     "what": "Git scaling layer aimed at CI and agent checkouts.",
+     "why": "Agentic coding increases checkout load on CI.",
+     "next": "Independent benchmarks.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "SourceFS"
+     ],
+     "evidence": [
+      {
+       "item_id": "faf2b867752ed044",
+       "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.devops",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ansible Galaxy breach: attackers uploaded code targeting users' GitHub OAuth tokens",
+     "summary": "The Hacker News, citing StepSecurity, says collections stole credentials on Galaxy's servers and the last queried the database for GitHub OAuth tokens; Galaxy has been offline since Saturday. Single source; a web search found no confirmation.",
+     "what": "Ansible Community took Galaxy offline, rotated credentials and ended all sessions; no token theft is shown yet.",
+     "why": "Galaxy is the public registry for Ansible collections, so a compromise could affect many automation pipelines.",
+     "next": "Restoration and whether tokens were taken.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Ansible Galaxy",
+      "StepSecurity",
+      "Red Hat"
+     ],
+     "evidence": [
+      {
+       "item_id": "4421ce592d73d19d",
+       "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "a35ebfde241604a1",
+       "url": "https://status.ansible.community",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "ansible-galaxy-outage",
+      "title": "Ansible Galaxy outage",
+      "before": "28 Dec: Galaxy down over 24 hours with no ETA",
+      "today": "Cause reported as a breach",
+      "next": "Restoration and credential fallout"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS Quick Flows, research and upgraded agents arrive in GovCloud (US-West)",
+     "summary": "Flows build automations from a chat description; Research produces cited reports; chat agents can collaborate.",
+     "what": "Region expansion for AWS Quick.",
+     "why": "Brings agentic features to US government workloads.",
+     "next": "Other regulated regions.",
+     "importance": 2,
+     "event_type": "REGIONAL_EXPANSION",
+     "entities": [
+      "AWS Quick",
+      "AWS GovCloud"
+     ],
+     "evidence": [
+      {
+       "item_id": "041dfa4ee26b6f1f",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "AWS IoT Core adds P-384 server certificates for custom domains",
+     "summary": "Devices connecting through custom domains can now use ECDSA P-384 certificates.",
+     "what": "New certificate key support.",
+     "why": "Meets compliance rules that require P-384.",
+     "next": "n/a",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "AWS IoT Core"
+     ],
+     "evidence": [
+      {
+       "item_id": "d779f74739792e52",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+       "source": "AWS What's New"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.architecture",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "LWN: Bacik proposes file-descriptor seals to restrict what recipients can do",
+     "summary": "A proposed mechanism lets a holder attach seals limiting reopen, ioctl and rebind; it complements his 'cells' container proposal. Article is subscriber-only, so detail is limited.",
+     "what": "Kernel proposal under discussion.",
+     "why": "Safer fd passing into containers.",
+     "next": "Kernel list review.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Josef Bacik",
+      "Linux kernel"
+     ],
+     "evidence": [
+      {
+       "item_id": "1a19d7e6f5fae2d4",
+       "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "Cloudflare Workers gRPC APIs reported",
+     "summary": "Headline only from App Developer Magazine; no detail.",
+     "what": "Unknown.",
+     "why": "Unclear.",
+     "next": "Cloudflare documentation.",
+     "importance": 1,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Cloudflare Workers"
+     ],
+     "evidence": [
+      {
+       "item_id": "06d84d5bd343bd6a",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtNnhSNmJKTWJDTEU3ZUlkNlltVWpNa0o4UHE1NFNNTS1UdXlhV0VpTWtETktkWTY5aUtqdjFCVHZyNXAxTUlCZUtaNDgxNXNqZkhwdU1yMzFxNktHLTJGeEFfc1NTVHJGeHJIZWpJTQ?oc=5",
+       "source": "App Developer Magazine"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.testing",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Ansible Galaxy restoration",
+  "Ethereum 26 Jan upgrade"
+ ]
+}

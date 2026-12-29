@@ -1,0 +1,176 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenSSH 10.7 is the project's first response to post-quantum uncertainty",
+     "summary": "The release notes say it will move to post-quantum cryptography quickly, prefer interim classical algorithms with larger margins, and accelerate deprecation of weaker classical algorithms.",
+     "what": "OpenSSH 10.7 adds new cryptographic algorithms and security tightening.",
+     "why": "OpenSSH is core infrastructure, so its algorithm defaults shape real migration.",
+     "next": "Which algorithms are deprecated first.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "OpenSSH"
+     ],
+     "evidence": [
+      {
+       "item_id": "0898dd30d1052068",
+       "url": "https://lwn.net/Articles/1116736/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google adds Gemini safeguards against breaking cryptography",
+     "summary": "Safeguards roll out on Gemini Carbon and Neon and the prohibited-use policy is updated; defenders may still use Gemini for post-quantum migration.",
+     "what": "Follows similar moves by Anthropic and OpenAI.",
+     "why": "Links AI capability limits to the post-quantum transition.",
+     "next": "Enforcement details.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Google",
+      "Gemini"
+     ],
+     "evidence": [
+      {
+       "item_id": "49fdd605ecb553e7",
+       "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "e6806ebfe67023d0",
+       "url": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "063c0ff94522db44",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXcTdCazU3RFZoMmJyQklPUGFFM1dURjdkLVJsRWUwT2VBVmFhcS1yQzRCUElsNC1TS2ZfZC1Pd3dVRDY3Z1M5MnpwWFBrZw?oc=5",
+       "source": "Ammon News"
+      },
+      {
+       "item_id": "442b00f0bb782145",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGo0VUp5bTZ6SFd5S3VyS19pMjdHclh4Ukw5MFhkZ2NyN0NOMnp0RnQ3OGowcTdDYmRfN1dQTndFTmxLSUUyaEVKS0QzME0ySzl0LWZHd1FwSEVTSkx6UFkyZUVxMmd4TC1FWlUyRTBhNE9kb0h0U3hrYi00dmpaVWNpZFRCMmw4WDI3a1VIdU9MWDZqWXg3bENwUXQ3a1NyMDM4Uw?oc=5",
+       "source": "varindia"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Crypto and quantum risk",
+      "before": "28 Dec: Google DeepMind announced Gemini cryptography guardrails",
+      "today": "More outlets confirm; policy wording and models named",
+      "next": "Enforcement"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ripple targets March validator proposal for XRP Ledger quantum defence",
+     "summary": "Headline reports Ripple moved up XRPL's quantum-defence timeline. Single source, no detail.",
+     "what": "Timeline brought forward.",
+     "why": "Shows crypto networks planning post-quantum signatures.",
+     "next": "The proposal in March.",
+     "importance": 2,
+     "event_type": "ANNOUNCEMENT",
+     "entities": [
+      "Ripple",
+      "XRP Ledger"
+     ],
+     "evidence": [
+      {
+       "item_id": "ce61359b59713b10",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdEhZMlh3M2pWVmd6dzNXQzR0Vk1TcFhOWXl0ME9ycHppZVRtSnVpQWJIeVlIcktQcHNTSEl4amo5bS1XRzRjdTNzdjNzR3o1N1RVamRnSkp4Q0luMEJNZU9EMTJoTlM2MUdZSFJCZ3BhSTg1ZGRCZlVKSWhSYUVUMW8wTHRvVG5pN1hRdjFXeGtHb0xwS3ZPYTRwYjhxcjBhQ0hxeGVMU0MyLWowOE9ONzJhRmdYMUpFVUE?oc=5",
+       "source": "unchainedcrypto.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "Postquant Labs says renting a 20-qubit machine costs $3,000 an hour",
+     "summary": "Quantum Zeitgeist headline; no detail on provider or technology.",
+     "what": "Pricing claim.",
+     "why": "A rare public price point.",
+     "next": "Source detail.",
+     "importance": 2,
+     "event_type": "REPORT_OR_DATA",
+     "entities": [
+      "Postquant Labs"
+     ],
+     "evidence": [
+      {
+       "item_id": "a5eb75cfe2d0e602",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00ZmtCNnJqZEdUVnFaTExhU2pmQ2RnUFFiRURVaHVZZkZOaGsxS05LTURNXy00SW5EMzhSUjl1ckFXQS1lUlJqYU83cEFjZ2Y4dTczUXBoYlpJX0hZZUhhWGMyWl9iUTNfT0RwMGNCNjI2N3dUN1E?oc=5",
+       "source": "Quantum Zeitgeist"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "D-Wave's first computer sale cited in investor commentary",
+     "summary": "Simply Wall St headline says the bull case could change after D-Wave's first computer sale; no sale detail in the item.",
+     "what": "Investor commentary.",
+     "why": "Would mark a shift from cloud access to hardware sales.",
+     "next": "Buyer and price.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "D-Wave"
+     ],
+     "evidence": [
+      {
+       "item_id": "a652e79890ed678c",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUxqVVdncWczSGpuaU00c1Jmdk9GbzFXZ212eDcza0ZjRVlwb1VZa1FzdjlKQTRhSkdqU3RzWkp5SVlmeDM2TTA5RHNfN0xyajUwOFhJTHVzRFRCdnJTcFc1Z0NCQUJlZm1RYkdCNDN1a0VrRVNRSmJaX05PMVczNHNJbk50QS1jWlg1ZnNIT1JmdDFTc3FPUGdfblA0RzJYeFdmYy1NaUFBeUdnV3ZkdW9NRlBrZzNaVDFfMlJXamNvYS13NFFlQ2l0MUFvUdIB0wFBVV95cUxQOTY1SnlpQTh5VGRYOEJUN2phdlZ1N3pZdkYxdFlBWU9aRVlyWXV3ZU9kS3hjRVdZV19aa3RxT2tWcjdxQlE1Z3NfNmxRSWlsUTh0NU9YNUN2QWZkVkFLUTRPMTVLQnlZc2FwZW5oTUNRTWo3N3pnOEZaRm50bmQtWEJDV0llVVdtQnB3dE45dF9kb2RkWGI1NWFmSnY2V1hUZEJxTC0wWmE3SW9tSzdjb0NlTFRVUXVXdjJCczJNeTMzQnlsRzFkb0JzamE5S3ZjLWF3?oc=5",
+       "source": "Simply Wall St"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.government-programs",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Ripple XRPL quantum proposal by end of March",
+  "D-Wave at CES 2027"
+ ]
+}

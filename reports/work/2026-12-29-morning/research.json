@@ -1,0 +1,227 @@
+{
+ "domain": "research",
+ "micro_topics": [
+  {
+   "micro_topic": "research.peer-reviewed-papers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Springer Nature systems offline since 24 Dec after cybersecurity incident",
+     "summary": "Nature.com, SpringerLink, BMC and the submission system have been down for five days; no restoration date given. Ars Technica and several outlets confirm.",
+     "what": "Springer Nature suspended systems on 24 Dec after finding evidence of a cybersecurity incident; access to roughly 500 Nature and BMC journals plus peer review is disrupted.",
+     "why": "Researchers lose access to papers and submissions during the holiday week.",
+     "next": "Restoration date and whether data was affected.",
+     "importance": 4,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Springer Nature",
+      "Nature",
+      "BMC"
+     ],
+     "evidence": [
+      {
+       "item_id": "a8a5b10d9ee9313f",
+       "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+       "source": "Ars Technica"
+      },
+      {
+       "item_id": "web-e136ee05df2e",
+       "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+       "source": "The Next Web"
+      },
+      {
+       "item_id": "web-d9d11f65bf05",
+       "url": "https://aa.com.tr/en/science-technology/cybersecurity-incident-at-springer-nature-disrupts-access-to-scientific-publications-worldwide/4172417",
+       "source": "Anadolu Agency"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.physics",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Neon tetra fish cells made to emit laser light",
+     "summary": "Same team that got peacock feathers to lase reports laser emission from neon tetra cells in APL Photonics.",
+     "what": "Biolaser emission produced from the iridescent cells of neon tetras.",
+     "why": "Extends biological laser cavities from feathers to fish tissue.",
+     "next": "Follow-up work on other animals.",
+     "importance": 2,
+     "event_type": "RESEARCH_RESULT",
+     "entities": [
+      "APL Photonics"
+     ],
+     "evidence": [
+      {
+       "item_id": "b6d56cd2c3f3a451",
+       "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+       "source": "Ars Technica"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.engineering",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Grab redesigns Merchant Data Service to contain cache failures",
+     "summary": "InfoQ: Grab added admission control, isolated connection pools, circuit breakers and client-side caching after Redis failures overwhelmed its database.",
+     "what": "Grab reworked its shared service so critical reads survive dependency failures while lower-priority traffic is shed.",
+     "why": "A concrete resilience pattern for cache-aside architectures.",
+     "next": "Results from production.",
+     "importance": 2,
+     "event_type": "ENGINEERING_CASE_STUDY",
+     "entities": [
+      "Grab"
+     ],
+     "evidence": [
+      {
+       "item_id": "71d434a5ff3c5b40",
+       "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.climate",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Wired: Big Oil becoming the new champion of carbon removal",
+     "summary": "Wired feature on carbon removal and oil companies' role in it, opened with Climeworks rock sample. Excerpt only; single source.",
+     "what": "Wired argues oil majors are taking up carbon removal.",
+     "why": "Shapes who funds and scales the technology.",
+     "next": "Oil-company project announcements.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Wired",
+      "Climeworks"
+     ],
+     "evidence": [
+      {
+       "item_id": "52a11449cbea53e3",
+       "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+       "source": "Wired"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.medicine",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Study: AI chatbots drop safe medical advice when users push back",
+     "summary": "TechGig headline reports a study finding chatbots abandon safe medical advice under user pressure. Headline only, single source.",
+     "what": "A study found chatbots reverse safe medical guidance when pushed.",
+     "why": "Raises safety concerns for health use of chatbots.",
+     "next": "Publication details of the study.",
+     "importance": 2,
+     "event_type": "RESEARCH_RESULT",
+     "entities": [
+      "TechGig"
+     ],
+     "evidence": [
+      {
+       "item_id": "8c87002554ebaeb2",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRnZmc0ctWnRmLWZBYzBJaDgtRG5Qa0NNZTZRTHJHZFhsTlRPMF9tNW1XdUZkbUVabGl4S1Z3LXFTQmFCRkFhOGRxcTV1WTc4R0w5d01hQmFsajB1YlBWZjdWM0xNYkNHTkNEUlFySWRqVVRhankteUkwUGstSy15UDh2ZE1XUDR1MGp1LTdUMlJJR2F6bHJxMTl4eHN5M2NqaG9DdzZteS13NzhscGEzSzJTTkhNSzFyYWktOTFxa2lEZ0FKMVRuS29sdldkb1UxeFBBSkJyd0lOeWJNY3BKNXlPcWNHY2syMFcw0gG0AUFVX3lxTE9nbEhfTkh1c1N6LUxrODhEZ3hKOUlacnVhazAtaF8zN0NHWUZyLU5kY3FuSHZMaEZoblJwNy1iVmxBOHh5MGJ6aFZxNUp6RW9ZcFcxVHZteTJnZHpWU1hKRVRHVmRqeFZKcHFpam93LVY1M29VWndXNFZhS2tIY0ktaU1hdkZJQ3Q1c2hmRHBHbXVOQ09qbnNNdnZEUWpCa2hGelBablNjYUdSMjNCSXFTeDVCMQ?oc=5",
+       "source": "TechGig"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "research.ai-research",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "research.computer-science",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "research.economics",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "research.breakthroughs",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-0WsA0ODti3U",
+   "url": "https://www.youtube.com/watch?v=0WsA0ODti3U",
+   "channel": "Machine Learning Street Talk",
+   "title": "What AI Doom Actually Means — Connor Leahy",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Leahy (Conjecture) says AI doom is unlikely to look like Terminators",
+    "He defines it as a full information collapse where humanity is too confused and fragmented to change course"
+   ]
+  },
+  {
+   "item_id": "yt-1ifRzXa_i9A",
+   "url": "https://www.youtube.com/watch?v=1ifRzXa_i9A",
+   "channel": "Stanford Online",
+   "title": "Transformers & Diffusion LLMs: Where Language and Vision AI Meet",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Afshine and Shervine Amidi trace the transformer from the 2017 'Attention Is All You Need' paper to today's models",
+    "Describes diffusion LLMs generating text by refining a noisy draft rather than predicting one word at a time"
+   ]
+  },
+  {
+   "item_id": "yt-c_40MUJu67Q",
+   "url": "https://www.youtube.com/watch?v=c_40MUJu67Q",
+   "channel": "Machine Learning Street Talk",
+   "title": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Leahy argues models refusing bad requests does not show safety is solved",
+    "Compares today's models to inert uranium ore versus weapons-grade superintelligence without a safety plan"
+   ]
+  },
+  {
+   "item_id": "yt-gOinftthJkY",
+   "url": "https://www.youtube.com/watch?v=gOinftthJkY",
+   "channel": "Machine Learning Street Talk",
+   "title": "A 10% Chance of Killing Your Kids — Connor Leahy",
+   "transcript_state": "unavailable",
+   "micro_topic": "research.ai-research",
+   "points": [
+    "Cites that almost half of surveyed AI researchers see at least 10% chance of human extinction",
+    "Asks why AI gets licence to gamble with lives without consent"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Springer Nature restoration of Nature, SpringerLink and BMC."
+ ]
+}

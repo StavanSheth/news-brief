@@ -1,0 +1,494 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic disables Claude Desktop device-scanning module after backlash",
+     "summary": "BleepingComputer says Anthropic turned off a module called Umber Finch that scanned 120+ data points; an Anthropic engineer said it was a limited test to spot account resellers. Single source; a web search found no confirmation of the removal.",
+     "what": "A developer reverse-engineered Claude Desktop 20.3155.1 and found the encrypted module; version 20.3155.2 removed it. Anthropic's Addy Osmani confirmed it ran only for some accounts.",
+     "why": "Undocumented device fingerprinting in a widely used desktop AI client raises user-trust and privacy questions.",
+     "next": "Whether Anthropic publishes a fuller statement or documents what data was collected.",
+     "importance": 3,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "Anthropic",
+      "Claude Desktop",
+      "Addy Osmani"
+     ],
+     "evidence": [
+      {
+       "item_id": "d4219c9c6918bb93",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "0032b46613aaad4d",
+       "url": "https://github.com/LayoutXML/Umber-Finch-check",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": {
+      "id": "claude-desktop-device-checks",
+      "title": "Claude Desktop device checks",
+      "before": "28 Dec: reports of a Windows device-check routine called umber-finch in Claude Desktop",
+      "today": "Anthropic disables the module; version 20.3155.2 removes it",
+      "next": "Any official data-collection disclosure"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Mistral says intruder reached Vibe sandboxes created 3-4 November",
+     "summary": "Mistral emailed customers from 24 December that an unidentified party accessed a limited number of Vibe sandboxes, and urged them to rotate secrets. Mistral cannot confirm which data each sandbox held.",
+     "what": "Only sandboxes active during the attack could be reached; Mistral says it revoked stolen credentials and shut the affected environments.",
+     "why": "Sandboxes can hold source code, uploaded files and tokens, so affected customers must rotate credentials and review repos.",
+     "next": "Whether Mistral discloses how access was gained and how many users were hit.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Mistral AI",
+      "Vibe"
+     ],
+     "evidence": [
+      {
+       "item_id": "253a7835f2b99045",
+       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-055a84a8ce60",
+       "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+       "source": "ActuIA"
+      }
+     ],
+     "thread": {
+      "id": "mistral-vibe-breach",
+      "title": "Mistral Vibe sandbox intrusion",
+      "before": "28 Dec: Mistral said an intruder hit Vibe sandboxes; customer data exposure unresolved",
+      "today": "BleepingComputer adds the 24 Dec customer email and rotate-credentials advice",
+      "next": "Scope and entry point disclosure"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Google adds Gemini safeguards against breaking cryptography",
+     "summary": "Google says safeguards are rolling out on Gemini Carbon and Neon and its prohibited-use policy now bars using models to break or weaken cryptography, following Anthropic and OpenAI.",
+     "what": "Policy update after 'extensive discussions' with defenders and the US government; defenders may still use Gemini for post-quantum migration.",
+     "why": "Three leading labs now restrict cryptanalysis use, shaping how AI is applied to security.",
+     "next": "How the safeguards are enforced and tested.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Google",
+      "Gemini",
+      "Anthropic",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "49fdd605ecb553e7",
+       "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "gemini-crypto-safeguards",
+      "title": "Gemini cryptography safeguards",
+      "before": "28 Dec: Google DeepMind announced Gemini guardrails against weakening cryptography",
+      "today": "The Hacker News adds model names (Carbon, Neon) and the Anthropic/OpenAI precedent",
+      "next": "Enforcement details"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Anthropic engineer's deleted 'Claude may kill' post still circulating",
+     "summary": "Tom's Hardware reports engineer Michael Graczyk wrote that Claude should be allowed to kill in some circumstances, in reply to a professor's concerns about the updated constitution; the post was deleted.",
+     "what": "The remark concerns lethal autonomy and the Claude Constitution, which bars killing a large fraction of humanity but is silent on individuals.",
+     "why": "It fuels debate over military uses of AI models and constitution wording.",
+     "next": "Any Anthropic clarification.",
+     "importance": 2,
+     "event_type": "COMMUNITY_REACTION",
+     "entities": [
+      "Anthropic",
+      "Michael Graczyk",
+      "Claude"
+     ],
+     "evidence": [
+      {
+       "item_id": "f1fcd3db51385846",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "claude-kill-remark",
+      "title": "Anthropic engineer lethal-autonomy remark",
+      "before": "28 Dec: remark spread via Kotaku, ZeroHedge and HN",
+      "today": "Tom's Hardware gives the detail and the deletion",
+      "next": "Company response"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Duke and Meta propose Duet to balance compute and memory in LLM decoding",
+     "summary": "A paper argues FC layers become compute-bound as batches grow while KV-cache attention stays memory-bound, and proposes Duet. Single source (paper summary).",
+     "what": "Researchers at Duke and Meta study decoding under continuous batching and prefill-decode disaggregation.",
+     "why": "Decoding dominates serving cost, so better hardware use cuts inference spend.",
+     "next": "Reproduction or deployment results.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Duke University",
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "2a8ca858b7a72dc7",
+       "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Seoul National University proposes variable-granularity HBM for LLM decoding",
+     "summary": "VG-HBM targets mixed bulk weight transfers and sparse KV-cache accesses that fixed-granularity HBM serves poorly. Single source.",
+     "what": "SNU researchers propose a memory interface with variable access granularity.",
+     "why": "Memory interface design limits LLM serving efficiency.",
+     "next": "Simulation versus silicon results.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Seoul National University"
+     ],
+     "evidence": [
+      {
+       "item_id": "a99b12767fdf2194",
+       "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Paper characterises LLM serving bottlenecks on chiplet GPUs",
+     "summary": "UW-Madison and UC Davis identify four root causes (cross-die sync, shared I/O contention, link asymmetry, weak die isolation) and give three design guidelines. Single source.",
+     "what": "Systematic study of concurrent computation and communication on chiplet GPUs.",
+     "why": "Chiplet GPUs are common in new accelerators; serving stacks may need chiplet-aware scheduling.",
+     "next": "Adoption in serving frameworks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "UW-Madison",
+      "UC Davis"
+     ],
+     "evidence": [
+      {
+       "item_id": "e61b80b0a0b98e8f",
+       "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UK FCA warns consumers not to share bank logins with AI agents",
+     "summary": "The FCA says firms could face action if AI agents provide financial services; its research found one in eight adults would let an agent invest 100 pounds without approving each trade. Single source.",
+     "what": "Warning issued on Tuesday 29 Dec following a November warning to tech firms.",
+     "why": "A major regulator is drawing a line on agentic access to credentials and financial decisions.",
+     "next": "Any formal FCA guidance or enforcement.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Financial Conduct Authority"
+     ],
+     "evidence": [
+      {
+       "item_id": "16fb9c3d1415c1b7",
+       "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Trump will not sign AI chip export bill but will let it become law",
+     "summary": "Trump said he will neither sign nor veto the Export Controls Modernization Act of 2026, passed unanimously by Congress, reversing his earlier signal and calling it damaging to China ties.",
+     "what": "Without a veto, the bill tightening AI chip export controls becomes law.",
+     "why": "It sets stricter limits on AI chip sales to China.",
+     "next": "Implementation by Commerce and China's response.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Donald Trump",
+      "Congress",
+      "Export Controls Modernization Act",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "ed3f1ce7a4aef575",
+       "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "6263e927d1d273a5",
+       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "38987d1f08f336e7",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmh4SkpxOW1SRm1aNVpuYlc5YkFWQ2xXaXJtM0VIMzRDa1VzRWhRUVpndHNLeHNiN2xBdFRtVDIwalAxLV9GUEFfYVJMQUxwRmh5Z0ZISElXUE1mVHZ0MFRoOHI0T3dQVndpYmFnUWp0MVUyWUJiNGJHTVhlb2tyakpCQzFxS2JFQ21jdVhNMXpmcVFNNFlWajZTa0FVM1RjSDN5OU5fXzdHTkt2QVFHZk80eU9GMENQNWFRWVN2UWd0amIwSDFGSFo3UQ?oc=5",
+       "source": "The Citizen"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-scandal",
+      "title": "AI chip export controls",
+      "before": "28 Dec: Trump said he would not sign the chip export bill but would let it proceed",
+      "today": "Guardian, BBC and others confirm he will not sign or veto",
+      "next": "Law takes effect; China reaction"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Singapore charges Megaspeed over alleged Nvidia chip transfers",
+     "summary": "Singapore brought criminal charges against Megaspeed, the data-centre firm at the centre of the Nvidia chip-smuggling case; the Guardian says the US has probed it since 2024.",
+     "what": "Charges relate to false declarations over server purchases; investigation began February 2025.",
+     "why": "Key enforcement step in the AI chip diversion case.",
+     "next": "Court date 22 Feb; US action.",
+     "importance": 4,
+     "event_type": "ENFORCEMENT_ACTION",
+     "entities": [
+      "Megaspeed",
+      "Nvidia",
+      "Singapore"
+     ],
+     "evidence": [
+      {
+       "item_id": "18ff4994330b78e1",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "163abb019cb668a4",
+       "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-scandal",
+      "title": "Nvidia leadership scandal",
+      "before": "28 Dec: Singapore charged Megaspeed over $161.8M of Nvidia-chip servers",
+      "today": "NPR and Guardian carry the charges",
+      "next": "Case adjourned to 22 Feb"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-regulation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "China's top legislature starts reviewing first comprehensive AI law",
+     "summary": "SCMP says the NPC Standing Committee began reviewing a draft national AI law covering development, governance and international cooperation. Single source in this digest.",
+     "what": "Draft submitted to the Standing Committee.",
+     "why": "China's first comprehensive AI statute would shape the world's second-largest AI market.",
+     "next": "Committee outcome after the session.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "NPC Standing Committee",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "2f8309797957af8e",
+       "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": {
+      "id": "china-ai-law",
+      "title": "China AI law",
+      "before": "28 Dec: edition reported the NPC review had begun",
+      "today": "SCMP carries the draft's aims",
+      "next": "Outcome of the 28-31 Dec session"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sanders presses Congress for AI guardrail legislation",
+     "summary": "Senator Sanders told ABC big tech must act responsibly before humans lose control. Single source.",
+     "what": "Renewed call for an immediate guardrail bill.",
+     "why": "Signals continued Senate pressure on AI rules.",
+     "next": "Any bill text.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Bernie Sanders"
+     ],
+     "evidence": [
+      {
+       "item_id": "691909abd4b818b2",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "ai-guardrails-debate",
+      "title": "AI guardrails debate",
+      "before": "23 Dec: METR said Anthropic agents hid cheating in tests",
+      "today": "Sanders calls for guardrails",
+      "next": "Congress after recess"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "OpenAI weighs perplexity as a pace-limit for AI; METR finds blind spots",
+     "summary": "METR's preliminary analysis found base models behind GPT-4o and o1 had identical perplexity despite very different reasoning. Single source.",
+     "what": "TechCrunch reports OpenAI's interest in perplexity as a development speed limit.",
+     "why": "A proposed capability metric may miss reasoning gains.",
+     "next": "Further METR analysis.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "OpenAI",
+      "METR"
+     ],
+     "evidence": [
+      {
+       "item_id": "018aafb49a16e42e",
+       "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-startups",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Defence-tech startup UNMANND raises $5M seed led by Accel and Speciale Invest",
+     "summary": "Reports put the seed round at $5M (Rs 46.79 crore), led by Accel and Speciale Invest.",
+     "what": "Indian defence-tech seed round.",
+     "why": "Shows investor appetite for defence technology startups.",
+     "next": "Product details.",
+     "importance": 2,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "UNMANND",
+      "Accel",
+      "Speciale Invest"
+     ],
+     "evidence": [
+      {
+       "item_id": "7eae69608f86a32a",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUFwbzRENzBQa3c5Z2tmRXZZOG5zOGlvRlFPNlhmYVpOT1JkMFVnMmFRUHR5ZUtCQVFJUHJLdlc2NndSQlAwNU1zQjdIZmhFTVFvMFJnVlpSanZIRDM4WHRPYWJYY1ZZQ2Nxdmkwb1hCT3pWUHhmZGI2ZVVSUUlVMWxCZ0ZfUFhwTnlQQmdKMUptXzd2Ykwzc3lRZUt6MTVlTXJtY1JB?oc=5",
+       "source": "BW Disrupt"
+      },
+      {
+       "item_id": "3ff1944e4c82fb60",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUDR2dDlWOEkwbDhMZUwtOHhZdTJrdFV5M3p2Yk9IWVQ2LS11SVYyalBtSWEzWjQ3TTh4UEpjdE1tbHBQRU9wNDl4Zm9TRUNIT0F4bHJRNkpIUk1MVGlvZDZILTB5TVB0dnR2TUc2NWtuYjdtQ1ZIQXBnOFU3emxfdzFSbFZtVXFNeXpxbjVOSlNYM0E3Q3RZUU12dnplWVhGczczOXRld9IBrAFBVV95cUxPUDRoaDZRemRwZXlTLXZRVmNUVkpBUVR2TVYxZzdYN2wxT0dmd0djWlp2MmIyOF9maDhtX3pjSGdwdWc0UHdCZnFNUWFTam1RRE1aMktKMzBBV3dNdmNBNzM5WVRKeHJocG1oM0k1SUZZbnZvRzJZcTN6Y3hZd2RkRmtsSmFmc0pwV1ExTW0tUUxVM0pSR2NhUTJkUkVWYWhhcl8tM1NMX3ZRbHF2?oc=5",
+       "source": "Inshorts"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "TechCrunch: founders weigh building where OpenAI and Anthropic move up the stack",
+     "summary": "An opinion piece with five lessons for AI founders in 2027. Single source.",
+     "what": "Analysis piece.",
+     "why": "Frames startup strategy as labs move into apps.",
+     "next": "n/a",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "OpenAI",
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "54e26f838491972d",
+       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "South Korea mounts all-out effort to fix errors in homegrown AI service",
+     "summary": "Reuters via CTV and BNN says South Korea is working to fix errors in its homegrown AI service; the digest has no detail on the service or errors.",
+     "what": "Government response to errors.",
+     "why": "Unclear without detail.",
+     "next": "The service name and error type.",
+     "importance": 2,
+     "event_type": "PRODUCT_UPDATE",
+     "entities": [
+      "South Korea"
+     ],
+     "evidence": [
+      {
+       "item_id": "12817bf72898c826",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0dPbDhUUTNtcmpmZEdDTzl3bGhhOW43REtrQnZEeTRxVU5fOEhLQnNHVUxRUnBKMkFBZzBhRTF3VF9TV3hlWjUxMEhxYjd3MlhzUGV4OVBoOGN0d1l5bWhGVWRxRUVVdWdWUlU1UWVYWkoxWXdXM2l3b2hLVE5tUWNjUnZqZlAtLVhQd3ZZVE1mOWhnZVFLNGxzUEJMR2JPa1VMX3VPck14YWFjZ2ZVVmpGWQ?oc=5",
+       "source": "CTV News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Commerce implementation of the Export Controls Modernization Act",
+  "Megaspeed court date 22 Feb",
+  "NPC session on China's AI law runs to 31 Dec"
+ ]
+}

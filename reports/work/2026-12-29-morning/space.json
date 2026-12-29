@@ -1,0 +1,292 @@
+{
+ "domain": "space",
+ "micro_topics": [
+  {
+   "micro_topic": "space.launches",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "space.rockets",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "space.spacecraft",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "space.satellites",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "China-built Pak-SBAS network lifts Pakistan's positioning accuracy to 0.4 metres",
+     "summary": "Researchers from Space Star Technology report a 90-day test of Pakistan's augmentation system, which combines GPS and BeiDou. Single source (SCMP).",
+     "what": "A study by Chinese state-owned Space Star Technology evaluated Pak-SBAS, a network it helped build, and called it stable and reliable.",
+     "why": "It deepens China-Pakistan space cooperation while Pakistan expands space capability amid its rivalry with India.",
+     "next": "Whether Pakistan operationalises the service and how India responds.",
+     "importance": 3,
+     "event_type": "TECHNOLOGY_UPDATE",
+     "entities": [
+      "Space Star Technology",
+      "Pakistan",
+      "BeiDou",
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "70e6502c9801df5d",
+       "url": "https://www.scmp.com/news/china/science/article/3379586/china-boosts-pakistans-satellite-positioning-accuracy-04-metres-amid-indian-rivalry",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.missions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NASA schedules third ISS spacewalk to finish cooling-pump repair",
+     "summary": "Anil Menon and Joshua Kutryk are due to store the failed pump module and finish cleanup, starting 7:30 a.m. EST, the 289th station spacewalk.",
+     "what": "After spacewalks on 24 and 27 Dec, the pair will complete work to restore one of the station's two external cooling loops, which shut down on 21 Dec.",
+     "why": "Restoring both loops brings back redundancy for safe station operations.",
+     "next": "Outcome of the spacewalk and confirmation that both loops are fully operating.",
+     "importance": 3,
+     "event_type": "MISSION_UPDATE",
+     "entities": [
+      "NASA",
+      "International Space Station",
+      "Anil Menon",
+      "Joshua Kutryk",
+      "CSA"
+     ],
+     "evidence": [
+      {
+       "item_id": "yt-3af5fzL9pCg",
+       "url": "https://www.youtube.com/watch?v=3af5fzL9pCg",
+       "source": "NASA"
+      },
+      {
+       "item_id": "174095502c313fb4",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qaG80S1ctYTFSV0xsUEhZV2MyemZ0SjQxWnNxV25IT093YmRWTUFsTEx4bjVZaVpFNHJuVmZpaExzdHhXcUF4TU45UDNocC1NbmtmUkdOTFFGd0U?oc=5",
+       "source": "Fox Business"
+      }
+     ],
+     "thread": {
+      "id": "iss-cooling-loop",
+      "title": "ISS cooling loop repair",
+      "before": "28 Dec: Menon and Kutryk finished a six-hour spacewalk swapping the faulty pump; a third walk expected",
+      "today": "NASA schedules the third spacewalk to store the failed pump and finish cleanup",
+      "next": "Completion and loop restoration"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.earth-observation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Vega-C launches six Nimbus radar satellites for Italy's IRIDE",
+     "summary": "ESA says the six SAR satellites launched from French Guiana on 28 Dec, bringing IRIDE to 45 satellites in orbit, its seventh launch.",
+     "what": "Vega-C lifted off at 10:44 CET carrying six Nimbus SAR satellites developed by European partners.",
+     "why": "High-resolution radar adds all-weather imaging to Italy's Earth-observation constellation.",
+     "next": "Commissioning and first data from the Nimbus satellites.",
+     "importance": 3,
+     "event_type": "LAUNCH",
+     "entities": [
+      "ESA",
+      "IRIDE",
+      "Vega-C"
+     ],
+     "evidence": [
+      {
+       "item_id": "31fa71f40db0428a",
+       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+       "source": "ESA Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.lunar-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Artemis III SLS short stack rolls to Pad 39B for tanking test",
+     "summary": "NASA moved the core stage and boosters, without upper stage, to the pad for a tanking test ahead of a 2027 launch.",
+     "what": "The first Artemis III trip to the pad took place on 28 Dec, as planned in the earlier announcement.",
+     "why": "It is a key readiness step for the next crewed lunar mission.",
+     "next": "The tanking test in January and the schedule toward a summer 2027 launch.",
+     "importance": 4,
+     "event_type": "MILESTONE",
+     "entities": [
+      "NASA",
+      "SLS",
+      "Artemis III",
+      "Kennedy Space Center"
+     ],
+     "evidence": [
+      {
+       "item_id": "082c41f49ff52dcb",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWnVQb1FnMWNVaTFKeTZMeDhpZ3lCRW1vME8tSmsxT21QRDR2cU1KZ09JRWkxXzJJMDBwbGJZS3JLdV9nVDBGU2RRbGpMOWtZRmR2SzhkX0pLTV8tRVBRRFlyTWV5OUFuVV9DWHdMOGx5UE4wQ1U5WEVBN09VMlRxY3FSc2YtQjZnaEZSQjBvbXJUQS1fVmZITTZQVnVQLTRld1o2andfYVg?oc=5",
+       "source": "NASA (.gov)"
+      },
+      {
+       "item_id": "53aa46b6db47d9d7",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1NHcEdCdlBwU24zRkNLVzd6eVE1d2x5TmR2bFlOR0J3MTVyTWo4enEzdUgtQXg0blUxN0NOS1h5c2NsbVlld3djNTBDejVCQ0NpdGdxWTRFMndoWjJuNnZXaUJ1WHNtTXNtRmwwc0x1a2MzQ2I1bi1wQkxDdHdNMl9nMkRUS1lsQUNHUFJ6anY5R0xxcF9zRUJ5Y3o3SzM2LWZSSnlXdnNYYnNXbkZreVc0T1lxeWVVM3I0YlprQ2ZGMDhyeF9xWDFRR2Q1a3ZVcnc?oc=5",
+       "source": "Space"
+      },
+      {
+       "item_id": "1c7002b63bc7fa9a",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcVFIdGdDX2gySlRjXzVYZEEtSUZvcVotOWNQTGlxYUlIdDEtSmFrSEJTOFB0WTNpWVhlRDdqOUZ4aExfN1FqTkVCd29TY0Ywc1JCQXlYX28wYzk0SHByckZKVkhseHFFTWR0eVlnOHNOZEN6Q09BVzM3ZG1DRkR6blE1LVhBOE5uYVBfejZSVFN1clU4dWtlNVRmekdRcV9qNno1bmpBa3ZjN1BoUnJha1BrajRfeUl0MlpySzQzN3hjRDRLMWlaZFg0YXZtak80SkVmRUJn?oc=5",
+       "source": "Orlando Sentinel"
+      }
+     ],
+     "thread": {
+      "id": "artemis-iii-sls",
+      "title": "Artemis III SLS preparations",
+      "before": "23 Dec: NASA set 28 Dec rollout of the short stack to Pad 39B for a tanking test",
+      "today": "Short stack rolled to the pad",
+      "next": "Tanking test in January"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.mars-deep-space",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "space.exploration",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "space.commercial-space",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "The Hindu: India's private space economy grew while ISRO fell behind in 2026",
+     "summary": "Opinion-analysis says government pushed private enterprise while ISRO struggled to meet existing commitments. Single source.",
+     "what": "The year-end analysis argues growth of the space economy no longer implies advancement of the space programme.",
+     "why": "It frames the strain between India's commercial opening and ISRO's delivery record.",
+     "next": "Gaganyaan G1 uncrewed flight targeted for Q1 2027.",
+     "importance": 2,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "ISRO",
+      "India"
+     ],
+     "evidence": [
+      {
+       "item_id": "a2a651e22e617650",
+       "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": {
+      "id": "gaganyaan-tests",
+      "title": "Gaganyaan tests",
+      "before": "24 Dec: first uncrewed Gaganyaan flight pushed to Q1 2027 after PSLV failures",
+      "today": "The Hindu argues ISRO struggled to fulfil commitments in 2026",
+      "next": "G1 flight in Q1 2027"
+     },
+     "reclassified_from": "space.launches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.space-policy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Artemis Accords reach 79 signatories after record 20 joined in 2026",
+     "summary": "NASA says 40% of nations now work with it through the accords, with Kazakhstan signing in December.",
+     "what": "A record 20 nations signed in 2026; each partner was invited to put the 10 principles into practice on NASA's Moon Base.",
+     "why": "It shows widening support for the US-led framework for lunar activity.",
+     "next": "New signatories and Moon Base cooperation in 2027.",
+     "importance": 3,
+     "event_type": "ANNOUNCEMENT",
+     "entities": [
+      "NASA",
+      "Artemis Accords",
+      "Kazakhstan"
+     ],
+     "evidence": [
+      {
+       "item_id": "01733e69ea2847a0",
+       "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+       "source": "NASA News"
+      },
+      {
+       "item_id": "yt-rM0njdphTL8",
+       "url": "https://www.youtube.com/watch?v=rM0njdphTL8",
+       "source": "NASA"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "space.lunar-programs"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-3af5fzL9pCg",
+   "url": "https://www.youtube.com/watch?v=3af5fzL9pCg",
+   "channel": "NASA",
+   "title": "U.S. Spacewalk 104",
+   "transcript_state": "unavailable",
+   "micro_topic": "space.missions",
+   "points": [
+    "Menon and Kutryk finish storing the failed pump module",
+    "Spacewalks restore one of two external cooling loops, shut down 21 Dec",
+    "Scheduled 7:30 a.m. EST; 289th station spacewalk"
+   ]
+  },
+  {
+   "item_id": "yt-rM0njdphTL8",
+   "url": "https://www.youtube.com/watch?v=rM0njdphTL8",
+   "channel": "NASA",
+   "title": "Artemis Accords: Building a Moon Base",
+   "transcript_state": "unavailable",
+   "micro_topic": "space.space-policy",
+   "points": [
+    "40% of nations have signed the Accords",
+    "79 signatories entering 2027",
+    "Partners can apply the 10 principles on the Moon Base"
+   ]
+  },
+  {
+   "item_id": "yt-KwimFj8MIvo",
+   "url": "https://www.youtube.com/watch?v=KwimFj8MIvo",
+   "channel": "Everyday Astronaut",
+   "title": "Super Heavy Booster 23 caught by Tower 2 at Starbase TX, on December 21, 2026",
+   "transcript_state": "unavailable",
+   "micro_topic": "space.rockets",
+   "points": [
+    "SpaceX footage of Booster 23 caught by Tower 2 at Starbase",
+    "Catch dated 21 December 2026"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Artemis III SLS tanking test in January 2027",
+  "ISS spacewalk outcome and cooling-loop restoration",
+  "Gaganyaan G1 uncrewed flight, targeted Q1 2027",
+  "Japan's space-domain-awareness satellite on H3, February 2027"
+ ]
+}

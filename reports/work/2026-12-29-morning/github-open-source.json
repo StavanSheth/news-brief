@@ -1,0 +1,254 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ansible Galaxy breached; planted code targeted users' GitHub OAuth tokens",
+     "summary": "The Hacker News, citing StepSecurity, says collections stole credentials and the last queried Galaxy's database for GitHub OAuth tokens; Galaxy has been offline since Saturday. Single source; a web search found no confirmation.",
+     "what": "Ansible Community rotated credentials and ended all sessions; no token theft is shown.",
+     "why": "Registry compromise could affect automation pipelines and GitHub-linked accounts.",
+     "next": "Restoration and token fallout.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Ansible Galaxy",
+      "StepSecurity"
+     ],
+     "evidence": [
+      {
+       "item_id": "4421ce592d73d19d",
+       "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "ansible-galaxy-outage",
+      "title": "Ansible Galaxy outage",
+      "before": "28 Dec: Galaxy down over 24 hours",
+      "today": "Reported as breach",
+      "next": "Restoration"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Lantern VPN still signs Android downloads with a key exposed in its breach",
+     "summary": "The Hacker News confirmed a Sunday test build carries the exposed signature; developers kept it so installed apps can still update, and no fake update is known. Single source.",
+     "what": "No key migration has shipped yet.",
+     "why": "Users in censored regions rely on direct APK installs.",
+     "next": "A key-migration release.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Lantern"
+     ],
+     "evidence": [
+      {
+       "item_id": "3bc5bd7cdf774012",
+       "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nine backdoored AdalFlow releases pushed to PyPI with a persistent stealer",
+     "summary": "Versions 1.1.5 to 1.1.13 were published within two hours on 24 Dec and steal AI API keys, cloud and SSH credentials on import; the package is quarantined and 1.1.4 is the last clean version.",
+     "what": "StepSecurity found the attack; the stealer can survive uninstallation.",
+     "why": "AI developer machines hold high-value API keys.",
+     "next": "How the maintainer account was compromised.",
+     "importance": 4,
+     "event_type": "SUPPLY_CHAIN_ATTACK",
+     "entities": [
+      "AdalFlow",
+      "SylphAI",
+      "PyPI",
+      "StepSecurity"
+     ],
+     "evidence": [
+      {
+       "item_id": "4f0ea43b164b5f1a",
+       "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "web-bed8292387be",
+       "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+       "source": "StepSecurity"
+      },
+      {
+       "item_id": "web-78633601e937",
+       "url": "https://vulners.com/ossf/OSSF:MAL-2026-22343",
+       "source": "OSSF Malicious Packages"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Critical Apache ActiveMQ flaw allows unauthenticated RCE with WebSockets enabled",
+     "summary": "CVE-2026-149118 affects Classic 5.14.0-5.19.12 and 6.0.0-6.4.0; fixed in 5.19.13 and 6.4.1. Single source; an earlier search found no advisory.",
+     "what": "A crafted connection request makes the broker load attacker-controlled config before authentication.",
+     "why": "Exposed brokers can be taken over.",
+     "next": "A CVSS score and exploitation reports.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "Apache ActiveMQ"
+     ],
+     "evidence": [
+      {
+       "item_id": "7554ecbe47e372d1",
+       "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Java roundup: Apache TomEE 11 reaches GA, Jakarta Agentic AI 1.0 RC1",
+     "summary": "InfoQ's weekly roundup also lists GlassFish 9.0 and Jersey 5.0 milestones and Quarkus support for Bazel.",
+     "what": "Release roundup.",
+     "why": "Tracks Jakarta EE ecosystem progress.",
+     "next": "Jakarta Agentic AI 1.0 final.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Apache TomEE",
+      "Jakarta Agentic AI"
+     ],
+     "evidence": [
+      {
+       "item_id": "9ac46036b14f7c00",
+       "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.mcp",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Broadcom: attacker stole LiteLLM master key and minted a $1M-budget virtual key",
+     "summary": "Honeypot activity on 10-16 Oct showed 267 requests from one IP targeting LiteLLM proxies and MCP tool-calling interfaces. Single source.",
+     "what": "Attempts included MCP code injection, SQL injection and cloud metadata theft.",
+     "why": "AI gateways concentrate credentials.",
+     "next": "Patching guidance.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Broadcom",
+      "LiteLLM",
+      "MCP"
+     ],
+     "evidence": [
+      {
+       "item_id": "25cd586db4c24d28",
+       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.maintainers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Linux man-pages maintainer pauses work, citing lack of funding",
+     "summary": "Maintainer's note says they can no longer sustain the work economically and will stop on both the Linux man-pages and shadow projects indefinitely.",
+     "what": "Announcement relayed by LWN.",
+     "why": "Core Linux documentation and a key user-management project lose their maintainer.",
+     "next": "Whether a sponsor steps in.",
+     "importance": 3,
+     "event_type": "ORGANIZATION_UPDATE",
+     "entities": [
+      "Linux man-pages",
+      "shadow"
+     ],
+     "evidence": [
+      {
+       "item_id": "d0a39f403ef0c5db",
+       "url": "https://lwn.net/Articles/1116771/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Paper characterises LLM serving bottlenecks on chiplet GPUs",
+     "summary": "UW-Madison and UC Davis identify four root causes and give three design guidelines for chiplet-aware serving. Single source.",
+     "what": "Systematic characterisation study.",
+     "why": "Relevant to serving frameworks on chiplet GPUs.",
+     "next": "Framework adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "UW-Madison",
+      "UC Davis"
+     ],
+     "evidence": [
+      {
+       "item_id": "e61b80b0a0b98e8f",
+       "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+       "source": "Semiconductor Engineering"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [
+  {
+   "item_id": "yt-lXG4i35W9-E",
+   "url": "https://www.youtube.com/watch?v=lXG4i35W9-E",
+   "channel": "GitHub",
+   "title": "Building a self-testing web app with GitHub Copilot automations",
+   "transcript_state": "unavailable",
+   "micro_topic": "github-open-source.developer-tools",
+   "points": [
+    "Burke Holland covers self-testing software using chained Copilot automations (from the description; transcript unavailable)",
+    "The chain files bug reports with screenshots, reproduces failures and proposes fixes",
+    "Repository rules and human merge gates stay in control",
+    "Chapters cover loops, graphs, agent factories, Copilot Fusion and automatic code review"
+   ]
+  }
+ ],
+ "opportunities": [],
+ "watch": [
+  "Ansible Galaxy restoration",
+  "man-pages sponsor"
+ ]
+}

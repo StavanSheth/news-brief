@@ -1,0 +1,500 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.chip-design",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.fabs",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Singapore charges Megaspeed over 576 Nvidia servers worth $161.8m",
+     "summary": "Singapore brought two criminal charges against Megaspeed for conspiring to transfer 576 servers (512 Dell H800, 64 Asus H800) alleged to be proceeds of Aperia International's crimes; it is the first country to charge the firm.",
+     "what": "Singapore charged Megaspeed under its Corruption, Drug Trafficking and Other Serious Crimes Act; Aperia allegedly sold the servers on to Superphi. The US has probed Megaspeed since 2024 over possible export-control violations.",
+     "why": "It is the first criminal case in the Nvidia chip-diversion scandal and shows enforcement moving from probes to courts as the US export law takes effect.",
+     "next": "Case is adjourned to 22 Feb; watch US action against Megaspeed and Nvidia's internal investigation.",
+     "importance": 4,
+     "event_type": "ENFORCEMENT_ACTION",
+     "entities": [
+      "Megaspeed",
+      "Nvidia",
+      "Aperia International",
+      "Singapore"
+     ],
+     "evidence": [
+      {
+       "item_id": "8ee457a03d622334",
+       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "163abb019cb668a4",
+       "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "c324f4808337d4d9",
+       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "50bfb3efa26d49f8",
+       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "18ff4994330b78e1",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+       "source": "NPR News"
+      }
+     ],
+     "thread": {
+      "id": "megaspeed-singapore-probe",
+      "title": "Singapore Megaspeed probe",
+      "before": "28 Dec: Singapore police charged Megaspeed with two counts over 576 servers worth $161.84M; case adjourned to 22 Feb",
+      "today": "More outlets confirm the charges and detail the Aperia and Superphi transfer chain",
+      "next": "22 Feb hearing; US probe outcome"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Kinahan cartel allegedly bribed senior Nvidia employee for AI chip shipments",
+     "summary": "The Sunday Times, via Tom's Hardware, reports Nvidia is investigating whether its Middle East supply chain was infiltrated by the Irish Kinahan cartel, citing a $100,000 cash payment and perks. Single source.",
+     "what": "Nvidia was given information that the group funded bribes to a senior employee in exchange for AI chip shipments.",
+     "why": "Adds an organised-crime angle to the Nvidia diversion scandal and to concerns about weak chip tracking.",
+     "next": "Whether Nvidia confirms the findings or regulators open a case.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Nvidia",
+      "Kinahan cartel"
+     ],
+     "evidence": [
+      {
+       "item_id": "ea0fd7d06cd0e123",
+       "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-huang-filing",
+      "title": "Nvidia Huang and compliance",
+      "before": "28 Dec: Huang said Nvidia will overhaul compliance and keep ownership of some chips",
+      "today": "A report alleges a bribed senior employee in the Middle East supply chain",
+      "next": "Nvidia investigation findings"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia near $141, down 24% in 2026, as chip stocks wobble on export law",
+     "summary": "Nvidia ended Monday nearly flat at $141.85 after a 3% pre-market drop; Broadcom, AMD and Intel rose, while Micron fell. Nvidia is about 40% below its October $239 high amid probes and the Huang controversy.",
+     "what": "AI chip stocks reversed early losses after export-curb worries; Nvidia was the weakest Magnificent Seven stock in 2026 (down nearly 24%).",
+     "why": "Shows investors treating the export law and the Nvidia scandal as headline risk rather than an earnings hit so far.",
+     "next": "Reaction as the law takes effect on 1 Jan.",
+     "importance": 3,
+     "event_type": "MARKET_REACTION",
+     "entities": [
+      "Nvidia",
+      "AMD",
+      "Broadcom",
+      "Intel",
+      "Micron"
+     ],
+     "evidence": [
+      {
+       "item_id": "35120b6727fe7a86",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-how-nvidia-broadcom-amd-and-other-ai-stocks-performed-amid-fall-in-wall-street-futures-explained-11798511715238.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "2194d3eb961fee17",
+       "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "5bfbea2e8e4c520e",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-apple-to-nvidia-how-magseven-companies-fared-in-2026/slideshow/137111954.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "23 Dec: Nvidia fell 5.3% and AMD 8% as the export bill passed",
+      "today": "Nvidia ended flat at $141.85 after early losses",
+      "next": "Trading once the law is in force"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Moore Threads teases Lushan gaming GPU with up to 64 GB memory",
+     "summary": "Moore Threads says Lushan offers 15x its predecessor's gaming performance, 50x ray tracing and DirectX 12 Ultimate, to be unveiled at MDC 2026 next week. Single source.",
+     "what": "The Chinese GPU maker teased its first gaming card in four years; 64 GB depends on securing GDDR6.",
+     "why": "A marker of Chinese domestic GPU progress under US curbs.",
+     "next": "MDC 2026 unveil next week.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Moore Threads"
+     ],
+     "evidence": [
+      {
+       "item_id": "4ba14a7e6a3f967c",
+       "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "moore-threads-lushan",
+      "title": "Moore Threads Lushan",
+      "before": "28 Dec: Moore Threads teased the Lushan gaming GPU for MDC 2026",
+      "today": "Same tease, repeated in today's feed",
+      "next": "MDC 2026 launch"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.cpus",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": [
+    {
+     "headline": "UK retailer lists Intel Nova Lake 144MB-cache CPUs at $500-$713",
+     "summary": "LambdaTek early listings put the Core Ultra 7 4870K near $500 before tax and the Core Ultra 9 4970K higher; pricing is retailer-sourced and unconfirmed by Intel. Single source.",
+     "what": "Early UK listings reveal likely pricing for Nova Lake BFC chips with 144MB cache.",
+     "why": "Gives a first read on Intel's pricing against AMD's 3D V-Cache parts.",
+     "next": "Official Intel pricing and launch date.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Intel",
+      "LambdaTek",
+      "AMD"
+     ],
+     "evidence": [
+      {
+       "item_id": "db240950cba4b084",
+       "url": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US removes CXMT from Pentagon list of Chinese military companies, Tom's reports",
+     "summary": "Tom's Hardware says the Defense Department issued a notice removing DRAM maker CXMT from its Chinese military companies list; single source, and a web search found no December confirmation, only earlier removal-and-reinstatement episodes.",
+     "what": "The list bars Pentagon contractors from products with CXMT memory from June 2027; removal would ease DRAM flow to federal contractors.",
+     "why": "Would be a rare easing for a Chinese chipmaker just as Congress tightens export controls.",
+     "next": "Confirmation from DoD or other outlets.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "CXMT",
+      "US Department of Defense"
+     ],
+     "evidence": [
+      {
+       "item_id": "4f76f38850470df3",
+       "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Korea's 2026 stock rally fades to 22% as AI-chip doubts bite",
+     "summary": "Kospi more than doubled to a June peak on its two chip heavyweights, then fell in a global AI rout to a 22% annual gain; JPMorgan, Goldman and Citi have cut targets.",
+     "what": "Bloomberg-sourced review of Korea's boom-and-bust year driven by memory makers.",
+     "why": "Memory-cycle and AI return-on-investment doubts weigh on Korea's chip names into 2027.",
+     "next": "2027 target revisions and memory pricing.",
+     "importance": 2,
+     "event_type": "MARKET_DATA",
+     "entities": [
+      "Kospi",
+      "JPMorgan",
+      "Goldman Sachs",
+      "Citigroup"
+     ],
+     "evidence": [
+      {
+       "item_id": "513a635e17989b4c",
+       "url": "https://www.livemint.com/market/koreas-world-beating-stock-rally-turns-into-ai-cautionary-tale-11798502849994.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.hbm",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "SK Hynix starts mass production of 8-high HBM4E, ahead of Samsung",
+     "summary": "SK Hynix said Sunday it began mass production of 8-layer 32GB HBM4E; first units go to customers for qualification, and Samsung's reported target is March 2027.",
+     "what": "Eight DRAM dies per stack instead of 12; ET Tech and Tom's Hardware both carry it.",
+     "why": "Strengthens SK Hynix's lead as Nvidia supplier amid Samsung rivalry.",
+     "next": "Customer qualification and Samsung's March 2027 timeline.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "SK Hynix",
+      "Samsung Electronics",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "d26e943dd3c7c576",
+       "url": "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "e38bd93494147eac",
+       "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "sk-hynix-hbm4e",
+      "title": "SK Hynix HBM4E",
+      "before": "28 Dec: SK Hynix said it started mass production of 8-layer HBM4E",
+      "today": "Second outlet confirms; qualification stage noted",
+      "next": "Samsung HBM4E in March 2027"
+     },
+     "reclassified_from": "semiconductor-industry.gpus"
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Export Controls Modernization Act becomes law 1 Jan without Trump's signature",
+     "summary": "Trump said he will neither sign nor veto the act, calling it 'misguided'; it adds chip tracking and tougher limits on chipmaking equipment and services to China and covers ASML and Korean and Japanese suppliers.",
+     "what": "Congress passed it unanimously; the EU is pushing back and Beijing warns it will retaliate.",
+     "why": "Codifies the tightest US controls yet on AI chips and chipmaking tools, reaching allied suppliers.",
+     "next": "Law takes effect 1 Jan; Sefcovic expected in Washington in January; Chinese countermeasures.",
+     "importance": 5,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Donald Trump",
+      "Congress",
+      "China",
+      "ASML",
+      "European Union"
+     ],
+     "evidence": [
+      {
+       "item_id": "cff45173d5416087",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+       "source": "The Verge"
+      },
+      {
+       "item_id": "ed3f1ce7a4aef575",
+       "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "bc9861cf9c4aa269",
+       "url": "https://economictimes.indiatimes.com/tech/technology/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world/articleshow/137126030.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "6263e927d1d273a5",
+       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "20b4a8a4dd788b49",
+       "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+       "source": "Al Jazeera"
+      },
+      {
+       "item_id": "eff4123f7eef5225",
+       "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "28 Dec: Trump said he would let the act become law without signing",
+      "today": "Effective date of 1 Jan confirmed; scope covers ASML and Korean/Japanese suppliers",
+      "next": "Law in force 1 Jan; EU and China responses"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Chip curbs put US-China trade truce to the test, analysts say",
+     "summary": "CNBC and SCMP quote analysts saying the law will strain ties built over four summits this year, with the impact hinging on enforcement; Beijing's response would not soften because Trump withheld his signature.",
+     "what": "The act requires the administration to notify Congress when certain chips are approved for sale to China.",
+     "why": "The truce was extended six months to 10 July 2027 only days ago.",
+     "next": "Beijing's countermeasures, including rare-earth controls, and enforcement details.",
+     "importance": 4,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "China",
+      "United States",
+      "Andrew Nien-dzu Yang"
+     ],
+     "evidence": [
+      {
+       "item_id": "a47ac396a5bfc405",
+       "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "4720ac79bfa7b7ab",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3379581/us-chip-bill-poised-test-china-ties-or-without-trumps-signature-analysts",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": {
+      "id": "china-countermeasures",
+      "title": "China countermeasures",
+      "before": "23 Dec: China warned of countermeasures and weighed rare-earth export controls",
+      "today": "Chinese observers say Beijing's response will track enforcement",
+      "next": "Any Chinese retaliation after 1 Jan"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Trump message links chip curbs to Taiwan attack risk, Quartz and Tom's report",
+     "summary": "Quartz reports Trump warned the bill makes a Chinese attack on Taiwan 'inevitable'; Tom's Hardware adds he warned Beijing could start World War III.",
+     "what": "The warning followed an Axios-reported message sent on Trump's behalf to Republicans.",
+     "why": "Shows deep White House opposition to a law it will not veto.",
+     "next": "Whether the administration enforces the law as written.",
+     "importance": 3,
+     "event_type": "STATEMENT_OR_REMARKS",
+     "entities": [
+      "Donald Trump",
+      "Taiwan"
+     ],
+     "evidence": [
+      {
+       "item_id": "0266f9392c0e18e0",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XcWNQcm5tNFRoUnVGR290Qk1WeHhnWFh1c20zR0p0YVBhR3lLejBnMWYtRW9Xa1VtQl8zQ3M0SnpMcmppVkx0V0ZRcGM5N0Q0MnlEb1NHc0p0dmg5alU0ODNhT3EzUjNLVWlNR3BMODVUU2Z4?oc=5",
+       "source": "Quartz"
+      },
+      {
+       "item_id": "4f1aef74b07c6bb7",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "china-countermeasures",
+      "title": "China countermeasures",
+      "before": "28 Dec: Axios reported a Trump message warning curbs could end in World War III",
+      "today": "Quartz and Tom's carry the Taiwan and war warnings",
+      "next": "Taipei and Beijing reactions"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Korean shares and US chip stocks slip on export-curb worries",
+     "summary": "South Korean shares fell Monday on chip export-restriction concerns; Nvidia, Broadcom and Intel fell up to 4% pre-market before partly recovering.",
+     "what": "Markets reacted to the bill advancing after Trump's decision not to veto.",
+     "why": "Memory and equipment suppliers in Korea and Japan fall within the law's scope.",
+     "next": "Reaction around the 1 Jan effective date.",
+     "importance": 3,
+     "event_type": "MARKET_REACTION",
+     "entities": [
+      "Nvidia",
+      "Broadcom",
+      "Intel",
+      "Kospi"
+     ],
+     "evidence": [
+      {
+       "item_id": "e3cf49c87369791a",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "986d2c1155f8ebe9",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaC0tQjU1TDdxb1FZdkdydzZYQjZLVHFIamhUakY4N1o3TUQtcTlaYXBfenduMC1qTjlJaUNFWHJxcWpOb1VWZUtOd0w0dE1laDRXMEprMEdxanZ6SFJmYmxubEpJQjlESjlhOTlyV2pBZEw2dlZoblpwR1RqdkllUUttWTVXWWhnS2JnaU91cGZMaGhFSmRQOTgxRmNPRUdQcjVSZFFWNzVsWjhzSl9haHA5ZklTZ05PVnF2ZHlCalZSbDEyVlBhM0hQVVdrM2drU0E?oc=5",
+       "source": "TradingView"
+      },
+      {
+       "item_id": "ff1e326930cd1e85",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-intel-broadcom-shares-fall-up-to-4-on-chip-concerns-cuba-strikes-rattle-wall-street-11798459983001.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "28 Dec: Nvidia fell about 3% pre-market, AMD 1.5%, Broadcom 3.2%",
+      "today": "Losses eased during the session",
+      "next": "Moves into the new year"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.capacity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nvidia AI chips to use 8-9% of global EUV capacity by Q2 2027, over half for memory",
+     "summary": "A report cited by Tom's Hardware puts about 5% of EUV capacity on HBM and 3.6% on logic dies; ASML says planned supply will not fully meet demand in 2027 or 2028. Single source.",
+     "what": "Memory accounts for roughly 58% of Nvidia's EUV demand.",
+     "why": "EUV supply, not just logic wafers, is the binding constraint on AI chip growth.",
+     "next": "ASML capacity updates.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Nvidia",
+      "ASML",
+      "Epoch AI"
+     ],
+     "evidence": [
+      {
+       "item_id": "3cba429d2aadf0ac",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "epoch-euv-nvidia",
+      "title": "Nvidia EUV share",
+      "before": "28 Dec: Epoch AI estimated Nvidia chips use 6-9% of world EUV capacity",
+      "today": "Tom's gives 8-9% by Q2 2027 and the memory split",
+      "next": "ASML 2027 supply guidance"
+     },
+     "reclassified_from": "semiconductor-industry.gpus"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Export Controls Modernization Act takes effect 1 Jan 2027 and China's response",
+  "Megaspeed hearing in Singapore on 22 Feb",
+  "Moore Threads Lushan unveil at MDC 2026 next week",
+  "Samsung HBM4E target of March 2027"
+ ]
+}
