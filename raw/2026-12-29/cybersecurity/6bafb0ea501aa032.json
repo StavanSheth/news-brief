@@ -1,0 +1,34 @@
+{
+ "id": "6bafb0ea501aa032",
+ "kind": "news",
+ "url": "https://greenwichfreepress.com/news/government/ct-attorney-general-tong-leads-7-million-settlement-with-yale-new-haven-health-over-data-breach-258787/",
+ "title": "CT Attorney General Tong Leads $7 Million Settlement with Yale New Haven Health Over Data Breach",
+ "source_id": "gdelt:greenwichfreepress.com",
+ "source": "greenwichfreepress.com",
+ "tier": 3,
+ "published_at": "2026-12-29T05:15:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "US",
+ "countries": [
+  "US"
+ ],
+ "summary": "",
+ "text": "Attorney General William Tong on Monday led the attorneys general of Massachusetts and New York in announcing a $7 million settlement with Yale New Haven Health (PDF) over a data breach that compromised sensitive data for approximately 5.83 million patients, including 4.38 million in Connecticut.\nConnecticut will receive $4.43 million through today’s settlement.\nThe settlement arises from a data breach that originated in 2024, when a threat actor repeatedly sought to gain access to Yale New Haven Health’s virtual private network using 28 different IP addresses and credentials from 561 compromised accounts.\nFor months, that threat actor was unsuccessful, until October 2024 when a Yale New Haven Health firewall engineer temporarily disabled certain multi-factor authentication procedures, allowing that threat actor to successfully access the system.\nWithin 48 hours, the threat actor moved through the Yale New Haven Health network, escalating privileges undetected, and compromising multiple user accounts and installing ransomware encrypting 20 different servers across the network.\nThe threat actor ultimately accessed Yale New Haven Health’s database of patient health records, containing over five gigabytes of patient health information, including demographics, Social Security numbers, names, dates of birth, addresses, phone numbers, email addresses, race and ethnicity, and a numerical flag used to identify cancer patients for various healthcare and legal reporting purposes. These records date back to at least 2012 and impacted nearly 400,000 deceased residents.\nImportantly, the incident did not affect patient care, and Yale New Haven Health continued providing services throughout the event.\n“Yale New Haven Health collected and maintained massive troves of highly sensitive medical and personal records, and they had an obligation to secure that data. Their errors compromised records for millions of Connecticut patients, and gave hackers and scammers access to powerful data. In addition to a substantial payment to the states, today’s settlement enforces strong new data security measures to ensure this type of serious data breach cannot happen again,” said Attorney General Tong.\nIn addition to the significant payment to the states, today’s settlement enforces strong new data security procedures, including:\n- A requirement that Yale New Haven Health comply with relevant state and federal consumer protection and data privacy laws;\n- Implementation and maintenance of a comprehensive information security program;\n- Employee training;\n- Security safeguards with regards to access and authentication controls, monitoring, encryption, password management, segmentation, data retention and deletion, intrusion detection, and penetration testing;\n- Annual information security assessments for a period of five years; and\n- Implementation of an incident response plan.\nYale New Haven Health cooperated with the states’ investigation.\nAssistant Attorneys General Jordan Levin and Laura Martella and Deputy Associate Attorney General Michele Lucan, Chief of the Privacy and Data Security Section assisted the Attorney General in this matter.",
+ "text_kind": "full",
+ "content_hash": "da35ec1e16a55234",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 12,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.threat-actors",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ]
+}

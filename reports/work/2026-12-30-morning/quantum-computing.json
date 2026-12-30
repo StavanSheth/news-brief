@@ -1,0 +1,273 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Proposed photonic Ising machine counts photons to evaluate Ising Hamiltonians",
+     "summary": "Preprint proposes a time-bin photonic Ising machine that encodes couplings and spins in amplitude-modulated bins and reads the Hamiltonian from photon counts. Single source (preprint).",
+     "what": "Proposal for room-temperature analog optimisation hardware, usable in classical and quantum regimes.",
+     "why": "Offers a non-cryogenic route to optimisation problems if it scales.",
+     "next": "Watch for an experimental demonstration.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "photonic Ising machine"
+     ],
+     "evidence": [
+      {
+       "item_id": "985a43a3898fa70e",
+       "url": "https://arxiv.org/abs/2612.45535",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.processors",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Quantum linear-systems algorithm gets additive query complexity for projected solutions",
+     "summary": "Preprint gives algorithms for projected linear systems and linear ODEs with additive rather than multiplicative query complexity. Single source (preprint).",
+     "what": "Amplifies the target component and uses residual correction to prepare a state proportional to the projected solution.",
+     "why": "Cuts query cost for ODE and linear-system subroutines.",
+     "next": "Watch for follow-on application papers.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "quantum linear systems"
+     ],
+     "evidence": [
+      {
+       "item_id": "3cbf615e8430ca4d",
+       "url": "https://arxiv.org/abs/2612.45795",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Pathological Trotterized QPE cases show large ringing errors in ground-energy estimates",
+     "summary": "Preprint shows evolution-time choices in Trotterized phase estimation that place the phase between grid points and inflate eigenvalue error. Single source (preprint).",
+     "what": "Identifies cases where standard QPE ringing is maximally amplified.",
+     "why": "Warns against naive evolution-time choices in ground-state energy estimation.",
+     "next": "Watch for mitigation proposals.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "quantum phase estimation"
+     ],
+     "evidence": [
+      {
+       "item_id": "cff5e21c097db6f1",
+       "url": "https://arxiv.org/abs/2612.45821",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Model learns QAOA quantum Fisher geometry on small systems and predicts larger ones",
+     "summary": "Preprint tests whether the normalized QFIM of QAOA can be learned at small size and predicted at larger sizes and an unseen depth. Single source (preprint).",
+     "what": "Learned QFIM would avoid extra circuit evaluations for quantum natural gradient.",
+     "why": "Reduces optimisation overhead for variational algorithms.",
+     "next": "Watch for hardware results.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "QAOA"
+     ],
+     "evidence": [
+      {
+       "item_id": "9d008d8050d406bb",
+       "url": "https://arxiv.org/abs/2612.45824",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Fixed two-qubit interaction shown QMA-complete for unweighted 2-local Hamiltonians",
+     "summary": "Preprint proves QMA-completeness for the interaction ZZ+XY-YX on simple directed graphs with unit coupling. Single source (preprint).",
+     "what": "Complexity result for a single fixed interaction without state-space restrictions.",
+     "why": "Tightens hardness bounds on minimal Hamiltonian models.",
+     "next": "Watch for peer review.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "QMA"
+     ],
+     "evidence": [
+      {
+       "item_id": "bbd8947bad3cda52",
+       "url": "https://arxiv.org/abs/2612.45598",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Decoder cuts atom-loss logical errors up to 78x in neutral-atom simulations",
+     "summary": "Simulations of neutral-atom machines with atom loss as the only error show up to 78x lower logical error rates; in smaller tests the decoder ran about 100x faster than a costlier method at logical error within 2x. Single source.",
+     "what": "Algorithm exploits the constraint that each atom can be lost only once in a circuit.",
+     "why": "Fast loss-aware decoding is a step toward real-time correction on neutral-atom hardware.",
+     "next": "Watch for tests on real hardware.",
+     "importance": 3,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "neutral-atom quantum computers"
+     ],
+     "evidence": [
+      {
+       "item_id": "264f99a11f5fa66a",
+       "url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "reclassified_from": "quantum-computing.processors"
+    },
+    {
+     "headline": "Quantinuum's Helios at about five errors per million; cosmic rays and crypto estimates discussed",
+     "summary": "Quantum Insider recaps Quantinuum's October result of about five errors per million on Helios, which it says is still too many for planned long calculations. It notes estimates of qubits needed to break encryption fell from 20 million to under a million. Single source.",
+     "what": "Explainer on remaining error floor, cosmic-ray hits roughly every ten minutes on test qubits, and its link to encryption timelines.",
+     "why": "Error rates drive when cryptographically relevant machines might arrive.",
+     "next": "Watch for new logical-qubit benchmarks.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Quantinuum",
+      "IBM",
+      "Olivia Lanes"
+     ],
+     "evidence": [
+      {
+       "item_id": "63a2cec93ac56b56",
+       "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Distcert tool certifies upper and lower distance bounds for quantum CSS codes",
+     "summary": "Preprint presents a fast tool computing certified bounds on the distance of CSS codes, including large qLDPC codes where only heuristic upper bounds are usually reported. Single source (preprint).",
+     "what": "Replaces trust-the-program distance claims with certificates.",
+     "why": "Makes qLDPC code comparisons verifiable.",
+     "next": "Watch for adoption in code papers.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Distcert"
+     ],
+     "evidence": [
+      {
+       "item_id": "9d490c7e48d1b71a",
+       "url": "https://arxiv.org/abs/2612.45820",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Color-code lattice-surgery compilation gains from flexible auxiliary qubit placement",
+     "summary": "Preprint extends lattice-surgery compilation, so far surface-code focused, to color codes. Single source (preprint).",
+     "what": "Uses flexible auxiliary placement to compile logical operations on color codes.",
+     "why": "Color codes may offer advantages over surface codes in this setting.",
+     "next": "Watch for resource estimates.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "color code"
+     ],
+     "evidence": [
+      {
+       "item_id": "34102c7c0a088804",
+       "url": "https://arxiv.org/abs/2612.45424",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Bell twirling shown to irreversibly cut distillable entanglement in bosonic channels",
+     "summary": "Preprint builds a four-level Fock device where immediate twirling strictly reduces distillable entanglement on every non-entanglement-breaking thermal-loss, amplifier and additive Gaussian channel. Single source (preprint).",
+     "what": "Shows Bell diagonalization, though it keeps all Bell probabilities, can lose entanglement.",
+     "why": "Constrains how repeaters can process entangled states.",
+     "next": "Watch for follow-up on capacity bounds.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "bosonic channels"
+     ],
+     "evidence": [
+      {
+       "item_id": "39eb23ae0c9b3f20",
+       "url": "https://arxiv.org/abs/2612.45798",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": "quantum-computing.research"
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Entanglement witnesses proposed for GKP states, separating bound and unbound entanglement",
+     "summary": "Preprint extends Gaussian entanglement detection to GKP states with higher-moment witnesses never triggered by Gaussian entanglement. Single source (preprint).",
+     "what": "Framework of state-optimizable witnesses from characteristic-function uncertainty relations.",
+     "why": "GKP states are a leading bosonic error-correction encoding.",
+     "next": "Watch for experimental use.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "GKP states"
+     ],
+     "evidence": [
+      {
+       "item_id": "2ea5c290e96c4652",
+       "url": "https://arxiv.org/abs/2612.45406",
+       "source": "arXiv quant-ph"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Quantinuum and other logical-qubit benchmarks following the Helios error-rate figures",
+  "Follow-up on the crypto-and-quantum thread after AI-lab cryptography disputes"
+ ]
+}

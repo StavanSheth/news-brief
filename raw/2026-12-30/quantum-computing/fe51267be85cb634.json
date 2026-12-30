@@ -1,0 +1,26 @@
+{
+ "id": "fe51267be85cb634",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.45463",
+ "title": "Adapting Quantum Codes to New Errors",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-30T05:00:00+00:00",
+ "fetched_at": "2026-12-30T05:33:49+00:00",
+ "summary": "arXiv:2612.45463v1 Announce Type: new Abstract: Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound. In practice, however, only a few specific multi-qubit errors may occur frequently enough to warrant correction, and new ones may become important as a device is characterized and improved. We present an algorithm that adapts an existing quantum error correcting code to correct additional, possibly non-Pauli, errors while seeking to minimize the number of added physical qubits. We use machine learning to rank several specialized code construction procedures, with direct minimization of the Knill-Laflamme loss as a fallback. On a benchmark of 110 problems involving up to 32 physical qubits, our algorithm solves an average of 96.7 problems within five minutes per problem, compared with 80.0 for the strongest of three competing approaches.",
+ "text": "Quantum Physics\n  [Submitted on 28 Dec 2026]\nTitle:Adapting Quantum Codes to New Errors\nView PDF HTML (experimental)\n            Abstract:Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound. In practice, however, only a few specific multi-qubit errors may occur frequently enough to warrant correction, and new ones may become important as a device is characterized and improved. We present an algorithm that adapts an existing quantum error correcting code to correct additional, possibly non-Pauli, errors while seeking to minimize the number of added physical qubits. We use machine learning to rank several specialized code construction procedures, with direct minimization of the Knill-Laflamme loss as a fallback. On a benchmark of 110 problems involving up to 32 physical qubits, our algorithm solves an average of 96.7 problems within five minutes per problem, compared with 80.0 for the strongest of three competing approaches.\n    \nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "fc0ddb1cc3aee695",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.error-correction",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

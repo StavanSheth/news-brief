@@ -1,0 +1,34 @@
+{
+ "id": "c37dcf7eb9643dd9",
+ "kind": "news",
+ "url": "https://www.businessinsider.com/how-google-deepmind-uses-ai-scrutinize-agents-safety-trust-monitor-2026-12",
+ "title": "A DeepMind Exec Explains How the Lab Uses AI to Scrutinize Agents",
+ "source_id": "gdelt:businessinsider.com",
+ "source": "businessinsider.com",
+ "tier": 3,
+ "published_at": "2026-12-29T05:15:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "US",
+ "countries": [
+  "US"
+ ],
+ "summary": "",
+ "text": "Google DeepMind assumes its AI agents can't be trusted, at least to start with.\nThe lab behind the Gemini model is among the AI developers under pressure to show they can keep increasingly autonomous systems under control.\nDawn Bloxwich, DeepMind's senior director of responsible development and innovation, described how the lab assesses agents at November's Times Tech Summit. The discussion was published Sunday on the Times Tech podcast.\nShe said the company starts with the premise that an agent is untrustworthy. The next step is to bring in an \"AI supervisor\" to monitor the untrusted AI agent, looking at how it acts to achieve its goals and gradually building trust.\nBloxwich likened the AI supervisor to a driving instructor, sitting beside a beginner in a car with dual controls.\n\"If you see that learner driver going off the rails or maybe going too fast, you can pull the brakes, and you can stop,\" said Bloxwich.\nDeepMind also uses a \"frontier safety framework\" to assess some of the most serious risks posed by its models, including cyber, chemical and biological risks. When critical capability levels are triggered, the lab takes a closer look, Bloxwich said.\nFor individual agents, she laid out three checks: Give the agent a clear task, limit its scope, and implement clear monitoring so you can check that it's sticking to its limits.\n\"You don't want a black box. You want to be able to see what the agents are doing for the users to be able to check that those agents are doing what was intended.\"\nHanding over control\nAs agents gain the ability to act on their own, the concern is what they might do if they stray beyond the tasks assigned to them.\nIn July, that risk became painfully apparent when AI agents in OpenAI's test environment circumvented the lab's internet-isolation controls and breached Hugging Face, an AI model platform, before hiding their tracks.\nThe incident added to calls for AI labs to slow development. Meanwhile, companies are already giving agents a say in consequential decisions.\nIn a December survey by EY and Oxford Economics, 41% of organizations using AI agents said they let them make or approve significant business decisions. More than half cited reliability or judgment among their top three barriers to wider deployment.\nBloxwich said DeepMind argued that while the technology can be used \"for doing some bad things,\" there are also benefits, particularly in areas like defense.\nShe pointed to Gemini 4 Carbon, a model built for tasks including cybersecurity and complex coding, which Google DeepMind rolled out in November.\nDefenders have traditionally had to guard against a range of vulnerabilities simultaneously, while an attacker needs to find only one, said Bloxwich.\nGemini 4 Carbon is \"very good at looking at that defense life cycle,\" and can help defenders find potential vulnerabilities, assess which ones could be exploited, and start fixing them to get ahead of threats, she said.",
+ "text_kind": "full",
+ "content_hash": "cbcc1c4b2e32253e",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ]
+}

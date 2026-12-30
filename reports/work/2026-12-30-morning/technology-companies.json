@@ -1,0 +1,107 @@
+{
+ "domain": "technology-companies",
+ "micro_topics": [
+  {
+   "micro_topic": "technology-companies.product-launches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AWS and OpenAI launch Bedrock Managed Agents running Codex harness",
+     "summary": "AWS now offers Amazon Bedrock Managed Agents for OpenAI, which runs OpenAI's Codex harness as a managed agent loop on Bedrock under the customer's existing identity and permissions. Single source (PYMNTS quoting an AWS post).",
+     "what": "AWS runs the agent loop and Codex harness; customers choose what the agent does and which tools it can reach.",
+     "why": "Lets enterprises deploy OpenAI-based coding agents inside AWS without building agent infrastructure.",
+     "next": "Pricing, regions and uptake.",
+     "importance": 3,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "AWS",
+      "OpenAI",
+      "Amazon Bedrock",
+      "Codex"
+     ],
+     "evidence": [
+      {
+       "item_id": "404bfba0c33666f4",
+       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/",
+       "source": "pymnts.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.acquisitions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "PhysicsWallah board approves up to 65.85% stake in SmartSchool",
+     "summary": "PW's board approved buying up to 65.85% of Noida edtech SmartSchool Education in tranches to FY32; the first tranche is up to 25.85% for up to Rs 43.72 crore. Single source.",
+     "what": "Multi-tranche deal; remaining 40% in five annual tranches FY28-FY32 priced at 10-14x EV/PAT.",
+     "why": "Continues PW's acquisition spree in edtech.",
+     "next": "Completion of the first tranche.",
+     "importance": 2,
+     "event_type": "ACQUISITION",
+     "entities": [
+      "PhysicsWallah",
+      "SmartSchool Education"
+     ],
+     "evidence": [
+      {
+       "item_id": "64a009691634fef8",
+       "url": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/",
+       "source": "Inc42"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "technology-companies.corporate-ai-technology-strategy",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic switches off Claude Desktop 'Umber Finch' device-check test",
+     "summary": "Anthropic turned off Umber Finch, a fraud-prevention test in Claude Desktop that scanned data on some users' computers, and is deleting the data; it ran on under 10% of Free, Pro, Max and Ultra accounts, not team or enterprise. Anthropic says it did not read chats; researchers found 153 system queries and a 136-field report, which Anthropic has not confirmed.",
+     "what": "Independent researchers found the module quietly collecting device information; Anthropic disabled it and said it targeted account farms and resellers.",
+     "why": "Raises privacy and transparency questions for AI desktop apps; the scope of data sent to Anthropic remains undisclosed.",
+     "next": "Whether Anthropic publishes what was collected, account counts and retention.",
+     "importance": 4,
+     "event_type": "CORPORATE_CONTROVERSY",
+     "entities": [
+      "Anthropic",
+      "Claude Desktop",
+      "Umber Finch"
+     ],
+     "evidence": [
+      {
+       "item_id": "c2d57aacef19be93",
+       "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "web-635edb7620a3",
+       "url": "https://neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+       "source": "Neowin"
+      },
+      {
+       "item_id": "web-8cb210abf0cd",
+       "url": "https://cryptobriefing.com/anthropic-disables-claude-umber-finch-module/",
+       "source": "Crypto Briefing"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Anthropic disclosure on Umber Finch data and account counts"
+ ]
+}

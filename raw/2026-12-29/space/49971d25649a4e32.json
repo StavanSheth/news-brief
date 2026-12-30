@@ -1,0 +1,34 @@
+{
+ "id": "49971d25649a4e32",
+ "kind": "news",
+ "url": "https://econotimes.com/SpaceX-Fixed-Starlink-Terminal-Flaw-Before-Researchers-Revealed-Attack-1790315",
+ "title": "SpaceX Fixed Starlink Terminal Flaw Before Researchers Revealed Attack",
+ "source_id": "gdelt:econotimes.com",
+ "source": "econotimes.com",
+ "tier": 3,
+ "published_at": "2026-12-29T03:15:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "US",
+ "countries": [
+  "US"
+ ],
+ "summary": "",
+ "text": "SpaceX fixed a security flaw in its Starlink internet terminals after researchers showed that someone with access to a device’s local network could take extensive control of it.\nGeorg Felber and Johannes Berndorfer, researchers at the Vienna University of Technology who work as Gerfalk Research, privately reported the flaw to SpaceX in March. The company issued a fix the same day.\nThe pair presented their findings on Dec. 27 at the 40th Chaos Communication Congress in Hamburg. Starlink is SpaceX’s satellite internet network.\nThe attack required access to the network connected to a terminal, including through an Ethernet connection. The researchers obtained root access, which allows extensive changes to a device, without opening the terminal during the attack.\nTheir work included extracting firmware and exploiting memory management to run their own code on the terminal. Previous attacks on Starlink terminals required attackers to physically access the hardware.\nSpaceX also added protections across its systems to identify memory tampering and constrain the actions of a compromised process.",
+ "text_kind": "full",
+ "content_hash": "5ca53623557cb254",
+ "classification": [
+  {
+   "domain": "space",
+   "micro_topic": "space.satellites",
+   "score": 7,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "leaders-people",
+   "micro_topic": "leaders-people.researchers",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ]
+}

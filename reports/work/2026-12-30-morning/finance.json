@@ -1,0 +1,285 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.central-banks",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RBI schedules ₹1.5 lakh crore 14-day variable rate repo auction",
+     "summary": "RBI announced a 14-day VRR auction on 30 Dec for a notified ₹1,50,000 crore, reversing 13 Jan 2027, after reviewing liquidity conditions. Single source.",
+     "what": "RBI notified a 14-day Variable Rate Repo auction under LAF, window 09:30-10:00.",
+     "why": "Large notified size signals RBI is managing year-end liquidity tightness.",
+     "next": "Auction cut-off and bids; whether RBI repeats liquidity operations in January.",
+     "importance": 2,
+     "event_type": "CENTRAL_BANK_OPERATION",
+     "entities": [
+      "Reserve Bank of India"
+     ],
+     "evidence": [
+      {
+       "item_id": "5b9480c8de4f161f",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "S&P 500 forms 'death cross' as AI-curb talk revives tech doubts",
+     "summary": "S&P 500 fell 0.3% in thin trade as its 50-day average slipped below its 200-day; US curbs on AI model developers over cybersecurity risks revived doubts, and Kospi led Asia lower with a 1.4% drop. Single source.",
+     "what": "Wall Street slipped on prospective US curbs on AI model developers; Asian stocks fell, MSCI Asia Pacific -0.2%.",
+     "why": "A bearish technical signal on top of the AI-trade wobble raises the odds of a weak start to 2027 for tech.",
+     "next": "Fed minutes later on 30 Dec; any formal US action on AI model developers.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "S&P 500",
+      "Kospi",
+      "MSCI Asia Pacific"
+     ],
+     "evidence": [
+      {
+       "item_id": "7bf5b791fab06d50",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "ai-tech-selloff",
+      "title": "AI tech selloff",
+      "before": "29 Dec: rare-earth stocks surged as the US chip-curb bill became law unsigned",
+      "today": "S&P 500 death cross; AI-model curbs revive doubts",
+      "next": "Fed minutes, year-end flows"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Samsung heads for worst quarter since 2000 on AI doubts",
+     "summary": "Samsung shares are down 34% for the quarter and SK Hynix is set for its biggest quarterly loss since 2008, as weakening chip prices and AI sustainability worries hit memory makers. Single source (Bloomberg via Mint).",
+     "what": "Samsung fell over 2% and SK Hynix over 3% on the last Seoul trading day of 2026.",
+     "why": "Memory makers, the biggest AI-boom winners earlier in 2026, are now among the worst hit.",
+     "next": "TrendForce expects NAND contract prices to fall from Q1; Q4 earnings in January.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Samsung Electronics",
+      "SK Hynix"
+     ],
+     "evidence": [
+      {
+       "item_id": "5e621121ffaa8fb8",
+       "url": "https://www.livemint.com/market/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts-11798601418939.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "ai-tech-selloff",
+      "title": "AI tech selloff",
+      "before": "29 Dec: US AI-chip curbs became law unsigned",
+      "today": "Samsung and SK Hynix post worst quarterly slides in decades",
+      "next": "Chip-price data, January earnings"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Sensex jumps 400+ points as crude eases on US-Iran diplomacy hopes",
+     "summary": "Sensex rose over 400 points and Nifty traded above 25,350 on 30 Dec, led by autos and banks, as oil eased on hopes of a US-Iran breakthrough despite Hormuz shipping attacks. Nifty closed 25,274.85 on Tuesday. Single source.",
+     "what": "Indian shares rebounded after Tuesday's 0.46% fall.",
+     "why": "Nifty is on course for its first annual loss in 11 years, so the year-end close matters for sentiment.",
+     "next": "Final 2026 close on 31 Dec; Fed minutes; crude and Hormuz headlines.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Sensex",
+      "Nifty 50"
+     ],
+     "evidence": [
+      {
+       "item_id": "1bb252e7ae74695f",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "577e74df3d4bc334",
+       "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-30-december-from-marketsmith-india-11798553903114.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "nifty-annual-streak",
+      "title": "Nifty annual winning streak",
+      "before": "29 Dec: Nifty closed Monday at 25,390.65, down 2.9% in 2026",
+      "today": "Sensex up 400+ points, Nifty above 25,350",
+      "next": "Year-end close on 31 Dec"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "China stocks head for worst year since 2022 as MSCI China falls 22%",
+     "summary": "MSCI China is down 22.2% in 2026, its steepest annual drop since 2022's 23.6%, as a property slump and weak demand outweigh China's AI progress. Single source (CNBC).",
+     "what": "China's stocks missed the tech rally that lifted other markets.",
+     "why": "Shows a divergence between China's AI capability and shareholder returns.",
+     "next": "2027 outlook pieces; Beijing stimulus and US-China chip friction.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "MSCI China",
+      "China"
+     ],
+     "evidence": [
+      {
+       "item_id": "c39175bfd5e6c88a",
+       "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Dollar near 22-month high ahead of Fed minutes; euro on worst year since 2015",
+     "summary": "The dollar index held near 106.78, set for its biggest annual gain in over a decade; the euro at 1.0627 is down about 9.5% in 2026 and the yen sits near five-month lows, stoking intervention worries. Single source.",
+     "what": "Currency markets paused before the Fed's latest meeting minutes.",
+     "why": "Hawkish Fed expectations keep pressure on the yen, which risks Japanese intervention.",
+     "next": "Fed minutes on 30 Dec; any Tokyo intervention near 163 per dollar.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "US dollar",
+      "Euro",
+      "Japanese yen",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "43355b29d4b73ccd",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "global-central-bank-hikes",
+      "title": "Global central-bank hikes",
+      "before": "29 Dec: dollar near 21-month high; yen at 162.6",
+      "today": "Dollar at 22-month high; euro down 9.5% on year",
+      "next": "Fed minutes, yen intervention watch"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gold steady near $3,542 before Fed minutes, heading for worst year since 2013",
+     "summary": "Spot gold was $3,541.93 after a 1%+ drop; it is down over 17% in 2026 and 36% below January's $5,594.82 record, with a fourth straight monthly decline. Reuters via ET and Mint.",
+     "what": "Bullion steadied in early Asia awaiting Fed minutes.",
+     "why": "Fed hike expectations and a strong dollar are driving the biggest gold slump since 2013.",
+     "next": "Fed minutes on 30 Dec; year-end close.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Gold",
+      "Federal Reserve"
+     ],
+     "evidence": [
+      {
+       "item_id": "65de8748ea74562f",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed hike path",
+      "before": "29 Dec: gold steadied near $3,601",
+      "today": "Gold slides to about $3,542",
+      "next": "Fed minutes"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Standard Chartered restores digital banking after 28 Dec outage, says not cyber",
+     "summary": "StanChart restored online banking across channels after 28 Dec disruptions in Singapore, Hong Kong and Malaysia, saying the cause was not cyber-related; an earlier December suspension lasted about 45 hours.",
+     "what": "Outage hit three markets; bank cited a non-cyber cause.",
+     "why": "Second disruption this month at the lender amid a run of Indian bank cyber incidents.",
+     "next": "Root-cause disclosure and any regulator queries.",
+     "importance": 3,
+     "event_type": "OPERATIONAL_INCIDENT",
+     "entities": [
+      "Standard Chartered"
+     ],
+     "evidence": [
+      {
+       "item_id": "0da05c26c9bf3069",
+       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/29/stanchart-restores-digital-banking-says-wasnt-cyber-issue",
+       "source": "thestar.com.my"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI amends digital banking channels directions for banks",
+     "summary": "RBI issued 2026 amendment directions updating Chapter III para 8 of its consolidated Digital Banking Channels Authorisation Directions, 2025, for commercial banks and small finance banks.",
+     "what": "Technology-guideline update to digital-channel authorisation rules.",
+     "why": "Follows a string of cyber incidents at Indian banks.",
+     "next": "Compliance deadlines in the full text.",
+     "importance": 2,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "Reserve Bank of India"
+     ],
+     "evidence": [
+      {
+       "item_id": "86e6c048953195a8",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+       "source": "RBI press releases"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.credit",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Fed minutes release on 30 Dec",
+  "Nifty/Sensex final 2026 close on 31 Dec",
+  "Yes Bank board meeting on 30 Dec on equity raise (earlier reported)"
+ ]
+}

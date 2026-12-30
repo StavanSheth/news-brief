@@ -1,0 +1,34 @@
+{
+ "id": "a6418366109ae859",
+ "kind": "news",
+ "url": "https://www.el-balad.com/17080727",
+ "title": "Spacex Starlink Exploit : local network access exposed full control",
+ "source_id": "gdelt:el-balad.com",
+ "source": "el-balad.com",
+ "tier": 3,
+ "published_at": "2026-12-29T04:15:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "EG",
+ "countries": [
+  "EG"
+ ],
+ "summary": "",
+ "text": "Georg Felber and Johannes Berndorfer disclosed a SpaceX Starlink exploit at the Chaos Communication Congress in Hamburg that gave them full control of the Starlink User Terminal through only local network access. They said the attack did not require physical access to the dish.\nFelber said, “We had found a serious security flaw, one that gave us full control over the Starlink terminal”. The students said they first acquired and analyzed the firmware, then found a remote code execution vulnerability and built new exploitation techniques for musl's mallocng allocator.\nSpaceX and the User Terminal\nThe Starlink User Terminal sits at the entry point to the satellite constellation and acts as the security boundary for deeper analysis of internal services. SpaceX uses mTLS with hardware-backed client credentials to keep unauthorized devices from connecting, so a network-only compromise of the terminal is a sharper problem than a simple hardware break-in.\nThe students said they dumped the firmware directly from the eMMC storage and built an environment to analyze and emulate it. They also said they reached remote code execution and then escaped the application sandbox through kernel exploitation.\nJohannes Berndorfer on March\nJohannes Berndorfer said, “They fixed it the very same day”. He also said, “That’s not normal. Colleagues of ours have reported flaws to other companies, and those flaws stayed open for months.”\nAccording to TU Wien, SpaceX fixed the flaw in March on the day the students reported it, and firmware version 2026.02.25 dated 1 March already contained the fix. That means the device software had already changed before the public presentation, so the disclosure now tells users how far the compromise could go, not whether the weakness still exists in the same form.\nLennert Wouters and August\nThe students said they tested the hack on three devices with two generations of Starlink chips. They said SpaceX invited them to Redmond in August to show its engineers what they had found, and SpaceX gave them hardware for more research after the visit.\nThe result differs from earlier Starlink work by Lennert Wouters at KU Leuven, which bypassed Secure Boot through voltage glitching and required invasive physical access to the User Terminal. This case went further because the students said it was the first remote full-chain exploit against the Starlink User Terminal that needed only local network access and no physical access to the target.\nSpaceX paid the students $100,000, according to a post by Gerfalk. For users, the practical lesson is narrow but important: the attack path was network-based, the company says it has already put in fixes, and the public record now centers on how the local-network boundary was crossed rather than on any broad rollout details.",
+ "text_kind": "full",
+ "content_hash": "ff909a6c095791bd",
+ "classification": [
+  {
+   "domain": "space",
+   "micro_topic": "space.satellites",
+   "score": 8,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.exploits",
+   "score": 7,
+   "confidence": "HIGH"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "dc5744deb8ff7a3c",
+ "kind": "news",
+ "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/why-98-of-nvidia-chips-booked-in-singapore-never-land-in-there-and-what-data-centres-there-do-instead",
+ "title": "Why 98 % of Nvidia chips booked in Singapore never land in there , and what data centres there do instead",
+ "source_id": "gdelt:thestar.com.my",
+ "source": "thestar.com.my",
+ "tier": 3,
+ "published_at": "2026-12-29T04:00:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "MY",
+ "countries": [
+  "SG",
+  "US",
+  "MY"
+ ],
+ "summary": "",
+ "text": "SINGAPORE: Despite its status as a data centre hub in Asia, Singapore is not a major destination for the vast quantities of advanced chips shipped to train large language artificial intelligence models.\nOn Dec 21, Senior Minister K. Shanmugam said 98 per cent of American firm Nvidia’s chips booked in Singapore went directly to customers in the United States and never made it to Singapore – despite claims that they were diverted to China from Singapore to evade US export restrictions.\nHe noted that Singapore is not a location where large data centres are being built, pointing to their heavy power and water demands, carbon emissions and the high cost of running large-scale facilities specifically for AI training. These activities typically take place in other countries, including regional neighbours.\nHere's what the 70 data centres in Singapore do.\nQ: Why is Singapore a data centre hub?\nAs a financial, manufacturing and logistics hub, Singapore hosts servers for many latency-sensitive business operations – such as financial transactions, automated cargo handling at ports and factory-floor robots – where data must be processed quickly with minimal delay.\nKeeping data centres close to these activities helps reduce data transmission delays, supporting everyday tasks from mobile banking transfers to video streaming to AI chatbot queries.\nSingapore’s extensive network of submarine cables, alongside a high concentration of cloud providers and telcos, also makes it well-placed to serve businesses across the region.\nThese strengths position Singapore as an attractive hub for AI inference, where a trained AI model applies what it has learnt to new inputs, such as when a chatbot drafts an e-mail, plans a holiday itinerary or generates photos.\nMany data centre operators see AI inference as the next phase of growth here.\nQ: What kind of data centres reside in Singapore?\nSingapore’s data centres serve customers ranging from banks to AI firms, and can be broadly classified into three overlapping types:\n– Colocation, where firms rent space and infrastructure from operators like Keppel, Equinix and ST Telemedia Global Data Centres (STT GDC);\n– Cloud, run by providers such as Amazon Web Services, Microsoft and Google to offer data storage, computing power and AI tools online.\n– Enterprise, built to support an organisation’s internal operations.\nColocation data centres account for the bulk (61.5 per cent) of Singapore’s data centre capacity as at the end of 2025, according to Mapletree Industrial Trust, citing research firm DC Byte.\nHowever, major cloud players, or hyperscalers, often run their own facilities while also renting colocation space.\nQ: How big are Singapore’s data centres?\nData centre size is measured in megawatts (MW), reflecting the electrical power available for computing equipment.\nAs at October 2026, Singapore had more than 70 data centres with a combined capacity exceeding 1.6 gigawatts, including 200MW provisionally awarded in August to Digital Realty, Equinix, Keppel and STT GDC.\nBecause many operators do not disclose their figures, it is difficult to rank the largest facilities.\nThese are the major publicly known capacities:\nMeta’s 150MW site in Tanjong Kling;\nAirTrunk’s two Loyang developments (more than 78MW and 70MW each);\nSingtel unit Nxera’s combined 120MW across three sites;\nSTT GDC’s more than 110MW across six sites;\nDigital Realty’s 84MW across three facilities.\nQ: How do Singapore’s data centres compare with those used for AI training?\nA single AI training campus in the US – part of OpenAI’s Stargate project in Abilene, Texas – has more than 800MW of capacity, roughly half that of Singapore’s more than 70 data centres combined.\nCompleted in December, it has trained OpenAI’s GPT-5.5 and GPT-6 Astra models.\nSeparately, Meta is building its Prometheus AI cluster in Ohio, which will have at least 1,000MW of capacity when completed. Its first phase, completed in October, has already been used to train two of its most advanced AI models, Muse Wonder and Muse Wonder Full.\nQ: Which data centres in Singapore have advanced Nvidia chips?\nIt is difficult to establish which data centres here house advanced Nvidia chips as colocation operators do not typically buy the chips themselves. Instead, procurement is handled by customers, many of whom do not disclose details of their computing infrastructure.\nHowever, some organisations have confirmed using high-end Nvidia chips for research and public safety.\nThe National Supercomputing Centre Singapore, for one, runs the Aspire 2A+ supercomputer, equipped with 320 Nvidia H100 chips for work such as large language models and advanced materials research.\nThe Home Team Science and Technology Agency in September said it has deployed Nvidia’s GB300 chips to train multimodal AI models and robotics that could eventually assist officers in dangerous tasks like firefighting and handling hazardous materials. - The Straits Times/ANN",
+ "text_kind": "full",
+ "content_hash": "331e7a3abc12fc12",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.gpus",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.training",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "domain": "energy",
+ "micro_topics": [
+  {
+   "micro_topic": "energy.oil",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Brent slips to about $88.6 as US crude stocks jump 8.5m barrels",
+     "summary": "Brent fell about 0.8% to $88.62 and WTI to $78.46 after API data showed US crude inventories up 8.5 million barrels, with markets shrugging off fresh Houthi strikes on Saudi energy sites and ship attacks near Hormuz. EIA data is due Wednesday.",
+     "what": "Oil fell in early Wednesday trade on the API stockpile build, ignoring Houthi strikes in Saudi Arabia and the US attack on Cuba; Axios reports Trump is weighing resuming major combat against Iran within weeks.",
+     "why": "The market is pricing physical flows through Hormuz, which remain robust, over attack headlines; Brent is still set for its biggest annual gain since 2021.",
+     "next": "EIA weekly storage report Wednesday; Brent February contract expires Thursday; any US decision on renewed Iran strikes.",
+     "importance": 4,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Brent",
+      "WTI",
+      "Houthis",
+      "Donald Trump",
+      "Strait of Hormuz"
+     ],
+     "evidence": [
+      {
+       "item_id": "db2f70e60060010c",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "e51fa3963bcc2b8f",
+       "url": "https://www.livemint.com/market/oil-declines-as-stockpile-surge-helps-counter-mideast-tensions-11798601419309.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "02743a468d402c1f",
+       "url": "https://www.livemint.com/market/oil-dips-below-90-in-quiet-holiday-trading-with-focus-on-hormuz-11798579331271.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "cf01bfd4d61f4998",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "29 Dec: Brent near $91 as tankers hit in Hormuz and Trump claimed 'total control'",
+      "today": "Brent slips to about $88.6 on a US stock build despite Houthi strikes on Saudi sites",
+      "next": "EIA data, Brent expiry Thursday, possible resumed US combat operations"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Iraq sends second crude cargo via Syria to bypass Hormuz",
+     "summary": "The Aframax Minerva Pelagia loaded Basrah Heavy at Tartous in mid-December, trucked in from Iraq, per Kpler and Signal Ocean data cited by Bloomberg. Single source.",
+     "what": "Iraq exported a second cargo of crude through Syria's Tartous port using an overland route.",
+     "why": "Regular vessel attacks in the Gulf threaten a recovery in Iraqi shipments; the route is tiny (about 700,000 barrels) but shows buyers and sellers testing alternatives.",
+     "next": "Whether the tanker's destination is resolved and whether Iraq scales the trucking route.",
+     "importance": 3,
+     "event_type": "TRADE_FLOW",
+     "entities": [
+      "Iraq",
+      "Syria",
+      "Tartous",
+      "Kpler"
+     ],
+     "evidence": [
+      {
+       "item_id": "100af73b6a3d838b",
+       "url": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/",
+       "source": "gCaptain"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "28 Dec: Iraq's SOMO shifts Hormuz shipping risk to buyers",
+      "today": "Iraq tests a second Syria-routed cargo",
+      "next": "Route scale-up"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "India drafts mandatory SAF blending: 1% in 2027 rising to 5% by 2030",
+     "summary": "A draft framework would require refiners and international flights to and from India to use domestically made sustainable aviation fuel, 1% in 2027, 2% in 2028, 3% in 2029 and 5% in 2030. Comments are open to 12 January 2027. Single source.",
+     "what": "The Union government circulated draft SAF blending targets to industry.",
+     "why": "Creates a captive domestic demand for SAF producers and an added compliance cost for refiners and airlines.",
+     "next": "Stakeholder comments close 12 Jan 2027.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "India",
+      "SAF"
+     ],
+     "evidence": [
+      {
+       "item_id": "c72c8c9a6f6d83db",
+       "url": "https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Saudi Arabia expects up to six more months of Houthi war",
+     "summary": "OilPrice analysis says Saudi officials briefed Western counterparts in November to expect up to six more months of fighting, with the Houthis holding Yemen's Red Sea coast and threatening Saudi oil exports. Analysis; single source.",
+     "what": "Riyadh is preparing for the Yemen war to run well into 2027 and needs its allies to regain ground before negotiating.",
+     "why": "A prolonged Houthi threat keeps Saudi export routes and energy facilities at risk.",
+     "next": "Further Houthi strikes on Saudi energy sites and any truce talks.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Saudi Arabia",
+      "Houthis",
+      "Yemen"
+     ],
+     "evidence": [
+      {
+       "item_id": "36d7d237a1458dac",
+       "url": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.gas",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Northern Territory unveils $1.1bn power plan built on solar, batteries and Beetaloo gas",
+     "summary": "The Securing Territory Power 2026-36 plan aims to modernise the NT's isolated grids; the government scrapped its 50% renewables target for 2030 but says solar and battery economics could still push renewables past 60%.",
+     "what": "NT government published a ten-year, A$1.1 billion power plan mixing solar, storage and gas from the Beetaloo Basin.",
+     "why": "A cost-first approach to isolated grids, contrasting with southern states' coal exit debates.",
+     "next": "Gas supply decisions tied to Beetaloo development.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Northern Territory",
+      "Beetaloo"
+     ],
+     "evidence": [
+      {
+       "item_id": "52432cc2146a8ca6",
+       "url": "https://www.smh.com.au/business/companies/nt-taps-sunshine-and-gas-in-1-1-billion-beetaloo-power-play-20261229-p61p64.html",
+       "source": "smh.com.au"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nigeria urged to prioritise gas distribution networks",
+     "summary": "An allAfrica commentary argues Nigeria's large gas reserves still do not reach most businesses and households because of weak distribution. Opinion; single source.",
+     "what": "Commentary calls for distribution infrastructure to unlock domestic gas use.",
+     "why": "Gas access affects manufacturing costs and cooking-fuel affordability.",
+     "next": "Policy moves on distribution networks.",
+     "importance": 1,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Nigeria"
+     ],
+     "evidence": [
+      {
+       "item_id": "060896b519813453",
+       "url": "https://allafrica.com/stories/202612290014.html",
+       "source": "allafrica.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.renewables",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US rooftop solar ends its worst year this decade",
+     "summary": "Tariffs, higher interest rates and the phase-out of tax credits made 2026 the weakest year of the decade for new capacity; installers expect a better 2027 as electricity prices rise. Single source.",
+     "what": "Installers look back on a tough year for rooftop solar.",
+     "why": "Shows policy and tariff drag on residential solar demand.",
+     "next": "2027 demand as power prices rise.",
+     "importance": 2,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "US rooftop solar"
+     ],
+     "evidence": [
+      {
+       "item_id": "058c3fe210b76d69",
+       "url": "https://www.nationofchange.org/2026/12/17/closing-the-book-on-a-tough-year-for-rooftop-solar/",
+       "source": "nationofchange.org"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.nuclear",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Nuclear startups keep enlarging their 'small' modular reactors",
+     "summary": "TechCrunch says physics favours larger reactors and cites Oklo's Aurora growing from 1.5 MW at its 2019 announcement. Single source.",
+     "what": "Many SMR designs have grown in size over time.",
+     "why": "Challenges the assumption that small factory-built reactors alone fix nuclear economics.",
+     "next": "Whether designs stop growing as projects reach licensing.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Oklo"
+     ],
+     "evidence": [
+      {
+       "item_id": "69d3ac50a28095ea",
+       "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.batteries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Janus Electric tells customers to ground EV trucks after Sydney charger fire",
+     "summary": "A 'thermal event' at a Moorebank charging station was linked to a Janus Electric battery pack; the ASX-listed diesel-to-electric converter urged customers to stop operating or charging trucks while an independent investigator reviews it.",
+     "what": "Charging-station fire in Sydney traced to a Janus battery pack.",
+     "why": "Battery safety risk for a company that recently won taxpayer funding.",
+     "next": "Independent investigation findings.",
+     "importance": 3,
+     "event_type": "INCIDENT",
+     "entities": [
+      "Janus Electric"
+     ],
+     "evidence": [
+      {
+       "item_id": "e50b97a46e813384",
+       "url": "https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "PHMSA finalises hazmat rule update affecting battery shipments",
+     "summary": "The 56-page final rule aligns US hazmat regulations with international standards, takes effect 27 January with general compliance by 28 December 2027, and affects trucking of batteries and chemicals.",
+     "what": "DOT's PHMSA published the final rule Monday.",
+     "why": "Changes classification and packaging requirements for battery freight.",
+     "next": "Effective 27 Jan 2027; compliance by 28 Dec 2027.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "PHMSA",
+      "US DOT"
+     ],
+     "evidence": [
+      {
+       "item_id": "ff381dcf2ae85e77",
+       "url": "https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules",
+       "source": "FreightWaves"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "300 autonomous battery-swap haul trucks now run at China's Yimin coal mine",
+     "summary": "A 100-truck delivery on 1 December took the Inner Mongolia fleet to 300 driverless XCMG electric trucks with battery swaps under six minutes. Single source.",
+     "what": "Yimin open-pit mine reached a 300-unit autonomous electric fleet.",
+     "why": "Large-scale proof of driverless electric mining logistics in -40C conditions.",
+     "next": "Further fleet deployments.",
+     "importance": 2,
+     "event_type": "INFRASTRUCTURE",
+     "entities": [
+      "XCMG",
+      "China Huaneng",
+      "Huawei"
+     ],
+     "evidence": [
+      {
+       "item_id": "2bd0ef055e796e53",
+       "url": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
+       "source": "Electrek"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.energy-markets",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Sensex and Nifty close lower on crude; rupee settles at 93.60",
+     "summary": "Sensex fell 337 points to 82,182 and Nifty 116 to 25,275 on rising crude and US yields; the rupee settled at 93.60 after a six-week low of 93.58 on Monday. Indian shares were seen opening higher on Wednesday as crude eased.",
+     "what": "Indian equities and the rupee tracked oil and US yields.",
+     "why": "Oil-import dependence keeps India's currency and bonds sensitive to Hormuz headlines.",
+     "next": "Wednesday open with Brent near $88.7.",
+     "importance": 2,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Sensex",
+      "Nifty",
+      "Rupee",
+      "Brent"
+     ],
+     "evidence": [
+      {
+       "item_id": "577e74df3d4bc334",
+       "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-30-december-from-marketsmith-india-11798553903114.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "7c1866f9b4e2d0a4",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "fb234ee6d00cd1a1",
+       "url": "https://www.livemint.com/market/indian-shares-seen-opening-higher-on-easing-crude-11798598759295.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "hormuz-tanker-fires-oil-price",
+      "title": "Hormuz tensions and oil prices",
+      "before": "29 Dec: Rupee at 93.63 and bonds soft as crude stays above $90",
+      "today": "Rupee settles at 93.60; Nifty down 0.46%",
+      "next": "Crude direction"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "energy.energy-companies",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [
+  {
+   "text": "India SAF blending draft: stakeholder comments open until 12 Jan 2027",
+   "evidence": [
+    {
+     "item_id": "c72c8c9a6f6d83db",
+     "url": "https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece",
+     "source": "The Hindu National"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  "EIA weekly crude inventory report, 30 Dec",
+  "Brent February contract expiry, 31 Dec",
+  "EU ban on Russian LNG from 1 Jan 2027"
+ ]
+}

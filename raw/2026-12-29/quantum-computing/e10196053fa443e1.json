@@ -1,0 +1,34 @@
+{
+ "id": "e10196053fa443e1",
+ "kind": "news",
+ "url": "https://www.techradar.com/pro/ai-is-now-helping-spot-fraud-created-by-ai-including-research-from-the-lab-of-a-nobel-prize-winner",
+ "title": "AI is now helping spot fraud created by AI including research from the lab of a Nobel Prize winner",
+ "source_id": "gdelt:techradar.com",
+ "source": "techradar.com",
+ "tier": 3,
+ "published_at": "2026-12-29T03:00:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "GB",
+ "countries": [
+  "GB"
+ ],
+ "summary": "",
+ "text": "AI is now helping spot fraud created by AI — including research from the lab of a Nobel Prize winner\nOne-person startup flags 500 published studies\n- Blacklight Science scanned over a million papers and flagged 500 with apparently computer-generated data\n- It includes a 2026 Nature paper from Nobel laureate David Baker's lab, which has apologized and remeasured\n- Baker's team then ran its own AI review of 200+ papers and found potential concerns in three more\nA Nobel Prize-winning chemist has unleashed AI agents on his lab's back catalog after a one-person startup found computer-generated numbers where real measurements should have been.\nDavid Baker, who shared the 2024 Nobel Prize in Chemistry, said that an AI-based review of 200+ papers had raised potential concerns about four. \"As senior author, I take full responsibility for these inaccuracies,\" he wrote, even as one was already among 500 studies Blacklight Science flagged.\nFor context, no one has shown that a chatbot invented the numbers, and Blacklight isn't accusing anyone of misconduct; founder Derik Kauffman said, \"It's difficult to determine intent.\"\nCaught by the number 42?\nRandom number tools start from a \"seed,\" and the same seed always gives the same sequence. Many coders use 42, and Kauffman searched a million papers for those telltale strings. \"In theory, someone could have done this years ago,\" he said, TechSpot reported.\nMost of the work was conventional code, with Anthropic's Claude weeding out false positives. Dan Elton of the Metascience Observatory ran a similar search on a single RTX 5090. His list now stands at 417 papers, only 45 of them reviewed by a human. Nature put the combined mid-December total at 740 studies, less than 0.01% of those searched.\nIn Baker's Nature paper on protein cages, 441 of 450 particle sizes matched NumPy running on seed 42. He apologized, and his lab remeasured the particles by hand. How the values got in is unexplained, and he hasn't said whether any conclusions are affected.\nBlacklight says the proportion of papers with this kind of data doubled in a year, and that AI tools are the likely reason. Our count of its table found 360 of the 500 papers were published in 2025 or 2026, but 57 date from 2022 or earlier, before chatbots were in wide use.\nSign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed!\nElton speculated to Science that an eager-to-please model might be inventing data. That is unproven, though AI models have been caught deceiving users, and GPTZero found only five of 45 citations in a KPMG report were accurate. It also listed 31 suspect sources in documents linked to Accenture, which denied AI was to blame.\nBlacklight has added notes to eight papers so far. Most cite placeholders, simulations, or plotting quirks, and none blames a chatbot. At least one paper on Elton's list is being retracted, though.\nThe findings face questions too\nTwo of those notes correct Blacklight's own mistakes. Alexander Tsankov, whose paper was listed over what he says was an illustrative graph, called it \"irresponsible clickbait science.\" Harvard Medical School's Jed Hubbs told The Scientist: \"I don't like to think of it as they're finding fraud.\" AI researcher Andreas Maier's own search, also not peer-reviewed, found nothing beyond chance in 179 of 476 papers.\nSTAT reports that critics of mainstream science have seized on the findings. Integrity specialist Sholto David thinks the work was careful, but is \"a little bit nervous about ringing the bell of the A.I. apocalypse.\"\nSpringer Nature says it is developing data-checking tools, and Elton told C&EN that such screening is \"actually not that hard to implement.\" But anyone who skips the fixed seed is practically untraceable. \"I do wonder if we'll get into a kind of arms race,\" Stuart Buck of the Good Science Project told Science.\nBusinesses are already in one: 71% of UK firms increased their use of AI for fraud detection in the past year, while Zurich found generative AI behind fabricated evidence in around one in five fake claims. For science, the next test is Baker's promised report, which may show whether AI was the culprit, or only the one that caught it repeatedly.\nFollow TechRadar on Google News and add us as a preferred source to get our expert news, reviews, and opinion in your feeds.\nRahim Amir is a UAE-based tech writer who enjoys building PCs as much as he enjoys writing about them. He has been professionally writing about PC hardware since 2023, focusing on buyer’s guides, hardware reviews, and sponsored content and features related to tech.\nHaving built hundreds of gaming PCs and being an avid gamer in his spare time, Rahim tends to have stronger opinions about hardware than most. This is particularly on display when he gets his way with powerful, but minimalistic RGB builds even as Small Form Factor (SFF) PCs come a close second.\nYou must confirm your public display name before commenting\nPlease logout and then login again, you will then be prompted to enter your display name.",
+ "text_kind": "full",
+ "content_hash": "a3fa961ee105cb07",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "startups-venture-capital",
+   "micro_topic": "startups-venture-capital.seed-series-rounds",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ]
+}

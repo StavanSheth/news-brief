@@ -1,0 +1,28 @@
+{
+ "id": "5c04dd69f671ab41",
+ "kind": "news",
+ "url": "https://github.com/swipt-automation/Swipterm",
+ "title": "GitHub - swipt - automation / Swipterm : A container environment and Ghostty - based terminal for iOS .",
+ "source_id": "gdelt:github.com",
+ "source": "github.com",
+ "tier": 3,
+ "published_at": "2026-12-29T04:30:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "US",
+ "countries": [
+  "US"
+ ],
+ "summary": "",
+ "text": "A container environment and Ghostty-based terminal for iOS.\n- Any distribution, any Linux kernel: Boots unmodified ARM64 Linux kernels from built-in distros, container images or your own rootfs.\n- macOS containers: Runs macOS programs natively on jailbroken devices, including Homebrew and Xcode.\n- Fast out of the box: Powered by a custom ARM64 emulator in SwiptermKit that stays fast even without JIT.\n- Optional automatic JIT: Sideloaded builds can enable native ARM64 JIT through SwipDebug.\n- Native Ghostty terminal: Built on libghostty with native iOS host integration.\n- Host access: Mounts host directories and attaches USB devices over USB/IP.\nSwipterm and LocalDevVPN were removed from the App Store at the same time. I'll try to get Swipterm reinstated, but the odds are slim. If you can help, please contact me.\nDownload Swipterm on the App Store.\nJoin the Swipterm public beta on TestFlight.\nAltStore source:\nhttps://packages.swipt.io/altstore.json\nOr download Swipterm.ipa.\nOn iOS 17 or later, you can skip SwipDebug during setup and enable JIT later in Settings → Engine.\nTrollApps source:\nhttps://packages.swipt.io/trollapps.json\nAPT repository (rootless and roothide):\nhttps://packages.swipt.io/\nNightly builds are available from the Nightly release.\nAltStore source:\nhttps://packages.swipt.io/nightly/altstore.json\nTrollApps source:\nhttps://packages.swipt.io/nightly/trollapps.json\nAPT repository:\nhttps://packages.swipt.io/nightly/\niPhone 15 Pro, with GCC on Linux and Clang on macOS.\nCopyright (C) 2026 by nekohasekai <i@sekai.icu>\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at your option) any later version.\nThis program is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\nGNU General Public License for more details.\nYou should have received a copy of the GNU General Public License\nalong with this program. If not, see <http://www.gnu.org/licenses/>.\nIn addition, no derivative work may use the name or imply association\nwith this application without prior consent.",
+ "text_kind": "full",
+ "content_hash": "17a0da75f1046e62",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ]
+}

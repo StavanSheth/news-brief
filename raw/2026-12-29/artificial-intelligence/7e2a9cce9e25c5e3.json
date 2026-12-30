@@ -1,0 +1,34 @@
+{
+ "id": "7e2a9cce9e25c5e3",
+ "kind": "news",
+ "url": "https://digg.com/ai/fqo7uwn5",
+ "title": "AshRust says he uninstalled Anthropic software over what he calls a  spyware experiment  · Digg",
+ "source_id": "gdelt:digg.com",
+ "source": "digg.com",
+ "tier": 3,
+ "published_at": "2026-12-29T03:00:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "US",
+ "countries": [
+  "US"
+ ],
+ "summary": "",
+ "text": "The developer behind LiteLoaderCC, an unofficial Claude Desktop plugin framework, says one offline Windows test generated a 136-field report after 153 system queries. That’s a lot of device detail. It is not, by itself, proof that Anthropic received all of it. Source\nThe allegations drew a blunt December 27 reaction from beffjezos: “Get Claude out of your systems. ASAP.” The quote-post amplified another account’s fingerprinting warning. SourceSource\nWhat the project claims—and what it doesn’t establish\nThe project’s README places the test on Windows Claude Desktop version 20.3155.1. It separately says one packet capture showed 26 server-specified checks. Checks, system queries and report fields are different measurements, not interchangeable counts of confirmed uploads. Source\nThe developer alleges reporting of keyboard and mouse activity counts over five seconds, proxy indicators, timezone, locale, country code and up to four preferred system languages. Source\nThe developer also says a service listening on local port 7890 produces a “Clash” marker, while noting that they use NekoBox on that same port. A port number is not an app’s name badge. Source\nThe project explicitly says its Anti Check panel displays local values, not records of what the server received. Source\nThe underlying raw test output and network capture were not supplied for this report. The available sources also do not establish how frequently checks run, which users are affected, how long data is retained or how it is used. They contain no Anthropic response explaining the allegations.\nThe unofficial plugin has its own fine print\nAccording to the project, its installer modifies local application files. The Windows version is unsigned; the macOS version uses ad hoc signing and lacks Apple notarization. Plugins have main-process privileges. Source\nThe same notice warns that modifying reported data may violate terms of service, and the project does not promise protection against account bans. Source",
+ "text_kind": "full",
+ "content_hash": "374f62b837538072",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 3,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.malware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ]
+}

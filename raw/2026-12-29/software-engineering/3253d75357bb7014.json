@@ -1,0 +1,26 @@
+{
+ "id": "3253d75357bb7014",
+ "kind": "news",
+ "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+ "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+ "source_id": "aws-news",
+ "source": "AWS What's New",
+ "tier": 1,
+ "published_at": "2026-12-29T17:00:13+00:00",
+ "fetched_at": "2026-12-30T05:33:49+00:00",
+ "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another. Previously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS key, which required extended downtime and manual coordination. Now you can create a Blue/Green deployment with your target KMS key, let the green environment stay in sync with the blue environment through replication, and switch over with minimal downtime. This feature is available for Amazon Aurora MySQL-Compatible Edition, Amazon Aurora PostgreSQL-Compatible Edition, Amazon RDS for MySQL, Amazon RDS for PostgreSQL, and Amazon RDS for MariaDB in all AWS Regions. To get started, use the AWS Man",
+ "text": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime\nAmazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another.\nPreviously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS key, which required extended downtime and manual coordination. Now you can create a Blue/Green deployment with your target KMS key, let the green environment stay in sync with the blue environment through replication, and switch over with minimal downtime.\nThis feature is available for Amazon Aurora MySQL-Compatible Edition, Amazon Aurora PostgreSQL-Compatible Edition, Amazon RDS for MySQL, Amazon RDS for PostgreSQL, and Amazon RDS for MariaDB in all AWS Regions. To get started, use the AWS Management Console, AWS CLI, or AWS SDKs. Learn more about Amazon RDS Blue/Green Deployments and the supported engine versions in the Amazon RDS User Guide.",
+ "text_kind": "full",
+ "content_hash": "61670d6ecc2b0d34",
+ "classification": [
+  {
+   "domain": "software-engineering",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

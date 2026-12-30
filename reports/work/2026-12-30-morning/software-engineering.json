@@ -1,0 +1,119 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.devops",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Red Hat takes Ansible Galaxy offline as Lava reports December zero-day breach",
+     "summary": "Red Hat took the public registry offline while investigating Lava's report that attackers used a zero-day in the import worker on 7 Dec to reach production. SecurityWeek and Neowin also carry it; whether any published collection was modified is not established.",
+     "what": "Galaxy has been down since the 26 Dec report; Red Hat activated incident response, and the documentation step was reportedly disabled and credentials rotated.",
+     "why": "Galaxy serves very large monthly download volumes, and self-hosted registries sharing the import component may be exposed.",
+     "next": "Watch for Red Hat's root-cause analysis, affected-version list and restoration date.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Red Hat",
+      "Ansible Galaxy",
+      "Lava"
+     ],
+     "evidence": [
+      {
+       "item_id": "384c237ec4143596",
+       "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-06bb7bd258ce",
+       "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+       "source": "SecurityWeek"
+      },
+      {
+       "item_id": "web-59cc95ae6866",
+       "url": "https://www.neowin.net/news/red-hat-takes-its-community-hub-ansible-galaxy-offline-following-security-breach/",
+       "source": "Neowin"
+      }
+     ],
+     "thread": {
+      "id": "ansible-galaxy-outage",
+      "title": "Ansible Galaxy outage",
+      "before": "29 Dec: StepSecurity said malicious collections targeted users' GitHub OAuth tokens; Galaxy offline since Saturday",
+      "today": "Red Hat confirms it took Galaxy offline pending investigation of Lava's reported 7 Dec zero-day",
+      "next": "Root-cause analysis and restoration date"
+     },
+     "reclassified_from": "software-engineering.ci-cd"
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "RDS Blue/Green Deployments can now change database encryption with minimal downtime",
+     "summary": "Blue/Green can encrypt the green environment with a different KMS key, so an unencrypted database can be encrypted or re-keyed without snapshot-and-restore downtime.",
+     "what": "AWS added KMS key change and encrypt-in-place support to RDS Blue/Green Deployments.",
+     "why": "Removes a long-downtime step from encryption migrations on production databases.",
+     "next": "Check engine and region availability in the AWS announcement.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon RDS",
+      "AWS KMS"
+     ],
+     "evidence": [
+      {
+       "item_id": "3253d75357bb7014",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "EC2 Allowed AMIs can now allowlist whole AWS Organizations and OUs",
+     "summary": "EC2 can stamp the owning account's organization path on new AMIs, and Allowed AMIs can then allowlist by organization or OU instead of per-account lists.",
+     "what": "AWS added organization-path stamping and org/OU criteria to Allowed AMIs.",
+     "why": "Simplifies AMI governance at scale with one configuration.",
+     "next": "Watch for rollout across Regions.",
+     "importance": 2,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Amazon EC2",
+      "AWS Organizations"
+     ],
+     "evidence": [
+      {
+       "item_id": "15b0eb49a46e101e",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+       "source": "AWS What's New"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "software-engineering.programming-languages",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Red Hat root-cause analysis and Galaxy restoration date"
+ ]
+}

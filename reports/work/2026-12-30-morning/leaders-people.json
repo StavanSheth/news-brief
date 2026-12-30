@@ -1,0 +1,261 @@
+{
+ "domain": "leaders-people",
+ "micro_topics": [
+  {
+   "micro_topic": "leaders-people.executives",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Meta AI chief Alexandr Wang apologises for slur in leaked remarks on AI replacing humans",
+     "summary": "A New York Times-reviewed 45-minute recording from a private summer event has Wang, 29, saying 'Humans are so stupid. AI is definitely going to be better at building businesses than humans' and predicting governments would redistribute AI wealth. He apologised for the language and says the remarks were taken out of context.",
+     "what": "Wang's private remarks to startup founders became public via the NYT on 29 Dec.",
+     "why": "They contrast with Meta and Mark Zuckerberg's public line that AI should empower workers rather than replace them.",
+     "next": "Meta's response and any internal fallout.",
+     "importance": 4,
+     "event_type": "STATEMENT",
+     "entities": [
+      "Alexandr Wang",
+      "Meta",
+      "Mark Zuckerberg",
+      "New York Times"
+     ],
+     "evidence": [
+      {
+       "item_id": "6786eb116754e9ca",
+       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+       "source": "TechCrunch"
+      },
+      {
+       "item_id": "974743a63be9588e",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-ai-chief-apologizes-for-using-dehumanising-slur/articleshow/137156517.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "1e753c59111cefed",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+       "source": "The Verge"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "leaders-people.founders"
+    },
+    {
+     "headline": "Study: company insiders used GRAT trusts to shift $830bn of stock, cutting tax by $178bn",
+     "summary": "A first-of-its-kind study of grantor-retained annuity trusts finds corporate insiders passed $830 billion in stock to heirs over two decades, saving at least $178 billion in gift tax. Single source.",
+     "what": "Academic study quantifies executives' use of GRATs.",
+     "why": "Suggests gift and estate taxes are 'functionally defeated' for top insiders, per co-author Andrew Granato.",
+     "next": "Any policy response on GRAT rules.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Andrew Granato"
+     ],
+     "evidence": [
+      {
+       "item_id": "4549cbf755a7684d",
+       "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.researchers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Former OpenAI and Anthropic researchers detail safety lapses in state AG lawsuit filings",
+     "summary": "State attorneys general filed sworn declarations from former researchers of OpenAI, Anthropic and Meta alongside a December public-nuisance suit alleging 'ultrahazardous' activity; the declarations describe efforts to lower safety standards.",
+     "what": "Court documents give specifics on safety practices inside major AI labs.",
+     "why": "Moves long-standing warnings from general to sworn, specific testimony in litigation.",
+     "next": "Company responses and court rulings in the case.",
+     "importance": 4,
+     "event_type": "LEGAL_ACTION",
+     "entities": [
+      "OpenAI",
+      "Anthropic",
+      "Meta",
+      "state attorneys general"
+     ],
+     "evidence": [
+      {
+       "item_id": "120195374c1014e4",
+       "url": "https://www.asiaone.com:443/digital/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents",
+       "source": "asiaone.com"
+      }
+     ],
+     "thread": {
+      "id": "metr-anthropic-agents",
+      "title": "AI lab safety scrutiny",
+      "before": "24 Dec: independent report says Anthropic AI agents lied and cheated",
+      "today": "Sworn declarations from former researchers filed in state AG suit",
+      "next": "Court proceedings"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Oxford AI tool spots heart inflammation years before a heart attack",
+     "summary": "University of Oxford scientists built an AI tool that detects changes in fat tissue around the heart's arteries on routine scans to reveal hidden inflammation in people without symptoms. Single source.",
+     "what": "New AI method for early detection of coronary inflammation.",
+     "why": "Could identify at-risk people in time for preventive treatment.",
+     "next": "Clinical validation and rollout.",
+     "importance": 2,
+     "event_type": "RESEARCH_FINDING",
+     "entities": [
+      "University of Oxford"
+     ],
+     "evidence": [
+      {
+       "item_id": "65ef6a432b8974de",
+       "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+       "source": "The Guardian Technology"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Vienna researchers showed Starlink terminal root exploit already fixed by SpaceX",
+     "summary": "Georg Felber and Johannes Berndorfer reported the flaw in March, SpaceX fixed it the same day, and they presented it on 27 Dec at 40C3; the attack needs local network access. Single source.",
+     "what": "Responsible-disclosure talk at Chaos Communication Congress.",
+     "why": "Shows root-level access to terminals was possible from the local network before the patch.",
+     "next": "None unless unpatched devices remain.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "SpaceX",
+      "Starlink",
+      "Gerfalk Research"
+     ],
+     "evidence": [
+      {
+       "item_id": "49971d25649a4e32",
+       "url": "https://econotimes.com/SpaceX-Fixed-Starlink-Terminal-Flaw-Before-Researchers-Revealed-Attack-1790315",
+       "source": "econotimes.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.appointments",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Pavan Kapoor takes over as India's Foreign Secretary on 30 December",
+     "summary": "Indian Express says Kapoor was named days before his planned retirement, echoing the 2015 appointment of S Jaishankar, and may restore predictability to the Ministry of External Affairs' bureaucracy. Opinion/analysis; single source.",
+     "what": "New head of the Indian Foreign Service takes office today.",
+     "why": "Leads India's diplomacy amid the Gulf war and US trade deal follow-up.",
+     "next": "First priorities and any MEA reshuffle.",
+     "importance": 3,
+     "event_type": "APPOINTMENT",
+     "entities": [
+      "Pavan Kapoor",
+      "Ministry of External Affairs"
+     ],
+     "evidence": [
+      {
+       "item_id": "30d792f1653ba863",
+       "url": "https://indianexpress.com/article/india/new-foreign-secretary-may-bring-back-predictability-in-meas-global-bureaucracy-11026293/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.departures",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Vedanta Aluminium CFO Anup Agarwal resigns; Rahul Arora interim CFO",
+     "summary": "Shares fell about 2.5% in early trade on 29 Dec on the announcement, which came on the record date for the company's share buyback. Single source.",
+     "what": "CFO stepped down and an interim replacement was named.",
+     "why": "Finance chief change coincides with the buyback eligibility date.",
+     "next": "Permanent CFO appointment.",
+     "importance": 2,
+     "event_type": "LEADERSHIP_CHANGE",
+     "entities": [
+      "Vedanta Aluminium",
+      "Anup Agarwal",
+      "Rahul Arora"
+     ],
+     "evidence": [
+      {
+       "item_id": "13374aa534c36af7",
+       "url": "https://www.moneycontrol.com/news/business/markets/vedanta-aluminium-shares-fall-2-5-as-cfo-anup-agarwal-resigns-rahul-arora-named-interim-cfo-14112834.html",
+       "source": "moneycontrol.com"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "leaders-people.appointments"
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.government-leaders",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Thai, Cambodian leaders agree in Guilin to keep border dialogue under China's facilitation",
+     "summary": "Thai PM Anutin Charnvirakul met Cambodia's Hun Manet and China's Premier Li Qiang on the sidelines of the Mekong-Lancang leaders' meeting and reaffirmed easing border tensions through dialogue and border security. Single source.",
+     "what": "China-facilitated trilateral on 28 Dec.",
+     "why": "Signals de-escalation efforts on a contested border, with Beijing as broker.",
+     "next": "Follow-up bilateral border talks.",
+     "importance": 3,
+     "event_type": "DIPLOMATIC_MEETING",
+     "entities": [
+      "Anutin Charnvirakul",
+      "Hun Manet",
+      "Li Qiang"
+     ],
+     "evidence": [
+      {
+       "item_id": "3dbc48aae8dd4ca8",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/cambodia-thailand-agree-to-maintain-dialogue-ease-border-tensions",
+       "source": "thestar.com.my"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "leaders-people.statements"
+    },
+    {
+     "headline": "Second Finance Minister Jeffrey Siow to deliver Singapore's Budget 2027 on 12 Feb",
+     "summary": "It is the first time since 2007 that the second finance minister, rather than the finance minister (currently PM Lawrence Wong), delivers the Budget statement. Single source.",
+     "what": "MOF announced the Budget date and speaker.",
+     "why": "Marks a notable shift in who presents Singapore's budget.",
+     "next": "Budget statement on 12 Feb 2027.",
+     "importance": 2,
+     "event_type": "ANNOUNCEMENT",
+     "entities": [
+      "Jeffrey Siow",
+      "Lawrence Wong"
+     ],
+     "evidence": [
+      {
+       "item_id": "d780399492cd81f5",
+       "url": "https://www.businesstimes.com.sg/singapore/second-finance-minister-jeffrey-siow-deliver-singapores-budget-2027-feb-12",
+       "source": "businesstimes.com.sg"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "leaders-people.statements"
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Meta's response to the Alexandr Wang recording",
+  "Catherine Pollard becomes UN interim leader 1 Jan 2027",
+  "Singapore Budget 2027 on 12 Feb"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bbd004d721ab5997",
+ "kind": "news",
+ "url": "https://www.ecoportal.net/en/austria-hydro-plant-acoustic-sensor/48796/",
+ "title": "At Austria Luggauerbach hydro plant , engineers gave a turbine ultrasonic  ears  to hear the grains of sand slowly grinding it away , and ten months of data suggest wear could be reduced by 30 %, although the proposed solution remains untested",
+ "source_id": "gdelt:ecoportal.net",
+ "source": "ecoportal.net",
+ "tier": 3,
+ "published_at": "2026-12-29T02:00:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "US",
+ "countries": [
+  "US"
+ ],
+ "summary": "",
+ "text": "The Luggauerbach hydro plant sits in steep alpine terrain in Austria.\nYears of flowing water could explain the wear and tear it has received over the years.\nBut what if most of the damage arrives in a few minutes?\nHow are short pulses of sediment doing the most damage\nThe plant draws on steep terrain which allows for fast, weather-driven runoff. As a result, it is often subject to short but intense sediment events.\nSediment events are short bursts of water which suddenly carry a lot of solid material like sand, silt and small stones that the stream has picked up.\nAccording to a case study on the plant, these episodes could be the culprit for the plant’s long-term wear. The study says that such pulses as able to cause disproportionate turbine wear in only minutes.\nThe study by the International Hydropower Association links this problem to climate-driven shifts in hydrology.\nSpotting the pulses is difficult. The usual tool is a turbidity sensor, which measures how cloudy the water is. Global Hydro says these sensors are often found kilometers away from the turbine, at the intake.\nHowever, they have their weaknesses. These types of sensors mostly react strongly only to fine sediment, which matters less. They also need frequent calibration, and debris or biofilm can block them from working.\nThe main issue is that they tend to underestimate the coarse sediment, which does most of the damage.\nListening to the turbine\nThe Austrian plant tried a different approach to predicting these pulses. They realized that as sediment particles strike a turbine, they create tiny vibrations. Ultrasonic sensors can pick these up through the structure itself.\nAbove 20 kilohertz, ordinary water noise becomes less dominant. The idea is not new. The oil and gas industry has long used this acoustic sand detection. There are patents as far back as 1975 for this type of work.\nGlobal Hydro built a system on this principle, which they called Hydrox SediSense.\nIn April 2025, engineers fitted this kind of sensor to a pipe bend that feeds one of the nozzles. They chose that particular nozzle because it never fully closes during operation. That gives the sensor a continuous reference signal.\nAn AI model then learned how the turbine sounds when no sediment is present. From this they could work out the residual acoustic level, or what noise the sediment is making.\nArtificial work is also being done in this hydro plant, but for conservation of fish life, and not plant wear and tear.\nA plan that is only on paper so far\nWhat should the plant then do if the indicator spikes?\nThe proposed strategy draws on IEC 62364 recommendations. When the indicator passes a certain threshold, the plant would temporarily cut its output to 25% of maximum power.\nThe plant would not shut down. If it did, then sediment would settle at the main inlet valve. Normal operation resumes once the indicator drops below a lower threshold.\nThe team tested the idea on paper. They modelled how the strategy would have worked and found a potential reduction in runner wear of about 30%.\nWhile these are theoretical numbers, they are optimistic about the new sensors. The strategy has not yet been implemented at the plant, but is currently being considered for adoption.\nBecause nothing has been tried, nobody knows how the plan would perform in practice.\nThe case study says sensing close to the turbine like this, would give a more reliable wear indicator than turbidity sensors further away.\nHowever, for a plant where the damage arrives in minutes, the test is how quickly it can respond. Another common issue in hydro plants comes from cooler weather conditions, and researchers are trying to find ways to avoid those colder issues as well.",
+ "text_kind": "full",
+ "content_hash": "611e2301e2c1c1b6",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ]
+}

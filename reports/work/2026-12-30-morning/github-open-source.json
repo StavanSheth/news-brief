@@ -1,0 +1,217 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ansible Galaxy breach: attackers uploaded collections to steal GitHub OAuth tokens",
+     "summary": "StepSecurity says malicious collections ran on Galaxy's servers and the last queried the database for GitHub OAuth tokens; no published evidence shows a token was taken. Red Hat has taken Galaxy offline; BleepingComputer, SecurityWeek and Neowin also report the breach.",
+     "what": "Galaxy was taken offline Saturday, credentials rotated and sessions ended; Lava reports a 7 Dec zero-day in the import worker.",
+     "why": "Galaxy is a major source of shared automation code, and self-hosted registries may share the flawed component.",
+     "next": "Watch for Red Hat's root-cause analysis and restoration.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Ansible Galaxy",
+      "Red Hat",
+      "StepSecurity",
+      "Lava",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "4421ce592d73d19d",
+       "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "web-06bb7bd258ce",
+       "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+       "source": "SecurityWeek"
+      },
+      {
+       "item_id": "web-59cc95ae6866",
+       "url": "https://www.neowin.net/news/red-hat-takes-its-community-hub-ansible-galaxy-offline-following-security-breach/",
+       "source": "Neowin"
+      }
+     ],
+     "thread": {
+      "id": "ansible-galaxy-outage",
+      "title": "Ansible Galaxy outage",
+      "before": "29 Dec: Ansible Galaxy breached; planted code targeted users' GitHub OAuth tokens",
+      "today": "Red Hat confirms Galaxy is offline pending investigation; Lava dates the intrusion to 7 Dec",
+      "next": "Root-cause analysis and restoration date"
+     },
+     "reclassified_from": "github-open-source.releases"
+    },
+    {
+     "headline": "Lantern VPN still signs Android downloads with a key exposed in its December breach",
+     "summary": "A test build released Sunday still carries the exposed signature, The Hacker News confirmed. Developers kept the key so installed apps can keep updating; no public evidence of a fake update. Single source.",
+     "what": "Rotating the key would cut installed users off from updates until a migration ships; none has.",
+     "why": "A leaked signing key on a censorship-circumvention app is a supply-chain risk for at-risk users.",
+     "next": "Watch for a key migration release.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Lantern",
+      "Android"
+     ],
+     "evidence": [
+      {
+       "item_id": "3bc5bd7cdf774012",
+       "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Apache Software Foundation breached through public Syncope demo, exposing backups and credentials",
+     "summary": "ASF says an intruder, identified 8 Dec, reached internal systems, backups and stored credentials via a Syncope demo that gave admins a command-running connector (CVE-2026-149407). Other outlets confirm; ASF reportedly says no project source or releases were compromised.",
+     "what": "Demo taken offline and credentials rotated; reportedly fixed in Syncope 4.1.5 and 4.2.0 with advice to remove the CMD connector.",
+     "why": "A foundation hosting many core projects was reached through its own demo.",
+     "next": "Watch for whether exposed credentials were used and the ASF's full report.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Apache Software Foundation",
+      "Apache Syncope"
+     ],
+     "evidence": [
+      {
+       "item_id": "fcefd9a3dd7ae26d",
+       "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "web-c9d340955101",
+       "url": "https://brandefense.io/security-news/apache-syncope-demo-intrusion/",
+       "source": "Brandefense"
+      },
+      {
+       "item_id": "web-18b54236a47a",
+       "url": "https://cryptonews.net/news/security/33963869/",
+       "source": "Cryptonews"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "BunkerBuster Linux kernel flaw lets IPv6 traffic reach services behind firewall rules",
+     "summary": "Ikotas Labs showed CVE-2026-157642 lets public IPv6 traffic reach an SSH service the server firewall blocks; it needs its own fix, separate from an earlier bypass. Ubuntu, Debian, RHEL and Amazon Linux had not shipped fixed kernels. Single source.",
+     "what": "Demonstration stopped at SSH's password prompt; no attacks reported.",
+     "why": "Hosts relying on IPv6 firewall rules may be exposed until distributions patch.",
+     "next": "Watch for distribution kernel updates.",
+     "importance": 3,
+     "event_type": "VULNERABILITY",
+     "entities": [
+      "Linux kernel",
+      "Ikotas Labs"
+     ],
+     "evidence": [
+      {
+       "item_id": "de7af41a0586752a",
+       "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.model-tooling",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Meta releases Stem Fission music source-separation model and inference code",
+     "summary": "The facebookresearch repo ships v1-Large and a v1-Small about 40x faster for on-device use, which splits songs into vocals, bass, drums and others. Single source (repository).",
+     "what": "Reference inference code released; the repo claims state-of-the-art separation rated by listeners as high as ground-truth stems.",
+     "why": "Open audio-separation tooling at two sizes.",
+     "next": "Watch for independent benchmarks.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Meta",
+      "facebookresearch"
+     ],
+     "evidence": [
+      {
+       "item_id": "6e755fa45f57c6a2",
+       "url": "https://github.com/facebookresearch/stem-fission",
+       "source": "github.com"
+      }
+     ],
+     "reclassified_from": "github-open-source.inference-serving"
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Swipterm brings Linux containers and a Ghostty-based terminal to iOS",
+     "summary": "The open-source project boots unmodified ARM64 Linux kernels using a custom emulator and libghostty, with optional JIT on sideloaded builds. Single source (repository).",
+     "what": "Repo lists any-distribution containers, host directory mounts and USB attachment.",
+     "why": "Runs a full Linux environment on iOS without JIT.",
+     "next": "Watch for adoption.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Swipterm",
+      "Ghostty"
+     ],
+     "evidence": [
+      {
+       "item_id": "5c04dd69f671ab41",
+       "url": "https://github.com/swipt-automation/Swipterm",
+       "source": "github.com"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "BaseQuant builds quantised local models closest to full precision at a given size",
+     "summary": "Preprint assigns an optimal format per tensor using K-quants and i-quants to minimise deviation from the full-precision model for local inference. Single source (preprint).",
+     "what": "Targets compounding quantisation error in agentic use on 24 GB machines.",
+     "why": "Better small-file fidelity for local LLM users.",
+     "next": "Watch for released quants.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "BaseQuant"
+     ],
+     "evidence": [
+      {
+       "item_id": "fddcfe3292e2ee5b",
+       "url": "https://arxiv.org/abs/2612.45785",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Red Hat Ansible Galaxy root-cause analysis",
+  "Distribution kernel patches for BunkerBuster"
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google says attacker stole code of Gemini 4 Hydrogen and Carbon from cloud test environment",
+     "summary": "Alphabet's 8-K says an attacker used a vulnerability involving an employee credential on 24-25 Dec to copy code from two Gemini 4 models; Google reports no sign of model tampering or access to customer or training data and is working with the FBI.",
+     "what": "A cloud testing environment was breached and code from two publicly available Gemini models was taken.",
+     "why": "Experts call it the first disclosed theft of AI model technology from a major Silicon Valley firm; Alphabet shares slid on the news.",
+     "next": "Watch for attacker attribution and any leak or sale of the code.",
+     "importance": 5,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Google",
+      "Alphabet",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Carbon",
+      "FBI"
+     ],
+     "evidence": [
+      {
+       "item_id": "61e898a4bad8cab8",
+       "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "3e3d268b51fdac5f",
+       "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "3910e8e752376366",
+       "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+       "source": "The Guardian Technology"
+      },
+      {
+       "item_id": "ca8471ef906928b7",
+       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "8c920f392c49ea26",
+       "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+       "source": "ABC News Australia"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Wyoming declares state of emergency after cyberattacks steal state employee and citizen data",
+     "summary": "A Christmas Day attack exploiting web server and application flaws stole personal information; earlier attacks hit CGI-run financial systems on 8 Dec and state IT on 20 Dec. The National Guard is on alert.",
+     "what": "Governor Mark Gordon's emergency order cites attacks on 8, 9, 20 and 25 Dec.",
+     "why": "It is a state-level emergency over a run of attacks on government systems and a vendor.",
+     "next": "Watch for restoration of state sites and notification of affected people.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Wyoming",
+      "Mark Gordon",
+      "CGI",
+      "CrowdStrike"
+     ],
+     "evidence": [
+      {
+       "item_id": "20719502430677a8",
+       "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-25a8415ebce1",
+       "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/",
+       "source": "Cowboy State Daily"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Four Asian bank cyber incidents led to about $20 million in unauthorised transfers in 2026",
+     "summary": "CNBC counts incidents in Singapore, India, Taiwan and Indonesia; Maybank said it will reimburse customers after S$227,000 left 138 Singapore accounts. Single source.",
+     "what": "CNBC tallied unauthorised transfers from four bank incidents this year.",
+     "why": "Customers may face tighter transfer limits and sudden service suspensions.",
+     "next": "Watch for further regulator measures in Singapore and India.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Maybank",
+      "Singapore",
+      "India",
+      "Taiwan",
+      "Indonesia"
+     ],
+     "evidence": [
+      {
+       "item_id": "fabb4d2b6996fd05",
+       "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "india-bank-cyberattacks",
+      "title": "Indian bank cyberattack wave",
+      "before": "28 Dec: Axis Bank and Saraswat Bank reported cyber incidents as attacks mounted",
+      "today": "CNBC sizes four Asian bank incidents at about $20M",
+      "next": "Further disclosures and regulator action"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.threat-actors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "North Korea stole record $7 billion in crypto in 2026, Seoul says",
+     "summary": "South Korea put the haul at 9.3 trillion won; the FBI attributed a $6 billion Binance hack on 29 Oct to North Korea-linked hackers, and says the country also targets individuals via social engineering. Pyongyang denies it.",
+     "what": "Seoul released the 2026 estimate of North Korean crypto theft.",
+     "why": "It is the largest annual total on record and a major source of funds for Pyongyang.",
+     "next": "Watch for new US sanctions or indictments tied to the Binance hack.",
+     "importance": 4,
+     "event_type": "THREAT_ACTIVITY",
+     "entities": [
+      "North Korea",
+      "Binance",
+      "FBI",
+      "South Korea"
+     ],
+     "evidence": [
+      {
+       "item_id": "32170e015280fe58",
+       "url": "https://economictimes.indiatimes.com/tech/technology/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/articleshow/137157642.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.cloud-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Citrix says attacker stole credentials and API keys from Endpoint Management cloud",
+     "summary": "Attackers entered the CEM cloud production environment on Christmas Eve through an Apache Axis flaw (CVE-2026-90436); Citrix tells all customers to rotate every credential stored in the service.",
+     "what": "Citrix disclosed theft of customer databases, backups and stored secrets.",
+     "why": "The service stores Active Directory, Entra ID, Wi-Fi and VPN passwords and Apple management tokens, so exposure reaches beyond Citrix.",
+     "next": "Watch for confirmation of how many customers were affected.",
+     "importance": 4,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Citrix",
+      "Citrix Endpoint Management",
+      "CVE-2026-90436"
+     ],
+     "evidence": [
+      {
+       "item_id": "e19ccfcf9c60494b",
+       "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "25292a9e203e600b",
+       "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.application-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Red Hat takes Ansible Galaxy offline after zero-day compromise of production infrastructure",
+     "summary": "Lava reported on 26 Dec that attackers exploited a zero-day in Galaxy's import worker on 7 Dec; Red Hat activated incident response and the registry has been offline since.",
+     "what": "The public Ansible role and collection registry is down during a breach investigation.",
+     "why": "Galaxy serves hundreds of millions of downloads a month, so tampered content would spread widely.",
+     "next": "Watch for Red Hat's findings on whether published content was altered.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Red Hat",
+      "Ansible Galaxy",
+      "Lava"
+     ],
+     "evidence": [
+      {
+       "item_id": "384c237ec4143596",
+       "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "CISA confirms SonicWall SMA1000 auth bypass exploited; federal deadline Thursday",
+     "summary": "CVE-2026-152654 (CVSS 9.8) lets unauthenticated attackers take over the OS if SSH is reachable; CISA added it, with Movable Type and Rocket Terminal Emulator flaws, to KEV, and on Tuesday added GLPI, CAREL and Nu.Validator flaws.",
+     "what": "CISA put seven flaws in the KEV catalogue over two days, led by the SonicWall bug.",
+     "why": "Active exploitation of a critical remote appliance flaw puts exposed management interfaces at immediate risk.",
+     "next": "Watch for the Thursday federal patch deadline and SonicWall confirmation of customer impact.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "CISA",
+      "SonicWall",
+      "Six Apart",
+      "Rocket Software",
+      "Teclib GLPI",
+      "CAREL"
+     ],
+     "evidence": [
+      {
+       "item_id": "f1b4936fcbbad5c8",
+       "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "d64f7e627609de26",
+       "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+       "source": "The Hacker News"
+      },
+      {
+       "item_id": "08226f8f9e109994",
+       "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    },
+    {
+     "headline": "PaperCut details four-flaw chain behind AI-assisted zero-day attacks as patches ship",
+     "summary": "PaperCut says an attacker chained up to four flaws for remote code execution on internet-exposed NG and MF servers; seven flaws are fixed.",
+     "what": "PaperCut published a bulletin on the exploited chain.",
+     "why": "It is a concrete case of AI-assisted multi-step exploitation of a widely deployed print server.",
+     "next": "Watch for patch uptake and further victims.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "PaperCut"
+     ],
+     "evidence": [
+      {
+       "item_id": "4366badecf792280",
+       "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "thread": {
+      "id": "papercut-ai-chains",
+      "title": "PaperCut chained-flaw attacks",
+      "before": "29 Dec: PaperCut shipped urgent patches after attackers chained flaws for RCE",
+      "today": "The vendor bulletin explains the four-step chain",
+      "next": "Patch uptake"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Grazia website serves iPhone exploit tool to visitors with outdated software",
+     "summary": "Experts say visiting the compromised site could let attackers steal information from unpatched iPhones; advice is to update iOS. Single source (ABC Australia).",
+     "what": "A sophisticated hacking tool was found on the fashion magazine's site.",
+     "why": "A drive-by attack needs no click beyond a page visit.",
+     "next": "Watch for Apple or publisher statements.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Grazia",
+      "Apple"
+     ],
+     "evidence": [
+      {
+       "item_id": "79156fc6aa0568c9",
+       "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716",
+       "source": "ABC News Australia"
+      }
+     ],
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Critical ByteDance UI-TARS agent flaw exploited; fix never reached npm package",
+     "summary": "CVE-2026-81735 gives unauthenticated command execution; Pluto Security says ByteDance fixed the GitHub code but never published to npm and archived the project on 9 Nov. Single source.",
+     "what": "Attackers are exploiting a maximum-severity RCE in the open-source UI-TARS AI agent.",
+     "why": "The project has 40,000 GitHub stars and the unpatched npm package remains installable.",
+     "next": "Watch for an npm release or deprecation notice.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "ByteDance",
+      "UI-TARS",
+      "Pluto Security",
+      "CVE-2026-81735"
+     ],
+     "evidence": [
+      {
+       "item_id": "eaf74871c5d0baa0",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": "cybersecurity.vulnerabilities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic says hidden Claude Desktop fingerprinting ran 15-27 Dec on under 10% of users",
+     "summary": "The 'Umber Finch' scanner was part of a fraud-prevention experiment; Anthropic removed it and is deleting the collected data. Older versions hold inactive scanning code.",
+     "what": "BleepingComputer reports Anthropic's confirmation of scope and removal.",
+     "why": "It follows 'spyware' accusations over what the module collected.",
+     "next": "Watch for updated client releases and any regulator questions.",
+     "importance": 2,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Anthropic",
+      "Claude Desktop",
+      "Umber Finch"
+     ],
+     "evidence": [
+      {
+       "item_id": "2f3dff4861db88da",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": "cybersecurity.threat-actors"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.identity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Australian identity-theft victims hit by fraudulent loans after December breach wave",
+     "summary": "A case report describes a $1,000 loan opened in a victim's name using data from the string of breaches at Woolworths, Australia Post, Bunnings and others.",
+     "what": "Stolen data is now being used to open fraudulent credit lines.",
+     "why": "It shows breach fallout reaching victims who were never notified.",
+     "next": "Watch for credit-bureau and regulator guidance.",
+     "importance": 2,
+     "event_type": "REPORT_OR_ANALYSIS",
+     "entities": [
+      "Woolworths",
+      "Australia Post",
+      "Bunnings"
+     ],
+     "evidence": [
+      {
+       "item_id": "21f94611181b2f44",
+       "url": "https://www.brisbanetimes.com.au/business/consumer-affairs/gina-thought-she-dodged-the-hacks-then-came-a-1000-loan-alert-20261229-p61p2b.html",
+       "source": "brisbanetimes.com.au"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australia cyberattack wave",
+      "before": "28 Dec: Bunnings warned all online customers as Electrolux found malicious code",
+      "today": "Victims report fraudulent loans from stolen data",
+      "next": "Further breach disclosures"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.national-cybersecurity-policy",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "CISA KEV federal patch deadline Thursday 31 Dec for SonicWall SMA1000 CVE-2026-152654",
+  "Attribution and any leak of stolen Gemini 4 code",
+  "Ansible Galaxy restoration and integrity findings"
+ ]
+}

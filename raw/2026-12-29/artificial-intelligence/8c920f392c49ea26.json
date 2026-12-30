@@ -1,0 +1,34 @@
+{
+ "id": "8c920f392c49ea26",
+ "kind": "news",
+ "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+ "title": "Google says Gemini AI code stolen by hackers in potential world first",
+ "source_id": "abc-au",
+ "source": "ABC News Australia",
+ "tier": 2,
+ "published_at": "2026-12-29T20:47:01+00:00",
+ "fetched_at": "2026-12-30T05:33:49+00:00",
+ "summary": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
+ "text": "Google says hacker stole code of two Gemini AI models in data breach\nIn short:\nGoogle says two of its Gemini AI models have been stolen in a data breach.\nThe company claims a hacker broke into the cloud testing environment on Thursday and Friday.\nWhat's next?\nGoogle says it is working with law enforcement to investigate the incident and identify the attacker.\nGoogle has said a hacker stole software code from two of its recently released AI models, in what experts say was the first disclosed theft of AI technology from a major Silicon Valley firm.\nIn a blog post, Google said the rogue actor exploited a vulnerability \"involving an employee credential\" to break into a cloud testing environment hosting its Gemini models and obtained the code to Gemini 4 Hydrogen and Gemini 4 Carbon on Thursday and Friday.\nThe company did not detail the scope of the theft, and it did not respond to requests for comment about the breach.\nIn its post, Google said the breach came amid multiple attempts to access, copy or work out the code used by AI models belonging to Google and other AI companies, which it did not name.\nThe advanced technologies that AI firms in the United States and elsewhere are developing have long been a focus of espionage, including from hackers.\nAlmost any aspect of the firms' business — their source code, model weights and data, or information about their high-tech hardware — would be valuable.\nModel weights are particularly prized because they are the end product of expensive training that goes into building the models.\nSeverity of threat unknown\nAlphabet, the owner of Google, filed a disclosure with the US Securities and Exchange Commission on the breach, which it classified under rules for material cybersecurity incidents.\nThe company said there were \"no signs of model tampering, insider involvement, or unauthorised access to customer, user, or training data\".\nCybersecurity experts said the breach's severity depended on what exactly was stolen.\n\"Assuming 'model code' refers to their inferencing stack or surrounding systems, this isn't all that worrying,\" said Juan Andres Guerrero-Saade, distinguished fellow for security and AI research at cybersecurity firm SentinelOne, referring to the software set-up that runs a trained AI model to produce answers.\n\"If it's opaque shorthand for 'model weights,' then that's a different level of concern altogether,\" Mr Guerrero-Saade said.\n\"Model weights are considered the crown jewels of the AI trade. They represent the condensed results of a very expensive pipeline of data and computation that an attacker could probably make use of in replicating part of Google's offering.\"\nAny theft that could help a competitor match or leapfrog Google's development would be concerning, particularly because the two named models were only recently released.\nHydrogen, released last month, is meant to carry out cutting-edge development work.\nCarbon, released in late October, has advanced cybersecurity capabilities and — like similar cyber-focused models released by other AI firms — it has been withheld from the general public for safety reasons.\nGoogle said it was working with law enforcement to investigate the incident and identify the attacker.\nThe FBI declined to comment, but the Financial Times has reported that the bureau is investigating the incident.\nThe US Cybersecurity and Infrastructure Security Agency did not immediately respond to a request for comment.\nHigh-value targets\nThe Google hack marks the first publicly known occurrence of code theft from a leading AI company, according to Isaac Evans, the founder and chief executive of software security firm Semgrep.\nHe said that might simply be because \"Google's excellence at security means they might be more likely to detect a leak like this than other players\".\nEven before the Google disclosure, AI companies had grown increasingly worried about espionage.\nNvidia chief executive Jensen Huang briefly resigned, was reinstated and remains under pressure over his affair with Alice Huang, a woman whom some US officials have accused of having ties to Chinese intelligence.\nIn October, the FBI arrested an OpenAI employee from Saudi Arabia after he allegedly installed a hidden audio recording ‌device in an executive conference room.\nAmid those concerns, AI companies have boosted spending on security and counterintelligence, Reuters reported last month, bringing on ex-spies and insider threat specialists.\nReuters",
+ "text_kind": "full",
+ "content_hash": "9052871004fb75e3",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US"
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Alphabet 8-K: hackers stole code of Gemini 4 Hydrogen and Carbon from test environment",
+     "summary": "In an SEC 8-K, Alphabet says an attacker used a compromised employee credential on 24-25 Dec to breach a standalone cloud testing environment and take code for two publicly available Gemini 4 models. Google has blocked the access; The Hacker News also carries it.",
+     "what": "Code for Gemini 4 Hydrogen and Gemini 4 Carbon was stolen; the 8-K does not say what else was reached.",
+     "why": "First disclosed theft of frontier-model code at a major lab, via a credential rather than a model flaw.",
+     "next": "Watch for scope updates, any weight exposure, and regulatory follow-up.",
+     "importance": 5,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Google",
+      "Alphabet",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Carbon"
+     ],
+     "evidence": [
+      {
+       "item_id": "61e898a4bad8cab8",
+       "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Claude Desktop privacy backlash tests Anthropic's safety pitch",
+     "summary": "CNBC reports customers weighing switching after Anthropic ended an undisclosed fraud-prevention test that ran 15-27 Dec on under 10% of Free, Pro, Max and Ultra desktop accounts. Single source in this digest.",
+     "what": "Anthropic says the test aimed to identify fake accounts and has ended; users object to undisclosed data collection from their computers.",
+     "why": "Trust cost for a company that sells on safety and transparency.",
+     "next": "Watch for Android and iOS code removal and churn signals.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Anthropic",
+      "Claude Desktop",
+      "CNBC"
+     ],
+     "evidence": [
+      {
+       "item_id": "517b0cc7eda30c22",
+       "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "claude-desktop-device-checks",
+      "title": "Claude Desktop device checks",
+      "before": "29 Dec: Anthropic disabled the Claude Desktop device-scanning module after backlash",
+      "today": "CNBC reports customers considering switching providers; test ran 15-27 Dec on under 10% of consumer accounts",
+      "next": "Mobile code removal and customer response"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "State attorneys general file sworn ex-staff declarations on AI lab safety lapses",
+     "summary": "A coalition of state attorneys general filed declarations from former OpenAI, Anthropic and other researchers alongside a December public-nuisance lawsuit; they detail efforts inside labs to lower safety standards. Carried by six outlets.",
+     "what": "The sworn declarations give specifics on safety issues at OpenAI, Anthropic and Meta that researchers had previously described only broadly.",
+     "why": "Court-filed testimony adds legal weight to safety claims and may shape the lawsuit and regulation.",
+     "next": "Watch for company responses and court rulings in the case.",
+     "importance": 4,
+     "event_type": "LEGAL_OR_COURT",
+     "entities": [
+      "OpenAI",
+      "Anthropic",
+      "Meta",
+      "state attorneys general"
+     ],
+     "evidence": [
+      {
+       "item_id": "120195374c1014e4",
+       "url": "https://www.asiaone.com:443/digital/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents",
+       "source": "asiaone.com"
+      }
+     ],
+     "reclassified_from": "artificial-intelligence.ai-agents"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UK FCA warns consumers not to share bank details with AI agents",
+     "summary": "FCA research found one in eight adults would let an agent invest £100 without approving each trade, and nearly a third of 18-24s have used a personal AI agent. The regulator urges users to be clear what permissions they grant.",
+     "what": "FCA published survey findings and a consumer warning on agent permissions.",
+     "why": "Shows retail agent use reaching finance and drawing regulator attention.",
+     "next": "Watch for FCA rules on agent-driven transactions.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "FCA",
+      "OpenAI",
+      "Meta"
+     ],
+     "evidence": [
+      {
+       "item_id": "fb85c5127f615f8d",
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents",
+       "source": "freemalaysiatoday.com"
+      }
+     ],
+     "thread": {
+      "id": "fca-ai-agents-warning",
+      "title": "FCA warning on AI agents",
+      "before": "29 Dec: UK FCA warned consumers not to share bank logins with AI agents",
+      "today": "Wider outlets carry the survey figures on how many adults would let agents invest",
+      "next": "Any FCA rules or firm guidance"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Niels Provos recounts Anthropic's Mythos finding his 1998 OpenBSD bug",
+     "summary": "GitHub's blog interview says Anthropic's Mythos found a serious OpenBSD vulnerability in TCP code Provos committed in 1998, and discusses AI agents and security. Single source.",
+     "what": "Provos read old commits after Anthropic's April 2026 announcement and found his own change was the root.",
+     "why": "Illustrates AI-found bugs in decades-old trusted code.",
+     "next": "Watch for more long-lived bugs surfaced by AI tools.",
+     "importance": 2,
+     "event_type": "INTERVIEW",
+     "entities": [
+      "Niels Provos",
+      "Anthropic",
+      "OpenBSD",
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "b0c49d2403a8341e",
+       "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+       "source": "GitHub Blog"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Paper: importance-ratio masking deletes rare successes and collapses knowledge in agentic RL",
+     "summary": "Preprint studies how importance-ratio masking in agentic reinforcement learning discards rare successful trajectories. Single source (preprint).",
+     "what": "Identifies a knowledge-collapse mechanism in agentic RL training.",
+     "why": "Affects how agent training recipes are stabilised.",
+     "next": "Watch for replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "agentic RL"
+     ],
+     "evidence": [
+      {
+       "item_id": "0a4e772e3832b55d",
+       "url": "https://arxiv.org/abs/2612.45716",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Meta bought about a million books to tear apart and scan for AI training, filings show",
+     "summary": "Filings in the authors' 2023 copyright case say Meta bought around 1 million books, planning 3 million, to scan destructively for model training. Carried by multiple regional outlets of one syndicated report.",
+     "what": "Court filings describe physical book destruction at scale for training data.",
+     "why": "Adds to the copyright fight over how labs source training text.",
+     "next": "Watch for rulings in the authors' case.",
+     "importance": 3,
+     "event_type": "LEGAL_OR_COURT",
+     "entities": [
+      "Meta",
+      "Junot Díaz"
+     ],
+     "evidence": [
+      {
+       "item_id": "6c6f34f2faeaa388",
+       "url": "https://www.pilotonline.com/2026/12/28/race-ai-bay-area-tech-technology-destroy-millions-books-artificial-intelligence/",
+       "source": "pilotonline.com"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "X0R embedding re-injection stabilises Transformer training at high learning rates",
+     "summary": "Preprint adds the rescaled token embedding at each block through a learned gate to avoid loss spikes at higher learning rates. Single source (preprint).",
+     "what": "Proposes X0R, built on value residual learning.",
+     "why": "Higher stable learning rates can shorten training.",
+     "next": "Watch for scale-up results.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "X0R"
+     ],
+     "evidence": [
+      {
+       "item_id": "fedb79c976c124dc",
+       "url": "https://arxiv.org/abs/2612.45945",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "BRACE-KV picks per-request KV-cache budgets with controlled under-allocation risk",
+     "summary": "Preprint selects a KV-cache budget per request instead of a fixed one while bounding the chance of task-score loss. Single source (preprint).",
+     "what": "Risk-controlled budget selection for KV-cache compression.",
+     "why": "Cuts wasted cache memory in long-context serving.",
+     "next": "Watch for open implementations.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "BRACE-KV"
+     ],
+     "evidence": [
+      {
+       "item_id": "6196dbdbf5ec20d5",
+       "url": "https://arxiv.org/abs/2612.45573",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Alphabet follow-up on Gemini 4 code theft scope",
+  "Court response to attorneys-general declarations on lab safety"
+ ]
+}

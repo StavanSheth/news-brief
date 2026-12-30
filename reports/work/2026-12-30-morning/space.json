@@ -1,0 +1,333 @@
+{
+ "domain": "space",
+ "micro_topics": [
+  {
+   "micro_topic": "space.missions",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Astronauts finish ISS spacewalk; replacement cooling pump now working normally",
+     "summary": "Anil Menon and Josh Kutryk spent 6 hours 27 minutes outside the station completing the cooling-pump swap; NASA says the pump is running normally.",
+     "what": "The third repair spacewalk finished replacing the faulty external cooling pump on the ISS.",
+     "why": "It restores the station's second external ammonia cooling loop after a shutdown on 21 Dec.",
+     "next": "Watch for NASA confirmation that both cooling loops are back in full redundancy.",
+     "importance": 3,
+     "event_type": "MISSION_UPDATE",
+     "entities": [
+      "NASA",
+      "CSA",
+      "Anil Menon",
+      "Joshua Kutryk",
+      "International Space Station"
+     ],
+     "evidence": [
+      {
+       "item_id": "c7fad5c330841787",
+       "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+       "source": "NPR News"
+      },
+      {
+       "item_id": "9e482cc305d68b93",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "iss-cooling-loop",
+      "title": "ISS cooling loop repair",
+      "before": "29 Dec: NASA scheduled a third spacewalk to finish the cooling-pump repair",
+      "today": "The spacewalk is complete and the pump is operating normally",
+      "next": "Confirmation that cooling redundancy is restored"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.exploration",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NASA picks 11 NIAC Phase II concepts, including torpor study and exoplanet observatory",
+     "summary": "NASA will give up to $750,000 over two years to each of 11 concepts, among them Project STASH on hibernation and the Hybrid Observatory for Earth-like Exoplanets led by John Mather. Single source (Universe Today).",
+     "what": "NASA's 2026 NIAC round advanced 11 early-stage concepts to Phase II.",
+     "why": "NIAC funds ideas that could mature into missions within about a decade, including crew torpor for long spaceflight.",
+     "next": "Watch for Phase II progress reports and any Phase III selections.",
+     "importance": 2,
+     "event_type": "ANNOUNCEMENT",
+     "entities": [
+      "NASA",
+      "NIAC",
+      "John Mather",
+      "Ryan Sprenger"
+     ],
+     "evidence": [
+      {
+       "item_id": "7fda8f5a1638100c",
+       "url": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development",
+       "source": "universetoday.com"
+      },
+      {
+       "item_id": "49d5da5b26448c5f",
+       "url": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
+       "source": "universetoday.com"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.lunar-programs",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "China tests maglev lunar vehicle carrying 2.16 tonnes for moon base work",
+     "summary": "Southwest Jiaotong University engineers built a car that hovered 12mm above an aluminium track in lab tests, designed to reach 200km/h on the Moon. Single source (SCMP).",
+     "what": "Chinese engineers tested a magnetic-levitation lunar cargo vehicle in the lab.",
+     "why": "It targets heavy, long-distance hauling for a lunar base, a niche where SCMP says China may get ahead of a NASA project.",
+     "next": "Watch for any flight-qualification or lunar-surface demonstration plans.",
+     "importance": 2,
+     "event_type": "TECHNOLOGY_UPDATE",
+     "entities": [
+      "Southwest Jiaotong University",
+      "China",
+      "NASA"
+     ],
+     "evidence": [
+      {
+       "item_id": "417be275f809a89e",
+       "url": "https://www.scmp.com/news/china/science/article/3379741/china-builds-and-tests-maglev-car-designed-reach-200km/h-moons-surface",
+       "source": "SCMP China"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Artemis III SLS core stage and boosters head to Pad 39B for fuel-leak test",
+     "summary": "NASA began the roughly 12-hour move of the 212-foot core stage and two boosters, without upper stage or Orion, for a fueling test to check for leaks.",
+     "what": "The Artemis III short stack rolled out to Pad 39B for a tanking test.",
+     "why": "It is a key milestone on the path to the 2027 Artemis III launch.",
+     "next": "Watch for the tanking test result and the post-test NASA news conference.",
+     "importance": 2,
+     "event_type": "MILESTONE",
+     "entities": [
+      "NASA",
+      "SLS",
+      "Artemis III",
+      "Kennedy Space Center"
+     ],
+     "evidence": [
+      {
+       "item_id": "c53d51deac924eff",
+       "url": "https://www.wesh.com/article/artemis-iii-rocket-rollout-kennedy-space-center/74798340",
+       "source": "wesh.com"
+      }
+     ],
+     "thread": {
+      "id": "artemis-iii-sls",
+      "title": "Artemis III SLS preparations",
+      "before": "29 Dec: SLS short stack rolled to Pad 39B for a tanking test",
+      "today": "Local coverage details the rollout and the leak-check purpose",
+      "next": "Tanking test outcome"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.satellites",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Researchers root Starlink terminal via local network; SpaceX fixed flaw in March",
+     "summary": "Georg Felber and Johannes Berndorfer of Gerfalk Research showed at 40C3 that local-network access gave root control of the Starlink user terminal; SpaceX patched the same day it was reported in March.",
+     "what": "A remote code execution flaw in Starlink terminals was disclosed publicly on 27 Dec.",
+     "why": "Terminals are the entry point to the constellation, though the attack needed local network access.",
+     "next": "Watch for any unpatched older firmware or follow-up research.",
+     "importance": 3,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "SpaceX",
+      "Starlink",
+      "Georg Felber",
+      "Johannes Berndorfer",
+      "TU Wien"
+     ],
+     "evidence": [
+      {
+       "item_id": "49971d25649a4e32",
+       "url": "https://econotimes.com/SpaceX-Fixed-Starlink-Terminal-Flaw-Before-Researchers-Revealed-Attack-1790315",
+       "source": "econotimes.com"
+      },
+      {
+       "item_id": "a6418366109ae859",
+       "url": "https://www.el-balad.com/17080727",
+       "source": "el-balad.com"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Taiwan finishes removing 47 GEODNET positioning antennas over China-link concerns",
+     "summary": "NSB Director Tsai Ming-yen confirmed the removal concluded Friday, citing suspected ties to China's military-industrial complex. Single source (OAN).",
+     "what": "Taiwan completed dismantling 47 rooftop GNSS reference antennas near sensitive defence sites.",
+     "why": "It shows positioning infrastructure being treated as a national-security risk.",
+     "next": "Watch for GEODNET's response and similar sweeps elsewhere.",
+     "importance": 2,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Taiwan",
+      "GEODNET",
+      "National Security Bureau",
+      "Tsai Ming-yen"
+     ],
+     "evidence": [
+      {
+       "item_id": "94dff7b772b37661",
+       "url": "https://www.oann.com/newsroom/taiwan-dismantles-47-satellite-positioning-antennas-over-suspected-china-links/",
+       "source": "oann.com"
+      }
+     ],
+     "thread": {
+      "id": "taiwan-geodnet",
+      "title": "Taiwan GEODNET antenna removal",
+      "before": "28 Dec: Taiwan pulled 47 rooftop satellite antennas over China missile fears",
+      "today": "Removal confirmed complete by the NSB director",
+      "next": "GEODNET reaction"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Canadian Space Agency funds $436,500 University of Victoria Indigenous-languages CubeSat",
+     "summary": "The Voices from Above CubeSat, built with Esquimalt First Nation, will broadcast greetings, stories and artwork from orbit. Single source.",
+     "what": "CSA granted UVic's aerospace centre funding for a small satellite mission.",
+     "why": "It is a community-led smallsat mission funded by the national agency.",
+     "next": "Watch for a launch date.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "University of Victoria",
+      "Canadian Space Agency",
+      "Esquimalt First Nation"
+     ],
+     "evidence": [
+      {
+       "item_id": "4501dfa8a8247aa2",
+       "url": "https://sookenewsmirror.com/2026/12/28/university-of-victoria-satellite-to-broadcast-indigenous-languages-from-space/",
+       "source": "sookenewsmirror.com"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.launches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Rocket Lab closes 2026 with 26 flawless launches, but stock down about 22%",
+     "summary": "The latest Electron lifted off from New Zealand over the weekend; Motley Fool says the share drop reflects Neutron's slipped debut and a growing share count.",
+     "what": "Rocket Lab finished its record launch year with no failures.",
+     "why": "Launch cadence has not translated into share performance because Neutron has slipped.",
+     "next": "Watch for the Neutron debut date in 2027.",
+     "importance": 2,
+     "event_type": "MILESTONE",
+     "entities": [
+      "Rocket Lab",
+      "Electron",
+      "Neutron"
+     ],
+     "evidence": [
+      {
+       "item_id": "6883eb1d36df197c",
+       "url": "https://www.fool.com/investing/2026/12/28/rocket-lab-completed-a-record-26-launches-in-2026-its-stock-didn-t-get-the-memo/",
+       "source": "fool.com"
+      }
+     ],
+     "thread": {
+      "id": "rocket-lab-contracts",
+      "title": "Rocket Lab contracts",
+      "before": "28 Dec: Rocket Lab ended 2026 with record 26 launches, no failures",
+      "today": "Investor coverage adds the stock decline and Neutron delay",
+      "next": "Neutron debut"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.rockets",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "ISRO defines 30-tonne LAT-01 test article for vertical-landing reuse experiments",
+     "summary": "Under ADMIRE, ISRO finished the vehicle data book, trajectory and control design for a mass test article to practise VTVL of a rocket stage. Single source (idrw).",
+     "what": "ISRO completed the definition of the LAT-01 test vehicle.",
+     "why": "VTVL experience is a prerequisite for a reusable launch vehicle.",
+     "next": "Watch for hardware build and first hover tests.",
+     "importance": 2,
+     "event_type": "TECHNOLOGY_UPDATE",
+     "entities": [
+      "ISRO",
+      "ADMIRE",
+      "LAT-01"
+     ],
+     "evidence": [
+      {
+       "item_id": "cfad11ff8c5be7b4",
+       "url": "https://idrw.org/isro-advances-reusable-rocket-technology-with-lat-01/",
+       "source": "idrw.org"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.commercial-space",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "NASA awards X3M Systems PAAC VI contract worth up to $495 million",
+     "summary": "The five-year IDIQ covers project planning, control and financial services for NASA HQ, Goddard and Langley, starting 1 April 2027 after a 45-day phase-in.",
+     "what": "NASA selected X3M Systems for its Program Analysis and Control support contract.",
+     "why": "It sets the contractor for core agency programme-management support through 2032.",
+     "next": "Watch for the phase-in start and any protest.",
+     "importance": 2,
+     "event_type": "CONTRACT_AWARD",
+     "entities": [
+      "NASA",
+      "X3M Systems"
+     ],
+     "evidence": [
+      {
+       "item_id": "cf2888090249b79c",
+       "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+       "source": "NASA News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "space.earth-observation",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "stories": []
+  },
+  {
+   "micro_topic": "space.mars-deep-space",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Artemis III SLS tanking test results at Pad 39B (January 2027)",
+  "India's first uncrewed Gaganyaan flight targeted for Q1 2027",
+  "Japan's space-domain-awareness satellite on H3, February 2027"
+ ]
+}

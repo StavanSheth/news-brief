@@ -1,0 +1,28 @@
+{
+ "id": "ca201dcb3d922024",
+ "kind": "news",
+ "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+ "title": "40c3 : Liberating Distance Measurement On The ESP32 - C3",
+ "source_id": "gdelt:hackaday.com",
+ "source": "hackaday.com",
+ "tier": 3,
+ "published_at": "2026-12-29T01:15:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "US",
+ "countries": [
+  "US"
+ ],
+ "summary": "",
+ "text": "The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source internals of the ESP32-C3’s WiFi stack that enables direct access to the Fine Timing Measurement (FTM) data in WiFi packets.\nAn FTM measurement starts when one unit sends out an FTM packet with a timestamp, the other unit receives it and acknowledges with its own timestamp. The FTM firmware then works out the distance between them and returns an estimated distance. For simple applications, and unauthenticated point-to-point measurements, that might be enough. But you could do a lot more if you had access to the underlying timestamps, and that’s what this work gets you.\nThe FTM data is timestamped to nano-second resolution, which should allow you to figure out distances by time-of-flight down to about 30 cm (1 ft) resolution. More interesting than point-to-point, you could listen in promiscuous mode and use many receivers with known locations and the time difference of arrival at each one to implement indoor localization. The demo in the talk takes advantage of being able to timestamp arbitrary payloads, and implements an Apple-watchesque secure proximity-based unlock system.\nAll of this is open-source, and ready for you to play around with so have at it. They are working on reverse engineering the internals of other chips’ FTM implementations. Figuring out how to get the raw timestamps off of the Broadcom chips that run inside most Android phones, for instance, would be very useful. But for now, if you want to implement proximity sensing or play around with indoor localization, it’s hard to imagine a platform that’s cheaper than just a pocket full of ESP32s.\n(deck@steamdeck 40c3)$",
+ "text_kind": "full",
+ "content_hash": "3648af537bc9f3c5",
+ "classification": [
+  {
+   "domain": "github-open-source",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ]
+}

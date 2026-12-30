@@ -1,0 +1,28 @@
+{
+ "id": "104db32330372bd1",
+ "kind": "news",
+ "url": "https://econotimes.com/Buterin-Seeks-Ethereum-Proof-Upgrade-Within-Six-Months-1790321",
+ "title": "Buterin Seeks Ethereum Proof Upgrade Within Six Months",
+ "source_id": "gdelt:econotimes.com",
+ "source": "econotimes.com",
+ "tier": 3,
+ "published_at": "2026-12-29T03:15:00+00:00",
+ "fetched_at": "2026-12-29T05:47:59+00:00",
+ "collector": "gdelt",
+ "source_country": "US",
+ "countries": [
+  "US"
+ ],
+ "summary": "",
+ "text": "In a video appearance at the ETHChiangMai summit, Ethereum co-founder Vitalik Buterin outlined a proposed cryptography overhaul that includes a six-month ambition for a mainnet proof-aggregation upgrade.\nThe six-month goal for EIP-8288 is an aspiration, not a confirmed deployment schedule. In a video appearance at the ETHChiangMai summit, Buterin described the proposal as part of a wider effort spanning Ethereum’s consensus layer, execution layer and capacity for handling signatures and proofs.\nEIP-8288 would allow a block to include one proof representing aggregated signatures and proofs. Buterin identified a potential obstacle in the mempool, the queue where transactions wait to be included in blocks.\nThe Ethereum co-founder previously proposed a June 2027 target for EIP-8288 and leanPCS, an aggregation scheme.\nButerin said the changes could also lower the computational work needed by a privacy protocol. He estimated a requirement of about 50,000 gas under EIP-8288, compared with roughly 500,000 to 1 million gas now. Gas is a measure of computational work on Ethereum.\nHe cautioned users to limit the funds they place in privacy protocols built on the BN254 cryptographic curve.\nFor the consensus layer, the plan includes PQ-Orbit, a proposed design using hash-based signatures. The migration is envisioned to take months, with an emergency option that could complete it safely in three weeks.\nExecution-layer proposals include EIP-8141, called Frames, which would divide a transaction into calls with defined permissions. Buterin said core developers have formed groups to address different parts of the migration.\nFurther work would address data availability and light clients while seeking a common hash function across Ethereum’s components.",
+ "text_kind": "full",
+ "content_hash": "4d421e26408cb1a7",
+ "classification": [
+  {
+   "domain": "energy",
+   "micro_topic": "energy.gas",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ]
+}
