@@ -1,0 +1,32 @@
+{
+ "id": "49d53f2f4211e1b9",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.45685",
+ "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-30T05:00:00+00:00",
+ "fetched_at": "2026-12-30T07:03:23+00:00",
+ "summary": "arXiv:2612.45685v1 Announce Type: new Abstract: A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations improve learning? We give matching minimax bounds for agnostic classification and prevalence estimation. Each positive triggers at least a fraction $a$ of a finite bank of rules. A fraction $b$ of the bank consists of publicly identified rules that always trigger. With $r(1-b)$ extra calls per item, sequential inspection gives an effective sample size of order $na$. Committing to all inspections after seeing the entire initial screen gives order $n\\min\\{a,b+ra^2\\}$. These rates hold under a hard budget, allow arbitrary pooling and bias, and persist when only verified positives are disclosed and available for follow-up. At most $2+\\lceil\\log_2(1/a)\\rceil$ rounds suffice for the sequential learning rate. A separate comparison with inverse weighting a",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 28 Dec 2026]\nTitle:The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels\nView PDF HTML (experimental)\n            Abstract:A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations improve learning? We give matching minimax bounds for agnostic classification and prevalence estimation. Each positive triggers at least a fraction $a$ of a finite bank of rules. A fraction $b$ of the bank consists of publicly identified rules that always trigger. With $r(1-b)$ extra calls per item, sequential inspection gives an effective sample size of order $na$. Committing to all inspections after seeing the entire initial screen gives order $n\\min\\{a,b+ra^2\\}$. These rates hold under a hard budget, allow arbitrary pooling and bias, and persist when only verified positives are disclosed and available for follow-up. At most $2+\\lceil\\log_2(1/a)\\rceil$ rounds suffice for the sequential learning rate. A separate comparison with inverse weighting at the true inclusion probabilities gives a sharp adaptive variance factor and a different role for public rules. The lower bounds use populations whose ordinary verified labels have identical initial laws, then bound the information recovered from every jointly chosen list of inspections.\n    \nSubmission history\nFrom: Vasileios Sevetlidis Dr [view email]\n[v1] Mon, 28 Dec 2026 23:55:58 UTC (19 KB)\nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "ecfa01daf9607264",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

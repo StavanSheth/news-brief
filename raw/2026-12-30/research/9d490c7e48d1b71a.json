@@ -1,0 +1,32 @@
+{
+ "id": "9d490c7e48d1b71a",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.45820",
+ "title": "Distcert: certified bounds on the distance of quantum CSS codes",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-30T05:00:00+00:00",
+ "fetched_at": "2026-12-30T07:03:23+00:00",
+ "summary": "arXiv:2612.45820v1 Announce Type: new Abstract: The distance of a quantum error-correcting code determines how many errors it is guaranteed to correct, but computing it is NP-hard. For many large quantum low-density parity-check codes, the reported distance is therefore either an upper bound found by a heuristic search or the result of an exhaustive search that can be confirmed only by trusting or rerunning the program. We present Distcert, a fast tool that computes certified upper and lower bounds on the distance of Calderbank-Shor-Steane codes and determines the distance exactly when the two bounds meet. Each upper bound comes with an explicit logical operator. Each lower bound comes with a certificate, a record of the branch-and-bound proof carried out by the lower-bound search, which a separate checker verifies step by step from the check matrices alone. On 169 codes with up to 5278 qubits, most of them from published benchmarks, Distcert finds logical operators of the lightest kno",
+ "text": "Quantum Physics\n  [Submitted on 29 Dec 2026]\nTitle:Distcert: certified bounds on the distance of quantum CSS codes\nView PDF HTML (experimental)\n            Abstract:The distance of a quantum error-correcting code determines how many errors it is guaranteed to correct, but computing it is NP-hard. For many large quantum low-density parity-check codes, the reported distance is therefore either an upper bound found by a heuristic search or the result of an exhaustive search that can be confirmed only by trusting or rerunning the program. We present Distcert, a fast tool that computes certified upper and lower bounds on the distance of Calderbank-Shor-Steane codes and determines the distance exactly when the two bounds meet. Each upper bound comes with an explicit logical operator. Each lower bound comes with a certificate, a record of the branch-and-bound proof carried out by the lower-bound search, which a separate checker verifies step by step from the check matrices alone. On 169 codes with up to 5278 qubits, most of them from published benchmarks, Distcert finds logical operators of the lightest known weight faster than existing searches, by a factor that grows with the distance from about 1.5 to more than 60. Its certified lower bounds are higher on average than those of existing exact solvers at every time we examine, and it proves more distances than any of these solvers. Distcert thus backs every bound it reports with independently checkable evidence while running considerably faster than existing tools.\n    \nCurrent browse context:\nquant-ph\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "c5a643f2061e5af1",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

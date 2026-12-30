@@ -7,7 +7,7 @@
  "source": "arXiv quant-ph",
  "tier": 1,
  "published_at": "2026-12-30T05:00:00+00:00",
- "fetched_at": "2026-12-30T05:33:49+00:00",
+ "fetched_at": "2026-12-30T07:03:23+00:00",
  "summary": "arXiv:2612.45598v1 Announce Type: new Abstract: We study the complexity of the Local Hamiltonian problem when every local term is an occurrence of the same fixed interaction with unit coupling strength. We establish QMA-completeness for the fixed two-qubit interaction $h=Z\\otimes Z+X\\otimes Y-Y\\otimes X$ on simple directed graphs, without restrictions on the state space. To our knowledge, our November 2026 manuscript provided the first publicly reported result of this kind. Our construction adapts the strong-from-weak perturbative gadget approach of Cao and Nagaj to the single-interaction setting, exploiting swap asymmetry to generate excitation penalties and effective interactions using the same local matrix. As a consequence, we establish QMA-completeness for a fixed rank-three two-qubit projector. We further obtain a complete complexity classification of the interaction family $h^{\\alpha,\\beta}=\\alpha Z\\otimes Z+\\beta(X\\otimes Y-Y\\otimes X)$. In particular, adding an arbitrarily wea",
  "text": "Quantum Physics\n  [Submitted on 28 Dec 2026]\nTitle:QMA-Completeness of Unweighted Two-Local Hamiltonians with a Fixed Interaction\nView PDF HTML (experimental)\n            Abstract:We study the complexity of the Local Hamiltonian problem when every local term is an occurrence of the same fixed interaction with unit coupling strength. We establish QMA-completeness for the fixed two-qubit interaction $h=Z\\otimes Z+X\\otimes Y-Y\\otimes X$ on simple directed graphs, without restrictions on the state space. To our knowledge, our November 2026 manuscript provided the first publicly reported result of this kind.\nOur construction adapts the strong-from-weak perturbative gadget approach of Cao and Nagaj to the single-interaction setting, exploiting swap asymmetry to generate excitation penalties and effective interactions using the same local matrix. As a consequence, we establish QMA-completeness for a fixed rank-three two-qubit projector.\nWe further obtain a complete complexity classification of the interaction family $h^{\\alpha,\\beta}=\\alpha Z\\otimes Z+\\beta(X\\otimes Y-Y\\otimes X)$. In particular, adding an arbitrarily weak but fixed antisymmetric exchange component to the antiferromagnetic Ising interaction yields a QMA-complete problem.\nFor size-dependent interactions approaching the classical limit, we show that the strength of the nonclassical perturbation sets the transition scale between NP-completeness at coarser inverse-polynomial relative energy resolutions and QMA-completeness at finer ones. Near the frustration-free boundary, we establish an analogous transition between polynomial-time solvability and QMA-completeness governed by the rate of approach to the boundary at a prescribed relative energy resolution. Remarkably, QMA-completeness can persist even when the full Hamiltonian converges in operator norm to its classical counterpart or when its total frustration tends uniformly to zero.\nCurrent browse context:\nquant-ph\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
  "text_kind": "full",
@@ -15,9 +15,15 @@
  "classification": [
   {
    "domain": "quantum-computing",
-   "micro_topic": "quantum-computing.algorithms",
+   "micro_topic": null,
    "score": 0,
-   "confidence": "AI"
+   "confidence": "LOW"
+  },
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
   }
  ],
  "collector": "rss",

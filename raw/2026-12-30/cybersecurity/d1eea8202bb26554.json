@@ -1,0 +1,35 @@
+{
+ "id": "d1eea8202bb26554",
+ "kind": "news",
+ "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+ "title": "Google says hackers stole code from Gemini AI models",
+ "source_id": "aljazeera",
+ "source": "Al Jazeera",
+ "tier": 2,
+ "published_at": "2026-12-30T06:03:52+00:00",
+ "fetched_at": "2026-12-30T07:03:23+00:00",
+ "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
+ "text": "Google says hackers stole code from Gemini AI models\nTech giant’s announcement prompts calls for greater clarity about nature of the breach.\nGoogle has disclosed that it was targeted in a cyberattack that resulted in the theft of code from two of its AI models, prompting concern about the security of frontier systems with potentially dangerous capabilities.\nThe US tech giant said on Tuesday that a hacker obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon after exploiting a vulnerability involving an employee’s credentials.\nGoogle said there were no indications that the models, both of which were released last month, had been tampered with, or that there had been unauthorised access to customer, user, or training data.\nThe Mountain View, California-based company also said there were no signs that the attacker had accessed any other models, including those being prepared for release.\nIt said it had contacted law enforcement as part of its investigations into the breach.\nThe FBI did not immediately respond to a request for comment.\n“Countering fast-moving adversaries targeting leading AI companies requires collective defence,” Google said in a blog post.\n“We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defences and helping to raise the bar across the industry.”\nGoogle’s disclosure triggered alarm among cybersecurity experts, including calls for clarity about whether the breach involved the leak of so-called model weights.\nWeights are numerical parameters that function as the “brain” of an AI model by determining the relative influence of artificial neurons, ultimately shaping how it evaluates data and makes predictions.\nHelen Toner, a former board member of OpenAI, said Google should clarify whether its weights had been stolen as that would facilitate the use of its models without safeguards for dangerous purposes, such as biological weapons research.\n“If it’s happened to Google – Google, famous for having strong security! – that’s very bad news,” Toner said on X.\nAndrew Bailey, head of strategy at the Finney Foundation for Open Technology, said the “most consequential breach” would involve the circulation of weights for a frontier model.\n“That would enable anyone developing open source AI to use ‘distillation’ or other techniques to more quickly close the capabilities gap between tools that are free for anyone to use or modify and those that remain locked behind corporate paywalls,” Bailey told Al Jazeera.\nBailey said other types of data that could be targeted in a cyberattack include training procedures, tests and system prompts.\n“This kind of breach would uncover useful insights into how Google’s AI systems work and how to build systems with similar capabilities, but it’s the weights out in the open that would be truly consequential,” he said.\nBill Howe, cofounder of the Center for Responsible AI Systems and Experiences at the University of Washington, said Google’s announcement left it unclear what had been stolen.\n“The ‘code’ itself is probably not all that special. There are likely some methods Google has developed for training and evaluating these models that could help others build more capable models at lower cost, but I’d be surprised if access to the code alone made a dramatic difference,” Howe told Al Jazeera.\n“I’d perhaps be more concerned if the model weights themselves were stolen, which would potentially allow someone to run Google’s models without any of the controls Google has in place,” Howe said.\n“But then we’re talking about exfiltrating terabytes of data. I’d like to see Google be more specific about what was taken and how much.”\nHowe added that he was concerned that such incidents would be used to argue that AI development should be restricted to large companies, concentrating “economic and technological power” in the hands of a few.\n“I’m generally sceptical of announcements from these companies without more detail, and as always, I call for a standing independent committee to investigate these incidents quickly, backed by law,” he said.\nToby Walsh, an AI expert at the University of New South Wales in Sydney, Australia, said the hack highlighted the “fundamental problem” of AI companies developing models with dangerous capabilities.\n“You have to ask whether the AI companies ought to put more effort into not building these capabilities into the models in the first place,” Walsh told Al Jazeera.\n“Why do they train on knowledge about biological weapons? There would be a limit to how much an AI model would know about biological weapons if it had to infer it all itself,” Walsh said.\nIt also raised questions about the security procedures at frontier labs, he added.\n“Why isn’t sensitive code on air-gapped hardware?” he said.\n“Why isn’t sensitive code protected by more layers of security such as multi-factor authentication or, better still, hardware keys and other physical devices that would require hackers to physically get access to the hardware?”",
+ "text_kind": "full",
+ "content_hash": "61f5d4743ecd292e",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 8,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 7,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US",
+  "AU"
+ ]
+}
