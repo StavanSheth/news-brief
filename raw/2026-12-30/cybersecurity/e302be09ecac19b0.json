@@ -1,0 +1,26 @@
+{
+ "id": "e302be09ecac19b0",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+ "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-30T09:16:32+00:00",
+ "fetched_at": "2026-12-30T19:49:23+00:00",
+ "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+ "text": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.\nAs the company said Tuesday, the attackers stole $87.5 million in corporate funds by exploiting a flaw in how Coinbase processes Solana deposits, tricking the platform into crediting hundreds of fake deposits across 54 accounts.\n\"A bug in how we process Solana deposits was exploited by threat actors. The loss is estimated at $87.5 million of Coinbase corporate funds. That is about 1% of the $8.6 billion in cash and cash equivalents we reported as of September 30, 2026,\" the crypto exchange said.\n\"No customer funds were impacted; customer assets are held 1:1. There was no unauthorized access to Coinbase systems. We stopped the attack in progress, blocked the accounts involved, and fixed the bug.\"\nUsing a technique tested on the Solana network since at least May 2025, the attackers used a single transaction to close an empty token account owned by Coinbase, reopened the exact same address under their own wallet, and sent tokens to it.\nCoinbase's software checked the address balance without verifying that ownership had changed at the end of the transaction, which allowed the attackers to keep the tokens because the account was now theirs.\nThe software treated these transactions as valid because it matched token balances by account address, but failed to account for the edge case where ownership could change within the same on-chain transaction.\nThe company says its balance monitoring flagged the incident within 8 minutes, and engineers halted fraudulent credits within 34 minutes, blocked $16.2 million in fake deposits, and reversed another $11 million before withdrawal.\nAfter detecting the attack on Christmas Day, Coinbase deployed a patch, added an automatic safeguard to pause Solana processing if discrepancies occur, and shared technical details with Crypto-ISAC and other crypto exchanges.\nCoinbase has reported the incident to relevant authorities and is now working with law enforcement to trace and recover the stolen corporate funds.\nIn May 2025, Coinbase also reported a data breach after hackers stole customer and corporate data of nearly 70,000 individuals and revealed that cybercriminals working with rogue support agents also stole customer data and demanded a $20 million ransom.\nThe crypto exchange also said in February that a contractor gained unauthorized access to the data of about thirty customers in December 2025.\nMore recently, it disclosed another data breach last week after attackers who hacked identity verification provider AU10TIX gained access to Coinbase customers' names, government-issued ID information, and links to ID images and photos submitted to verify their identities.\n\"The information accessed could be used to impersonate you, for example to open accounts or apply for services in your name, or to make fraudulent emails, calls, or messages more convincing,\" Coinbase warned at the time.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "46cbec65228d1dc7",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

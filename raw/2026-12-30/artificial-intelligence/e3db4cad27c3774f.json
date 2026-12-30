@@ -1,0 +1,26 @@
+{
+ "id": "e3db4cad27c3774f",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+ "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-30T11:00:00+00:00",
+ "fetched_at": "2026-12-30T19:49:23+00:00",
+ "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.",
+ "text": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'\nHackers used employee credentials to exploit a vulnerability and gain access to a testing environment.\nGoogle reports that a hacker has made off with \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models. The company says \"an employee credential\" was used to gain access to a testing environment where that valuable information was being stored. Google says it's blocked the cybercriminals' access to the test environment, and that its public AI model weights and customer data are unaffected. Google also says that it sees no signs the attackers accessed any of its other models, including \"unreleased, next-generation\" ones.\nGoing off the company's disclosure, it's a bit difficult to gauge just how severe this exfiltration incident is. The company's use of \"copies of code\" in this context would seem to explicitly rule out the theft of model weights, which are the crown jewel for anybody who might want to perform inference with a model or fine-tune it outside of the bounds of Google's data centers.\nThe distinction regarding what exactly has been taken is important, because the affected models are just a few weeks old. Weights for Gemini 4 Carbon, released late in October, could potentially give a bad actor unfettered access to Google's \"most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving.\" It could be a powerful weapon in a threat actor's arsenal.\nAn unnamed cybersecurity expert, in a statement to Reuters, explained that the stolen information could be the \"inferencing stack or surrounding systems.\" That material could still reveal important information about how Google is serving its models, but it wouldn't rise to the same level of severity as a total exfiltration of model weights.\nIn addition to its blog post, the company made an SEC Form 8K filing that describes the attack as a \"material cybersecurity incident,\" in the sense that it could affect the company's share price and potentially harm investors. Such a Section 1.05 report must be made in the event of any incident that \"jeopardizes the confidentiality, integrity, or availability of a registrant's information systems or any information residing therein,\" according to the definition provided by the Code of Federal Regulations.\nAccording to the company's disclosure, the attackers outsmarted automated detectors, anti-distillation measures, and layers of Google's Secure AI Framework (SAIF) to gain access. Google says this successful exploit comes after a string of other attempts to extract or distill the code of its AI models.\nGoogle says it's working with law enforcement to investigate the incident and identify the perpetrators of the attack. But this incident is unlikely to be the last of its kind, as Google says it's just one of many attempts it's seen to \"access, distill, or exfiltrate code of AI models\" from both its own servers and those of other companies.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+ "text_kind": "full",
+ "content_hash": "afde85da7ff683d5",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

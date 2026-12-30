@@ -1,0 +1,26 @@
+{
+ "id": "629a24309f39db1d",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+ "title": "Princess Cruises phishing emails use real customer booking data",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-30T16:31:42+00:00",
+ "fetched_at": "2026-12-30T19:49:23+00:00",
+ "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+ "text": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information.\nThe phishing campaign began on December 27, with numerous Princess Cruises customers reporting on Reddit and social media that they received emails warning that their cruise reservations would be canceled unless they updated their payment information.\nWhat makes the phishing campaign look legitimate is that the emails contain accurate customer reservation data, including customers' full names, booking references, sailing dates, cabin numbers, number of guests, and the exact cost of their cruises.\nOne customer told BleepingComputer that the amount listed in the phishing email even included a change they had made to their reservation less than two weeks earlier.\nThe emails are sent from the address \"airfamilyassistance@princesscruises.com\" with the mail subject of \"Payment incomplete: update payment method for booking <booking number>\".\nThe phishing emails contain accurate information about the recipient's upcoming trip, including their name, the voyage name, booking number, travel dates, and the price paid.\nHowever, they warn recipients that they must update their payment method or the trip will be canceled.\n\"We were unable to complete the payment of USD [trip price] for booking [booking number]. Please update the payment method for this booking so we can confirm your reservation,\" reads the phishing email.\nIf the \"Update Payment Method\" button is clicked, the recipient will be brought to a phishing site at princesscruises-booking[.]com that impersonates the cruise line's website and attempts to steal customers' credit card information.\nThe phishing site has since been taken down.\nWhile phishing emails commonly spoof a company's email address, email headers reviewed by BleepingComputer show that the phishing emails were sent from the princesscruises.com domain and successfully passed SPF, DKIM, and DMARC security checks, including a valid DKIM signature for princesscruises.com.\nThis may mean the threat actors gained access to email infrastructure authorized to send messages on behalf of Princess Cruises.\nWhen contacted by BleepingComputer, Princess Cruises confirmed that it was aware of the phishing campaign and was investigating.\n\"We're aware that a number of guests have recently been contacted by individuals falsely claiming to represent our company and demanding payment or refunds,\" Princess Cruises told BleepingComputer.\n\"We take guest security extremely seriously. In an abundance of caution, we want to remind guests: we will never call, email or text demanding immediate payment, and we will never send an unsolicited link asking for payment information.\"\nHowever, Princess Cruises did not respond to BleepingComputer's questions about how the threat actors obtained customer reservation data or sent phishing emails using the company's authenticated email infrastructure.\nIt is also unclear whether the phishing campaign is related to the April 2026 Princess Cruises data breach, which affected nearly six million people.\nPrincess Cruises advises customers who receive suspicious payment requests to avoid responding and instead contact the company directly using a known, legitimate phone number or visit its official website.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "3757b0f8b99b7157",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.campaigns",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

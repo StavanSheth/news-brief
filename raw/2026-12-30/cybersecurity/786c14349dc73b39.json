@@ -1,0 +1,26 @@
+{
+ "id": "786c14349dc73b39",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+ "title": "Webinar: Why protecting passwords is no longer enough",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-30T13:10:18+00:00",
+ "fetched_at": "2026-12-30T19:49:23+00:00",
+ "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+ "text": "Threat actors are increasingly targeting web browsers and legitimate authentication workflows to gain access to corporate accounts, sometimes without ever stealing a password.\nOn January 14 at 12 PM ET, BleepingComputer will host a live webinar titled “The browser security blind spot: What EDR and SSE are missing” with Nord Security.\nThe webinar will feature Artūras Bubokas, Senior Product Manager at Nord Security B2B, and Karolis Arbačiauskas, Head of Products at Nord Security, examining how browser-based attacks succeed and where traditional security defenses fall short.\nAs employees increasingly rely on web browsers to access corporate email, SaaS applications, and other business resources, protecting authenticated browser sessions has become an important part of securing corporate environments.\nInfostealers can harvest session cookies that allow attackers to hijack authenticated sessions without needing to know a user’s password.\nSimilarly, OAuth abuse and device-code phishing exploit legitimate authentication workflows, allowing threat actors to gain access to corporate resources by abusing the same mechanisms employees use to access trusted applications.\nThese attacks highlight security gaps that organizations may overlook when focusing primarily on protecting credentials, endpoints, and networks.\nProtecting more than just credentials\nWhile strong passwords and multifactor authentication remain important security controls, organizations must also consider what happens after a user successfully authenticates.\nAttackers who gain access to authenticated browser sessions may be able to access corporate resources without going through the normal authentication process again.\nThe upcoming webinar will examine why traditional endpoint detection and response (EDR) and Security Service Edge (SSE) solutions may miss critical activity during these attacks.\nThe discussion will also explore how managed enterprise browsers, credential protection, and phishing-resistant authentication can work together to address these security gaps.\nThe upcoming webinar will cover:\n- How attackers target web browsers to gain access to corporate environments.\n- How session hijacking, infostealers, OAuth abuse, and device-code phishing enable unauthorized access.\n- Where traditional EDR and SSE solutions may fall short.\n- How browser-level security and stronger identity protections can complement existing defenses.\n- Practical measures organizations can take to protect their users, browser sessions, and credentials.\nJoin us to learn how today’s browser-based attacks succeed and what organizations can do to better protect themselves against these threats in 2027.",
+ "text_kind": "full",
+ "content_hash": "89a548d0242941e7",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
