@@ -1,0 +1,32 @@
+{
+ "id": "f65f8bbbcf2c25bd",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.47670",
+ "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-31T05:00:00+00:00",
+ "fetched_at": "2026-12-31T05:38:34+00:00",
+ "summary": "arXiv:2612.47670v1 Announce Type: new Abstract: Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve these rules and implement it in HiGHS. We expose eight decisions across branching, node selection and cut management as replaceable C++ functions that execute without model inference at solve time. A four-stage curriculum progressively expands the search space by introducing new decisions, exposing additional solver state and revisiting interacting rules jointly. End-to-end solver performance determines which programs advance, while the LLM receives measurements of tree size and LP work per node as feedback. On the 240-instance MIPLIB 2017 benchmark, a single set of evolved rules outperforms unmodified HiGHS at all five solver seeds, reducing the shifted geometric mean of capped solve times by ",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 30 Dec 2026]\nTitle:Enabling LLM-Guided Algorithm Development in a Production MIP Solver\nView PDF HTML (experimental)\n            Abstract:Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve these rules and implement it in HiGHS. We expose eight decisions across branching, node selection and cut management as replaceable C++ functions that execute without model inference at solve time. A four-stage curriculum progressively expands the search space by introducing new decisions, exposing additional solver state and revisiting interacting rules jointly. End-to-end solver performance determines which programs advance, while the LLM receives measurements of tree size and LP work per node as feedback. On the 240-instance MIPLIB 2017 benchmark, a single set of evolved rules outperforms unmodified HiGHS at all five solver seeds, reducing the shifted geometric mean of capped solve times by 4.88% and solving 4.6 more instances per seed on average. On the 104 instances outside the fitness set, the mean reduction is 6.30%. From our experience with HiGHS, we identify three key elements for adapting the framework to other systems: editable decision points, access to local and shared state, and system-level evaluation criteria.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "37d24635758f0ccc",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 4,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "energy",
+   "micro_topic": "energy.production",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

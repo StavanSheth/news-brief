@@ -1,0 +1,32 @@
+{
+ "id": "9435746082eb8497",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.47643",
+ "title": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-31T05:00:00+00:00",
+ "fetched_at": "2026-12-31T05:38:34+00:00",
+ "summary": "arXiv:2612.47643v1 Announce Type: new Abstract: Cross-lingual alignment methods are commonly used to improve multilingual embedding spaces by explicitly aligning representations across languages. However, modern pretrained multilingual sentence embeddings may already encode substantial universal semantic structure before explicit alignment. In this work, we evaluate nine families of alignment methods across two multilingual embedding backbones using multilingual sentence pairs spanning 88 languages. Our evaluation combines retrieval performance with geometric similarity analysis through Centered Kernel Alignment (CKA) and semantic separation analysis based on cosine similarity distributions and probabilistic ranking behavior. We find that alignment methods can learn substantially different projection structures while achieving similar cross-lingual retrieval performance, suggesting that comparable retrieval outcomes do not necessarily require similar learned transformations. Moreover, ",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 30 Dec 2026]\nTitle:Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings\nView PDF HTML (experimental)\n            Abstract:Cross-lingual alignment methods are commonly used to improve multilingual embedding spaces by explicitly aligning representations across languages. However, modern pretrained multilingual sentence embeddings may already encode substantial universal semantic structure before explicit alignment. In this work, we evaluate nine families of alignment methods across two multilingual embedding backbones using multilingual sentence pairs spanning 88 languages. Our evaluation combines retrieval performance with geometric similarity analysis through Centered Kernel Alignment (CKA) and semantic separation analysis based on cosine similarity distributions and probabilistic ranking behavior. We find that alignment methods can learn substantially different projection structures while achieving similar cross-lingual retrieval performance, suggesting that comparable retrieval outcomes do not necessarily require similar learned transformations. Moreover, raw multilingual embeddings already achieve strong cross-lingual retrieval without explicit alignment, while many alignment methods provide only marginal improvements. We further show that highly anisotropic embedding spaces can nevertheless preserve robust semantic ordering across languages. Together, these results reveal a disconnect between learned transformation structure and retrieval behavior and motivate evaluating multilingual representations beyond retrieval metrics alone.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "0353174563de1981",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.embeddings",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

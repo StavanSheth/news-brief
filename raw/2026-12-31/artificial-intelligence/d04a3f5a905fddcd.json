@@ -1,0 +1,32 @@
+{
+ "id": "d04a3f5a905fddcd",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.47560",
+ "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2026-12-31T05:00:00+00:00",
+ "fetched_at": "2026-12-31T05:38:34+00:00",
+ "summary": "arXiv:2612.47560v1 Announce Type: new Abstract: Long agentic trajectories make supervised fine-tuning expensive because history grows faster than useful supervision. We conduct our experiments in agentic SFT and introduce Summary--Witness, a causal history-compression algorithm that rewrites retired tool history into a compact state Summary and source-grounded Witness excerpts, while keeping recent interactions and their supervision targets available. The Summary+Witness combination is the strongest compressed strategy in our comparison: Summary+WitnessFill-2,048 attains the highest joint average while matching or exceeding the 256K full-history reference when all rounds are averaged. On a node with 16 Huawei accelerators running the TorchTurbo post-training engine, the 64K run uses SP4/DP4 and the 256K run uses SP8/DP2. Under this paired setup, the paired 64K run uses 46.37 GiB per device versus 52.91 GiB for full history, while training takes 4.169 versus 4.108 hours. These results m",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 30 Dec 2026]\nTitle:Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression\nView PDF HTML (experimental)\n            Abstract:Long agentic trajectories make supervised fine-tuning expensive because history grows faster than useful supervision. We conduct our experiments in agentic SFT and introduce Summary--Witness, a causal history-compression algorithm that rewrites retired tool history into a compact state Summary and source-grounded Witness excerpts, while keeping recent interactions and their supervision targets available. The Summary+Witness combination is the strongest compressed strategy in our comparison: Summary+WitnessFill-2,048 attains the highest joint average while matching or exceeding the 256K full-history reference when all rounds are averaged. On a node with 16 Huawei accelerators running the TorchTurbo post-training engine, the 64K run uses SP4/DP4 and the 256K run uses SP8/DP2. Under this paired setup, the paired 64K run uses 46.37 GiB per device versus 52.91 GiB for full history, while training takes 4.169 versus 4.108 hours. These results make structured history compression a practical heuristic for larger-model post-training: when memory is constrained, a shorter training window can reduce peak memory while retaining downstream performance at nearly unchanged wall-clock cost.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "f747fa08fa5f9880",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 0,
+   "confidence": "AI"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.training",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

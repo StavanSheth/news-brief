@@ -1,0 +1,26 @@
+{
+ "id": "15a653d71f17a712",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.47500",
+ "title": "Output-sensitive quantum query complexity of calculating Pareto fronts in posets",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-31T05:00:00+00:00",
+ "fetched_at": "2026-12-31T05:38:34+00:00",
+ "summary": "arXiv:2612.47500v1 Announce Type: new Abstract: In this paper, we establish a tight bound on the output-sensitive expected quantum query complexity of finding all minimal elements in a finite partially ordered set (poset), generalizing the problem of computing the Pareto front in multicriteria optimization. Given oracle access to the partial order, we show that the bounded-error expected quantum query complexity of this problem is $\\Theta(h\\sqrt{N-h+1})$, where $N$ denotes the cardinality of the poset and $h$ the number of minimal elements. To establish the upper bound, we develop two quantum algorithms tailored to complementary output-size regimes. The first algorithm requires $O(h\\sqrt{N})$ queries in expectation and is particularly efficient when the number of minimal elements is small. The second algorithm requires $O(N\\sqrt{N-h+1})$ queries in the worst case and is particularly efficient when the number of minimal elements is large. By interleaving their executions, we obtain a si",
+ "text": "Quantum Physics\n  [Submitted on 30 Dec 2026]\nTitle:Output-sensitive quantum query complexity of calculating Pareto fronts in posets\nView PDF HTML (experimental)\n            Abstract:In this paper, we establish a tight bound on the output-sensitive expected quantum query complexity of finding all minimal elements in a finite partially ordered set (poset), generalizing the problem of computing the Pareto front in multicriteria optimization. Given oracle access to the partial order, we show that the bounded-error expected quantum query complexity of this problem is $\\Theta(h\\sqrt{N-h+1})$, where $N$ denotes the cardinality of the poset and $h$ the number of minimal elements.\nTo establish the upper bound, we develop two quantum algorithms tailored to complementary output-size regimes. The first algorithm requires $O(h\\sqrt{N})$ queries in expectation and is particularly efficient when the number of minimal elements is small. The second algorithm requires $O(N\\sqrt{N-h+1})$ queries in the worst case and is particularly efficient when the number of minimal elements is large. By interleaving their executions, we obtain a single algorithm achieving the stated upper bound. Using Ambainis' adversary method we establish a matching lower bound.\nWe also show that the classical bounded-error expected query complexity of this problem is $\\Theta(Nh)$. Consequently, our quantum algorithm achieves a polynomial speedup by a factor of $\\Theta(N/\\sqrt{N-h+1})$. In particular, the speedup is of order at least $\\sqrt{N}$ for every $h$ and reaches order $N$ whenever the number of nonminimal elements is bounded by a constant.\nCurrent browse context:\nquant-ph\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "4dee90eb772cf390",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

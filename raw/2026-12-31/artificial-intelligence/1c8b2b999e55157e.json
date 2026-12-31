@@ -1,0 +1,36 @@
+{
+ "id": "1c8b2b999e55157e",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.47898",
+ "title": "NormGenesis-Harness: What Execution Harnesses Do Multilingual Social-Norm Synthesis, Violation Recovery, and Adaptive Agents Require?",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2026-12-31T05:00:00+00:00",
+ "fetched_at": "2026-12-31T05:38:34+00:00",
+ "summary": "arXiv:2612.47898v1 Announce Type: new Abstract: Generating culturally faithful social-norm dialogues and agents that adapt across changing contexts remains difficult. We study EN-US (American English, United States), ZH-CN (Simplified Chinese, Mainland China), and KO-KR (Korean, South Korea). Building on NormGenesis and NormGenesis-Evo, NormGenesis-Harness is a zero-GPU, four-layer system combining a 359-subnorm WVS-grounded NormBank (C_norm), an alternation-locked FSM with scope-gated memory (M_fsm), a zero-cost deterministic verifier followed by a semantic verifier (V_det to V_sem), and a final deterministic post-gate (R_loop). We evaluate 324 scenarios, 7,218 outputs from five model families, 1,674 scaling outputs from four small-large model pairs, three judge families, Best-of-3 controls (USD 5.59 in OpenRouter spend), and a blinded native-speaker study (72 pairs, 216 judgments). On Study 2 V2R, H6_GatedHyb raises DetMCR from 47.2% (H0) and 49.5% (H1_TTS) to 86.6%, with VPIS of 98.",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 30 Dec 2026]\nTitle:NormGenesis-Harness: What Execution Harnesses Do Multilingual Social-Norm Synthesis, Violation Recovery, and Adaptive Agents Require?\nView PDF HTML (experimental)\n            Abstract:Generating culturally faithful social-norm dialogues and agents that adapt across changing contexts remains difficult. We study EN-US (American English, United States), ZH-CN (Simplified Chinese, Mainland China), and KO-KR (Korean, South Korea). Building on NormGenesis and NormGenesis-Evo, NormGenesis-Harness is a zero-GPU, four-layer system combining a 359-subnorm WVS-grounded NormBank (C_norm), an alternation-locked FSM with scope-gated memory (M_fsm), a zero-cost deterministic verifier followed by a semantic verifier (V_det to V_sem), and a final deterministic post-gate (R_loop). We evaluate 324 scenarios, 7,218 outputs from five model families, 1,674 scaling outputs from four small-large model pairs, three judge families, Best-of-3 controls (USD 5.59 in OpenRouter spend), and a blinded native-speaker study (72 pairs, 216 judgments). On Study 2 V2R, H6_GatedHyb raises DetMCR from 47.2% (H0) and 49.5% (H1_TTS) to 86.6%, with VPIS of 98.7% and matched cross-judge quality of 4.521. On Study 1, pure-violation contracts cause repair-ethos leakage, reducing ViolMCR from 66.7% to 28.4%; gating recovers it to 52.0% with 97.4% AdhMCR. On Study 3, unconditional profiling (A2_Profile) causes 15.3% shift overtransfer overall (58.3% for Haiku and 50.0% for Gemini), while A5_Full reaches 94.9% FullMCR, improves Live V2R from 73.6% to 91.7%, and reaches 99.5% NRF. Harness variance is 3.44 times model variance on VPIS; compact harnessed models surpass larger siblings on completion and Study 3 agents, while 4B and older 8B models show a floor. Native speakers prefer the full harness in synthesis (S1 0.741, S2 0.654) and agents (S3 0.778, 0.0% overtransfer) across all four dimensions.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "ce92587cc6e38d39",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 0,
+   "confidence": "AI"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.llms",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US",
+  "CN",
+  "KR"
+ ]
+}

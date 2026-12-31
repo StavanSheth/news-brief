@@ -1,0 +1,32 @@
+{
+ "id": "4bd4114a8b5a7e2c",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.47372",
+ "title": "The Value and Limits of Application-Aware Planning for Hybrid Quantum Execution",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2026-12-31T05:00:00+00:00",
+ "fetched_at": "2026-12-31T05:38:34+00:00",
+ "summary": "arXiv:2612.47372v1 Announce Type: new Abstract: How much of a hybrid quantum planner's accuracy comes from choosing an execution mode, and how much from ranking plans within it? We exchanged these decisions in both orders on 144 simulated workloads with direct execution, circuit cutting and entanglement-assisted gates. The contribution attributed to mode choice depended on whether mode selection or within-mode ranking was changed first. Reranking only entanglement-assisted plans in a calibrated physical heuristic recovered 91.32% of a global random forest's advantage without changing any mode choice. We fixed this post hoc revision before simulating 320 new workloads. On 128 XXZ chains, global ranking reduced mean normalized error by 27.5% and 29.7% relative to the initial heuristic at two budgets. Keeping the initial mode choices, the revised heuristic reduced error by 23.6% and 22.2% relative to global ranking. Across budgets, the revised heuristic achieved lower mean error on depth-",
+ "text": "Quantum Physics\n  [Submitted on 29 Dec 2026]\nTitle:The Value and Limits of Application-Aware Planning for Hybrid Quantum Execution\nView PDF HTML (experimental)\n            Abstract:How much of a hybrid quantum planner's accuracy comes from choosing an execution mode, and how much from ranking plans within it? We exchanged these decisions in both orders on 144 simulated workloads with direct execution, circuit cutting and entanglement-assisted gates. The contribution attributed to mode choice depended on whether mode selection or within-mode ranking was changed first. Reranking only entanglement-assisted plans in a calibrated physical heuristic recovered 91.32% of a global random forest's advantage without changing any mode choice. We fixed this post hoc revision before simulating 320 new workloads. On 128 XXZ chains, global ranking reduced mean normalized error by 27.5% and 29.7% relative to the initial heuristic at two budgets. Keeping the initial mode choices, the revised heuristic reduced error by 23.6% and 22.2% relative to global ranking. Across budgets, the revised heuristic achieved lower mean error on depth-two MaxCut, while global ranking performed better at both Ising depths. The planned pooled comparison was not possible because no new depth-one MaxCut graph met the eligibility criteria. On ten Ising workloads executed on IBM Kingston, global ranking reduced mean error relative to both local controls, but joint statistical superiority was not established. Two simulated risk-aware planning studies (512 and 384 workloads) ruled out the targeted 10% reduction in mean loss among the worst 5% of returns relative to mean-only selection. In a service model with persistent link scarcity, flexible retry limits and actual-use accounting reduced mean loss by 56.35% relative to charging the full reservation at a fixed cap of four. Expected link attempts rose by 92.66%. With the revised rules, exact dynamic programming added little over the best tested conventional controller.\n    \nSubmission history\nFrom: Markiian Tsymbalista [view email]\n[v1] Tue, 29 Dec 2026 21:08:53 UTC (357 KB)\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "d2d945342eb880bc",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 0,
+   "confidence": "AI"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.applications",
+   "score": 0,
+   "confidence": "AI"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

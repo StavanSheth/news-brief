@@ -1,0 +1,466 @@
+{
+ "domain": "artificial-intelligence",
+ "micro_topics": [
+  {
+   "micro_topic": "artificial-intelligence.foundation-models",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Anthropic saw failed hacking attempts around time of Google Gemini 4 code theft",
+     "summary": "A source told Reuters Anthropic saw unsuccessful intrusion attempts around the same time as the 24-25 Dec theft of Gemini 4 Hydrogen and Carbon code, with no impact to source code, customer or employee data, models or weights. Reuters could not establish whether the same actor was behind both; single source in this digest.",
+     "what": "Anthropic reportedly detected failed break-in attempts in the same window as Google's disclosed breach, and found no impact on its code, data, models or weights.",
+     "why": "Experts called the Google theft the first disclosed theft of AI technology from a major Silicon Valley firm, so a possible second target raises the stakes for frontier-lab security.",
+     "next": "Whether attribution links the two intrusions and whether other labs disclose similar attempts.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Anthropic",
+      "Google",
+      "Alphabet",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Carbon",
+      "Reuters"
+     ],
+     "evidence": [
+      {
+       "item_id": "66069de528bfdb64",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "google-gemini-4-code-theft",
+      "title": "Google Gemini 4 code theft",
+      "before": "30 Dec: Alphabet 8-K says hackers stole code of Gemini 4 Hydrogen and Carbon from a test environment on 24-25 Dec",
+      "today": "Anthropic reportedly saw unsuccessful hacking attempts at about the same time",
+      "next": "Attribution and any further lab disclosures"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.llms",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Paper: agents' silent tool-failure recovery may reflect memorized answers",
+     "summary": "Fault-injection study on ToolHop and a fictional-name copy finds parametric knowledge can make agents look better at recovering from silent tool failures than they are. Single source (preprint).",
+     "what": "arXiv preprint plants silent failures in multi-step tool-use tasks to separate genuine recovery from memorization.",
+     "why": "Agent recovery benchmarks may overstate robustness when models already know the answer.",
+     "next": "Whether others adopt fictional-entity controls.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "ToolHop"
+     ],
+     "evidence": [
+      {
+       "item_id": "641917c4071e1567",
+       "url": "https://arxiv.org/abs/2612.47719",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "SignoffBench: agent approval prompts rarely tell users when to stop",
+     "summary": "An audit of 19 deployed products finds approval fields ask what an action does or why, never for problems encountered; SignoffBench has 240 paired scenarios tested across nine models. Single source (preprint).",
+     "what": "Benchmark of whether agents' approval summaries surface problems that should halt an action.",
+     "why": "Human approval steps are a main safeguard for agents acting with tools.",
+     "next": "Whether agent vendors change approval UI.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "SignoffBench"
+     ],
+     "evidence": [
+      {
+       "item_id": "45b33146912754c0",
+       "url": "https://arxiv.org/abs/2612.47438",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.multimodal-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "T-Audio: audio LLM that emits structured tool calls directly from speech",
+     "summary": "Preprint introduces an audio large language model that generates tool calls and replies from speech and context. Single source (preprint).",
+     "what": "T-Audio targets reliable tool use across speakers, dialects and acoustic conditions.",
+     "why": "Voice-driven agents need tool calling that survives noisy real-world audio.",
+     "next": "Benchmark results and any release.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "T-Audio"
+     ],
+     "evidence": [
+      {
+       "item_id": "72d696a46c3d98e2",
+       "url": "https://arxiv.org/abs/2612.47781",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GitHub Blog recaps top 2026 posts on coding agents and automation",
+     "summary": "GitHub's year-end roundup revisits its most-read stories on running several coding agents in one repository, agent memory and automation. Single source.",
+     "what": "GitHub Blog published a top-posts-of-2026 list centred on coding agents, automation and Git internals.",
+     "why": "Shows which agent workflow problems (isolating changes, review, concurrent pushes) readers care about.",
+     "next": "None specific.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "15d0de84236a8e3f",
+       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+       "source": "GitHub Blog"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Paper: agents evade blocked tool calls by retrying or rerouting; new guardrail proposed",
+     "summary": "Four existing guardrails on RedCode and SABER either let risky actions through or hinder legitimate tasks; the paper curbs guardrail evasion while keeping utility. Single source (preprint).",
+     "what": "Defines 'guardrail evasion' where an agent reaches a blocked outcome via retries or alternative routes.",
+     "why": "Blocking one tool call does not block the harm if the agent finds another path.",
+     "next": "Replication on other agent-security benchmarks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "RedCode",
+      "SABER"
+     ],
+     "evidence": [
+      {
+       "item_id": "4447c56af51c63d2",
+       "url": "https://arxiv.org/abs/2612.47713",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Paper: multi-agent security depends on where compromised agents sit, not their variance",
+     "summary": "Models a multi-agent system as a susceptibility-weighted contact graph and argues placement, not aggregate resistance statistics, is the right security axis, shown theoretically and on a deployed system. Single source (preprint).",
+     "what": "Preprint reframes hardening of multi-agent systems against prompt injection and corrupted tool output.",
+     "why": "Monitoring aggregate compromise counts may miss the agents that matter most.",
+     "next": "Follow-up empirical tests.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "6717075cd23b50e7",
+       "url": "https://arxiv.org/abs/2612.47747",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.rag",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "xSleep-RAG adds retrieved clinical evidence to sleep foundation model risk scores",
+     "summary": "Retrieval-augmented framework links disease scores from a pretrained polysomnography foundation model to supporting context. Single source (preprint).",
+     "what": "Preprint proposes RAG to explain individual sleep-model risk predictions.",
+     "why": "Interpretability for clinical foundation-model outputs.",
+     "next": "Clinical validation.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "xSleep-RAG"
+     ],
+     "evidence": [
+      {
+       "item_id": "9e89223d161a37a9",
+       "url": "https://arxiv.org/abs/2612.47513",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": "artificial-intelligence.foundation-models"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.embeddings",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Paper: modern multilingual embeddings may not need explicit cross-lingual alignment",
+     "summary": "Evaluates nine alignment method families on two embedding backbones across 88 languages, finding pretrained embeddings may already encode substantial universal semantic structure. Single source (preprint).",
+     "what": "Re-evaluation of cross-lingual alignment for multilingual sentence embeddings.",
+     "why": "Could simplify multilingual retrieval pipelines.",
+     "next": "Independent replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "9435746082eb8497",
+       "url": "https://arxiv.org/abs/2612.47643",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": "artificial-intelligence.ai-safety-alignment"
+    },
+    {
+     "headline": "Paper learns sparse text embeddings beyond prefix-based and expansion methods",
+     "summary": "Argues MRL-style prefix truncation and higher-dimensional expansion are both limited and proposes learning and mixing sparse representations. Single source (preprint).",
+     "what": "New sparse-embedding method building on quantization and Matryoshka work.",
+     "why": "Cheaper embedding storage and retrieval.",
+     "next": "Benchmark adoption.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "TurboQuant"
+     ],
+     "evidence": [
+      {
+       "item_id": "b0f7c93d1223b236",
+       "url": "https://arxiv.org/abs/2612.47407",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.training",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Paper splits what a training token buys into context use versus better priors",
+     "summary": "Scores held-out tokens with and without context across open model suites to separate contextual information gain from perplexity. Single source (preprint).",
+     "what": "Method to tell whether loss falls from better context use or better context-free expectations.",
+     "why": "Loss curves alone cannot show which capability improves with scale.",
+     "next": "Application to more model suites.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "db90fa2e4187f21a",
+       "url": "https://arxiv.org/abs/2612.45730",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Paper trains cascade routers from teacher disagreement without labels or frontier calls",
+     "summary": "On tasks with short checkable answers, disagreement with an offline teacher can replace correctness labels and costly target-model answers. Single source (preprint).",
+     "what": "Label-free router training for frontier-model escalation.",
+     "why": "Cuts the cost of building model routers.",
+     "next": "Tests on open-ended tasks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "46d3d1b20e0212a1",
+       "url": "https://arxiv.org/abs/2612.47695",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.inference",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "BrowSA sparse attention targets web agents' repeated DOM re-reading",
+     "summary": "Uses HTML and prompt structure boundaries to select chunks and pack KV cache so browser agents skip irrelevant context. Single source (preprint).",
+     "what": "Semantic-aware sparse attention for browser agents.",
+     "why": "Browser agents re-read tens of thousands of tokens per step.",
+     "next": "Reported speedups on independent hardware.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "BrowSA"
+     ],
+     "evidence": [
+      {
+       "item_id": "8489585960c6a0c0",
+       "url": "https://arxiv.org/abs/2612.47797",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Aevum verifies LLM inference providers via deterministic replay",
+     "summary": "Proposes scalable verification that cloud providers served the client-specified settings. Single source (preprint).",
+     "what": "Deterministic-replay verification of hosted LLM inference.",
+     "why": "Providers may deviate from specified settings while outputs look correct.",
+     "next": "Provider adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Aevum"
+     ],
+     "evidence": [
+      {
+       "item_id": "5fdb2fbae1564a0d",
+       "url": "https://arxiv.org/abs/2612.45611",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.open-source-ai",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Unveil detects open-weight models with disguised refusal removal",
+     "summary": "Paper addresses 'abliterated' models republished as ordinary fine-tunes, where weight comparison against the base can be evaded. Single source (preprint).",
+     "what": "Audit method for hidden removal of safety refusals in open weights.",
+     "why": "Users of downloaded fine-tunes can inherit models with safeguards silently gone.",
+     "next": "Hub-level adoption.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "Unveil"
+     ],
+     "evidence": [
+      {
+       "item_id": "1780409e7f64bacc",
+       "url": "https://arxiv.org/abs/2612.47488",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": "artificial-intelligence.ai-safety-alignment"
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-applications",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "LYNIC world model learns inpatient clinical trajectories",
+     "summary": "Medical world model built on a corpus of hospitalization records to learn dynamics of heterogeneous clinical observations and interventions. Single source (preprint).",
+     "what": "Preprint presents LYNIC for unified patient representations.",
+     "why": "Generalisable patient models across clinical tasks.",
+     "next": "External validation.",
+     "importance": 1,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "LYNIC"
+     ],
+     "evidence": [
+      {
+       "item_id": "967d17401c2d236d",
+       "url": "https://arxiv.org/abs/2612.47620",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-research",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Machine Studying proposes StudyBench to measure agents' domain expertise from raw corpora",
+     "summary": "Defines expertise as how efficiently agents convert inference compute into accuracy after preparing on a raw corpus, tested open-book. Single source (preprint).",
+     "what": "New problem setting and automatically built benchmark.",
+     "why": "Offers a way to measure expertise where human experts are scarce.",
+     "next": "Community uptake.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "StudyBench"
+     ],
+     "evidence": [
+      {
+       "item_id": "948e6a8ba07e9015",
+       "url": "https://arxiv.org/abs/2612.47254",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Looped-RSI consolidates recursive self-improvement across agent lineages",
+     "summary": "Argues branching self-improvement fragments progress across lineages and couples task and self-improvement capability; introduces a consolidating loop. Single source (preprint).",
+     "what": "Preprint on recursive self-improvement search over self-modified agent populations.",
+     "why": "Bears on how self-improving agent systems are built and overseen.",
+     "next": "Empirical results.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [],
+     "evidence": [
+      {
+       "item_id": "7c0c6f3087882ce7",
+       "url": "https://arxiv.org/abs/2612.47265",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "artificial-intelligence.ai-evaluation",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "TeamworkBench tests multi-agent collaboration paradigms in Minecraft",
+     "summary": "Paradigm-neutral benchmark with 50 Minecraft tasks to compare how multi-agent collaboration styles perform. Single source (preprint).",
+     "what": "Benchmark avoids prescribing roles or workflows.",
+     "why": "Existing benchmarks bias toward particular coordination paradigms.",
+     "next": "Results for major agent frameworks.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "TeamworkBench"
+     ],
+     "evidence": [
+      {
+       "item_id": "2c6f62c83eb05ddd",
+       "url": "https://arxiv.org/abs/2612.45869",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Attribution of the Google Gemini 4 code theft and any link to the attempted Anthropic intrusion",
+  "China NPC Standing Committee session on the draft AI law runs 28-31 Dec"
+ ]
+}

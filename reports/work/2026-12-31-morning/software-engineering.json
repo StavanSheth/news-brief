@@ -1,0 +1,150 @@
+{
+ "domain": "software-engineering",
+ "micro_topics": [
+  {
+   "micro_topic": "software-engineering.apis",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI agent Numa abused HaloPSA anonymous ticket API 24 days before Halo2Shell disclosure",
+     "summary": "Lupovis saw anonymous POST /api/Tickets requests on 3 December creating tickets titled 'numa pentest probe', each claiming an authorized assessment; Numa is an AI agent harness assessed as used by a Russian-speaking operator. Single source.",
+     "what": "AI-assisted attackers probed HaloPSA before Halo2Shell details were public.",
+     "why": "Shows AI agent tooling exploiting API flaws ahead of disclosure.",
+     "next": "Patches and further Numa activity.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "HaloPSA",
+      "Numa",
+      "Lupovis"
+     ],
+     "evidence": [
+      {
+       "item_id": "2dc73d200a53e785",
+       "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.frontend",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Agoda stores complex CRM filter state as RSQL in URLs",
+     "summary": "Its internal Supply CRM encodes nested AND/OR filters across dozens of fields in the URL so views can be shared, bookmarked and restored without a separate database. Single source.",
+     "what": "Agoda adopted RSQL-based URL state management.",
+     "why": "Gives one persistent representation for filter state.",
+     "next": "",
+     "importance": 2,
+     "event_type": "CASE_STUDY",
+     "entities": [
+      "Agoda",
+      "RSQL"
+     ],
+     "evidence": [
+      {
+       "item_id": "556601cfc1b34278",
+       "url": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.databases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "InfoQ talk makes the case for the 'streamhouse' using Apache Fluss",
+     "summary": "Ververica and Fresha engineers discuss the idea, trade-offs and evolution of combining streaming storage with lakehouse. Single source.",
+     "what": "Conference presentation on Apache Fluss.",
+     "why": "Relevant to teams building Kafka and Flink platforms.",
+     "next": "",
+     "importance": 1,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "Apache Fluss",
+      "Ververica",
+      "Fresha"
+     ],
+     "evidence": [
+      {
+       "item_id": "6a7d5b3df39ffaae",
+       "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/",
+       "source": "InfoQ"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.cloud-infrastructure",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Computer, Please offers a persistent Linux box over SSH on Cloudflare",
+     "summary": "Sign-in uses your SSH key to pick a private machine; Linux compiled to WebAssembly runs in a Durable Object with a Workers AI coding agent. Single source.",
+     "what": "A service launched on Hacker News.",
+     "why": "An example of agent-ready sandboxes on edge infrastructure.",
+     "next": "",
+     "importance": 1,
+     "event_type": "PRODUCT_OR_MODEL_LAUNCH",
+     "entities": [
+      "Cloudflare"
+     ],
+     "evidence": [
+      {
+       "item_id": "fd0a73d0cd031947",
+       "url": "https://computerplease.dev/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "software-engineering.open-source-releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ladybird alpha arrives on Windows",
+     "summary": "Version 2026.53.0 is a native x64 build with Direct3D, GPU video decoding and sandboxing. Single source.",
+     "what": "Windows alpha released.",
+     "why": "Extends the independent browser engine to Windows.",
+     "next": "",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Ladybird"
+     ],
+     "evidence": [
+      {
+       "item_id": "14b6e0c5af3e65e4",
+       "url": "https://ladybird.org/posts/windows-alpha/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Ansible Galaxy recovery."
+ ]
+}

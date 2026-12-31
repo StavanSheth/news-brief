@@ -1,0 +1,312 @@
+{
+ "domain": "leaders-people",
+ "micro_topics": [
+  {
+   "micro_topic": "leaders-people.executives",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Meta AI chief Wang apologises for slur in leaked remarks to founders",
+     "summary": "NYT reviewed a 45-minute recording in which Alexandr Wang said AI will beat humans at building businesses and predicted governments would redistribute AI wealth; he apologised for the slur and says excerpts lack context. Single source.",
+     "what": "A NYT-reported recording from a summer event hosted by Greenoaks surfaced; Wang apologised for the language.",
+     "why": "His private view contrasts with Zuckerberg's public line that AI should empower workers.",
+     "next": "Any Meta response or pressure on Wang over the remarks.",
+     "importance": 3,
+     "event_type": "STATEMENT",
+     "entities": [
+      "Alexandr Wang",
+      "Meta",
+      "Mark Zuckerberg",
+      "New York Times",
+      "Greenoaks"
+     ],
+     "evidence": [
+      {
+       "item_id": "974743a63be9588e",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-ai-chief-apologizes-for-using-dehumanising-slur/articleshow/137156517.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "6786eb116754e9ca",
+       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+       "source": "TechCrunch"
+      }
+     ],
+     "thread": {
+      "id": "wang-meta-remarks",
+      "title": "Alexandr Wang leaked remarks",
+      "before": "30 Dec: NYT-reviewed recording has Wang apologising for slur",
+      "today": "Apology and TechCrunch analysis of the gap with Meta's public line",
+      "next": "Meta reaction"
+     },
+     "reclassified_from": "leaders-people.statements"
+    },
+    {
+     "headline": "Woolworths says two cyber-attacks cost about $1bn in sales",
+     "summary": "Woolworths told the ASX the attacks cost about $1bn in sales from 8 to 30 December ($860m Australian Food, NZ$90m NZ Food, $80m Big W). Single source.",
+     "what": "Company disclosed the loss on New Year's Eve; David Jones paused gift cards over suspected fraud.",
+     "why": "Shows scale of retail cyber disruption in peak trading.",
+     "next": "Availability recovery and further ASX updates.",
+     "importance": 3,
+     "event_type": "CYBER_INCIDENT",
+     "entities": [
+      "Woolworths",
+      "David Jones",
+      "ASX"
+     ],
+     "evidence": [
+      {
+       "item_id": "89776f88334c24e9",
+       "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+       "source": "The Guardian World"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": "leaders-people.statements"
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.researchers",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "UW-Madison researcher claims LastKV solves KV cache problem; Tom's Hardware sceptical",
+     "summary": "Zefan Cai's LastKV cut a 3B model's 128K-token cache sharply, but models need retraining and speed gains appear only with many long sessions. Single source.",
+     "what": "Tom's Hardware assessed the claim as conditionally valid and part of a hype trend.",
+     "why": "KV cache memory is a key LLM serving cost.",
+     "next": "Independent replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_STATEMENT",
+     "entities": [
+      "Zefan Cai",
+      "UW-Madison",
+      "Adobe",
+      "LastKV"
+     ],
+     "evidence": [
+      {
+       "item_id": "9e53f3a6958ad742",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "IISER Tirupati researchers record possible Jerdon's Courser call after two decades",
+     "summary": "Acoustic monitoring in Lankamalleswara sanctuary recorded a call closely matching the critically endangered bird. Single source.",
+     "what": "Recording by IISER Tirupati with the state forest department.",
+     "why": "First possible detection signal in nearly two decades.",
+     "next": "Confirmation of the species.",
+     "importance": 2,
+     "event_type": "RESEARCH_FINDING",
+     "entities": [
+      "IISER Tirupati",
+      "Jerdon's Courser"
+     ],
+     "evidence": [
+      {
+       "item_id": "e0435fe51cea392a",
+       "url": "https://www.thehindu.com/news/national/andhra-pradesh/technology-helps-detect-possible-jerdons-courser-call-after-nearly-two-decades/article71868955.ece",
+       "source": "The Hindu National"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "UC San Diego to lead $6m Quantum California Innovation Center",
+     "summary": "The centre at the Qualcomm Institute is part of California's $30m statewide quantum investment; press-release based. Single source.",
+     "what": "$6m award plus a separate $250,000 for quantum optics labs.",
+     "why": "Expands access to quantum systems and training.",
+     "next": "Centre launch details.",
+     "importance": 2,
+     "event_type": "FUNDING",
+     "entities": [
+      "UC San Diego",
+      "Qualcomm Institute"
+     ],
+     "evidence": [
+      {
+       "item_id": "29333c950fbbcc2f",
+       "url": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
+       "source": "The Quantum Insider"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Study says fruit and vegetables are about half as nutritious as in the 1960s",
+     "summary": "Researchers link falling nutrient levels, e.g. zinc in wheat, to poor soil quality. Single source.",
+     "what": "New study reported by The Independent via Hacker News.",
+     "why": "Bears on food and soil policy.",
+     "next": "Peer review and follow-up.",
+     "importance": 2,
+     "event_type": "RESEARCH_FINDING",
+     "entities": [
+      "The Independent"
+     ],
+     "evidence": [
+      {
+       "item_id": "c7df548aaf920869",
+       "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.appointments",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Pavan Kapoor takes charge as India's Foreign Secretary, succeeding Vikram Misri",
+     "summary": "Kapoor, a 1990-batch IFS officer and former envoy to Russia, Israel and the UAE, took over on 30 December. Single outlet.",
+     "what": "Appointment took effect Wednesday.",
+     "why": "Leads MEA amid a history of last-minute appointments.",
+     "next": "Early priorities in his tenure.",
+     "importance": 3,
+     "event_type": "APPOINTMENT",
+     "entities": [
+      "Pavan Kapoor",
+      "Vikram Misri",
+      "Ministry of External Affairs"
+     ],
+     "evidence": [
+      {
+       "item_id": "6a16be6b762ad548",
+       "url": "https://indianexpress.com/article/india/pavan-kapoor-succeeds-vikram-misri-foreign-secretary-indian-foreign-service-11027269/",
+       "source": "Indian Express India"
+      },
+      {
+       "item_id": "30d792f1653ba863",
+       "url": "https://indianexpress.com/article/india/new-foreign-secretary-may-bring-back-predictability-in-meas-global-bureaucracy-11026293/",
+       "source": "Indian Express India"
+      }
+     ],
+     "thread": {
+      "id": "kapoor-foreign-secretary",
+      "title": "Pavan Kapoor Foreign Secretary",
+      "before": "30 Dec: Kapoor takes over as Foreign Secretary",
+      "today": "Formal succession of Misri",
+      "next": "First engagements"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Schumer puts Fetterman on Senate Foreign Relations Committee",
+     "summary": "Incoming Majority Leader Schumer announced committee assignments; the pro-Israel Fetterman's placement is criticised within the party. Single source.",
+     "what": "Assignments announced Tuesday ahead of Democrats taking the Senate in January.",
+     "why": "Exposes Democratic divisions over Israel and Gaza.",
+     "next": "Committee votes on Israel policy.",
+     "importance": 3,
+     "event_type": "APPOINTMENT",
+     "entities": [
+      "John Fetterman",
+      "Chuck Schumer"
+     ],
+     "evidence": [
+      {
+       "item_id": "3c4397994edb0070",
+       "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "China and Japan deadlocked over new consuls in Osaka and Chongqing",
+     "summary": "Beijing says it is in talks with Tokyo on approving its Osaka consul general; the stand-off is seen as spillover from Takaichi's Taiwan remarks. Single source.",
+     "what": "Each side has held up the other's consular replacement.",
+     "why": "Shows tension persisting at working level.",
+     "next": "Approval of either appointment.",
+     "importance": 3,
+     "event_type": "APPOINTMENT",
+     "entities": [
+      "China",
+      "Japan",
+      "Sanae Takaichi"
+     ],
+     "evidence": [
+      {
+       "item_id": "5cbaf154dcf682bb",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
+       "source": "SCMP China"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "leaders-people.statements",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Guterres praises UNIFIL as its mandate ends on his last day in office",
+     "summary": "Guterres said UNIFIL 'saved countless lives'; the mission transitions out of Lebanon by end-2027. Single source.",
+     "what": "Mandate expires Thursday as his 10-year tenure ends.",
+     "why": "Marks end of a 1978 peacekeeping mission and of Guterres' term.",
+     "next": "Catherine Pollard's interim term from 1 Jan.",
+     "importance": 3,
+     "event_type": "STATEMENT",
+     "entities": [
+      "Antonio Guterres",
+      "UNIFIL"
+     ],
+     "evidence": [
+      {
+       "item_id": "5c93b40c12a377e7",
+       "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": {
+      "id": "un-caretaker-secretary-general",
+      "title": "UN caretaker Secretary-General",
+      "before": "24 Dec: Catherine Pollard sworn in as interim UN leader from 1 Jan",
+      "today": "Guterres' tenure and UNIFIL mandate end",
+      "next": "Interim period to 28 Feb 2027"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "US lawmakers press Israel to free detained Palestinian American Hatem Mohtaseb",
+     "summary": "Van Hollen and other Democrats say he was detained without charge while visiting family in Jerusalem. Single source.",
+     "what": "Democratic lawmakers issued public calls on Tuesday.",
+     "why": "Adds to scrutiny of treatment of US citizens in the West Bank.",
+     "next": "Any release or State Department response.",
+     "importance": 2,
+     "event_type": "STATEMENT",
+     "entities": [
+      "Chris Van Hollen",
+      "Hatem Mohtaseb"
+     ],
+     "evidence": [
+      {
+       "item_id": "fcd260d2b07c710c",
+       "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+       "source": "Al Jazeera"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Catherine Pollard's interim UN leadership from 1 Jan 2027",
+  "Meta response to Wang remarks"
+ ]
+}

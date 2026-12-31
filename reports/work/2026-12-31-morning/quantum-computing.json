@@ -1,0 +1,110 @@
+{
+ "domain": "quantum-computing",
+ "micro_topics": [
+  {
+   "micro_topic": "quantum-computing.cryptography",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US agencies cite AI-lab findings against public-key crypto, urge faster post-quantum move",
+     "summary": "Five US federal agencies said findings shared by AI labs pose a risk to some traditional public-key cryptography, including elliptic-curve schemes, and called for an accelerated transition to post-quantum cryptography. Web search found independent coverage (SecurityWeek, Foley) and a joint industry statement backing the guidance.",
+     "what": "A joint statement from intelligence, cybersecurity, digital-defense and standards agencies said AI labs' novel findings put some widely used encryption at risk and told organizations to make PQC migration a priority; BleepingComputer headlines it as NSA confirming weaknesses in ECC, DSA and Diffie-Hellman.",
+     "why": "Widely used web, software and remote-login security rests on elliptic-curve cryptography, so the guidance moves PQC migration from planning to urgent work.",
+     "next": "Watch for agency migration deadlines and whether details of the AI-lab findings are published.",
+     "importance": 4,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "NSA",
+      "ODNI",
+      "Anthropic",
+      "Google",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "3fee2b81669429e6",
+       "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-8eb67e6d27fb",
+       "url": "https://securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography",
+       "source": "SecurityWeek"
+      },
+      {
+       "item_id": "web-5efea09df026",
+       "url": "https://www.foley.com/insights/publications/2026/12/what-the-new-federal-joint-statement-on-ai-driven-cryptographic-advances-means-for-your-business/",
+       "source": "Foley & Lardner"
+      }
+     ],
+     "thread": {
+      "id": "crypto-selloff-quantum",
+      "title": "Crypto and quantum risk",
+      "before": "28 Dec: Google adds Gemini guardrails against weakening cryptography",
+      "today": "US agencies formally warn that AI-lab findings threaten some public-key cryptography and push faster PQC adoption",
+      "next": "Agency timelines and vendor PQC rollouts"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.hardware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Fujitsu plans $1.85 billion quantum computing investment from fiscal 2027",
+     "summary": "Fujitsu's president told Nikkei the company will invest 300 billion yen over five years from fiscal 2027 to build a homegrown quantum base. Single source.",
+     "what": "Fujitsu plans 300 billion yen ($1.85 billion) in quantum computing over five years; its 256-qubit superconducting machine was developed with Riken.",
+     "why": "It is a large private commitment to Japan's domestic quantum hardware and supply chain.",
+     "next": "Watch for fiscal 2027 allocation details and next-generation qubit targets.",
+     "importance": 3,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Fujitsu",
+      "Takahito Tokita",
+      "Riken"
+     ],
+     "evidence": [
+      {
+       "item_id": "700292c6ea020630",
+       "url": "https://asia.nikkei.com/business/technology/fujitsu-plans-1.8bn-quantum-computing-build-up-in-japan",
+       "source": "Nikkei Asia"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "quantum-computing.algorithms",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.error-correction",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.networking",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.research",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "quantum-computing.applications",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Agency guidance and deadlines for post-quantum cryptography migration following the AI-lab cryptography findings"
+ ]
+}

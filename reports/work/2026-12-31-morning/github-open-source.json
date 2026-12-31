@@ -1,0 +1,177 @@
+{
+ "domain": "github-open-source",
+ "micro_topics": [
+  {
+   "micro_topic": "github-open-source.libraries",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Linux glibc flaw CVE-2026-136270 gives local attackers root on default installs",
+     "summary": "The Hacker News and BleepingComputer report a local privilege escalation in glibc, found by Wakefield researchers using AI agents; the proof of concept is unreleased. Sources differ on affected versions (BleepingComputer says 2.32+, The Hacker News says 2.2 to 2.44); distro fixes exist for Ubuntu and Debian, upstream fix is for 2.45.",
+     "what": "A 26-year-old glibc bug lets unprivileged users gain root through the OUTPUT_CHARSET variable not being stripped in secure-execution mode.",
+     "why": "It affects most Linux distributions and the library every program uses.",
+     "next": "Distro patches and any public exploit.",
+     "importance": 4,
+     "event_type": "SECURITY_VULNERABILITY",
+     "entities": [
+      "glibc",
+      "Wakefield",
+      "Ubuntu",
+      "Debian"
+     ],
+     "evidence": [
+      {
+       "item_id": "3adb4cae8fc3e563",
+       "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-180c455b0154",
+       "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.releases",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Apache Software Foundation says Syncope demo breach exposed backups and credentials",
+     "summary": "An intruder reached internal systems, backups and stored credentials through a public Syncope demo giving admin credentials; a default connector allowed command execution (CVE-2026-149407). Identified 8 December; credentials replaced.",
+     "what": "ASF disclosed the intrusion in a security notice and took the demo offline.",
+     "why": "A major open-source foundation had backups and credentials exposed.",
+     "next": "Further ASF disclosures on affected projects.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Apache Software Foundation",
+      "Apache Syncope"
+     ],
+     "evidence": [
+      {
+       "item_id": "fcefd9a3dd7ae26d",
+       "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    },
+    {
+     "headline": "Greg Kroah-Hartman ships 6.12.124, 6.6.167 and 6.1.197 stable kernels without an -rc",
+     "summary": "He released the three LTS kernels carrying a few handfuls of fixes already in 6.18.y and newer, after repeated requests about CVE fixes missing from older LTS branches.",
+     "what": "Three stable kernel releases on 30 December.",
+     "why": "Users on older LTS kernels get CVE-related fixes.",
+     "next": "Next stable releases.",
+     "importance": 2,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Greg Kroah-Hartman",
+      "Linux kernel"
+     ],
+     "evidence": [
+      {
+       "item_id": "8260c85e9e8a368a",
+       "url": "https://lwn.net/Articles/1117028/",
+       "source": "LWN.net"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.repositories",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "GitHub Blog lists its top 2026 posts on coding agents, automation and Git internals",
+     "summary": "The year-end roundup points to its most-read stories on running several agents in one repository, agent memory and automation. Single source.",
+     "what": "GitHub published a top-posts roundup.",
+     "why": "Shows what developers read most about agents.",
+     "next": "",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "GitHub"
+     ],
+     "evidence": [
+      {
+       "item_id": "15d0de84236a8e3f",
+       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+       "source": "GitHub Blog"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.developer-tools",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Ladybird browser alpha now available natively for Windows",
+     "summary": "Version 2026.53.0 is a native x64 Windows build with Direct3D rendering, GPU video decoding, a sandbox and auto-update; the team says it is the youngest port and may have bugs. Single source.",
+     "what": "Ladybird released a Windows alpha earlier than planned because of demand.",
+     "why": "Extends the independent browser engine to the largest desktop platform.",
+     "next": "Bug reports and ARM support.",
+     "importance": 3,
+     "event_type": "OPEN_SOURCE_RELEASE",
+     "entities": [
+      "Ladybird"
+     ],
+     "evidence": [
+      {
+       "item_id": "14b6e0c5af3e65e4",
+       "url": "https://ladybird.org/posts/windows-alpha/",
+       "source": "Hacker News front page"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "github-open-source.inference-serving",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "BaseQuant preprint builds quantised local LLMs closest to full precision",
+     "summary": "It assigns the best format per tensor using K-quants and i-quants and an importance matrix, so a 24 GB laptop can hold a 27B model at 4-5 bits with less drift. Single source (preprint).",
+     "what": "A preprint on high-fidelity quantisation for local inference.",
+     "why": "Quantisation drift compounds in multi-step agent use.",
+     "next": "Released models or code.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "BaseQuant"
+     ],
+     "evidence": [
+      {
+       "item_id": "fddcfe3292e2ee5b",
+       "url": "https://arxiv.org/abs/2612.45785",
+       "source": "arXiv cs.CL"
+      }
+     ],
+     "thread": null,
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Ansible Galaxy status and ASF follow-up disclosures.",
+  "Distro patches for glibc CVE-2026-136270."
+ ]
+}

@@ -1,0 +1,531 @@
+{
+ "domain": "cybersecurity",
+ "micro_topics": [
+  {
+   "micro_topic": "cybersecurity.breaches",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Google confirms Gemini 4 code theft is material; FBI investigating, Anthropic saw failed attempts",
+     "summary": "Alphabet's 8-K filed under Item 1.05 calls the 24-25 Dec theft of Gemini 4 Hydrogen and Carbon code material, though it has not said why; the FBI is reportedly investigating and a source says Anthropic saw unsuccessful hacking attempts around the same time with no impact to its code, data or weights.",
+     "what": "An attacker used an employee credential to reach a Google test environment and copy code for two Gemini 4 models; Google is working with the FBI and the extent of what was taken remains unconfirmed.",
+     "why": "Experts call it the first disclosed theft of AI technology from a major Silicon Valley firm, and a possible parallel attempt on Anthropic suggests frontier labs are being targeted.",
+     "next": "Whether Google discloses what was taken, attribution, and whether the Anthropic attempts are linked.",
+     "importance": 4,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Google",
+      "Alphabet",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Carbon",
+      "FBI",
+      "Anthropic"
+     ],
+     "evidence": [
+      {
+       "item_id": "ca8471ef906928b7",
+       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "8fe1db211cc5dbef",
+       "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+       "source": "CNBC Top News"
+      },
+      {
+       "item_id": "8fc32d8966601f43",
+       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+       "source": "The Verge"
+      },
+      {
+       "item_id": "66069de528bfdb64",
+       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
+       "source": "ET Tech"
+      }
+     ],
+     "thread": {
+      "id": "google-gemini-4-code-theft",
+      "title": "Google Gemini 4 code theft",
+      "before": "30 Dec: Alphabet 8-K says an attacker stole code of Gemini 4 Hydrogen and Carbon from a cloud test environment",
+      "today": "Google calls it material without saying why, FBI reportedly investigating, Anthropic saw failed attempts",
+      "next": "Scope of stolen code and attribution"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Coinbase says Christmas Day Solana-deposit bug cost $87.5M of corporate funds, none of customers'",
+     "summary": "Coinbase said attackers exploited a flaw in its Solana deposit processing, getting fake deposits credited across 54 accounts, about 1% of its $8.6bn cash. Other outlets confirm the exploit but cite on-chain estimates of $80-86M and different chains, so details differ.",
+     "what": "A deposit-processing bug was exploited on 25 Dec to take Coinbase corporate cash; customer funds were not affected.",
+     "why": "A large loss at a top exchange from a logic bug rather than stolen keys.",
+     "next": "Technical details, fund recovery and the pursuit of those responsible.",
+     "importance": 4,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Coinbase"
+     ],
+     "evidence": [
+      {
+       "item_id": "e302be09ecac19b0",
+       "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-12d78806d111",
+       "url": "https://www.brecorder.com/news/amp/40455488",
+       "source": "Business Recorder"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "France PM says AI-powered cyberattacks are an 'unprecedented wave' after parliament sites hacked",
+     "summary": "PM Lecornu said AI now industrialises attacks after the parliament's website and an elections site were hacked this week; single source, a web search found no confirmation of the parliament-site hack.",
+     "what": "Lecornu warned on X of strain on French cyberdefence and said efforts to secure government IT were accelerated.",
+     "why": "A head of government publicly blaming AI-driven attack volume.",
+     "next": "Official confirmation of the parliament-site incident and any new measures.",
+     "importance": 3,
+     "event_type": "SECURITY_INCIDENT",
+     "entities": [
+      "Sebastien Lecornu",
+      "France"
+     ],
+     "evidence": [
+      {
+       "item_id": "1cf47cb54ce41a64",
+       "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+       "source": "Deutsche Welle"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Woolworths puts cyberattack losses at A$1bn; Equifax Australia credit files accessed",
+     "summary": "Woolworths says the December attack cost A$1bn, worst in the week before Christmas after it shut its online sites; separately Equifax says a third party used a lender's credentials to access credit files and customers report fraudulent $1,000 loan attempts.",
+     "what": "Two linked-looking Australian incidents: retail losses disclosed, and credit-file access via a finance customer's credentials.",
+     "why": "Shows the cost of the Australian breach wave and downstream fraud risk.",
+     "next": "Equifax notifications and credit blocks; further Woolworths disclosures.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Woolworths",
+      "Equifax",
+      "Pepper Money"
+     ],
+     "evidence": [
+      {
+       "item_id": "2439b1307edcd984",
+       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Business"
+      },
+      {
+       "item_id": "7e0166b1b19ed856",
+       "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
+       "source": "ABC News Australia"
+      }
+     ],
+     "thread": {
+      "id": "woolworths-cyberattack",
+      "title": "Australia cyberattack wave",
+      "before": "30 Dec: Australian identity-theft victims hit by fraudulent loans after the December breach wave",
+      "today": "Woolworths puts losses at A$1bn; Equifax credit files accessed",
+      "next": "Notifications and further disclosures"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "26-year-old glibc flaw CVE-2026-136270 gives local root on default Linux installs",
+     "summary": "Researchers at Wakefield found the bug using AI agents; it affects glibc 2.32+ with translations installed and fixes are out for Ubuntu and Debian. No public exploit or confirmed exploitation.",
+     "what": "A local privilege escalation in glibc's handling of OUTPUT_CHARSET in secure-execution mode.",
+     "why": "glibc is on nearly every Linux system, and containers need rebuilt images even on patched hosts.",
+     "next": "Patch uptake and any public proof-of-concept.",
+     "importance": 4,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "glibc",
+      "Wakefield",
+      "CVE-2026-136270"
+     ],
+     "evidence": [
+      {
+       "item_id": "3adb4cae8fc3e563",
+       "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+       "source": "BleepingComputer"
+      },
+      {
+       "item_id": "web-180c455b0154",
+       "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Apache Software Foundation discloses breach via Syncope demo flaw, resets credentials",
+     "summary": "Attackers exploited CVE-2026-149407 in an Apache Syncope demo to reach internal systems and backups in early December. Single source.",
+     "what": "ASF reset credentials after the intrusion.",
+     "why": "ASF backs hundreds of open-source projects.",
+     "next": "Scope of exposed backups.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Apache Software Foundation",
+      "Apache Syncope"
+     ],
+     "evidence": [
+      {
+       "item_id": "051b920a557d2ddd",
+       "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": "cybersecurity.breaches"
+    },
+    {
+     "headline": "AI-assisted attackers abused HaloPSA ticket API 24 days before Halo2Shell disclosure",
+     "summary": "Lupovis says an AI agent harness called Numa probed HaloPSA on 3 Dec using anonymous ticket creation. Single source.",
+     "what": "Early exploitation traced to a Russian-speaking operator's AI tool.",
+     "why": "AI tooling shortened the gap between discovery and exploitation.",
+     "next": "More Halo2Shell victims.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "HaloPSA",
+      "Numa",
+      "Lupovis"
+     ],
+     "evidence": [
+      {
+       "item_id": "2dc73d200a53e785",
+       "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "thread": {
+      "id": "halopsa-exploit",
+      "title": "HaloPSA no-login exploit",
+      "before": "29 Dec: Halo confirms Halo2Shell exploitation on unpatched self-hosted servers",
+      "today": "Exploitation traced to 3 Dec",
+      "next": "Further victims"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Ubiquiti patches critical UniFi OS authentication bypass flaws",
+     "summary": "Updates fix 10 flaws including two rated CVSS 9.6. Single source.",
+     "what": "UniFi OS security update.",
+     "why": "Affects routers, gateways and firewalls.",
+     "next": "Patch rollout.",
+     "importance": 2,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Ubiquiti",
+      "UniFi"
+     ],
+     "evidence": [
+      {
+       "item_id": "ba716f0bd7e73a89",
+       "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.exploits",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Citrix NetScaler auth bypass CVE-2026-19490 mass-scanned and exploited",
+     "summary": "SOCRadar says 9,337 endpoints were scanned on 24 Dec and 98 found vulnerable; 67 exploitation attempts from 19 IPs were seen. Single source.",
+     "what": "Mass exploitation of a flaw patched in August.",
+     "why": "Unpatched NetScaler gateways remain exposed months later.",
+     "next": "CISA KEV action.",
+     "importance": 3,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "Citrix",
+      "SOCRadar"
+     ],
+     "evidence": [
+      {
+       "item_id": "730228ec4da37a71",
+       "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "CISA adds GLPI, CAREL and Nu.Validator flaws to KEV",
+     "summary": "Four actively exploited flaws, including one tied to the W3C breach, were added on Tuesday. Single source.",
+     "what": "KEV catalog additions.",
+     "why": "Triggers federal patch deadlines.",
+     "next": "Remediation deadlines.",
+     "importance": 2,
+     "event_type": "VULNERABILITY_EXPLOITED",
+     "entities": [
+      "CISA",
+      "Teclib GLPI",
+      "CAREL",
+      "Nu.Validator"
+     ],
+     "evidence": [
+      {
+       "item_id": "08226f8f9e109994",
+       "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "BunkerBuster Netfilter flaw lets remote attackers bypass Linux IPv6 firewall rules",
+     "summary": "A 12-year-old bug (CVE-2026-157642) records the wrong transport header position on reassembled IPv6 packets; Ikotas Labs submitted a patch. Single source.",
+     "what": "IPv6 fragment reassembly flaw in kernel Netfilter.",
+     "why": "Can expose SSH and other blocked services.",
+     "next": "Distribution kernel updates.",
+     "importance": 2,
+     "event_type": "VULNERABILITY_DISCLOSURE",
+     "entities": [
+      "Linux kernel",
+      "Ikotas Labs"
+     ],
+     "evidence": [
+      {
+       "item_id": "587a6d821979789c",
+       "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.malware",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "P7 iPhone stealer hides C2 addresses in brand logos, infects thousands in 90+ countries",
+     "summary": "iVerify says server lists are embedded in Nike, Facebook and Telegram logos on 25 cloud buckets; the stealer takes passwords, wallet data and WeChat messages. Single source.",
+     "what": "Active iPhone infostealer campaign in late December.",
+     "why": "Image-based C2 lets the operator rotate servers by swapping a file.",
+     "next": "Apple or hosting-provider takedowns.",
+     "importance": 3,
+     "event_type": "MALWARE_CAMPAIGN",
+     "entities": [
+      "iVerify",
+      "P7"
+     ],
+     "evidence": [
+      {
+       "item_id": "66b76588d56088e3",
+       "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Fake IT support attackers exfiltrated 43 GB in 80 minutes with SynkLoader",
+     "summary": "Unit 42 observed the activity from 20 Nov to 10 Dec, with staff tricked via chats and calls into running remote tools. Single source.",
+     "what": "Social-engineering intrusion with rapid cloud exfiltration.",
+     "why": "Shows how fast data theft happens after voice-phishing access.",
+     "next": "More victim disclosures.",
+     "importance": 2,
+     "event_type": "MALWARE_CAMPAIGN",
+     "entities": [
+      "Unit 42",
+      "SynkLoader"
+     ],
+     "evidence": [
+      {
+       "item_id": "57c79ee1ef3be58a",
+       "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.threat-actors",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "North Korea stole record $7bn in crypto in 2026, Seoul says; crypto hack losses top $9-10bn",
+     "summary": "South Korea put North Korea's haul at 9.3 trillion won; CNBC says DefiLlama counts $9.06bn in 2026 crypto hack losses against $2.72bn in 2025, and Chainalysis over $10bn.",
+     "what": "Record crypto theft figures for 2026.",
+     "why": "Losses more than tripled while average loss per incident fell.",
+     "next": "Year-end Chainalysis report.",
+     "importance": 3,
+     "event_type": "THREAT_ACTIVITY",
+     "entities": [
+      "North Korea",
+      "Chainalysis",
+      "DefiLlama"
+     ],
+     "evidence": [
+      {
+       "item_id": "32170e015280fe58",
+       "url": "https://economictimes.indiatimes.com/tech/technology/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/articleshow/137157642.cms",
+       "source": "ET Tech"
+      },
+      {
+       "item_id": "0e0641930bff5e39",
+       "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.identity",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Zoho says social-engineered employee accounts exposed customer contact and billing records",
+     "summary": "Two employee accounts were taken over and one used to copy customer-record data; Zoho says no passwords, tokens, card numbers or stored business data were exposed. Single source.",
+     "what": "Customer names, contacts, subscription and invoice details may be exposed.",
+     "why": "Data useful for targeted phishing.",
+     "next": "Customer notifications.",
+     "importance": 3,
+     "event_type": "DATA_BREACH",
+     "entities": [
+      "Zoho"
+     ],
+     "evidence": [
+      {
+       "item_id": "04d40ad366e0b0af",
+       "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+       "source": "The Hacker News"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.campaigns",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Princess Cruises phishing uses real booking data",
+     "summary": "Since 27 Dec emails citing accurate names, booking references, cabin numbers and costs threaten cancellation unless payment details are updated. Single source.",
+     "what": "Phishing campaign with legitimate reservation data.",
+     "why": "Suggests the data came from a breach.",
+     "next": "Princess statement on source of data.",
+     "importance": 2,
+     "event_type": "THREAT_ACTIVITY",
+     "entities": [
+      "Princess Cruises"
+     ],
+     "evidence": [
+      {
+       "item_id": "629a24309f39db1d",
+       "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+       "source": "BleepingComputer"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "TenneT Germany CEO: grid faces cyber and physical attack attempts daily",
+     "summary": "Tim Meyerjurgens told the FT incidents occur every day and probably much traces to state actors. Single source.",
+     "what": "Hybrid attacks on German grid assets.",
+     "why": "Critical-infrastructure pressure in Europe.",
+     "next": "None specific.",
+     "importance": 2,
+     "event_type": "THREAT_ACTIVITY",
+     "entities": [
+      "TenneT",
+      "Financial Times"
+     ],
+     "evidence": [
+      {
+       "item_id": "dc995a0474640e16",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
+       "source": "OilPrice.com"
+      }
+     ],
+     "reclassified_from": "cybersecurity.breaches"
+    }
+   ]
+  },
+  {
+   "micro_topic": "cybersecurity.ai-security",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Verge year-end review: 2026 was the year AI security disasters piled up",
+     "summary": "The Verge reviews a string of AI security incidents since April and the limited power of safety auditors. Single source.",
+     "what": "Retrospective on AI-related security failures.",
+     "why": "Context for the Gemini and Mistral incidents.",
+     "next": "None specific.",
+     "importance": 2,
+     "event_type": "MEDIA_OR_ANALYSIS",
+     "entities": [
+      "The Verge"
+     ],
+     "evidence": [
+      {
+       "item_id": "0663f045dc6f9026",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+       "source": "The Verge"
+      }
+     ],
+     "reclassified_from": "cybersecurity.breaches"
+    },
+    {
+     "headline": "Papers on multi-agent attack propagation and agent shielding",
+     "summary": "MASRange evaluates cross-agent attacks with verified consequences; RelShield proposes shields for tool-using agents over relational data; a third paper argues attacker placement matters more than variance. Preprints.",
+     "what": "Three arXiv preprints on agent security.",
+     "why": "Agent permissions create new attack paths.",
+     "next": "Replication.",
+     "importance": 2,
+     "event_type": "RESEARCH_OR_PAPER",
+     "entities": [
+      "MASRange",
+      "RelShield"
+     ],
+     "evidence": [
+      {
+       "item_id": "56caedd6c120a520",
+       "url": "https://arxiv.org/abs/2612.45723",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "cdecf537ab9a47eb",
+       "url": "https://arxiv.org/abs/2612.45692",
+       "source": "arXiv cs.AI"
+      },
+      {
+       "item_id": "6717075cd23b50e7",
+       "url": "https://arxiv.org/abs/2612.47747",
+       "source": "arXiv cs.AI"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Whether Google discloses what was taken from Gemini 4 and attribution",
+  "Equifax Australia notifications and credit blocks",
+  "BleepingComputer webinar on browser security 14 Jan 12 PM ET"
+ ]
+}

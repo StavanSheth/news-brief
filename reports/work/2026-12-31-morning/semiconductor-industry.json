@@ -1,0 +1,198 @@
+{
+ "domain": "semiconductor-industry",
+ "micro_topics": [
+  {
+   "micro_topic": "semiconductor-industry.gpus",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "AI chip stocks fall again: Nvidia down 2.5%, Micron 2% as Nasdaq slides a third day",
+     "summary": "On 30 Dec Nvidia closed at $136.67 (-2.46%), AMD $473.05, Broadcom $393.69 and Micron $698.22 as the S&P 500 and Nasdaq each fell 0.8% for a third straight session on AI-return doubts.",
+     "what": "Investors kept trimming tech exposure over stretched valuations and uncertain returns on AI spending; Mint cited rising yields and earlier US-China chip curb worries.",
+     "why": "It extends the AI-chip selloff that began when the export bill passed.",
+     "next": "Watch the first trading days of 2027 and the Export Controls Modernization Act taking effect on 1 Jan.",
+     "importance": 3,
+     "event_type": "MARKET_REACTION",
+     "entities": [
+      "Nvidia",
+      "AMD",
+      "Broadcom",
+      "Micron",
+      "Intel"
+     ],
+     "evidence": [
+      {
+       "item_id": "6b39727526815035",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-apple-to-meta-how-magnificent-seven-stocks-reacted-to-wall-streets-latest-selloff-11798683364943.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "fd59e6d5f6d8fd92",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-broadcom-shares-under-pressure-whats-dragging-ai-stocks-lower-as-nasdaq-slides-11798685044686.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "30 Dec: Nvidia, AMD, Broadcom and Intel fell 1-2% and Micron 4.5% on export-curb and AI-return worries",
+      "today": "Nvidia slips another 2.5% and the Nasdaq posts a third straight loss",
+      "next": "Law takes effect 1 Jan"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Oracle arranges up to $15.7B facility to buy OpenAI's custom chips; lender unconfirmed",
+     "summary": "Oracle and Broadcom disclosed matching terms in filings, and The Information, via CNBC, says Oracle could buy OpenAI's Jalapeño chips and lease them back; single source, and web search found reports naming Nvidia rather than Broadcom as lender.",
+     "what": "Oracle can draw through 29 March 2029 at a fixed 5.5% and repay each draw over five years; it had no borrowings as of 30 Nov.",
+     "why": "It shows AI-chip purchases being financed by suppliers and cloud firms.",
+     "next": "Watch Oracle's SEC filings for the lender's identity.",
+     "importance": 3,
+     "event_type": "FUNDING_OR_INVESTMENT",
+     "entities": [
+      "Oracle",
+      "Broadcom",
+      "OpenAI"
+     ],
+     "evidence": [
+      {
+       "item_id": "ed00044ed5dc1389",
+       "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nvidia's neocloud financing web may be left hanging in 2027, The Verge says",
+     "summary": "The Verge says neoclouds that buy Nvidia chips and rent compute face a tumultuous 2027, after Nvidia invested in CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta and IREN per Pitchbook. Single source.",
+     "what": "These companies buy Nvidia chips while relying on Nvidia's support.",
+     "why": "It highlights how dependent the AI cloud buildout is on Nvidia's balance sheet.",
+     "next": "Watch for any pullback in Nvidia financing.",
+     "importance": 3,
+     "event_type": "ANALYSIS",
+     "entities": [
+      "Nvidia",
+      "CoreWeave",
+      "Nebius",
+      "Lambda"
+     ],
+     "evidence": [
+      {
+       "item_id": "d59403fd4f355a26",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+       "source": "The Verge"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Early Moore Threads S180 ray-tracing test trades blows with RTX 5060",
+     "summary": "Despite 96GB VRAM and paper compute near an RTX 5080, early 3DMark Speed Way results put the card around the RTX 5060. Single source, early numbers.",
+     "what": "Tom's Hardware says Moore Threads and Intel's Arc show how hard it is to realise theoretical GPU performance.",
+     "why": "It tests the company's claims made at its developer conference.",
+     "next": "Watch for independent gaming and AI benchmarks.",
+     "importance": 2,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Moore Threads",
+      "Nvidia"
+     ],
+     "evidence": [
+      {
+       "item_id": "efd0acc582d07cc4",
+       "url": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "moore-threads-lushan",
+      "title": "Moore Threads Lushan",
+      "before": "30 Dec: Moore Threads unveiled the S180 with 96GB VRAM and claimed RTX 5080-class performance",
+      "today": "Early ray-tracing results fall short of paper specs",
+      "next": "Independent benchmarks"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.export-controls",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "FT: Chinese firm built legitimate data-centre business while selling $400M of banned B200s",
+     "summary": "Tom's Hardware, relaying an FT investigation, says Gate of the Era, which signed a $671M (RMB 4.5bn) local-government deal in 2024, is accused of smuggling banned Nvidia chips. Single source.",
+     "what": "The pattern gives front companies financing and political backing, and Beijing calls US controls 'extraterritorial overreach'.",
+     "why": "It shows enforcement difficulty as the Export Controls Modernization Act takes effect on 1 Jan.",
+     "next": "Watch for US enforcement against such front companies.",
+     "importance": 3,
+     "event_type": "REPORT_OR_RESEARCH",
+     "entities": [
+      "Gate of the Era",
+      "Nvidia",
+      "Financial Times"
+     ],
+     "evidence": [
+      {
+       "item_id": "e8cb339883408782",
+       "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "thread": {
+      "id": "nvidia-china-fallout",
+      "title": "Nvidia China fallout and export controls",
+      "before": "30 Dec: South Korea reported as a new route for RTX 5090 smuggling into China",
+      "today": "FT details a Chinese smuggler with a legitimate data-centre front",
+      "next": "Enforcement after the law takes effect"
+     },
+     "reclassified_from": "semiconductor-industry.gpus"
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.packaging",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Broadcom and Frore build coldplates for 3,000W AI chip packages",
+     "summary": "Tom's Hardware says Broadcom's next-generation 3.5D XDSiP packages pack 6,000 mm2 of stacked silicon and 12 HBM stacks and need Frore's LiquidJet coldplates. Single source.",
+     "what": "Frore's multistage coldplates are designed to remove up to 3,000W from extreme hotspots.",
+     "why": "It shows packaging power density forcing custom cooling for AI accelerators.",
+     "next": "Watch for customers shipping these packages.",
+     "importance": 3,
+     "event_type": "PARTNERSHIP_OR_DEAL",
+     "entities": [
+      "Broadcom",
+      "Frore Systems"
+     ],
+     "evidence": [
+      {
+       "item_id": "371c805ed82b442e",
+       "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+       "source": "Tom's Hardware"
+      }
+     ],
+     "reclassified_from": "semiconductor-industry.fabs"
+    }
+   ]
+  },
+  {
+   "micro_topic": "semiconductor-industry.memory",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  },
+  {
+   "micro_topic": "semiconductor-industry.supply-chains",
+   "status": "NO_MAJOR_UPDATE",
+   "stories": []
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "Export Controls Modernization Act takes effect 1 Jan without Trump's signature",
+  "First 2027 trading session for AI chip and memory stocks after Samsung's worst quarter since 2000"
+ ]
+}

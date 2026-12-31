@@ -1,0 +1,384 @@
+{
+ "domain": "finance",
+ "micro_topics": [
+  {
+   "micro_topic": "finance.interest-rates",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Fed December minutes signal more rate hikes likely in 2027",
+     "summary": "Minutes of the 8-9 Dec FOMC meeting show policymakers concerned about persistent inflation and inclined to further tightening in 2027, after a 25bp hike to 4-4.25%; the dollar firmed and gold and the rupee weakened.",
+     "what": "Hawkish minutes released Wednesday reinforced expectations of another Fed hike, with markets pricing one in January.",
+     "why": "Drives dollar strength, gold's slide and pressure on emerging-market currencies.",
+     "next": "US inflation data due later this week and the January FOMC meeting.",
+     "importance": 4,
+     "event_type": "CENTRAL_BANK_COMMUNICATION",
+     "entities": [
+      "Federal Reserve",
+      "FOMC"
+     ],
+     "evidence": [
+      {
+       "item_id": "3737cf59d8fb275d",
+       "url": "https://www.livemint.com/market/us-federal-reserve-december-meeting-minutes-takeaways-why-policymakers-believe-more-rate-hikes-may-be-needed-in-2027-11798678198017.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "5e663fad15214d09",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "8a69cb04a8081c51",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-bets-2027",
+      "title": "Fed hike bets 2027",
+      "before": "28 Dec: Gold slips as persistent US inflation keeps Fed hike bets alive; Trump calls the Fed the country's most dangerous enemy",
+      "today": "Minutes show broad support for further hikes",
+      "next": "US inflation data, January FOMC"
+     },
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.bonds",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "US 10-year yield set to end 2026 at 5.07%, a 25-year year-end high",
+     "summary": "Bloomberg via Mint says the benchmark yield ended Wednesday at 5.07%, above 5% at year-end for the first time since 2001; single source, a web search found yields near 5% in late December but could not confirm the close or the since-2001 claim.",
+     "what": "Treasury yields cap a year of inflation worries and rate hikes.",
+     "why": "Influences household and corporate loan costs and pressures emerging markets.",
+     "next": "Treasury par-yield data for 31 Dec.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "US Treasury"
+     ],
+     "evidence": [
+      {
+       "item_id": "dee6b632569fa3bd",
+       "url": "https://www.livemint.com/market/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak-11798678155130.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI T-bill auction cut-offs: 91-day 6.087%, 364-day 6.709%",
+     "summary": "RBI accepted the full notified ₹23,000 crore across 91-, 182- and 364-day bills; a 14-day repo auction on 30 Dec drew ₹84,625 crore of the ₹1.5 lakh crore notified at 6.01%.",
+     "what": "Routine auction results.",
+     "why": "Show short-end rates after the repo rate rose to 6%.",
+     "next": "Next auctions in January.",
+     "importance": 1,
+     "event_type": "CENTRAL_BANK_OPERATION",
+     "entities": [
+      "Reserve Bank of India"
+     ],
+     "evidence": [
+      {
+       "item_id": "881a168f1d6528ed",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286",
+       "source": "RBI press releases"
+      },
+      {
+       "item_id": "74da06fc1b2945fd",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
+       "source": "RBI press releases"
+      }
+     ],
+     "reclassified_from": "finance.central-banks"
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.equities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Wall Street falls a third session as AI-spending doubts hit Nvidia, Meta",
+     "summary": "The S&P 500 fell 0.8% to 7,331.44 and Nasdaq 0.8% to 24,729.82 on 30 Dec; Nvidia lost 2.5% and Meta 2.2%. Reports are from Mint only.",
+     "what": "Investors cut tech exposure over AI valuations and returns.",
+     "why": "Extends the AI selloff after the 'death cross' signal.",
+     "next": "Year-end trading and January Fed expectations.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nvidia",
+      "Meta",
+      "AMD",
+      "Broadcom"
+     ],
+     "evidence": [
+      {
+       "item_id": "6b39727526815035",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-apple-to-meta-how-magnificent-seven-stocks-reacted-to-wall-streets-latest-selloff-11798683364943.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "fd59e6d5f6d8fd92",
+       "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-broadcom-shares-under-pressure-whats-dragging-ai-stocks-lower-as-nasdaq-slides-11798685044686.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "ai-tech-selloff",
+      "title": "AI tech selloff",
+      "before": "30 Dec: S&P 500 forms 'death cross' as AI-curb talk revives tech doubts",
+      "today": "Third straight losing session on Wall Street",
+      "next": "Year-end and January"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Patanjali Foods crashes 23% in a day, its biggest ever fall",
+     "summary": "Shares closed at ₹228.45, wiping ₹7,459 crore of market value on turnover of ₹2,015 crore. Single source.",
+     "what": "Record one-day fall; a buyback board meeting date is flagged.",
+     "why": "Sharp single-stock shock in Indian FMCG.",
+     "next": "Buyback board meeting.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Patanjali Foods"
+     ],
+     "evidence": [
+      {
+       "item_id": "4769ae3abc4489ea",
+       "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-rs-7-459-crore-market-cap-wiped-out-as-stock-crashes-23-in-one-day-buyback-board-meeting-date-11798683970420.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "Nifty set to snap 10-year annual winning streak; Sensex recovers on last day",
+     "summary": "Nifty closed 25,078.65 on Wednesday against 26,129.6 at end-2025; early Thursday Sensex was up about 100-150 points on bank buying, with metals leading.",
+     "what": "2026 ends with a Nifty annual loss of about 4%, the first since 2015.",
+     "why": "Higher crude and rates plus foreign outflows capped the market.",
+     "next": "Hike expectations for January and 2027 outlook polls.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Nifty 50",
+      "Sensex"
+     ],
+     "evidence": [
+      {
+       "item_id": "dd730f85351daa47",
+       "url": "https://www.livemint.com/market/nifty-50-winning-streak-risk-rbi-rate-hike-crude-oil-block-deals-2026-11798442415521.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "0e0871c0ea6a0a1b",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "e5723cf89c29efeb",
+       "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-31-december-from-marketsmith-india-11798644916698.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "thread": {
+      "id": "nifty-annual-streak",
+      "title": "Nifty annual winning streak",
+      "before": "29 Dec: Nifty heads for first annual loss in 11 years",
+      "today": "Nifty ends 2026 about 4% lower after a 10-year run",
+      "next": "2027 outlook"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Smallcaps beat Nifty in 2026; Sterlite Technologies up 462%",
+     "summary": "Nifty Smallcap 250 gained 6% against a 4% loss for the Nifty 50; ten stocks doubled. Mint adds small caps beat gold and bonds. Year-end review.",
+     "what": "Year-end scorecards.",
+     "why": "Domestic inflows cushioned foreign selling.",
+     "next": "Large-cap rebound call for 2027.",
+     "importance": 2,
+     "event_type": "MARKET_REVIEW",
+     "entities": [
+      "Nifty Smallcap 250",
+      "Sterlite Technologies"
+     ],
+     "evidence": [
+      {
+       "item_id": "5083cb69fe501be9",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-stocks-strike-back-10-multibaggers-that-doubled-investors-money-in-2026/slideshow/137188174.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "77ace2abb9789c9b",
+       "url": "https://www.livemint.com/market/2026-asset-scorecard-small-caps-outshine-gold-and-bonds-large-caps-eye-2027-rebound-11797421167581.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.currencies",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Rupee falls to 93.85 per dollar, set for ninth annual decline of about 4%",
+     "summary": "The rupee opened 14 paise lower on a firm dollar near a 22-month high, high crude and Fed hike expectations after settling at 93.675 on Wednesday.",
+     "what": "Early trade weakness on the last day of 2026.",
+     "why": "Capital-outflow risk from high US yields.",
+     "next": "RBI action and January Fed meeting.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Indian rupee",
+      "US dollar"
+     ],
+     "evidence": [
+      {
+       "item_id": "76c9bccf09c0a915",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "5e663fad15214d09",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
+       "source": "Economic Times Markets"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.commodities",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Gold heads for biggest annual drop since 2013 near $3,500-3,600",
+     "summary": "Spot gold was $3,518.75 in Asia, down about 16% in 2026, with a fourth straight monthly fall on Fed hike bets and a strong dollar; CNBC says the slide strains India's $224bn gold-loan market.",
+     "what": "Worst year for bullion since 2013.",
+     "why": "Falling collateral values squeeze gold lenders backed by Bain, Blackstone and MUFG.",
+     "next": "US inflation data this week.",
+     "importance": 3,
+     "event_type": "MARKET_MOVE",
+     "entities": [
+      "Gold",
+      "Bain Capital",
+      "Blackstone",
+      "MUFG"
+     ],
+     "evidence": [
+      {
+       "item_id": "8a69cb04a8081c51",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
+       "source": "Economic Times Markets"
+      },
+      {
+       "item_id": "d234dffd68997b07",
+       "url": "https://www.livemint.com/market/gold-slips-as-energy-prices-lift-yields-before-us-inflation-data-11798685187408.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "10a0d55de3cbc27d",
+       "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+       "source": "CNBC Top News"
+      }
+     ],
+     "thread": {
+      "id": "fed-hike-dec",
+      "title": "Fed hike path",
+      "before": "30 Dec: Gold steady near $3,542 before Fed minutes, heading for worst year since 2013",
+      "today": "Gold drops again after hawkish minutes",
+      "next": "US inflation data"
+     },
+     "reclassified_from": null
+    },
+    {
+     "headline": "Trump orders 15% tariff on refined copper from 1 Jan 2027; MCX copper jumps 7%",
+     "summary": "Mint reports a proclamation setting 15% on refined copper from 1 Jan 2027, rising to 30% in 2028, sending MCX copper up 6.5-9% and Hindustan Copper up nearly 10%; single source, a web search found only the earlier Commerce recommendation, not the proclamation.",
+     "what": "US duty on refined copper with a phased increase.",
+     "why": "Would move copper prices and Indian metal stocks.",
+     "next": "Confirmation in the Federal Register or White House text.",
+     "importance": 3,
+     "event_type": "POLICY_OR_REGULATION",
+     "entities": [
+      "Donald Trump",
+      "Hindustan Copper"
+     ],
+     "evidence": [
+      {
+       "item_id": "b4e7a170a05ee302",
+       "url": "https://www.livemint.com/market/commodities/mcx-copper-rate-today-prices-up-7-per-kg-after-donald-trumps-fresh-tariff-announcement-what-investors-should-know-11798694208934.html",
+       "source": "Mint Markets"
+      },
+      {
+       "item_id": "ba62ee76a683fadd",
+       "url": "https://www.livemint.com/market/stock-market-news/hindustan-copper-share-price-jumps-nearly-10-after-trump-imposes-tariffs-on-copper-imports-mcx-copper-futures-surge-9-11798690139074.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": "finance.equities"
+    }
+   ]
+  },
+  {
+   "micro_topic": "finance.banking",
+   "status": "NEW_UPDATE",
+   "stories": [
+    {
+     "headline": "Yes Bank board approves amalgamation with Japan's SMBC in up to ₹69,928 crore deal",
+     "summary": "Mint says SMBC would take control of Yes Bank, infusing up to ₹53,180 crore of fresh capital, the largest investment in an Indian bank; Yes Bank shares fell up to 6% after a 16% two-week rally. Single source; a web search found only SMBC's earlier minority-stake purchase.",
+     "what": "Board approved a composite amalgamation scheme.",
+     "why": "Would be the largest foreign investment in an Indian bank.",
+     "next": "Regulatory and shareholder approvals; independent confirmation.",
+     "importance": 3,
+     "event_type": "MERGER_OR_ACQUISITION",
+     "entities": [
+      "Yes Bank",
+      "SMBC",
+      "Sumitomo Mitsui Financial Group"
+     ],
+     "evidence": [
+      {
+       "item_id": "92c3942dd3d732f0",
+       "url": "https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html",
+       "source": "Mint Markets"
+      }
+     ],
+     "reclassified_from": null
+    },
+    {
+     "headline": "RBI amends digital banking channel directions",
+     "summary": "RBI issued 2026 amendment directions updating Chapter III para 8 of its Digital Banking Channels Authorisation Directions for commercial and small finance banks. Primary source.",
+     "what": "Regulatory amendment on technology guidelines.",
+     "why": "Applies as Indian banks face a cyber-incident wave.",
+     "next": "Bank compliance.",
+     "importance": 2,
+     "event_type": "REGULATORY_ACTION",
+     "entities": [
+      "Reserve Bank of India"
+     ],
+     "evidence": [
+      {
+       "item_id": "86e6c048953195a8",
+       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+       "source": "RBI press releases"
+      }
+     ],
+     "reclassified_from": null
+    }
+   ]
+  }
+ ],
+ "videos": [],
+ "opportunities": [],
+ "watch": [
+  "US inflation data later this week and expectations of a Fed hike in January",
+  "IRCTC interim dividend record date 1 Jan 2027",
+  "US refined copper tariff start 1 Jan 2027 (confirm proclamation)"
+ ]
+}
