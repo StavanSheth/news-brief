@@ -1,0 +1,34 @@
+{
+ "id": "58c9aaacdb16caa3",
+ "kind": "news",
+ "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+ "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+ "source_id": "bleeping",
+ "source": "BleepingComputer",
+ "tier": 2,
+ "published_at": "2026-12-31T16:14:11+00:00",
+ "fetched_at": "2026-12-31T20:04:25+00:00",
+ "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+ "text": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.\nThe attempted breach was first reported by Reuters, citing a person familiar with the incident who said there was no evidence of theft or impact to Anthropic's source code, customer or employee data, AI models, or model weights.\nFollowing the report, Anthropic CEO Dario Amodei confirmed the attacks, warning that the AI industry needs to significantly increase its cybersecurity defenses, even if it comes at the expense of model development.\n\"We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future,\" Amodei posted on X.\nAmodei says Anthropic has been shifting some of its top AI capabilities staff to security over the past few months and plans to accelerate these efforts in January, making security its top priority in 2027.\nWhile Amodei believes democratic countries must maintain their lead over autocratic nations in AI development, he acknowledges that such an advantage is meaningless if intellectual property and AI models can be stolen.\n\"I believe the right response is to greatly ramp up our investment in security, even if it slows down model development. The entire industry needs to do this in tandem: we must have a Race to the Top on security,\" said Amodei.\nThe Anthropic CEO also backed legislation that ties the computing resources available for AI research and development to security milestones or standards, pushing companies to improve security across the industry.\nThe attempted attacks come after Google disclosed a cybersecurity breach on Tuesday, in which a threat actor exploited a vulnerability involving an employee credential to access a cloud testing environment.\nDuring the attack, which occurred on December 24 and 25, the hacker stole code from two of Google's publicly available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.\nGoogle also said it observed multiple attempts to access AI models, replicate them through distillation, or steal model code from Google and other AI companies, calling for greater collaboration and threat intelligence sharing across the industry.\nHowever, it remains unclear whether the same threat actor was behind the attacks targeting Google and Anthropic.\nWhile AI model distillation is a legitimate technique used to train AI models, threat actors abuse it by repeatedly querying more advanced AI models and using their responses to train their own at a fraction of the original development cost.\nIn September, U.S. cybersecurity and intelligence agencies accused six Chinese AI companies of large-scale distillation attacks, extracting billions of tokens from AI models developed by Anthropic, OpenAI, Google, and xAI.\nIn October, the OpenCode AI coding platform also suffered a security breach linked to a distillation attack that exposed users' API keys, leading to reports of unauthorized charges.\nThe attacks come amid a surge in cyberattacks involving AI-powered offensive frameworks, such as ARTEX and Cairn, that automate vulnerability discovery, exploitation, and initial access.\nRecent AI-powered attacks have targeted the U.S. Department of Justice, semiconductor manufacturers, and technology companies.\nNeither Google nor Anthropic has disclosed whether AI-powered tools were used in the attacks targeting their systems.\n3,000 AI builds later, ask us anything\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\nBring your questions and get candid insights!\nRegister and ask your question",
+ "text_kind": "full",
+ "content_hash": "c9bff06a3a06eeb5",
+ "classification": [
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.breaches",
+   "score": 17,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US"
+ ]
+}

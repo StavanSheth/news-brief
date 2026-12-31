@@ -1,0 +1,34 @@
+{
+ "id": "e0d8de49105ac245",
+ "kind": "news",
+ "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+ "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+ "source_id": "tomshw",
+ "source": "Tom's Hardware",
+ "tier": 3,
+ "published_at": "2026-12-31T19:52:04+00:00",
+ "fetched_at": "2026-12-31T20:04:25+00:00",
+ "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures most web TLS certificates, SSH keys, and even digital car keys, has the broadest impact. Chrome, Firefox, and Edge will stop trusting P-256 certificate authorities by March 15, 2027.",
+ "text": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027\nThe U.S. government finally named the algorithms at risk from frontier AI discoveries, including P-256, the backbone of modern software security.\nIn a follow-up to a December 2 Joint Statement, five U.S. federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography (PQC) due to undisclosed weaknesses in public-key cryptography uncovered by frontier AI. The agencies' warning specifically called for mitigation of DSA, deprecated Diffie-Hellman groups, elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves (other than P-384 or P-521).\nThese four categories of algorithms underpin web and infrastructure security. RSA cryptography, which is generally deprecated but still utilized in services like Cloudflare Privacy Pass and iCloud Private Relay, did not appear in the agencies' report. Despite its call for an accelerated PQC transition, the U.S. government maintains that the threat that AI poses to traditional encryption methods is not \"immediate and widespread.\" The joint statement, issued by the Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agency (NSA), Cybersecurity and Infrastructure Security Agency (CISA), and National Institute of Standards and Technology (NIST), resolves nearly a month of rumors and speculation about which cryptographic algorithms are most vulnerable to AI.\nOlder algorithms like DSA and those that use pairing-based elliptic curve cryptography were presumed to be covered in the U.S. government's push for PQC, though the inclusion of algorithms based on P-256 is a watershed moment. NIST's roadmap previously projected that P-256 and other public-key algorithms should be disallowed by 2035. The December 30 statement shows that the U.S. government is concerned enough to encourage industries to adopt a much more condensed, albeit informal, transition timeline. P-256 is the backbone of modern cryptography — it's widely used by websites and institutions across the internet, it's built into smartphones and laptops at a hardware level, and it defends small devices that people rarely associate with cryptography, such as Bluetooth headphones or digital car keys.\nSeveral large companies, including Cloudflare, Google, and Mozilla, anticipated the P-256 recommendation and announced accelerated quantum-safe transition timelines in early December. Leading browsers, specifically Chrome, Edge, and Firefox, will no longer trust P-256 certificate authorities on March 15, 2027, effectively forcing the web to catch up. Smaller organizations will likely require guidance from NIST and other federal organizations during the PQC transition.\nThe U.S. government did not reveal whether public-key cryptography weaknesses reported by Anthropic or OpenAI constitute a formal \"crack,\" or whether threat actors could utilize such weaknesses practically. Vulnerabilities recently discovered in RSA encryption, for example, appeared to be too impractical for an attack.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.",
+ "text_kind": "full",
+ "content_hash": "a5f93a7c055a66af",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.cryptography",
+   "score": 6,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.hardware",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US"
+ ]
+}

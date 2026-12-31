@@ -1,0 +1,34 @@
+{
+ "id": "cf5d08209ee40424",
+ "kind": "news",
+ "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+ "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+ "source_id": "dark-reading",
+ "source": "Dark Reading",
+ "tier": 3,
+ "published_at": "2026-12-31T14:30:54+00:00",
+ "fetched_at": "2026-12-31T20:04:25+00:00",
+ "summary": "",
+ "text": "News, news analysis, and commentary on the latest trends in cybersecurity technology.\nYour Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security\nEvery few weeks, someone pitches me a new agent use case for the revenue systems I own. Let an agent assemble the quote. Let it apply the discount. Let it draft the contract and route it for signature. My answer is always the same: show me how the agent fits our delegation-of-authority matrix, then we'll talk.\nI've spent approximately 15 years on Salesforce and have led CPQ [configure, price, and quote] and contract lifecycle work for many clients. Proposals land on my desk, so I spend a lot of time asking what an autonomous system could do in quote-to-cash before anyone gives it credentials. Security teams should ask the same thing. A revenue platform holds pricing, contracts, customer records, and the integrations wired into them, and agents are about to get write access to all of it.\nAn Agent Is an Insider\nWhen a support chatbot hallucinates, you get a bad answer. When a revenue agent hallucinates, you get an offer. In 2024, a Canadian tribunal ordered Air Canada to honor a bereavement discount that its chatbot had invented. Put that failure on an enterprise quote with negotiated rates and multi-year terms, and the damage is a contract.\nAn attacker can intentionally cause the same failure. Every control in a revenue system assumes a human with a defined role: discount thresholds that trigger VP approval, price books under change control, SOX audit trails, and clause libraries legally fought over line by line. An agent acting on a rep's behalf breaks that assumption. Does it inherit the rep's discount authority? The manager's? Its own? In most deployments I've evaluated, nobody wrote down the answer, and the agent was granted a service account with whatever scopes were needed to make the demo work. OWASP [Open Worldwide Application Security Project] ranks that pattern, excessive agency, sixth in its 2025 Top 10 for LLM applications. Here it sits inside a system that moves money.\nEvery Record the Agent Reads Is an Attack Channel\nCustomer text flows into CRM all day: web forms, case descriptions, email, and account notes. An agent reads it all, and an attacker can write any of it.\nIn 2025, Noma Labs disclosed ForcedLeak, a CVSS 9.4 flaw in Salesforce Agentforce. Instructions hidden in a Web-to-Lead form's Description field were triggered when an employee asked the agent to process the lead, and the agent could be steered to send CRM data to an attacker-controlled destination. The path depended on a trusted domain that had been left to expire. Salesforce has since enforced Trusted URLs for its agents. A public form field reached internal data because the agent couldn't tell data from instructions.\nIdentity is just as exposed. In August 2025, Google's threat intelligence group tracked UNC6395 using stolen OAuth tokens from Salesloft Drift, an AI chat integration, to export data from Salesforce instances at hundreds of organizations. The attackers then searched the stolen records for secrets such as AWS keys. The token did what tokens do for whoever holds them. Every agent you deploy adds another one.\nAt a previous employer, a global e-commerce company, I co-built an ML system that extracted clause data from a contract portfolio worth more than $40 billion annually. We hit 95% accuracy, and I was proud of it. In production, that means 1 in 20 extractions is wrong, which, at a portfolio scale, is thousands of wrong answers that look as confident as the right ones. Humans reviewed the outputs that mattered, and that is why it worked. An agent touching pricing on every deal has the same error rate, and an attacker can steer it. I want to know who catches the bad output and where in the flow.\nControls I Ask for Before an Agent Touches Revenue Data\nNone of these are exotic. All of them get skipped when a deployment is demo-driven.\n- Agents draft; the approval chain decides. Agent output enters the same approval matrix as a junior rep's quote, with no shortcuts. If the business case only works when the agent bypasses approvals, it is asking you to remove a control.\n- Least privilege, enforced per field. Read access to a price book is defensible. Write access to prices, discount fields, or contract terms isn't, at least until you have production evidence of how the agent behaves under hostile input. Treat every free text field as untrusted. Limit where the agent can send data, and audit that allowlist for lapsed domains.\n- One agent, one identity. Shared service accounts destroy attribution. Give each agent its own credentials with narrow scopes, short lifetimes, and a revocation path you've tested. Log which agent acted, on which instruction, against which record, and send those logs to your SIEM. Your SOX auditors will ask for the same trail.\n- Adversarial testing before launch and after every change. Agents need CPQ-style regression testing plus a hostile test set: instructions buried in account notes, discount requests smuggled into case text, contract clauses written to be misread. Rerun it whenever the model, the prompt, or the tool permissions change.\nAgentic AI will land in revenue systems. I've watched CPQ transformation cut contract creation time by 50%, and agents can push further. Quote-to-cash is where your company's money changes hands, under the controls your auditors and legal team spent years building. Run your first agents somewhere cheaper to fail. When they do reach revenue, keep them inside the approval matrix, on their own credentials, and put security in the room when the agent gets pitched.",
+ "text_kind": "full",
+ "content_hash": "2df7bd752ecf422f",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 5,
+   "confidence": "MEDIUM"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.ai-security",
+   "score": 4,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "CA"
+ ]
+}
