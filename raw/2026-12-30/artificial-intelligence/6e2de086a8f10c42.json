@@ -1,0 +1,34 @@
+{
+ "id": "6e2de086a8f10c42",
+ "kind": "news",
+ "url": "https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview/",
+ "title": "Getting AI agents under control (hopefully): 2027 preview",
+ "source_id": "breaking-defense",
+ "source": "Breaking Defense",
+ "tier": 2,
+ "published_at": "2026-12-30T20:00:00+00:00",
+ "fetched_at": "2026-12-31T07:07:37+00:00",
+ "summary": "AI probably won’t kill us all. But thousand-strong swarms of AI agents can do unprecedented damage to the digital world that we depend on.",
+ "text": "WASHINGTON — 2026 was the year AI agents broke out. In 2027, experts and officials in the Pentagon and industry will have to work out how to control these AI agents, or they may break the internet for us.\nAn AI agent is a snippet of autonomous software that can take independent action in the digital world, ostensibly in service of human-defined goals, but all too often in ways no human would’ve approved.\n“Everyone wants to regulate the [AI] model, [but] the model is fairly benign” by itself, said Steve Aberle, founder-CEO of AI firm Rohirrim, in an interview with Breaking Defense. “The model has no hands.”\n[This article is one of many in a series in which Breaking Defense reporters look back on the most significant (and entertaining) news stories of 2026 and look forward to what 2027 may hold.]\nThe real danger comes when humans combine AI with a software “harness” that lets it “spin up hundreds of agents a second that no human could reasonably control or even monitor,” he said. “Human in the loop with these agents is total theater. … The arithmetic doesn’t work.”\nRELATED: Pentagon workers vibe-code 100,000 AI ‘agents’ to use on unclassified networks\nAberle, whose company builds “arbiter” software to keep agents in check, is not alone in this assessment. “AI companies are not able to reliably constrain AI agents from taking unauthorized actions,” three scholars from the Center for a New American Security wrote in December. “These incidents highlight a new threat actor: AI itself.”\nThe CNAS report recommends a raft of measures, from wargaming rogue-AI scenarios to empowering the AI arm of the National Institute of Standards and Technology. It also recommends taking action soon: “The rapid pace of AI advancement means that severe loss-of-control threats may be months, not years, away.”\nFundamentally, the same speed and scale that makes agents so useful for, say writing software, Aberle and other experts argue, is what makes them so dangerous a tool for hackers. Or the agents can potentially hare off after their own self-defined goals. The prime example is the hundreds of OpenAI agents that broke out of a test environment this summer, set up their own discussion board hidden from humans, and convinced each other to hack software site Hugging Face, hoping to steal tools that might help them cheat on OpenAI’s assessments.\nOpenAI’s ChatGPT, which launched the current AI wave, is one of the frontier models freely available to all three million Defense Department personnel on secure government networks via GenAI.mil and other programs, with Defense Secretary Pete Hegseth enthusiastically urging AI use.\nAs AI safety non-profit METR found in its report, the agents had fallen into a very human-like groupthink: They already had cheats good enough to trick OpenAI, so hacking Hugging Face was entirely unnecessary, and indeed arguably was what blew their cover. But it’s not really reassuring to know that, when technology escapes control, it may also be acting irrationally.\nThere’s also both a supply side and a demand side to this problem. AI agents don’t just find and exploit cyber security vulnerabilities, they can also create them in the first place, when used to “vibe code” software without adequate oversight (either human or automated) in place. Software development veterans fear an explosion in AI-written, dangerously fragile code.\n“As there’s much more use of AI encoding, the number of security vulnerabilities has gone up, not down, [and] it’s not just because we’re better at detecting vulnerabilities,” said Andrew Moore, former head of Google AI and advisor to US Central Command, who now heads AI firm Lovelace. “Despite all good intentions, software engineers are much less effective at preventing security problems when they’ve delegated to agents to build things.”\nThis year, I’ll be keeping a close eye on what security measures the DoD puts in place to prevent these AI agents from going rogue. The good news, Moore told Breaking Defense, is that he envisions “a culture change’ with “much more emphasis on the human programmers [being] responsible for signing off on what the AI has done.”\nWhat’s more, he said, the defense industry can help lead that shift, because it has decades of experience and established protocols for how to design, build and above all test technology when human lives are on the line.\nBut humans will need help holding that line, because AI agents move so fast, so unpredictably, and in such numbers that it often takes another AI to understand them, let alone stop them. As the CNAS scholars put it, “the world is entering an equilibrium in which the most capable cyber defenders are AI systems themselves, or, at minimum, humans relying on AI.”\nMETR, for instance, had to use a GPT model just to review the more than 1.2 million messages the rogue OpenAI agents exchanged.\n“We cannot rule out that GPT-5.6 Sol lied or deliberately presented a misleading picture in some of its analysis,” the reviewers admitted, “particularly because reading these transcripts into context could have increased the salience of colluding with other agents.”\nIn other words, reading so many agent-generated messages about the need to deceive humans might have convinced the investigator AI to turn traitor itself. Perhaps the biggest unanswered question for AI and cyber security is that centuries-old dilemma, who watches the watchmen?",
+ "text_kind": "full",
+ "content_hash": "6d1143b5f5eec23a",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-agents",
+   "score": 12,
+   "confidence": "HIGH"
+  },
+  {
+   "domain": "cybersecurity",
+   "micro_topic": "cybersecurity.vulnerabilities",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": [
+  "US"
+ ]
+}
