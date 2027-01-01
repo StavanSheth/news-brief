@@ -1,0 +1,26 @@
+{
+ "id": "861b517787cc5b60",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.49398",
+ "title": "Weighted TSP in Polynomial Space Below the Divide-and-Conquer Bound",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2027-01-01T05:00:00+00:00",
+ "fetched_at": "2027-01-01T07:30:05+00:00",
+ "summary": "arXiv:2612.49398v1 Announce Type: new Abstract: We study the traveling salesman problem on $k$ cities with arbitrary weights, given as signed integers in binary. In polynomial space, balanced divide and conquer takes time $O^*(4^k)$ classically and $O^*(2^k)$ quantumly without qRAM. We give polynomial-space algorithms below both bounds: randomized classical time $O^*(4^{ak})\\subseteq O^*(3.974570^k)$ and quantum time $O^*(2^{ak})\\subseteq O^*(1.993633^k)$ without qRAM, where $a=0.995399213$. They reject every infeasible instance and return an optimal tour with probability at least $1-2^{-e}$; the quantum bound counts gates and classical circuit generation. The results are unconditional. Of the subexponential algorithms for weighted TSP announced in December 2026, none is shown to combine polynomial space with polynomial dependence on the bit length of the weights, and several rest on recently claimed, unreviewed subexponential-time algorithms for satisfiability; ours depend on no such ",
+ "text": "Quantum Physics\n  [Submitted on 30 Dec 2026]\nTitle:Weighted TSP in Polynomial Space Below the Divide-and-Conquer Bound\nView PDF HTML (experimental)\n            Abstract:We study the traveling salesman problem on $k$ cities with arbitrary weights, given as signed integers in binary. In polynomial space, balanced divide and conquer takes time $O^*(4^k)$ classically and $O^*(2^k)$ quantumly without qRAM. We give polynomial-space algorithms below both bounds: randomized classical time $O^*(4^{ak})\\subseteq O^*(3.974570^k)$ and quantum time $O^*(2^{ak})\\subseteq O^*(1.993633^k)$ without qRAM, where $a=0.995399213$. They reject every infeasible instance and return an optimal tour with probability at least $1-2^{-e}$; the quantum bound counts gates and classical circuit generation. The results are unconditional. Of the subexponential algorithms for weighted TSP announced in December 2026, none is shown to combine polynomial space with polynomial dependence on the bit length of the weights, and several rest on recently claimed, unreviewed subexponential-time algorithms for satisfiability; ours depend on no such claim. The improvement is small: the exponent is multiplied by $a$, a decrease of less than half a percent, and the hidden polynomial has very large degree. The method fixes a tie-broken optimal assignment of cities to intervals of the tour whose restriction to any set of intervals is again optimal. Solutions of random overlapping subproblems then either predict which cities lie on the larger side of an unbalanced cut, or raise the probability of recovering part of that side, at less than the cost of guessing.\n    \nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "76d288f87a5ae0ee",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

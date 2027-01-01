@@ -1,0 +1,32 @@
+{
+ "id": "43f8d3dbe6e978ba",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.49590",
+ "title": "Evaluating Direct Weight Editing for On-Device Dialogue Generation",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2027-01-01T05:00:00+00:00",
+ "fetched_at": "2027-01-01T07:30:05+00:00",
+ "summary": "arXiv:2612.49590v1 Announce Type: new Abstract: Can direct weight editing transfer response instructions from a hosted dialogue system to a compact model running offline on a smartphone? We compared four-bit versions of Gemma 4 E4B-IT before and after editing on an HONOR X9c. Both received the full system prompt. On 20 synthetic development dialogues, the primary masked AI review found that editing increased the number of replies performing the intended action from 12 to 16. Each model met the strict quality parity criterion against the hosted Generous Think Fast system in one case. A retrospective masked AI review judged 13 edited replies (65%) and eight unedited replies (40%) as both usable and at least as good as the same hosted replies. Seven edited replies ranked higher and six tied. Among the 16 cases with a usable hosted reply, the edited model met this criterion in 10 (62.5%). Four additional cases required structured escalation and fell outside the text evaluation. In a separa",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 31 Dec 2026]\nTitle:Evaluating Direct Weight Editing for On-Device Dialogue Generation\nView PDF HTML (experimental)\n            Abstract:Can direct weight editing transfer response instructions from a hosted dialogue system to a compact model running offline on a smartphone? We compared four-bit versions of Gemma 4 E4B-IT before and after editing on an HONOR X9c. Both received the full system prompt. On 20 synthetic development dialogues, the primary masked AI review found that editing increased the number of replies performing the intended action from 12 to 16. Each model met the strict quality parity criterion against the hosted Generous Think Fast system in one case. A retrospective masked AI review judged 13 edited replies (65%) and eight unedited replies (40%) as both usable and at least as good as the same hosted replies. Seven edited replies ranked higher and six tied. Among the 16 cases with a usable hosted reply, the edited model met this criterion in 10 (62.5%). Four additional cases required structured escalation and fell outside the text evaluation. In a separate GPU experiment, we removed selected instructions and turn-specific directives. The edited model then produced fewer usable replies than the original on the development dialogues (13/20 versus 17/20) and ten new probes (2/10 versus 4/10). Editing improved action selection on this benchmark with the full prompt. The results do not establish that the edit can replace the omitted instructions.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "b358a98896998d56",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

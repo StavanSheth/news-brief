@@ -1,0 +1,26 @@
+{
+ "id": "e1e31e7c80b2ca41",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.49524",
+ "title": "QU-MERGE: A Unitary Parallel Quantum State Preparation Algorithm",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2027-01-01T05:00:00+00:00",
+ "fetched_at": "2027-01-01T07:30:05+00:00",
+ "summary": "arXiv:2612.49524v1 Announce Type: new Abstract: Preparing an amplitude-encoded quantum state is a costly input step for many quantum algorithms. Optimisation-based methods can find shallow preparation circuits for small states, but often stall on large datasets. This motivates splitting the data into segments, preparing each one separately and merging the results. Existing merging schemes rely on mid-circuit measurement and feedforward, and some succeed only probabilistically. This also makes them non-unitary, so they cannot be used directly in algorithms that require the inverse of the state preparation circuit. Here we introduce QU-MERGE, a unitary merging protocol that succeeds with certainty and requires no measurement or feedforward. Each segment can be prepared by any unitary circuit. Controlling that circuit on a single flag qubit adds only a constant-factor overhead in gate count. For $M=2^m$ segments of $n$ qubits and a chosen number $K=2^k$ of reusable preparation registers, ",
+ "text": "Quantum Physics\n  [Submitted on 31 Dec 2026]\nTitle:QU-MERGE: A Unitary Parallel Quantum State Preparation Algorithm\nView PDF HTML (experimental)\n            Abstract:Preparing an amplitude-encoded quantum state is a costly input step for many quantum algorithms. Optimisation-based methods can find shallow preparation circuits for small states, but often stall on large datasets. This motivates splitting the data into segments, preparing each one separately and merging the results. Existing merging schemes rely on mid-circuit measurement and feedforward, and some succeed only probabilistically. This also makes them non-unitary, so they cannot be used directly in algorithms that require the inverse of the state preparation circuit. Here we introduce QU-MERGE, a unitary merging protocol that succeeds with certainty and requires no measurement or feedforward. Each segment can be prepared by any unitary circuit. Controlling that circuit on a single flag qubit adds only a constant-factor overhead in gate count. For $M=2^m$ segments of $n$ qubits and a chosen number $K=2^k$ of reusable preparation registers, with $1\\le K\\le M$, QU-MERGE uses $O(nK+m)$ qubits and has depth $O(\\frac{M}{K}d_{\\mathrm{load}}+M+nK)$, where $d_{\\mathrm{load}}$ is the depth of the deepest controlled segment circuit. The number of registers can therefore be chosen to suit the available hardware, trading qubits for depth. In the absence of hardware noise, the merge is exact: the final fidelity is determined entirely by the segment preparations, and all ancillas and additional registers are returned to $|0\\rangle$, leaving them free for reuse in subsequent computation.\n    \nSubmission history\nFrom: Archie Butterworth [view email]\n[v1] Thu, 31 Dec 2026 00:51:56 UTC (160 KB)\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "fd83afbc1440557a",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.algorithms",
+   "score": 6,
+   "confidence": "HIGH"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

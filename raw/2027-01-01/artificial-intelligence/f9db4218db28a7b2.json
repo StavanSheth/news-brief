@@ -1,0 +1,26 @@
+{
+ "id": "f9db4218db28a7b2",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.49639",
+ "title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+ "source_id": "arxiv-ai",
+ "source": "arXiv cs.AI",
+ "tier": 1,
+ "published_at": "2027-01-01T05:00:00+00:00",
+ "fetched_at": "2027-01-01T07:30:05+00:00",
+ "summary": "arXiv:2612.49639v1 Announce Type: new Abstract: An artificial agent acquires competence through the entire system that forms it, and the evidence for that competence depends on the same system. We introduce the System--Specification Alignment Problem (SSAP) as a constructive design problem: given an intended competence and the conditions under which it must hold, design and iteratively revise the entire system---from environment and learning procedure to assessment---so that it forms agents with that competence and provides evidence warranting claims about what they acquired. Three requirements govern that evidence: Form reports what formation produces across independent runs, Assess tests each interpretation of a measurement against rival explanations, and Warrant limits each claim to what those interpretations support. Because the system is built in rounds, one principle governs redesign: evidence that informs a design choice becomes part of formation, so the claim that follows is te",
+ "text": "Computer Science > Artificial Intelligence\n  [Submitted on 31 Dec 2026]\nTitle:The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents\nView PDF HTML (experimental)\n            Abstract:An artificial agent acquires competence through the entire system that forms it, and the evidence for that competence depends on the same system. We introduce the System--Specification Alignment Problem (SSAP) as a constructive design problem: given an intended competence and the conditions under which it must hold, design and iteratively revise the entire system---from environment and learning procedure to assessment---so that it forms agents with that competence and provides evidence warranting claims about what they acquired. Three requirements govern that evidence: Form reports what formation produces across independent runs, Assess tests each interpretation of a measurement against rival explanations, and Warrant limits each claim to what those interpretations support. Because the system is built in rounds, one principle governs redesign: evidence that informs a design choice becomes part of formation, so the claim that follows is tested on new evidence. We work one example, exact integer arithmetic, which agents learn by imitating a teacher in a two-dimensional workspace that they see through a limited field of view. Agents trained on operands of up to 5 digits reach an accuracy of at least 0.986 at those lengths on addition, subtraction, and multiplication, but 0.850 on division; they lose accuracy at 6 digits and fail by 8, so no claim extends beyond 5 digits. Diagnosing the decline on longer addition and subtraction problems guides a redesign of the forming system---narrowing the field of view---tested on fresh runs, fresh problems, a control for learning rate and training amount, and an unseen holdout. At 12 digits, where the original system scores zero, the redesigned system retains accuracy of at least 0.837 on addition and 0.746 on subtraction, while recorded action traces narrow the hypothesised mechanism for a subsequent round.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "06f19ba27704e725",
+ "classification": [
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": "artificial-intelligence.ai-safety-alignment",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

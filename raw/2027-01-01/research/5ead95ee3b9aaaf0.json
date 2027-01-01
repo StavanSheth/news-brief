@@ -1,0 +1,32 @@
+{
+ "id": "5ead95ee3b9aaaf0",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.49767",
+ "title": "Choosing an AI Safeguard for Many Languages: How Small Score Changes Can Change the Choice",
+ "source_id": "arxiv-cl",
+ "source": "arXiv cs.CL",
+ "tier": 1,
+ "published_at": "2027-01-01T05:00:00+00:00",
+ "fetched_at": "2027-01-01T07:30:05+00:00",
+ "summary": "arXiv:2612.49767v1 Announce Type: new Abstract: Companies often want one safeguard, a model that flags unsafe content, to serve users in many languages. No single model is usually best in every language. One sensible rule is to pick the model whose largest shortfall from the best available model is smallest, known as minimax regret. We ask how easily that pick changes. We derive an exact test for the smallest score change that lets another model tie the pick, and we apply it to four published evaluations. Some picks are fragile. In one table, a change of 0.05 points in each score is enough. The pick can also change when a model that nobody chose, a language or a size limit is added or removed. We then ran nine models with up to 20 billion parameters on all 7,063 public test items of UbuntuGuard, a benchmark for African languages. Three of four published picks held. The fourth changed in a near tie, and changing the prompt could also change the pick. The usual score, F1, hid false alarm",
+ "text": "Computer Science > Computation and Language\n  [Submitted on 31 Dec 2026]\nTitle:Choosing an AI Safeguard for Many Languages: How Small Score Changes Can Change the Choice\nView PDF HTML (experimental)\n            Abstract:Companies often want one safeguard, a model that flags unsafe content, to serve users in many languages. No single model is usually best in every language. One sensible rule is to pick the model whose largest shortfall from the best available model is smallest, known as minimax regret. We ask how easily that pick changes. We derive an exact test for the smallest score change that lets another model tie the pick, and we apply it to four published evaluations. Some picks are fragile. In one table, a change of 0.05 points in each score is enough. The pick can also change when a model that nobody chose, a language or a size limit is added or removed. We then ran nine models with up to 20 billion parameters on all 7,063 public test items of UbuntuGuard, a benchmark for African languages. Three of four published picks held. The fourth changed in a near tie, and changing the prompt could also change the pick. The usual score, F1, hid false alarms. With dialogues and rules both in African languages, one model that scored close to its published result flagged 84% of the harmless items. In a small test with our own text filters, the pick was the best available in all four languages, yet it missed half of the protected cases in three of them. Being the best available choice therefore does not mean being good enough. We recommend reporting the smallest change that would alter a choice together with missed cases and false alarms.\n    \nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "1c87d907ac5e5cdd",
+ "classification": [
+  {
+   "domain": "research",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  },
+  {
+   "domain": "artificial-intelligence",
+   "micro_topic": null,
+   "score": 0,
+   "confidence": "LOW"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

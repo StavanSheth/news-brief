@@ -1,0 +1,26 @@
+{
+ "id": "693468628c81a410",
+ "kind": "news",
+ "url": "https://arxiv.org/abs/2612.49403",
+ "title": "iQuantum2: An Integrated Toolkit with Multi-Architecture, Networking and Fault-Tolerance for Next-Generation Quantum Computing",
+ "source_id": "arxiv-quant",
+ "source": "arXiv quant-ph",
+ "tier": 1,
+ "published_at": "2027-01-01T05:00:00+00:00",
+ "fetched_at": "2027-01-01T07:30:05+00:00",
+ "summary": "arXiv:2612.49403v1 Announce Type: new Abstract: Quantum processing units (QPUs) of different architectures are offered as cloud services, quantum networks link them, error correction protects their workloads and quantum key distribution (QKD) secures links. Each existing simulator covers one part: iQuantum, a CloudSim-based toolkit for quantum clouds, describes every QPU by a few attributes and models neither networks nor failures, while network and error-correction simulators keep separate clocks. We have developed models for multi-architecture QPUs, quantum networking and fault tolerance and integrated them with iQuantum as iQuantum2, which now supports all of CloudSim~7 and its examples. Quantum tasks run on calibration-faithful digital twins of seven commercial QPUs, repeater networks, qubit-level communication and QKD links share the event clock with the cloud, and QPU failures, recovery and surface-code planning act on the same workloads. It also audits every accepted QKD key aga",
+ "text": "Quantum Physics\n  [Submitted on 30 Dec 2026]\nTitle:iQuantum2: An Integrated Toolkit with Multi-Architecture, Networking and Fault-Tolerance for Next-Generation Quantum Computing\nView PDF HTML (experimental)\n            Abstract:Quantum processing units (QPUs) of different architectures are offered as cloud services, quantum networks link them, error correction protects their workloads and quantum key distribution (QKD) secures links. Each existing simulator covers one part: iQuantum, a CloudSim-based toolkit for quantum clouds, describes every QPU by a few attributes and models neither networks nor failures, while network and error-correction simulators keep separate clocks. We have developed models for multi-architecture QPUs, quantum networking and fault tolerance and integrated them with iQuantum as iQuantum2, which now supports all of CloudSim~7 and its examples. Quantum tasks run on calibration-faithful digital twins of seven commercial QPUs, repeater networks, qubit-level communication and QKD links share the event clock with the cloud, and QPU failures, recovery and surface-code planning act on the same workloads. It also audits every accepted QKD key against what the eavesdropper learned. In three case studies and comparisons with seven tools and theory, iQuantum2 reproduces iQuantum, runs up to 95 times faster once two inherited quadratic list operations are made linear, and computes swapped fidelities exactly where SeQUeNCe errs by up to 0.245. The attribute model departs from the twins' hardware-time estimates by up to 6.7 times, a photon-number-splitting attack hides behind an accepted key, and checkpoints cut wasted QPU time from 2,604 to 0.72 s. Against GHZ states measured on four processors, the twins miss absolute fidelities by $-0.18$ to $+0.61$ and rank IQM Emerald below IBM Nighthawk, the reverse of the hardware, so their results are predictions of calibrated models.\n    \nSubmission history\nFrom: Koustav Kumar Mondal [view email]\n[v1] Wed, 30 Dec 2026 22:06:18 UTC (1,343 KB)\nCurrent browse context:\nquant-ph\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "text_kind": "full",
+ "content_hash": "4360dd3e87e37d5d",
+ "classification": [
+  {
+   "domain": "quantum-computing",
+   "micro_topic": "quantum-computing.networking",
+   "score": 5,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}

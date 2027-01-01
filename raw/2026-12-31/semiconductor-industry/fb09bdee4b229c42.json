@@ -1,0 +1,26 @@
+{
+ "id": "fb09bdee4b229c42",
+ "kind": "news",
+ "url": "https://fil-c.org/forks",
+ "title": "Fil-C Forks",
+ "source_id": "hn-front",
+ "source": "Hacker News front page",
+ "tier": 3,
+ "published_at": "2026-12-31T21:41:33+00:00",
+ "fetched_at": "2027-01-01T07:30:05+00:00",
+ "summary": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 124 # Comments: 5",
+ "text": "Fil-C Forks\nFil-C is simultaneously a language, a runtime, a compiler, and an ecosystem. But what if you like the language, but not the way that I have implemented it? That's fine! This page documents all of the forks of Fil-C that I'm aware of. If you have your own fork, please share it with us!.\nFilnix - Fil-C on Nix\nFilnix is a NixOS distribution of Fil-C maintained by Mikael Brockman. Thanks to the power of Nix, you can pick and choose which packages are built with Fil-C. Nix figures out how to manage the coexistence of the Yolo-C stack on your system with the Fil-C stack.\nThe Filnix project includes interesting technology that forks various parts of the Fil-C stack:\n- nanofil is a Fil-C compiler implemented in Rocq. Nanofil provides formally verified memory safety and comes with extensive documentation.\n- FTLC as yet another Fil-C compiler via FTLC checked mode.\n- Memory safe Determinate Nix is a build of Nix itself with Fil-C.\n- A simplified version of libpizlo that makes major changes to the allocator.\nFilnix also includes many enhancements to the Fil-C runtime, including sharing pointers via shared memory, sealed closures, and function order shuffling. Filnix comes with a recent official Fil-C toolchain as its default in addition to a \"staging\" variant that includes these extensions.\nJonas' Unofficial Fil-C Distribution\nJonas Borchelt maintains an unofficial Fil-C distribution called filc-patches. Notably, this port is rebased to the latest version of LLVM/clang. It also includes numerous fixes that have not yet been upstreamed into Fil-C proper.\nFilian - Fil-C adapted to Debian\nFilian is a Debian distribution of Fil-C maintained by D. J. Bernstein. He has written a lot about Fil-C, including performance benchmarks.\nFilian can be installed on a Debian 13 amd64 (i.e. x86_64) system. It leverages Debian's\nmulti-ABI support and adds a Fil-C ABI called amd64filc0.\nYour Fork Here\nIt's great that Fil-C has inspired folks to make their own forks of the compiler and distribution! There are likely countless ways to make C and C++ memory safe. Fil-C is just one of them. If you have you own way to do it, join our community and tell us about what you've done!",
+ "text_kind": "full",
+ "content_hash": "f4cd3f75c4e62202",
+ "classification": [
+  {
+   "domain": "semiconductor-industry",
+   "micro_topic": "semiconductor-industry.memory",
+   "score": 3,
+   "confidence": "MEDIUM"
+  }
+ ],
+ "collector": "rss",
+ "source_country": null,
+ "countries": []
+}
